@@ -145,9 +145,24 @@ class BookSourcesRepository(
         db.libraryDao().update(book.copy(title = metadata.title?.takeIf { it.isNotBlank() } ?: book.title,
             author = metadata.author ?: book.author, coverPath = coverPath ?: book.coverPath, updatedAt = clock()))
         metadata.pdfContents?.let { PdfContentsRepository(db).saveLocked(target,sha256,it) }
+        if (coverPath != null) db.sourceDao().deleteCoverMiss(current.source.id)
         dev.kent.windbook.core.data.folders.FolderMetadataCommit(true,
             book.coverPath?.takeIf { coverPath != null && it != coverPath },
             db.sourceDao().folderCoverCandidate(candidate.runId, candidate.source.id)?.candidate(candidate.runId))
+    }
+
+    /** Remembers a finished extraction without a cover; unknown stamps cannot prove a later match, so none is kept. */
+    suspend fun recordCoverMiss(candidate: dev.kent.windbook.core.data.folders.FolderCoverCandidate) = db.withWriteTransaction {
+        val current = db.sourceDao().folderCoverCandidate(candidate.runId, candidate.source.id)?.candidate(candidate.runId)
+        val source = current?.source
+        if (current != candidate || source?.size == null || source.mtime == null) return@withWriteTransaction
+        db.sourceDao().upsertCoverMiss(dev.kent.windbook.core.data.db.CoverMissEntity(source.id, source.size, source.mtime, clock()))
+    }
+
+    suspend fun hasMatchingCoverMiss(source: dev.kent.windbook.core.data.db.BookSourceEntity): Boolean {
+        if (source.size == null || source.mtime == null) return false
+        val miss = db.sourceDao().coverMiss(source.id) ?: return false
+        return miss.size == source.size && miss.mtime == source.mtime
     }
 
     /** Include hidden/revision rows: their images remain durable reading data. */

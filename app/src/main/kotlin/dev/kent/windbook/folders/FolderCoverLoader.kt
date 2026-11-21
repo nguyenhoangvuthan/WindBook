@@ -80,6 +80,8 @@ class FolderCoverLoader(
         if (row.availability == "AVAILABLE" && row.size != null && (row.mtime ?: 0) > 0 &&
             row.verifiedSha256 != null && row.verifiedSha256 == candidate.bookSha256 &&
             candidate.coverPath?.let { File(it).isFile } == true) return
+        // A finished extraction without a cover is not repeated until the file's size or mtime changes.
+        if (candidate.coverPath?.let { File(it).isFile } != true && books.hasMatchingCoverMiss(row)) return
         var lease: SourceLease? = null
         var staged: File? = null
         var accepted = false
@@ -92,6 +94,8 @@ class FolderCoverLoader(
             val sha = snapshot.fingerprint()
             val info = metadata.read(snapshot, candidate.format).getOrElse {
                 if (it is CancellationException) throw it
+                // The bytes were readable but not parseable: remember it unless the provider changed meanwhile.
+                if (!before.changed(access.metadata(source))) withContext(NonCancellable) { books.recordCoverMiss(candidate) }
                 return
             }
             if (before.changed(access.metadata(source))) return
@@ -110,6 +114,7 @@ class FolderCoverLoader(
                 accepted = published.accepted
                 superseded = published.supersededCoverPath
                 published.committedCandidate?.let { attempts?.remember(it) }
+                if (accepted && staged == null) published.committedCandidate?.let { books.recordCoverMiss(it) }
             }
         } catch (cancelled: CancellationException) {
             throw cancelled

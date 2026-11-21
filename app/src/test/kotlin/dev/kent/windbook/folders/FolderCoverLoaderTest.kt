@@ -280,4 +280,65 @@ class FolderCoverLoaderTest {
         assertNull(visible().single().coverPath); assertTrue(files.coversDir.listFiles().orEmpty().isEmpty())
         assertThrows(IllegalStateException::class.java) { leases.single().openStream() }
     }
+
+    private fun rewrite(id: String, text: String) {
+        input.getValue(id).writeText(text)
+        documents = documents.map { if (it.key.documentId == id) it.copy(size = input.getValue(id).length()) else it }
+    }
+    private suspend fun sourceId(id: String) = db.sourceDao().findDocument("cover.test", id)!!.id
+
+    @Test fun coverlessBookIsExtractedOnceAcrossRuns() = runTest {
+        noCovers = true
+        add("plain")
+        assertEquals("COMPLETE", runScan(coordinator(backgroundScope)).state)
+        assertEquals("COMPLETE", runScan(coordinator(backgroundScope)).state)
+        assertEquals(1, extracted)
+        assertNotNull(db.sourceDao().coverMiss(sourceId("plain")))
+    }
+
+    @Test fun unparseableBookIsRememberedAsMiss() = runTest {
+        add("bad"); brokenMetadata = "bad"
+        assertEquals("COMPLETE", runScan(coordinator(backgroundScope)).state)
+        assertEquals("COMPLETE", runScan(coordinator(backgroundScope)).state)
+        assertEquals(1, extracted)
+    }
+
+    @Test fun changedFileIsTriedAgain() = runTest {
+        noCovers = true
+        add("plain")
+        assertEquals("COMPLETE", runScan(coordinator(backgroundScope)).state)
+        rewrite("plain", "Longer distinct source bytes after an edit")
+        assertEquals("COMPLETE", runScan(coordinator(backgroundScope)).state)
+        assertEquals(2, extracted)
+    }
+
+    @Test fun accessFailureIsNotRemembered() = runTest {
+        add("denied"); brokenSource = "denied"
+        assertEquals("COMPLETE", runScan(coordinator(backgroundScope)).state)
+        assertNull(db.sourceDao().coverMiss(sourceId("denied")))
+        brokenSource = null
+        assertEquals("COMPLETE", runScan(coordinator(backgroundScope)).state)
+        assertEquals(1, extracted)
+        assertNotNull(visible().single().coverPath)
+    }
+
+    @Test fun unknownStampsNeverMatchAMiss() = runTest {
+        noCovers = true
+        add("unknown", unknownStamp = true)
+        assertEquals("COMPLETE", runScan(coordinator(backgroundScope)).state)
+        assertEquals("COMPLETE", runScan(coordinator(backgroundScope)).state)
+        assertEquals(2, extracted)
+    }
+
+    @Test fun laterCoverClearsTheMiss() = runTest {
+        noCovers = true
+        add("plain")
+        assertEquals("COMPLETE", runScan(coordinator(backgroundScope)).state)
+        noCovers = false
+        rewrite("plain", "Longer distinct source bytes now with a cover")
+        assertEquals("COMPLETE", runScan(coordinator(backgroundScope)).state)
+        val book = db.libraryDao().findById(db.sourceDao().findDocument("cover.test", "plain")!!.bookId)!!
+        assertNotNull(book.coverPath)
+        assertNull(db.sourceDao().coverMiss(sourceId("plain")))
+    }
 }

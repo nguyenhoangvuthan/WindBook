@@ -35,15 +35,19 @@ import kotlinx.coroutines.launch
 class PronunciationViewModel @Inject constructor(private val engine: PronunciationEngine) : ViewModel() {
     private val _missingVoice = MutableStateFlow<Accent?>(null)
     val missingVoice: StateFlow<Accent?> = _missingVoice.asStateFlow()
+    private val _unavailable = MutableStateFlow(false)
+    val unavailable: StateFlow<Boolean> = _unavailable.asStateFlow()
 
     fun speak(text: String) {
         viewModelScope.launch {
             val result = engine.speak(text)
             if (result is PronounceResult.NoVoice) _missingVoice.value = result.accent
+            if (result is PronounceResult.NotReady) _unavailable.value = true
         }
     }
 
     fun dismissMissingVoice() { _missingVoice.value = null }
+    fun dismissUnavailable() { _unavailable.value = false }
 }
 
 fun Accent.labelRes(): Int = when (this) {
@@ -59,6 +63,7 @@ fun Accent.labelRes(): Int = when (this) {
 fun PronounceButton(text: String, modifier: Modifier = Modifier, viewModel: PronunciationViewModel = hiltViewModel(),
     showHint: Boolean = true, contentPadding: PaddingValues = ButtonDefaults.TextButtonContentPadding) {
     val missing by viewModel.missingVoice.collectAsStateWithLifecycle()
+    val unavailable by viewModel.unavailable.collectAsStateWithLifecycle()
     val allowed = isPronounceable(text)
     val hint = stringResource(R.string.pronounce_too_long)
     val button = @Composable {
@@ -80,4 +85,7 @@ fun PronounceButton(text: String, modifier: Modifier = Modifier, viewModel: Pron
             },
             dismissButton = { TextButton(onClick = viewModel::dismissMissingVoice) { Text(stringResource(R.string.close)) } })
     }
+    if (unavailable) AlertDialog(onDismissRequest = viewModel::dismissUnavailable,
+        text = { Text(stringResource(R.string.pronounce_unavailable)) },
+        confirmButton = { TextButton(onClick = viewModel::dismissUnavailable) { Text(stringResource(R.string.close)) } })
 }

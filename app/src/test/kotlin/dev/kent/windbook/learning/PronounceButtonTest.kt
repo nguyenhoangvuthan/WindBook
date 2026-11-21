@@ -46,4 +46,12 @@ class PronounceButtonTest {
         compose.onNodeWithText("No offline British English voice is installed. Install one to hear pronunciations.").assertIsDisplayed()
         compose.onNodeWithText("Install voice").assertIsDisplayed()
     }
+
+    @Test fun unavailableEngineShowsAMessage() {
+        val vm = PronunciationViewModel(engine(PronounceResult.NotReady))
+        compose.setContent { PronounceButton("account", viewModel = vm) }
+        compose.onNodeWithText("Pronounce").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithText("The speech engine is not available. Check that a text-to-speech engine is installed, then try again.").assertIsDisplayed()
+    }
 }

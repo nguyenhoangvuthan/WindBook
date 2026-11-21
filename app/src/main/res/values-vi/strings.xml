@@ -256,6 +256,7 @@
     <string name="pronounce">Phát âm</string>
     <string name="pronounce_too_long">Chọn một từ hoặc cụm ngắn (tối đa 8 từ) để phát âm.</string>
     <string name="pronounce_no_voice">Máy chưa có giọng %1$s offline. Hãy cài một giọng để nghe phát âm.</string>
+    <string name="pronounce_unavailable">Bộ đọc giọng nói chưa sẵn sàng. Hãy kiểm tra máy đã có ứng dụng chuyển văn bản thành giọng nói, rồi thử lại.</string>
     <string name="pronounce_install">Cài giọng</string>
     <string name="settings_pronunciation">Phát âm</string>
     <string name="accent_british">Anh-Anh</string>

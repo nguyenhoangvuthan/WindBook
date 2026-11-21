@@ -262,6 +262,7 @@
     <string name="pronounce">Pronounce</string>
     <string name="pronounce_too_long">Select a word or a short phrase (up to 8 words) to pronounce.</string>
     <string name="pronounce_no_voice">No offline %1$s voice is installed. Install one to hear pronunciations.</string>
+    <string name="pronounce_unavailable">The speech engine is not available. Check that a text-to-speech engine is installed, then try again.</string>
     <string name="pronounce_install">Install voice</string>
     <string name="settings_pronunciation">Pronunciation</string>
     <string name="accent_british">British English</string>

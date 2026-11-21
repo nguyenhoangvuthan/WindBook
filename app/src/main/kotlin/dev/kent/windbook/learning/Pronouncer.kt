@@ -42,14 +42,43 @@ fun chooseVoice(voices: Collection<Voice>, accent: Accent): Voice? {
     }.sortedWith(compareByDescending<Voice> { it.quality }.thenBy { it.latency }).firstOrNull()
 }
 
-/** One system TextToSpeech for the app; pronounces a word or short phrase with the chosen English accent. */
+/** The few TextToSpeech calls the pronouncer needs; a seam so recovery can be tested without a real engine. */
+interface SpeechBackend {
+    val voices: Set<Voice>?
+    fun setVoice(voice: Voice): Int
+    fun setSpeechRate(rate: Float)
+    fun speak(text: String): Int
+    fun shutdown()
+}
+
+private class TtsBackend(private val tts: TextToSpeech) : SpeechBackend {
+    override val voices: Set<Voice>? get() = tts.voices
+    override fun setVoice(voice: Voice) = tts.setVoice(voice)
+    override fun setSpeechRate(rate: Float) { tts.setSpeechRate(rate) }
+    override fun speak(text: String) = tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, UUID.randomUUID().toString())
+    override fun shutdown() = tts.shutdown()
+}
+
+private suspend fun createTts(context: Context): SpeechBackend? {
+    val ready = CompletableDeferred<Boolean>()
+    val created = withContext(Dispatchers.Main) { TextToSpeech(context) { status -> ready.complete(status == TextToSpeech.SUCCESS) } }
+    return if (withTimeoutOrNull(3_000) { ready.await() } == true) TtsBackend(created) else { created.shutdown(); null }
+}
+
+/**
+ * One system TextToSpeech for the app; pronounces a word or short phrase with the chosen English accent. When the
+ * engine process has died (no voice list) or refuses a call, the engine is recreated once; when the English voice
+ * cannot be set, nothing is spoken rather than risk the engine's default (possibly Vietnamese) voice.
+ */
 @Singleton
-class Pronouncer @Inject constructor(
-    @ApplicationContext private val context: Context,
+class Pronouncer internal constructor(
     private val preferences: LibraryPreferences,
+    private val backends: suspend () -> SpeechBackend?,
 ) : PronunciationEngine {
+    @Inject constructor(@ApplicationContext context: Context, preferences: LibraryPreferences) : this(preferences, { createTts(context) })
+
     private val lock = Mutex()
-    private var tts: TextToSpeech? = null
+    private var engine: SpeechBackend? = null
     private var lastText: String? = null
     private var lastRate: Float? = null
     private var lastAt: Long? = null
@@ -57,24 +86,25 @@ class Pronouncer @Inject constructor(
     override suspend fun speak(text: String): PronounceResult = lock.withLock {
         val phrase = text.trim()
         if (!isPronounceable(phrase)) return PronounceResult.TooLong
-        val engine = engine() ?: return PronounceResult.NotReady
         val accent = preferences.accent.first()
-        val voice = chooseVoice(engine.voices.orEmpty(), accent) ?: return PronounceResult.NoVoice(accent)
-        val now = System.currentTimeMillis()
-        val rate = nextSpeechRate(lastText, lastRate, lastAt, phrase, now)
-        engine.voice = voice
-        engine.setSpeechRate(rate)
-        if (engine.speak(phrase, TextToSpeech.QUEUE_FLUSH, null, UUID.randomUUID().toString()) != TextToSpeech.SUCCESS)
-            return PronounceResult.NotReady
-        lastText = phrase; lastRate = rate; lastAt = now
-        PronounceResult.Spoken
+        repeat(2) {
+            val current = engine ?: backends()?.also { engine = it } ?: return PronounceResult.NotReady
+            val voices = current.voices
+            if (voices.isNullOrEmpty()) { reset(); return@repeat }
+            val voice = chooseVoice(voices, accent) ?: return PronounceResult.NoVoice(accent)
+            if (current.setVoice(voice) != TextToSpeech.SUCCESS) { reset(); return@repeat }
+            val now = System.currentTimeMillis()
+            val rate = nextSpeechRate(lastText, lastRate, lastAt, phrase, now)
+            current.setSpeechRate(rate)
+            if (current.speak(phrase) != TextToSpeech.SUCCESS) { reset(); return@repeat }
+            lastText = phrase; lastRate = rate; lastAt = now
+            return PronounceResult.Spoken
+        }
+        PronounceResult.NotReady
     }
 
-    private suspend fun engine(): TextToSpeech? {
-        tts?.let { return it }
-        val ready = CompletableDeferred<Boolean>()
-        val created = withContext(Dispatchers.Main) { TextToSpeech(context) { status -> ready.complete(status == TextToSpeech.SUCCESS) } }
-        return if (withTimeoutOrNull(3_000) { ready.await() } == true) created.also { tts = it }
-        else { created.shutdown(); null }
+    private fun reset() {
+        engine?.shutdown()
+        engine = null
     }
 }

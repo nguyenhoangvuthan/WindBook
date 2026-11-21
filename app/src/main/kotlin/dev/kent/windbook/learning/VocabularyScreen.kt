@@ -44,6 +44,7 @@ fun VocabularyDialog(notes:NotesViewModel,onClose:()->Unit,onOpen:(String,String
                 Row {
                     TextButton(onClick={onOpen(row.bookId,row.annotationId)}) {Text(stringResource(R.string.notes_open))}
                     TextButton(onClick={notes.deleteWord(row.word.id)}) {Text(stringResource(R.string.notes_delete))}
+                    PronounceButton(row.word.term,showHint=false)
                 }
             }}
         }

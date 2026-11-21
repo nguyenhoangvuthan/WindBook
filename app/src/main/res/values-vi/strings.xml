@@ -253,6 +253,13 @@
     <string name="ai_traps">Bẫy cho người Việt</string>
     <string name="ai_reply">Trả lời</string>
     <string name="ai_translate_sentence">Dịch cả câu</string>
+    <string name="pronounce">Phát âm</string>
+    <string name="pronounce_too_long">Chọn một từ hoặc cụm ngắn (tối đa 8 từ) để phát âm.</string>
+    <string name="pronounce_no_voice">Máy chưa có giọng %1$s offline. Hãy cài một giọng để nghe phát âm.</string>
+    <string name="pronounce_install">Cài giọng</string>
+    <string name="settings_pronunciation">Phát âm</string>
+    <string name="accent_british">Anh-Anh</string>
+    <string name="accent_american">Anh-Mỹ</string>
     <string name="ai_vocabulary">Từ vựng</string>
     <string name="ai_add_word">Lưu từ hoặc cụm từ</string>
     <string name="ai_error_key">Thêm API key Gemini hợp lệ trong thiết lập rồi thử lại.</string>

@@ -35,4 +35,10 @@ class PdfSelectionActionsTest {
         compose.onNodeWithText("Delete").assertDoesNotExist()
         compose.onNodeWithText("Note").assertHasClickAction()
     }
+
+    @Test fun pronounceSlotReceivesTheSelectedQuote() {
+        val ui = ui(ai = true).copy(pronounce = { quote, _ -> androidx.compose.material3.Text("Speak: $quote") })
+        compose.setContent { PdfSelectionActions(listOf(saved), ui) }
+        compose.onNodeWithText("Speak: quote").assertExists()
+    }
 }

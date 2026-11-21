@@ -34,7 +34,8 @@ fun LearningCard(viewModel:LearningViewModel,onClose:()->Unit={}) {
             if(state.working) {LinearProgressIndicator(Modifier.fillMaxWidth());TextButton(onClick=viewModel::cancel) {Text(stringResource(R.string.notes_cancel))}}
             state.answer?.let {answer ->
                 Text(stringResource(R.string.ai_generated),style=MaterialTheme.typography.labelMedium)
-                LearningAnswerSections(answer,onWord={viewModel.save(it)},enabled=!state.working,addedWords=state.addedWords)
+                LearningAnswerSections(answer,onWord={viewModel.save(it)},enabled=!state.working,addedWords=state.addedWords,
+                    pronounce={PronounceButton(target.quote)})
                 TextButton(onClick={viewModel.save()},enabled=!state.working && state.savedResultId!=state.resultId) {
                     Text(stringResource(if(state.savedResultId!=state.resultId) R.string.ai_save else R.string.ai_saved))
                 }

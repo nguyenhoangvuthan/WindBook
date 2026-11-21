@@ -24,6 +24,7 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
+import dev.kent.windbook.learning.labelRes
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -61,7 +62,8 @@ fun SettingsRoute(viewModel: SettingsViewModel = hiltViewModel(), onFolders: () 
     SettingsScreen(state, onLanguageChange = viewModel::setLanguage, onFolders = onFolders,
         onScanRecursiveChange = { viewModel.setScanRecursive(it) },
         onScanExtensionToggle = { viewModel.toggleScanExtension(it) },
-        onScanExtensionsChange = { viewModel.setScanExtensions(it) },onReadingDefaults={readingDefaults=true},onAiSettings={aiSettings=true})
+        onScanExtensionsChange = { viewModel.setScanExtensions(it) },onReadingDefaults={readingDefaults=true},onAiSettings={aiSettings=true},
+        onAccentChange = { viewModel.setAccent(it) })
     if(aiSettings) dev.kent.windbook.learning.AiSettingsDialog {aiSettings=false}
     if(readingDefaults) dev.kent.windbook.reader.ReaderTypographySheet(typography,typography,{readingDefaults=false},
         {value,_->viewModel.setReadingTypography(value)},globalOnly=true)
@@ -70,7 +72,8 @@ fun SettingsRoute(viewModel: SettingsViewModel = hiltViewModel(), onFolders: () 
 @Composable
 fun SettingsScreen(state: SettingsUiState, onLanguageChange: (AppLanguage) -> Unit,
     onFolders: () -> Unit = {}, onScanRecursiveChange: (Boolean) -> Unit = {},
-    onScanExtensionToggle: (BookFormat) -> Unit = {}, onScanExtensionsChange: (Set<BookFormat>) -> Unit = {}, onReadingDefaults: (() -> Unit)? = null, onAiSettings: (() -> Unit)? = null) {
+    onScanExtensionToggle: (BookFormat) -> Unit = {}, onScanExtensionsChange: (Set<BookFormat>) -> Unit = {}, onReadingDefaults: (() -> Unit)? = null, onAiSettings: (() -> Unit)? = null,
+    onAccentChange: (dev.kent.windbook.core.model.Accent) -> Unit = {}) {
     var showLicences by rememberSaveable { mutableStateOf(false) }
     val context = LocalContext.current
     Column(
@@ -119,6 +122,24 @@ fun SettingsScreen(state: SettingsUiState, onLanguageChange: (AppLanguage) -> Un
                     color = MaterialTheme.colorScheme.primary,
                     modifier = Modifier.fillMaxWidth().clickable(role = Role.Button, onClick = onFolders)
                         .heightIn(min = 48.dp).padding(vertical = 12.dp))
+            }
+        }
+
+        SettingsGroup(stringResource(R.string.settings_pronunciation)) {
+            dev.kent.windbook.core.model.Accent.entries.forEach { accent ->
+                Row(
+                    Modifier
+                        .fillMaxWidth()
+                        .selectable(selected = accent == state.accent, onClick = { onAccentChange(accent) }, role = Role.RadioButton)
+                        .heightIn(min = 56.dp)
+                        .padding(horizontal = 16.dp, vertical = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text(stringResource(accent.labelRes()),
+                        style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+                    Spacer(Modifier.width(16.dp))
+                    RadioButton(selected = accent == state.accent, onClick = null)
+                }
             }
         }
 

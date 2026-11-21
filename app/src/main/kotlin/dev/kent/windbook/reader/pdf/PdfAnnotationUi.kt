@@ -46,6 +46,7 @@ data class PdfAnnotationUi(
     val onNote: ()->Unit, val onColor: (AnnotationColor)->Unit, val onDelete: (String)->Unit,
     val onClear: ()->Unit, val onNoText: (Boolean)->Unit, val saving: Boolean=false,
     val editorVisible: Boolean=false, val failed: Boolean=false, val onAi: (()->Unit)?=null,
+    val pronounce: (@Composable (String, PaddingValues)->Unit)?=null,
 ) { val locked: Boolean get() = selection!=null || activeIds.isNotEmpty() || editorVisible }
 
 /** Shares the page container's transform with the bitmap and tiles; every gesture is page-local. */
@@ -212,6 +213,8 @@ internal fun PdfSelectionActions(active: List<PdfTextAnnotation>,ui: PdfAnnotati
                 TextButton(onClick={colors=!colors},enabled=!ui.saving,contentPadding=padding) {Text(stringResource(R.string.notes_color))}
                 TextButton(onClick=ui.onNote,enabled=!ui.saving,contentPadding=padding) {Text(stringResource(R.string.notes_note))}
                 ui.onAi?.let {action -> TextButton(onClick=action,enabled=!ui.saving,contentPadding=padding) {Text(stringResource(R.string.ai_translate))} }
+                val quote=ui.selection?.anchor?.quote ?: active.singleOrNull()?.quote
+                if(quote!=null) ui.pronounce?.invoke(quote,padding)
                 active.singleOrNull()?.let {record ->
                     TextButton(onClick={ui.onDelete(record.id)},enabled=!ui.saving,contentPadding=padding) {Text(stringResource(R.string.notes_delete))}
                 }

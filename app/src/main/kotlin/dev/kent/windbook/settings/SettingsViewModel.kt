@@ -28,6 +28,7 @@ data class SettingsUiState(
     val freeBytes: Long = 0,
     val versionName: String = "",
     val scanOptions: ScanOptions = ScanOptions(),
+    val accent: dev.kent.windbook.core.model.Accent = dev.kent.windbook.core.model.Accent.BRITISH,
 )
 
 @HiltViewModel
@@ -47,10 +48,11 @@ class SettingsViewModel @Inject constructor(
     private val scanCommands = Mutex()
     private val language = MutableStateFlow(locales.current())
 
-    val state: StateFlow<SettingsUiState> = combine(repository.observeLibrary(), language, preferences.scanOptions) { all, lang, scanOptions ->
+    val state: StateFlow<SettingsUiState> = combine(repository.observeLibrary(), language, preferences.scanOptions, preferences.accent) { all, lang, scanOptions, accent ->
         SettingsUiState(
             language = lang,
             scanOptions = scanOptions,
+            accent = accent,
             bookCount = all.size,
             totalBytes = all.sumOf { it.book.fileSize },
             freeBytes = files.usableBytes(),
@@ -61,6 +63,8 @@ class SettingsViewModel @Inject constructor(
         SharingStarted.WhileSubscribed(5_000),
         SettingsUiState(language = language.value, versionName = appInfo.versionName),
     )
+
+    fun setAccent(accent: dev.kent.windbook.core.model.Accent) = viewModelScope.launch { preferences.setAccent(accent) }
 
     fun setScanOptions(options: ScanOptions) = updateScanOptions { options }
     fun setScanRecursive(recursive: Boolean) = updateScanOptions { it.copy(recursive = recursive) }

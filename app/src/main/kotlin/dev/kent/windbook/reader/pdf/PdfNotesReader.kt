@@ -89,7 +89,8 @@ internal fun PdfNotesReader(bookId: String,session: PdfSession,reader: ReaderVie
                 },onNote={prepare(true)},onColor={color -> if(prepare(false)) notes.highlight(color)},
                 onDelete={deleting=it},onClear=clear,
                 onNoText={unavailable -> message=if(unavailable) R.string.notes_text_unavailable else R.string.notes_no_text},
-                saving=saving,editorVisible=editorVisible || learningState.target!=null,failed=failed))
+                saving=saving,editorVisible=editorVisible || learningState.target!=null,failed=failed,
+                pronounce={quote,padding -> dev.kent.windbook.learning.PronounceButton(quote,showHint=false,contentPadding=padding)}))
         message?.let { Snackbar(modifier=Modifier.align(Alignment.BottomCenter),action={TextButton(onClick={message=null}) {Text(stringResource(R.string.notes_cancel))}}) {Text(stringResource(it))} }
     }
     dev.kent.windbook.learning.LearningCard(learning,onClose=clear)

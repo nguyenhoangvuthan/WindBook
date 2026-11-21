@@ -64,4 +64,12 @@ class SettingsScreenTest {
         compose.onNodeWithText("Open-source licences").performScrollTo()
             .assert(SemanticsMatcher.expectValue(SemanticsProperties.Role, Role.Button))
     }
+
+    @Test fun accentChoiceShowsBothAccentsAndCallsBack() {
+        val accents = mutableListOf<dev.kent.windbook.core.model.Accent>()
+        compose.setContent { SettingsScreen(state, onLanguageChange = {}, onAccentChange = { accents += it }) }
+        compose.onNodeWithText("British English").performScrollTo().assertIsSelected()
+        compose.onNodeWithText("American English").performScrollTo().performClick()
+        assertEquals(listOf(dev.kent.windbook.core.model.Accent.AMERICAN), accents)
+    }
 }

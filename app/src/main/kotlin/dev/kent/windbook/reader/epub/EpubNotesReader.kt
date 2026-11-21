@@ -56,6 +56,7 @@ internal fun EpubNotesReader(bookId: String, session: ReaderSession, reader: Rea
         title={Text(stringResource(R.string.notes_highlight))},text={Column {
             Text(selection.quote,maxLines=8)
             TextButton(onClick={showLearning=true},enabled=fingerprint!=null) {Text(stringResource(R.string.ai_translate))}
+            dev.kent.windbook.learning.PronounceButton(selection.quote)
             AnnotationColor.entries.forEach {color -> TextButton(enabled=!saving,onClick={
                 val sha=fingerprint
                 if(sha==null) unavailable=true else {notes.beginEpub(bookId,sha,selection,false);notes.highlight(color)}

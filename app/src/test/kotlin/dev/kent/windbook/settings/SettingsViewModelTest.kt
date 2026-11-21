@@ -84,6 +84,17 @@ class SettingsViewModelTest {
         }
     }
 
+    @Test fun setAccentPersistsAndShowsInState() = runTest {
+        val prefs = preferences(backgroundScope)
+        val vm = SettingsViewModel(repo, store, locales, AppInfo("1"), prefs)
+        vm.state.test {
+            assertEquals(dev.kent.windbook.core.model.Accent.BRITISH, awaitItem().accent)
+            vm.setAccent(dev.kent.windbook.core.model.Accent.AMERICAN).join()
+            while (awaitItem().accent != dev.kent.windbook.core.model.Accent.AMERICAN) { }
+        }
+        assertEquals(dev.kent.windbook.core.model.Accent.AMERICAN, prefs.accent.first())
+    }
+
     @Test fun storageCountsBooksAndTheirSizes() = runTest {
         val dune = TestBooks.epub(tmp.root, "Dune.epub")
         val emma = TestBooks.epub(tmp.root, "Emma.epub", title = "Emma")

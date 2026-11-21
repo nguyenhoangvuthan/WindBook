@@ -259,6 +259,13 @@
     <string name="ai_traps">Watch out</string>
     <string name="ai_reply">Answer</string>
     <string name="ai_translate_sentence">Translate whole sentence</string>
+    <string name="pronounce">Pronounce</string>
+    <string name="pronounce_too_long">Select a word or a short phrase (up to 8 words) to pronounce.</string>
+    <string name="pronounce_no_voice">No offline %1$s voice is installed. Install one to hear pronunciations.</string>
+    <string name="pronounce_install">Install voice</string>
+    <string name="settings_pronunciation">Pronunciation</string>
+    <string name="accent_british">British English</string>
+    <string name="accent_american">American English</string>
     <string name="ai_vocabulary">Vocabulary</string>
     <string name="ai_add_word">Save word or phrase</string>
     <string name="ai_error_key">Add a valid Gemini API key in settings and try again.</string>

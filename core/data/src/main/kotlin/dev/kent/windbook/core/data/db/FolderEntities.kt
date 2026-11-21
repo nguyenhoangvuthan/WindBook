@@ -37,6 +37,18 @@ data class BookSourceEntity(
     @ColumnInfo(name = "txt_encoding_override") val txtEncodingOverride: String? = null,
 )
 
+/** A folder book whose extraction finished without a cover; valid while size and mtime are unchanged. */
+@Entity(
+    tableName = "cover_misses",
+    foreignKeys = [ForeignKey(entity = BookSourceEntity::class, parentColumns = ["id"], childColumns = ["source_id"], onDelete = ForeignKey.CASCADE)],
+)
+data class CoverMissEntity(
+    @PrimaryKey @ColumnInfo(name = "source_id") val sourceId: String,
+    val size: Long?,
+    val mtime: Long?,
+    @ColumnInfo(name = "recorded_at") val recordedAt: Long,
+)
+
 @Entity(
     tableName = "folder_memberships",
     primaryKeys = ["folder_id", "source_id"],

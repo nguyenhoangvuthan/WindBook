@@ -8,6 +8,12 @@ import androidx.room3.Update
 @Dao
 interface SourceDao {
     @Insert(onConflict = androidx.room3.OnConflictStrategy.REPLACE)
+    suspend fun upsertCoverMiss(miss: CoverMissEntity)
+    @Query("DELETE FROM cover_misses WHERE source_id = :sourceId")
+    suspend fun deleteCoverMiss(sourceId: String)
+    @Query("SELECT * FROM cover_misses WHERE source_id = :sourceId")
+    suspend fun coverMiss(sourceId: String): CoverMissEntity?
+    @Insert(onConflict = androidx.room3.OnConflictStrategy.REPLACE)
     suspend fun upsertTextProgress(state: TextReadingStateEntity)
     @Query("SELECT * FROM text_reading_states WHERE book_id = :bookId AND encoding = :encoding")
     suspend fun textProgress(bookId: String, encoding: String): TextReadingStateEntity?

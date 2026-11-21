@@ -12,9 +12,9 @@ import kotlinx.coroutines.Dispatchers
 @Database(
     entities = [
         LearningAnswerEntity::class, VocabularyEntity::class, LearningPreparationEntity::class, LearningSummaryEntity::class, BookmarkEntity::class, PdfContentsEntity::class, AnnotationEntity::class, BookEntity::class, ReadingProgressEntity::class, BookPreferencesEntity::class, TextReadingStateEntity::class,
-        FolderEntity::class, BookSourceEntity::class, FolderMembershipEntity::class, ScanRunEntity::class,
+        FolderEntity::class, BookSourceEntity::class, CoverMissEntity::class, FolderMembershipEntity::class, ScanRunEntity::class,
     ],
-    version = 10,
+    version = 11,
     exportSchema = true,
     autoMigrations = [AutoMigration(from = 1, to = 2)],
 )
@@ -44,14 +44,14 @@ abstract class WindBookDatabase : RoomDatabase() {
         /** Opens (and migrates) the database file at [path]; tests pass the framework driver. */
         fun open(context: Context, path: String, driver: SQLiteDriver): WindBookDatabase =
             Room.databaseBuilder<WindBookDatabase>(context = context, name = path)
-                .addMigrations(FolderMigration, ScanReconciliationMigration, RevisionIdentityMigration, TextEncodingMigration, AnnotationMigration, ReaderControlsMigration, EpubAnnotationMigration, LearningMigration)
+                .addMigrations(FolderMigration, ScanReconciliationMigration, RevisionIdentityMigration, TextEncodingMigration, AnnotationMigration, ReaderControlsMigration, EpubAnnotationMigration, LearningMigration, CoverMissMigration)
                 .setDriver(driver)
                 .setQueryCoroutineContext(Dispatchers.IO)
                 .build()
 
         fun inMemory(context: Context, driver: SQLiteDriver): WindBookDatabase =
             Room.inMemoryDatabaseBuilder<WindBookDatabase>(context)
-                .addMigrations(FolderMigration, ScanReconciliationMigration, RevisionIdentityMigration, TextEncodingMigration, AnnotationMigration, ReaderControlsMigration, EpubAnnotationMigration, LearningMigration)
+                .addMigrations(FolderMigration, ScanReconciliationMigration, RevisionIdentityMigration, TextEncodingMigration, AnnotationMigration, ReaderControlsMigration, EpubAnnotationMigration, LearningMigration, CoverMissMigration)
                 .setDriver(driver)
                 .setQueryCoroutineContext(Dispatchers.IO)
                 .build()

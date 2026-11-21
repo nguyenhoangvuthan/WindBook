@@ -17,3 +17,5 @@ Device: emulator `Medium_Phone_API_37.0` (Android 37), synthetic books only (243
 
 Not checked: physical phone (Nubia Neo 3 GT), live Gemini v2 answer quality, British voice audio, PDF selection on device.
 Note: in EPUB the native selection menu still shows Note and AI translate; Pronounce is one tap further, in the Highlight dialog opened by Note, and in the AI card.
+
+After the review fix pass (resume once per process, atomic startIfIdle, TTS recovery): reinstalled over the same data; reopening started no scan (244 books, 241 covers, 3 misses); American Pronounce still synthesised with `en-us-x-tpf-local`. CI 619 JVM, 0 fail; lint 0 errors.

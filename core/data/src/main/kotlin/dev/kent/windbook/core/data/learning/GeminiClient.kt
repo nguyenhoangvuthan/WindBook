@@ -16,13 +16,14 @@ data class GeminiHttpResult(val status: Int,val body: String)
 
 object GeminiProtocol {
     const val MODEL="gemini-3.5-flash-lite"
-    const val PROMPT_VERSION=1
-    fun request(prompt: String,system: String,maxTokens: Int): String {
+    const val PROMPT_VERSION=2
+    /** [json] asks for bare JSON output (AI card answers); summaries stay plain text. */
+    fun request(prompt: String,system: String,maxTokens: Int,json: Boolean=false): String {
         require(prompt.length<=65_536 && system.length<=8192 && maxTokens in 1..4096)
         return JSONObject().apply {
             put("systemInstruction",JSONObject().put("parts",JSONArray().put(JSONObject().put("text",system))))
             put("contents",JSONArray().put(JSONObject().put("role","user").put("parts",JSONArray().put(JSONObject().put("text",prompt)))))
-            put("generationConfig",JSONObject().put("maxOutputTokens",maxTokens))
+            put("generationConfig",JSONObject().put("maxOutputTokens",maxTokens).apply {if(json) put("responseMimeType","application/json")})
         }.toString().also {require(it.toByteArray().size<=262_144)}
     }
     fun parse(body: String): GeminiReply {
@@ -40,9 +41,9 @@ object GeminiProtocol {
 
 /** Only this transport may contact Google. Never logs credentials, book text or provider bodies. */
 class GeminiClient(private val exchange: suspend (String,String)->GeminiHttpResult = ::geminiHttps) {
-    suspend fun generate(key: String,prompt: String,system: String,maxTokens: Int=4096): GeminiReply {
+    suspend fun generate(key: String,prompt: String,system: String,maxTokens: Int=4096,json: Boolean=false): GeminiReply {
         if(key.isBlank() || key.length>512 || key.any {it.isWhitespace() || it.code<32}) throw GeminiException(AiFailure.KEY)
-        val request=try {GeminiProtocol.request(prompt,system,maxTokens)} catch(_: IllegalArgumentException){throw GeminiException(AiFailure.LIMIT)}
+        val request=try {GeminiProtocol.request(prompt,system,maxTokens,json)} catch(_: IllegalArgumentException){throw GeminiException(AiFailure.LIMIT)}
         currentCoroutineContext().ensureActive()
         val result=exchange(key,request)
         currentCoroutineContext().ensureActive()

@@ -15,6 +15,13 @@ class GeminiClientTest {
         assertTrue(payload.getJSONArray("contents").toString().contains("source says"))
         assertTrue(runCatching {GeminiProtocol.request("x".repeat(70000),"system",1024)}.isFailure)
     }
+    @Test fun requestAsksForJsonOnlyWhenRequested() {
+        val json=JSONObject(GeminiProtocol.request("data","system",1024,json=true))
+        assertEquals("application/json",json.getJSONObject("generationConfig").getString("responseMimeType"))
+        val text=JSONObject(GeminiProtocol.request("data","system",1024))
+        assertFalse(text.getJSONObject("generationConfig").has("responseMimeType"))
+        assertEquals(2,GeminiProtocol.PROMPT_VERSION)
+    }
     @Test fun onlyCompleteBoundedResponsesAreAccepted() {
         val valid="""{"candidates":[{"finishReason":"STOP","content":{"parts":[{"text":"answer"}]}}],"usageMetadata":{"totalTokenCount":42}}"""
         assertEquals("answer",GeminiProtocol.parse(valid).text)

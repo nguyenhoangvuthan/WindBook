@@ -62,4 +62,17 @@ class LearningViewModelTest {
         assertEquals(1,db.annotationDao().observe("b").first().size)
     }
 
+    @Test fun acceptedAnswerIsStoredAsPromptVersionTwoAndRequestedAsJson()=runTest {
+        vm.keyProvider={"key"}
+        val answer="""{"meaning":"Nghĩa","phrase":"Quote · noun","ipa":"/kwəʊt/","structure":"S V O","traps":"","context":"Unknown","translation":"Dịch","reply":"","words":[]}"""
+        val response=org.json.JSONObject().put("candidates",org.json.JSONArray().put(org.json.JSONObject().put("finishReason","STOP").put("content",org.json.JSONObject().put("parts",org.json.JSONArray().put(org.json.JSONObject().put("text",answer)))))).toString()
+        var request=""
+        vm.client=GeminiClient {_,body->request=body;GeminiHttpResult(200,response)}
+        vm.open(LearningTarget("b","sha",epub=anchor),session);vm.generate();vm.state.first {!it.working}
+        assertEquals("application/json",org.json.JSONObject(request).getJSONObject("generationConfig").getString("responseMimeType"))
+        assertEquals(2,vm.state.value.answer?.version)
+        vm.save();vm.state.first {!it.working}
+        val stored=db.learningDao().answers(vm.state.value.savedAnnotationId!!).first().single()
+        assertEquals(2,stored.promptVersion)
+    }
 }

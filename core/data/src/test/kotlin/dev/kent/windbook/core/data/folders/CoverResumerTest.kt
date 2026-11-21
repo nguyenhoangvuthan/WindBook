@@ -108,4 +108,15 @@ class CoverResumerTest {
         real { first.await() }
         assertEquals(listOf("INTERRUPTED", "COMPLETE"), runs(a))
     }
+
+    @Test fun folderIsResumedAtMostOncePerProcess() = runTest {
+        // The no-op enricher never adds a cover, so the folder stays "needy" after its scan, like an unreadable book.
+        val a = needy("a")
+        val c = FolderScanCoordinator(repo, FolderScanner(access), backgroundScope)
+        val resumer = CoverResumer(repo, c)
+        real { resumer.resume() }
+        assertEquals(listOf(a), repo.foldersNeedingCovers())
+        real { resumer.resume() }
+        assertEquals(listOf("INTERRUPTED", "COMPLETE"), runs(a))
+    }
 }

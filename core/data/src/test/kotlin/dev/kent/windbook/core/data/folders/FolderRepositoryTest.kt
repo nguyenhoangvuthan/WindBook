@@ -144,18 +144,21 @@ class FolderRepositoryTest {
     }
 
     @Test fun foldersNeedingCoversListsInterruptedAndMissingOnly() = runTest {
+        val names = mutableMapOf<String, String>()
+        fun folderName(id: String) = names.getValue(id)
         suspend fun folder(name: String, state: String): String {
             val id = repo.save("content://repository.test/tree/$name", name, ScanOptions())
             db.folderDao().upsertRun(ScanRunEntity("run-$name", id, "{}", state, startedAt = 1))
+            names[id] = name
             return id
         }
-        suspend fun book(folder: String, name: String, format: String = "EPUB", cover: String? = null, miss: Pair<Long, Long>? = null) {
+        suspend fun book(folder: String, name: String, format: String = "EPUB", cover: String? = null, miss: Pair<Long, Long>? = null, seenBy: String? = null) {
             db.libraryDao().insert(BookEntity(id = "book-$name", title = name, author = null, format = format, filePath = null,
                 fileSize = 10, sha256 = null, coverPath = cover, sourceUri = null, status = "TO_READ", addedAt = 1,
                 lastOpenedAt = null, updatedAt = 1, deletedAt = null))
             db.sourceDao().insert(BookSourceEntity("src-$name", "book-$name", "EXTERNAL", uri = "content://repository.test/document/$name",
                 authority = "repository.test", documentId = name, size = 10, mtime = 20))
-            db.folderDao().upsertMembership(FolderMembershipEntity(folder, "src-$name", "$name.epub", "root", "run-x"))
+            db.folderDao().upsertMembership(FolderMembershipEntity(folder, "src-$name", "$name.epub", "root", seenBy ?: "run-${folderName(folder)}"))
             miss?.let { db.sourceDao().upsertCoverMiss(CoverMissEntity("src-$name", it.first, it.second, 1)) }
         }
         val interrupted = folder("a-interrupted", "INTERRUPTED")
@@ -165,6 +168,10 @@ class FolderRepositoryTest {
         val covered = folder("e-covered", "COMPLETE"); book(covered, "covered", cover = "/covers/x.webp")
         val text = folder("f-text", "COMPLETE"); book(text, "text", format = "TXT")
         val gone = folder("g-disconnected", "INTERRUPTED"); db.folderDao().disconnect(gone, 5)
+        // Not seen by the latest finished run (outside the options now, or in an unreadable subtree): no scan can cover it.
+        val unseen = folder("h-unseen", "COMPLETE")
+        db.folderDao().upsertRun(ScanRunEntity("old-h", unseen, "{}", "COMPLETE", startedAt = 0))
+        book(unseen, "unseen", seenBy = "old-h")
         assertEquals(listOf(interrupted, missing, stale), repo.foldersNeedingCovers())
     }
 }

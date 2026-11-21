@@ -60,7 +60,11 @@ interface FolderDao {
     @Query("SELECT * FROM scan_runs WHERE folder_id = :folderId ORDER BY started_at DESC, rowid DESC LIMIT 1")
     fun observeLatestRun(folderId: String): Flow<ScanRunEntity?>
 
-    /** Connected folders whose latest run was interrupted, or with a present EPUB/PDF still lacking a cover and no matching miss. */
+    /**
+     * Connected folders whose latest run was interrupted, or where the latest run saw a present EPUB/PDF that still
+     * lacks a cover and has no matching miss. Members the latest run did not see (outside the folder's options now, or
+     * in an unreadable subtree) can never become cover candidates, so they do not count.
+     */
     @Query("""
         SELECT f.id FROM folders f WHERE f.disconnected_at IS NULL AND (
             (SELECT r.state FROM scan_runs r WHERE r.folder_id = f.id ORDER BY r.started_at DESC, r.rowid DESC LIMIT 1) = 'INTERRUPTED'
@@ -70,6 +74,7 @@ interface FolderDao {
                 JOIN books b ON b.id = s.book_id
                 LEFT JOIN cover_misses c ON c.source_id = s.id AND c.size = s.size AND c.mtime = s.mtime
                 WHERE m.folder_id = f.id AND m.present = 1 AND b.deleted_at IS NULL AND s.kind = 'EXTERNAL'
+                    AND m.last_seen_run = (SELECT r2.id FROM scan_runs r2 WHERE r2.folder_id = f.id ORDER BY r2.started_at DESC, r2.rowid DESC LIMIT 1)
                     AND b.format IN ('EPUB', 'PDF') AND b.cover_path IS NULL AND c.source_id IS NULL))
         ORDER BY f.display_location, f.id
     """)

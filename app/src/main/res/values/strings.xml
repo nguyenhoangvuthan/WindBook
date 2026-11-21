@@ -253,6 +253,12 @@
     <string name="ai_grammar">Grammar</string>
     <string name="ai_idioms">Idioms and usage</string>
     <string name="ai_context">Connections within this book</string>
+    <string name="ai_meaning">Meaning here</string>
+    <string name="ai_phrase">Phrase</string>
+    <string name="ai_structure">Sentence structure</string>
+    <string name="ai_traps">Watch out</string>
+    <string name="ai_reply">Answer</string>
+    <string name="ai_translate_sentence">Translate whole sentence</string>
     <string name="ai_vocabulary">Vocabulary</string>
     <string name="ai_add_word">Save word or phrase</string>
     <string name="ai_error_key">Add a valid Gemini API key in settings and try again.</string>

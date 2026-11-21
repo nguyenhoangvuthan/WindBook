@@ -247,6 +247,12 @@
     <string name="ai_grammar">Ngữ pháp</string>
     <string name="ai_idioms">Thành ngữ và cách dùng</string>
     <string name="ai_context">Liên hệ trong cuốn sách</string>
+    <string name="ai_meaning">Nghĩa ở câu này</string>
+    <string name="ai_phrase">Cụm từ</string>
+    <string name="ai_structure">Cấu trúc câu</string>
+    <string name="ai_traps">Bẫy cho người Việt</string>
+    <string name="ai_reply">Trả lời</string>
+    <string name="ai_translate_sentence">Dịch cả câu</string>
     <string name="ai_vocabulary">Từ vựng</string>
     <string name="ai_add_word">Lưu từ hoặc cụm từ</string>
     <string name="ai_error_key">Thêm API key Gemini hợp lệ trong thiết lập rồi thử lại.</string>

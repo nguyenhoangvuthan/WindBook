@@ -57,9 +57,19 @@ class FolderScanCoordinator(
     /** Waits until [runId]'s job, including its cleanup, has ended; returns at once for any other run. */
     suspend fun join(runId: String) { active?.takeIf { it.first == runId }?.second?.join() }
 
-    suspend fun start(folderId: String): String = controls.withLock {
+    suspend fun start(folderId: String): String = controls.withLock { launchLocked(folderId) }
+
+    /**
+     * Starts a scan only when none is running, checked under the same lock as [start]: an automatic caller can never
+     * interrupt a scan the owner started. Returns null, and changes nothing, when a scan is running.
+     */
+    suspend fun startIfIdle(folderId: String): String? = controls.withLock {
+        if (active?.second?.isActive == true) null else launchLocked(folderId)
+    }
+
+    private suspend fun launchLocked(folderId: String): String {
         currentCoroutineContext().ensureActive()
-        withContext(NonCancellable) {
+        return withContext(NonCancellable) {
             stopActive()
             val (folder, run) = repository.beginScan(folderId)
             val tree = requireTreeUri(folder.treeUri)

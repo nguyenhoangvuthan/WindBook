@@ -119,4 +119,18 @@ class CoverResumerTest {
         real { resumer.resume() }
         assertEquals(listOf("INTERRUPTED", "COMPLETE"), runs(a))
     }
+
+    @Test fun startIfIdleNeverInterruptsARunningScan() = runTest {
+        val a = needy("a"); val b = needy("b")
+        val entered = CompletableDeferred<Unit>(); val release = CompletableDeferred<Unit>()
+        val c = FolderScanCoordinator(repo, FolderScanner(access), backgroundScope, FolderBookEnricher { entered.complete(Unit); release.await() })
+        val manual = c.start(a)
+        real { entered.await() }
+        assertNull(c.startIfIdle(b))
+        assertEquals(manual, c.activeRunId())
+        assertEquals(listOf("INTERRUPTED"), runs(b))
+        release.complete(Unit)
+        real { c.join(manual) }
+        assertNotNull(c.startIfIdle(b))
+    }
 }

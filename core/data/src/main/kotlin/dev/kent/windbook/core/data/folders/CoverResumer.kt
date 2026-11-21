@@ -19,11 +19,10 @@ class CoverResumer(private val folders: FolderRepository, private val scans: Fol
         try {
             for (folderId in folders.foldersNeedingCovers()) {
                 if (folderId in attempted) continue
-                if (scans.activeRunId() != null) return
-                attempted += folderId
-                val run = try { scans.start(folderId) }
+                val run = try { scans.startIfIdle(folderId) ?: return }
                     catch (cancelled: CancellationException) { throw cancelled }
-                    catch (_: Exception) { continue }
+                    catch (_: Exception) { attempted += folderId; continue }
+                attempted += folderId
                 // The state turns final before the job's cleanup ends; join so the next check sees no active scan.
                 scans.join(run)
                 if (folders.runState(run) == "INTERRUPTED") return

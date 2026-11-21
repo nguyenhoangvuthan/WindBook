@@ -109,6 +109,9 @@ object AppModule {
         covers: dev.kent.windbook.core.data.folders.FolderBookEnricher): FolderScanCoordinator =
         FolderScanCoordinator(folders, FolderScanner(DocumentsTreeAccess(context.contentResolver)), scope, covers)
 
+    @Provides
+    fun pronunciationEngine(pronouncer: dev.kent.windbook.learning.Pronouncer): dev.kent.windbook.learning.PronunciationEngine = pronouncer
+
     @Provides @Singleton
     fun coverResumer(folders: FolderRepository, scans: FolderScanCoordinator): dev.kent.windbook.core.data.folders.CoverResumer =
         dev.kent.windbook.core.data.folders.CoverResumer(folders, scans)

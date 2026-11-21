@@ -36,6 +36,14 @@ class LibraryPreferencesTest {
         assertEquals(true, LibraryPreferences(store).tapHintSeen.first())
     }
 
+    @Test fun accentDefaultsToBritishAndPersists() = runTest {
+        val store = PreferenceDataStoreFactory.create(scope = backgroundScope) { java.io.File(tmp.root, "accent.preferences_pb") }
+        val prefs = LibraryPreferences(store)
+        assertEquals(dev.kent.windbook.core.model.Accent.BRITISH, prefs.accent.first())
+        prefs.setAccent(dev.kent.windbook.core.model.Accent.AMERICAN)
+        assertEquals(dev.kent.windbook.core.model.Accent.AMERICAN, LibraryPreferences(store).accent.first())
+    }
+
     @Test fun pausedFormatsCannotLeakIntoPersistedDefaults() = runTest {
         val store = PreferenceDataStoreFactory.create(scope = backgroundScope) { java.io.File(tmp.root, "paused.preferences_pb") }
         val prefs = LibraryPreferences(store)

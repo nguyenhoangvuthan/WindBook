@@ -58,11 +58,20 @@ class LibraryPreferences(private val dataStore: DataStore<Preferences>) {
         dataStore.edit { it[TAP_HINT_SEEN] = true }
     }
 
+    val accent: Flow<dev.kent.windbook.core.model.Accent> = dataStore.data.map { prefs ->
+        dev.kent.windbook.core.model.Accent.entries.firstOrNull { it.name == prefs[ACCENT] } ?: dev.kent.windbook.core.model.Accent.BRITISH
+    }
+
+    suspend fun setAccent(accent: dev.kent.windbook.core.model.Accent) {
+        dataStore.edit { it[ACCENT] = accent.name }
+    }
+
     private companion object {
         val SCAN_EXTENSIONS = stringSetPreferencesKey("scan_extensions")
         val SCAN_RECURSIVE = booleanPreferencesKey("scan_recursive")
         val SORT = stringPreferencesKey("sort")
         val LAYOUT = stringPreferencesKey("layout")
         val TAP_HINT_SEEN = booleanPreferencesKey("tap_hint_seen")
+        val ACCENT = stringPreferencesKey("pronunciation_accent")
     }
 }

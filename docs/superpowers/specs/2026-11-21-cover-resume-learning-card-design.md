@@ -1,6 +1,6 @@
 # Cover resume, annotated AI card and phrase pronunciation — design
 
-Date: 2026-11-21. Status: parts A and B approved by the owner on 2026-11-21; part C proposed, pending the owner's accent answer.
+Date: 2026-11-21. Status: parts A, B and C approved by the owner on 2026-11-21.
 Source of the decisions: the November 20 IELTS/reading report (ignored, `.superpowers/research/reports/`) and the owner's replies on November 21.
 
 ## Intent
@@ -87,11 +87,11 @@ Vocabulary + Save (unchanged)
 - Sentence trimming: boundaries inside `before`/`after`, no boundary, abbreviation-free simple cases, PDF quote-only.
 - Compose/Robolectric: translation hidden until tapped; traps hidden when empty; v1 answer renders the old sections.
 
-## C. Word and phrase pronunciation (proposal, pending)
+## C. Word and phrase pronunciation
 
 - A **Pronounce** action on an EPUB/PDF text selection, next to each phrase in the AI card and next to each saved word in Vocabulary. Selections longer than 8 words or 80 characters disable the action with a short hint.
 - Always speaks with an **English** voice through the system `TextToSpeech`, never the book or phone language. Offline voices only (`isNetworkConnectionRequired == false`), highest available quality first.
-- Default accent: pending the owner's choice (en-GB or en-US), switchable in Settings.
+- Accent: a Settings choice **British English / American English** (owner request). Default British (en-GB), because IELTS Listening mostly uses British and Australian voices. Stored in `LibraryPreferences` (DataStore), no DB change. When the chosen accent has no offline voice, the app says so and offers the installer; it does not silently fall back to the other accent.
 - Tapping again within a few seconds repeats at a slower rate (about 0.6×) for listening closely.
 - If no offline English voice is installed, the app explains this and opens the system voice-data installer.
 - Accuracy limit, stated honestly: a TTS engine cannot know which pronunciation of a heteronym (read, lead, live, record) is meant from a single word. Speaking the selected phrase rather than one word helps; the AI card's `ipa` field gives the in-context pronunciation.
@@ -108,4 +108,5 @@ Vocabulary + Save (unchanged)
 
 - Exact foreground hook (activity start versus a lifecycle observer already available without a new dependency).
 - Sentence-boundary heuristic details and the slower-repeat timing.
+- Placement of the accent choice inside the existing Settings layout (same row style as the other radio choices).
 - Exact wording of the v2 system prompt, within the field order and rules above.

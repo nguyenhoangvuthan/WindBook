@@ -128,6 +128,14 @@ class FolderRepository(
         sweepGrants()
     }
 
+    internal suspend fun runState(runId: String): String? = db.folderDao().run(runId)?.state
+
+    /** Initializes first, so a run left RUNNING by a killed process already reads as INTERRUPTED. */
+    suspend fun foldersNeedingCovers(): List<String> {
+        initialize()
+        return db.folderDao().foldersNeedingCovers()
+    }
+
     internal suspend fun beginScan(folderId: String): Pair<FolderEntity, ScanRunEntity> = mutations.withLock {
         initializeLocked()
         db.withWriteTransaction {

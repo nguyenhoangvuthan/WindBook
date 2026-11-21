@@ -110,6 +110,10 @@ object AppModule {
         FolderScanCoordinator(folders, FolderScanner(DocumentsTreeAccess(context.contentResolver)), scope, covers)
 
     @Provides @Singleton
+    fun coverResumer(folders: FolderRepository, scans: FolderScanCoordinator): dev.kent.windbook.core.data.folders.CoverResumer =
+        dev.kent.windbook.core.data.folders.CoverResumer(folders, scans)
+
+    @Provides @Singleton
     fun bookSources(db: WindBookDatabase, folders: FolderRepository): BookSourcesRepository =
         BookSourcesRepository(db, folders)
 

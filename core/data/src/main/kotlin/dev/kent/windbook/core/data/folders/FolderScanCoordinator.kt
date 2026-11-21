@@ -49,7 +49,13 @@ class FolderScanCoordinator(
     private val coverRun = MutableStateFlow<String?>(null)
     private val coverProgress = MutableStateFlow<CoverProgress?>(null)
     private val controls = Mutex()
-    private var active: Pair<String, Job>? = null
+    @Volatile private var active: Pair<String, Job>? = null
+
+    /** The run whose job is still working, or null when no scan is running. */
+    fun activeRunId(): String? = active?.takeIf { it.second.isActive }?.first
+
+    /** Waits until [runId]'s job, including its cleanup, has ended; returns at once for any other run. */
+    suspend fun join(runId: String) { active?.takeIf { it.first == runId }?.second?.join() }
 
     suspend fun start(folderId: String): String = controls.withLock {
         currentCoroutineContext().ensureActive()

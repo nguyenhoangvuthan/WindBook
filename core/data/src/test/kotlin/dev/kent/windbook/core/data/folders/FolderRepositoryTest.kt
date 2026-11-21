@@ -142,4 +142,29 @@ class FolderRepositoryTest {
         assertFalse(grants.hasRead(a))
         assertTrue(grants.hasRead(b)); assertTrue(grants.hasRead(unrelated))
     }
+
+    @Test fun foldersNeedingCoversListsInterruptedAndMissingOnly() = runTest {
+        suspend fun folder(name: String, state: String): String {
+            val id = repo.save("content://repository.test/tree/$name", name, ScanOptions())
+            db.folderDao().upsertRun(ScanRunEntity("run-$name", id, "{}", state, startedAt = 1))
+            return id
+        }
+        suspend fun book(folder: String, name: String, format: String = "EPUB", cover: String? = null, miss: Pair<Long, Long>? = null) {
+            db.libraryDao().insert(BookEntity(id = "book-$name", title = name, author = null, format = format, filePath = null,
+                fileSize = 10, sha256 = null, coverPath = cover, sourceUri = null, status = "TO_READ", addedAt = 1,
+                lastOpenedAt = null, updatedAt = 1, deletedAt = null))
+            db.sourceDao().insert(BookSourceEntity("src-$name", "book-$name", "EXTERNAL", uri = "content://repository.test/document/$name",
+                authority = "repository.test", documentId = name, size = 10, mtime = 20))
+            db.folderDao().upsertMembership(FolderMembershipEntity(folder, "src-$name", "$name.epub", "root", "run-x"))
+            miss?.let { db.sourceDao().upsertCoverMiss(CoverMissEntity("src-$name", it.first, it.second, 1)) }
+        }
+        val interrupted = folder("a-interrupted", "INTERRUPTED")
+        val missing = folder("b-missing", "COMPLETE"); book(missing, "missing")
+        val remembered = folder("c-remembered", "COMPLETE"); book(remembered, "remembered", miss = 10L to 20L)
+        val stale = folder("d-stale-miss", "COMPLETE"); book(stale, "stale", miss = 11L to 20L)
+        val covered = folder("e-covered", "COMPLETE"); book(covered, "covered", cover = "/covers/x.webp")
+        val text = folder("f-text", "COMPLETE"); book(text, "text", format = "TXT")
+        val gone = folder("g-disconnected", "INTERRUPTED"); db.folderDao().disconnect(gone, 5)
+        assertEquals(listOf(interrupted, missing, stale), repo.foldersNeedingCovers())
+    }
 }

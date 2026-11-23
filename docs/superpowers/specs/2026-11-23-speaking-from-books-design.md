@@ -2,15 +2,15 @@
 
 Draft for owner review, 2026-11-23. Baseline 0.1.16.
 
-The owner chose a speaking goal: talk for two minutes about an idea just read, with practice available across Speaking target bands. The owner also chose to reveal a model answer only on request after the first attempt. The interaction details below are proposed.
+The owner chose two minutes of speaking about an idea just read, with practice across Speaking target bands. After the first attempt, the learner can request both a model answer about the passage and an example of the same speaking task on another topic. The delivery details below are proposed.
 
 ## One practice session
 
 1. Select a passage in a reflowable EPUB or a PDF with selectable text. Start speaking practice from the selection. Keep a link back to the passage.
 2. Choose a Speaking target or reuse the last choice. Read the prompt and optionally reveal individual keywords or sentence starters. Hide the passage when speaking starts.
 3. Speak in English. Two minutes is the goal. A beginner can finish after a single sentence. Recording is optional: with microphone access the learner can record locally and play it back; otherwise the learner speaks aloud and marks the attempt finished.
-4. Finishing the first attempt makes **Show model answer** available. The learner can open it, try again immediately or finish the session. Starting the timer, cancelling an attempt or opening hints leaves the model hidden. Changing the passage starts a fresh session.
-5. If requested, display the example as text. Invite the learner to choose one expression or improvement, close the example and speak again in their own words. When both takes are recorded, allow playback of either.
+4. Finishing the first attempt reveals two choices: **Answer about this passage** and **Example on another topic**. Open each text only on request. The learner can view both in either order, retry immediately or finish. Starting the timer, cancelling an attempt or opening hints keeps both choices hidden. Changing the passage starts a fresh session.
+5. Invite the learner to take one expression or speaking technique from either example, close the text and speak again in their own words. When both takes are recorded, allow playback of either.
 
 ## Band-aware prompts
 
@@ -27,8 +27,10 @@ The chosen number describes a practice target. Each target uses a prompt family,
 
 ## First version proposed for review
 
-Use offline prompts and authored examples illustrating the speaking task. Label each example as an illustration with its own subject so that a learner can distinguish it from an explanation of their passage. For example, after a learner explains a difficult idea from a science chapter, the model might demonstrate how to explain a different idea through an everyday analogy. Passage-specific generated answers would require a separate decision and quality trial.
+Both examples use the learner's target and speaking prompt. For a passage about asking open questions, the first answer could explain how a question invited someone to give a fuller account. The second could use a cooking example to demonstrate the same speaking technique of explaining an idea through a concrete event.
 
-Use synthetic passages to verify the full session in English and Vietnamese. Check the shortest beginner attempt, cancellation, microphone denial, optional model reveal, starting another passage and a second attempt with the model closed. A model answer should stay hidden when returning to a session in which the learner has yet to finish a turn. Test whether the learner can later explain a fresh passage with fewer hints. The learning outcome is the ability to express the idea independently.
+For the passage answer, the proposed delivery uses the existing Gemini integration. Label the online action before sending the selected text, prompt and target. Keep recordings on the device. Trial the output on synthetic passages across the six prompt families and check that each answer accurately conveys the selected idea, answers the prompt and uses language suited to the target. For the other-topic example, bundle authored English responses by task and target. With no connection or API key, this example and the next speaking attempt remain available.
+
+Use synthetic passages to verify the full session in English and Vietnamese. Check the shortest beginner attempt, cancellation, microphone denial, both reveal orders, an unavailable online response, changing passage and a second attempt with the examples closed. Restoring an unfinished first turn must keep both examples hidden. Test whether the learner can later explain a fresh passage with fewer hints. The learning outcome is the ability to express the idea independently.
 
 This proposal extends the November 17 Learn design. Scheduling and backup coverage for any persisted practice data belong in the implementation plan after design approval.

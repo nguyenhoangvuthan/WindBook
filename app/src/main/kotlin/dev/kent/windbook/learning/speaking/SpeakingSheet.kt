@@ -76,7 +76,7 @@ internal fun SpeakingSheet(vm: SpeakingViewModel, onReturn: (LearningTarget) -> 
                         Text(stringResource(R.string.speak_goal), style = MaterialTheme.typography.titleLarge)
                         when (state.turn.phase) {
                             PracticePhase.PREPARE -> {
-                                Text(target.quote, maxLines = 8)
+                                Text(target.quote)
                                 BandPicker(state.band, vm::choose)
                                 if (prompts != null) {
                                     Text(prompts.prompt, style = MaterialTheme.typography.titleMedium)

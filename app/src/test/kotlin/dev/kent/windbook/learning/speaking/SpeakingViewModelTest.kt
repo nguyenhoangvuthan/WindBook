@@ -20,9 +20,46 @@ import org.robolectric.RobolectricTestRunner
 class SpeakingViewModelTest {
     @get:Rule val main = MainDispatcherRule()
     private val context = ApplicationProvider.getApplicationContext<Context>()
-    private val vm = SpeakingViewModel(context, LibraryPreferences(context.libraryDataStore))
+    private val vm = SpeakingViewModel(context, LibraryPreferences(context.libraryDataStore), androidx.lifecycle.SavedStateHandle())
     private val target = LearningTarget("book","sha",epub=EpubTextAnchor(href="c.xhtml", locatorJson="{}", quote="One idea"))
     @After fun cleanup() = vm.close()
+    @Test fun failedRecordingStartReleasesCancelledNetworkRequest() = runTest {
+        vm.open(target)
+        vm.choose(13)
+        vm.start(false)
+        vm.finish()
+        vm.fetch = { _, _, _ -> CompletableDeferred<String>().await() }
+        vm.passage()
+        vm.beginRecording = { false }
+        vm.start(true)
+        assertFalse(vm.state.busy)
+        assertTrue(vm.state.turn.canOpenExamples)
+        vm.fetch = { _, _, _ -> "retry" }
+        vm.passage()
+        runCurrent()
+        assertEquals("retry", vm.state.answer)
+    }
+
+    @Test fun savedTaskReopensAtPreparationAfterSpeakingOrReview() = runTest {
+        for (completed in listOf(false, true)) {
+            val handle = androidx.lifecycle.SavedStateHandle()
+            val prefs = LibraryPreferences(context.libraryDataStore)
+            val first = SpeakingViewModel(context, prefs, handle)
+            first.open(target)
+            first.choose(13)
+            first.start(false)
+            if (completed) first.finish()
+            val restored = SpeakingViewModel(context, prefs, handle)
+            assertEquals(target, restored.state.target)
+            assertEquals(PracticePhase.PREPARE, restored.state.turn.phase)
+            assertFalse(restored.state.turn.canOpenExamples)
+            assertEquals(0, restored.state.recordings)
+            restored.close()
+            assertNull(SpeakingViewModel(context, prefs, handle).state.target)
+            first.close()
+        }
+    }
+
     @Test fun gatesNetworkAndDiscardsOldReply() = runTest {
         var calls = 0
         val response = CompletableDeferred<String>()

@@ -88,7 +88,7 @@ internal fun PdfNotesReader(bookId: String,session: PdfSession,reader: ReaderVie
                     val anchor = selection?.anchor ?: marks.singleOrNull { it.id in active }?.anchor
                     val sha = fingerprint
                     if (anchor == null || sha == null) message = R.string.notes_unavailable
-                    else { speaking.open(LearningTarget(bookId, sha, pdf = anchor)); clear() }
+                    else speaking.open(LearningTarget(bookId, sha, pdf = anchor))
                 },
                 onAi={
                     val existing=marks.singleOrNull {it.id in active}
@@ -105,8 +105,26 @@ internal fun PdfNotesReader(bookId: String,session: PdfSession,reader: ReaderVie
     }
     dev.kent.windbook.learning.LearningCard(learning,onClose=clear)
     SpeakingReaderSession(speaking, verified, fingerprint) { target ->
-        target.pdf?.let { reveal = PdfRevealRequest(java.util.UUID.randomUUID().toString(), it) }
+        target.pdf?.let { anchor ->
+            val visible = selection?.anchor ?: marks.singleOrNull { it.id in active }?.anchor
+            if (needsPracticeReveal(anchor, visible)) {
+                active = emptyList()
+                selection = selectionForPractice(anchor)
+                reveal = PdfRevealRequest(java.util.UUID.randomUUID().toString(), anchor)
+            }
+        }
     }
     AnnotationEditor(notes)
     DeleteAnnotationDialog(deleting,onCancel={deleting=null},onConfirm={id->deleting=null;notes.delete(id)})
+}
+
+
+/** Keeping the mounted pager also keeps its zoom and pan at the selected occurrence. */
+internal fun needsPracticeReveal(anchor: PdfTextAnchor, displayed: PdfTextAnchor?) = displayed != anchor
+
+internal fun selectionForPractice(anchor: PdfTextAnchor): PdfTextSelection {
+    val first = anchor.rects.first()
+    val last = anchor.rects.last()
+    return PdfTextSelection(anchor, PdfPoint(first.left * anchor.width, first.bottom * anchor.height),
+        PdfPoint(last.right * anchor.width, last.bottom * anchor.height))
 }

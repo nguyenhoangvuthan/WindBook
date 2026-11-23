@@ -36,6 +36,18 @@ class PdfSelectionActionsTest {
         compose.onNodeWithText("Note").assertHasClickAction()
     }
 
+    @Test fun returnPreservesViewportOnlyForTheExactSelectedOccurrence() {
+        val rect = dev.kent.windbook.core.model.PdfTextRect(.2f,.1f,.4f,.2f)
+        val anchor = dev.kent.windbook.core.model.PdfTextAnchor(page=0,width=500f,height=800f,rects=listOf(rect),quote="repeated")
+        val other = anchor.copy(rects=listOf(rect.copy(top=.6f,bottom=.7f)))
+        assertEquals(false, needsPracticeReveal(anchor, anchor))
+        assertEquals(true, needsPracticeReveal(anchor, other))
+        assertEquals(true, needsPracticeReveal(anchor, null))
+        val restored = selectionForPractice(other)
+        assertEquals(other, restored.anchor)
+        assertEquals(560f, restored.start.y, .001f)
+    }
+
     @Test fun practiceActionOpensFromTheSelectionBar() {
         var clicks = 0
         compose.setContent { PdfSelectionActions(listOf(saved), ui(false).copy(onSpeak = { clicks++ })) }

@@ -1,6 +1,8 @@
 package dev.kent.windbook.learning.speaking
 
 import android.content.Context
+import android.os.Bundle
+import androidx.lifecycle.SavedStateHandle
 import android.os.SystemClock
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -36,6 +38,7 @@ internal data class SpeakingState(
 internal class SpeakingViewModel @Inject constructor(
     @ApplicationContext private val context: Context,
     private val prefs: LibraryPreferences,
+    private val saved: SavedStateHandle,
 ) : ViewModel() {
     var state by mutableStateOf(SpeakingState())
         private set
@@ -49,9 +52,16 @@ internal class SpeakingViewModel @Inject constructor(
         GeminiClient().generate(key, speakingRequest(quote, task, band), SPEAKING_SYSTEM, maxTokens = 1024).text
     }
 
+    internal var beginRecording: () -> Boolean = audio::start
+
+    init {
+        saved.get<Bundle>("speaking_anchor")?.practiceTarget()?.let(::open)
+    }
+
     fun open(target: LearningTarget) {
         if (state.target == target) return
         close()
+        saved["speaking_anchor"] = target.savedAnchor()
         state = SpeakingState(target = target)
         val token = generation
         viewModelScope.launch {
@@ -63,20 +73,22 @@ internal class SpeakingViewModel @Inject constructor(
 
     fun choose(band: Int) {
         if (speakingFamily(band) == null || state.target == null || state.band == band) return
-        val target = state.target
+        val target = state.target ?: return
         close()
+        saved["speaking_anchor"] = target.savedAnchor()
         state = SpeakingState(target = target, band = band)
         preferenceWrite = viewModelScope.launch { prefs.setSpeakingTarget(band) }
     }
 
     fun start(record: Boolean) {
         if (state.band == null || state.target == null || state.turn.phase == PracticePhase.SPEAK) return
-        cancelRequest()
         audio.stopPlayback()
-        if (record && !audio.start()) {
-            state = state.copy(audioFailed = true)
+        if (record && !beginRecording()) {
+            cancelRequest()
+            state = state.copy(audioFailed = true, busy = false)
             return
         }
+        cancelRequest()
         state = state.copy(turn = state.turn.startTurn(), startedAt = clock(), recording = record,
             audioFailed = false, otherVisible = false, answerVisible = false, busy = false, failure = null)
     }
@@ -136,6 +148,7 @@ internal class SpeakingViewModel @Inject constructor(
     }
 
     fun close() {
+        saved.remove<Bundle>("speaking_anchor")
         cancelRequest()
         audio.clear()
         state = SpeakingState()

@@ -101,7 +101,7 @@ internal class SpeakingAudio(private val context: Context) {
     companion object {
         private var folder: File? = null
 
-        @Synchronized private fun processFolder(context: Context): File {
+        @Synchronized internal fun processFolder(context: Context): File {
             folder?.let { return it }
             return File(context.cacheDir, "speaking").also {
                 it.deleteRecursively()

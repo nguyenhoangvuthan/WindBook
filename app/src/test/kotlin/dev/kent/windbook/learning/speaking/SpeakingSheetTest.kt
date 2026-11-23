@@ -15,9 +15,23 @@ import org.robolectric.RobolectricTestRunner
 @RunWith(RobolectricTestRunner::class)
 class SpeakingSheetTest {
     @get:Rule val compose = createComposeRule()
+    @Test fun longPreparationPassageCanBeReadToTheEnd() {
+        val ctx = ApplicationProvider.getApplicationContext<Context>()
+        val vm = SpeakingViewModel(ctx, LibraryPreferences(ctx.libraryDataStore), androidx.lifecycle.SavedStateHandle())
+        val quote = (1..30).joinToString("\n") { "Synthetic sentence $it." }
+        vm.open(LearningTarget("b","sha",epub=EpubTextAnchor(href="c",locatorJson="{}",quote=quote)))
+        compose.setContent { SpeakingSheet(vm, onReturn = {}) }
+        val layouts = mutableListOf<androidx.compose.ui.text.TextLayoutResult>()
+        compose.onNodeWithText(quote).performSemanticsAction(androidx.compose.ui.semantics.SemanticsActions.GetTextLayoutResult) {
+            it(layouts)
+        }
+        org.junit.Assert.assertEquals(30, layouts.single().lineCount)
+        compose.runOnIdle { vm.close() }
+    }
+
     @Test fun shortSilentTurnUnlocksBothActionsWithoutOpeningEitherExample() {
         val ctx = ApplicationProvider.getApplicationContext<Context>()
-        val vm = SpeakingViewModel(ctx, LibraryPreferences(ctx.libraryDataStore))
+        val vm = SpeakingViewModel(ctx, LibraryPreferences(ctx.libraryDataStore), androidx.lifecycle.SavedStateHandle())
         val target = LearningTarget("b","sha",epub=EpubTextAnchor(href="c",locatorJson="{}",quote="One synthetic passage"))
         vm.open(target)
         vm.choose(13)

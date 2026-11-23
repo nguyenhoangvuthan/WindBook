@@ -16,6 +16,9 @@ class WindBookApp : Application() {
 
     override fun onCreate() {
         super.onCreate()
+        applicationScope.launch(kotlinx.coroutines.Dispatchers.IO) {
+            dev.kent.windbook.learning.speaking.SpeakingAudio.processFolder(this@WindBookApp)
+        }
         startStorageMaintenance(applicationScope, folders::initialize, sources::initialize)
     }
 }

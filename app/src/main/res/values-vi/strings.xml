@@ -275,4 +275,36 @@
     <string name="ai_remove_key">Xóa key đã lưu</string>
     <string name="ai_answers">Giải thích AI đã lưu</string>
     <string name="ai_vocabulary_empty">Chưa có từ hoặc cụm từ đã lưu.</string>
+    <string-array name="speak_prompts">
+        <item>Gọi tên một ý trong đoạn. Nói ý đó liên quan đến bạn thế nào.</item>
+        <item>Kể về một việc đã thay đổi với bạn.</item>
+        <item>Liên hệ ý vừa đọc với trải nghiệm của bạn. Thêm một chi tiết mà người nghe có thể hình dung.</item>
+        <item>Diễn đạt ý tác giả bằng lời của bạn rồi minh họa bằng một trải nghiệm.</item>
+        <item>Giải thích ý đó cho người mới biết đến nó. Phát triển một ví dụ cụ thể.</item>
+        <item>Giải thích một khác biệt tinh tế cho người mới. Sau lượt nói, điều chỉnh cách giải thích cho người còn hoài nghi.</item>
+    </string-array>
+    <string-array name="speak_hints">
+        <item>Gọi tên một điều.|I think …|For me, …</item>
+        <item>Trước kia|Luyện tập|Bây giờ</item>
+        <item>I remember when …|Người nghe có thể hình dung chi tiết nào?</item>
+        <item>In other words …|For instance …|Điều gì đã thay đổi?</item>
+        <item>Người nghe đã biết gì?|Đưa ra một ví dụ cụ thể.</item>
+        <item>Khác biệt nào quan trọng?|Phép so sánh của bạn có giới hạn ở đâu?</item>
+    </string-array>
+    <string-array name="speak_examples_first">
+        <item>I like cooking. I make soup with my dad. We try a new taste each week.</item>
+        <item>Before, I always burned my eggs. My sister showed me how to turn the heat down. Now I can cook breakfast for us.</item>
+        <item>I remember making soup for my friends. I added salt before tasting it. Everyone reached for a glass of water at the same time. That tiny detail still reminds me to taste first.</item>
+        <item>A recipe gives you a starting point, but tasting tells you what to do next. When my soup tasted flat, I added more salt. It was still flat. A drop of lemon made the flavours stand out. That experience taught me to check what was missing before adding more of the same thing.</item>
+        <item>Imagine learning to cook by collecting recipes. You might know six ways to make bread and still be unsure whether the dough feels right. One afternoon I divided a batch in two and let one half rise longer. Comparing them taught me what the instructions meant by light. Written advice became useful once I had something to compare it with.</item>
+        <item>Consistency in cooking can mean repeating a procedure or reproducing a result. Those aims diverge when ingredients vary. If the tomatoes are unusually sweet, following yesterday’s recipe exactly may produce a different sauce. I would tell a beginner to taste before seasoning. To a sceptical chef, I would propose a side-by-side tasting: change one ingredient, keep the rest steady, and ask which batch comes closer to the intended flavour.</item>
+    </string-array>
+    <string-array name="speak_examples_second">
+        <item>My bus is often late. I leave home early. I feel calmer now.</item>
+        <item>I used to miss the morning bus. I put my bag by the door each night. Now I leave on time and have a seat most mornings.</item>
+        <item>Last winter I tried cycling to work. On the first morning my glasses steamed up at every red light. I still remember wiping them on my sleeve. Learning a new route took more patience than I expected.</item>
+        <item>A map shows the shortest route, but it cannot tell you which route you will enjoy. When I started cycling to work I followed the main road. A colleague showed me a quieter street. It took two minutes longer, yet I began looking forward to the ride.</item>
+        <item>Think of a city map as a promise about distance. It says very little about effort. When I planned my first commute by bike, the shortest line ran straight up a hill. A longer route followed the river. I arrived sooner and less tired. For a beginner, planning a route means asking which difficulty the map leaves out.</item>
+        <item>A timetable describes an intention while a journey record describes what happened. A bus that leaves its depot on time may still arrive too late for a connection. For a new passenger I would sketch that missed connection. For someone who doubts the distinction matters, I would compare two services with identical average delays and ask which one gets more passengers to their trains.</item>
+    </string-array>
 </resources>

@@ -1,11 +1,11 @@
 # Speaking from books implementation plan
 
-Pending owner approval and execution-style selection. Implement on branch `speaking-from-books` from the approved design. This is a reader action and can ship independently of the Learn tab.
+Approved by the owner on 2026-11-23 for sequential execution. Implement on branch `speaking-from-books` from the approved design. This is a reader action and can ship independently of the Learn tab.
 
 ## Scope and working assumptions
 
 - Reuse the EPUB and PDF selection anchors, existing Gemini transport and encrypted key. Use Android recording and playback APIs. Keep all interface strings in English and Vietnamese, and keep English learning examples in English in both locales.
-- Proposed retention: recordings, drafts and responses belong to the current practice session. Retain completed takes through rotation. On explicit session closure discard temporary audio, with its lifetime visible before recording. Reopening after process death starts at preparation. An interrupted recording never completes a turn. The last chosen target is a durable DataStore preference. Include it in the October 29 backup/export preference coverage when that work lands. This version needs no Room migration.
+- Approved retention: recordings, drafts and responses belong to the current practice session. Retain completed takes through rotation. On explicit session closure discard temporary audio, with its lifetime visible before recording. Reopening after process death starts at preparation. An interrupted recording never completes a turn. The last chosen target is a durable DataStore preference. Include it in the October 29 backup/export preference coverage when that work lands. This version needs no Room migration.
 - Use synthetic passages and test audio for development. Run each task's focused tests RED, implement, run GREEN and run the repository CI command before each code commit. Keep the execution ledger under `.superpowers/sdd/speaking-from-books/`.
 
 Paths below use the Kotlin package root `dev/kent/windbook` under the named module's `src/main/kotlin`. JVM tests mirror those paths under `src/test/kotlin`.

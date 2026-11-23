@@ -36,6 +36,14 @@ class LibraryPreferencesTest {
         assertEquals(true, LibraryPreferences(store).tapHintSeen.first())
     }
 
+    @Test fun speakingTargetIsOptionalAndPersistsExactHalfBand() = runTest {
+        val store = PreferenceDataStoreFactory.create(scope = backgroundScope) { java.io.File(tmp.root, "speaking.preferences_pb") }
+        val prefs = LibraryPreferences(store)
+        assertEquals(null, prefs.speakingTarget.first())
+        prefs.setSpeakingTarget(13)
+        assertEquals(13, LibraryPreferences(store).speakingTarget.first())
+    }
+
     @Test fun accentDefaultsToBritishAndPersists() = runTest {
         val store = PreferenceDataStoreFactory.create(scope = backgroundScope) { java.io.File(tmp.root, "accent.preferences_pb") }
         val prefs = LibraryPreferences(store)

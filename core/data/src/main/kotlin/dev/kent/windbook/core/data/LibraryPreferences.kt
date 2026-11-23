@@ -3,6 +3,8 @@ package dev.kent.windbook.core.data
 import android.content.Context
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.intPreferencesKey
+import dev.kent.windbook.core.model.speakingFamily
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.core.booleanPreferencesKey
@@ -66,7 +68,17 @@ class LibraryPreferences(private val dataStore: DataStore<Preferences>) {
         dataStore.edit { it[ACCENT] = accent.name }
     }
 
+    val speakingTarget: Flow<Int?> = dataStore.data.map { prefs ->
+        prefs[SPEAKING_TARGET]?.takeIf { speakingFamily(it) != null }
+    }
+
+    suspend fun setSpeakingTarget(halfBands: Int) {
+        require(speakingFamily(halfBands) != null)
+        dataStore.edit { it[SPEAKING_TARGET] = halfBands }
+    }
+
     private companion object {
+        val SPEAKING_TARGET = intPreferencesKey("speaking_target_half_bands")
         val SCAN_EXTENSIONS = stringSetPreferencesKey("scan_extensions")
         val SCAN_RECURSIVE = booleanPreferencesKey("scan_recursive")
         val SORT = stringPreferencesKey("sort")

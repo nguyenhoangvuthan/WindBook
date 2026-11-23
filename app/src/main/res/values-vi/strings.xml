@@ -275,6 +275,14 @@
     <string name="ai_remove_key">Xóa key đã lưu</string>
     <string name="ai_answers">Giải thích AI đã lưu</string>
     <string name="ai_vocabulary_empty">Chưa có từ hoặc cụm từ đã lưu.</string>
+    <string-array name="speak_english_prompts">
+        <item>Name one idea in the passage. Say how it connects to you.</item>
+        <item>Tell a story about something that changed for you.</item>
+        <item>Relate the idea to an experience. Add one detail your listener can picture.</item>
+        <item>Explain the idea in your own words and illustrate it with an experience.</item>
+        <item>Explain the idea to someone new to it. Develop a specific example.</item>
+        <item>Explain a fine distinction to a beginner. Adapt it to a sceptical listener after your turn.</item>
+    </string-array>
     <string-array name="speak_prompts">
         <item>Gọi tên một ý trong đoạn. Nói ý đó liên quan đến bạn thế nào.</item>
         <item>Kể về một việc đã thay đổi với bạn.</item>
@@ -307,4 +315,33 @@
         <item>Think of a city map as a promise about distance. It says very little about effort. When I planned my first commute by bike, the shortest line ran straight up a hill. A longer route followed the river. I arrived sooner and less tired. For a beginner, planning a route means asking which difficulty the map leaves out.</item>
         <item>A timetable describes an intention while a journey record describes what happened. A bus that leaves its depot on time may still arrive too late for a connection. For a new passenger I would sketch that missed connection. For someone who doubts the distinction matters, I would compare two services with identical average delays and ask which one gets more passengers to their trains.</item>
     </string-array>
+    <string name="speak_action">Luyện nói</string>
+    <string name="speak_goal">Nói hai phút về ý vừa đọc</string>
+    <string name="speak_pick">Chọn band mục tiêu</string>
+    <string name="speak_band">Band mục tiêu %1$s</string>
+    <string name="speak_hint">Mở một gợi ý</string>
+    <string name="speak_notes">Từ khóa chuẩn bị</string>
+    <string name="speak_prep_time">Hãy dành tối đa một phút để chuẩn bị trước khi nói.</string>
+    <string name="speak_silent">Nói không ghi âm</string>
+    <string name="speak_record">Ghi âm lượt nói</string>
+    <string name="speak_retention">Bản ghi ở trên máy cho đến khi bạn đóng buổi luyện này.</string>
+    <string name="speak_permission">Chưa có quyền dùng micrô. Bạn vẫn có thể luyện nói không ghi âm.</string>
+    <string name="speak_audio_error">Chưa dùng được âm thanh. Hãy thử lại hoặc nói không ghi âm.</string>
+    <string name="speak_clock">%1$d:%2$02d</string>
+    <string name="speak_recording">Đang ghi âm lượt nói</string>
+    <string name="speak_no_mic">Đang nói không ghi âm</string>
+    <string name="speak_finish">Hoàn tất lượt nói</string>
+    <string name="speak_cancel">Hủy lượt này</string>
+    <string name="speak_review">Xem lại lượt nói</string>
+    <string name="speak_review_tip">Chọn một điểm để cải thiện ở lượt sau.</string>
+    <string name="speak_own">Bài mẫu về đoạn sách · Gemini trực tuyến</string>
+    <string name="speak_disclosure">Khi yêu cầu bài mẫu về đoạn sách, bạn gửi đoạn đã chọn, câu hỏi và band mục tiêu đến Gemini.</string>
+    <string name="speak_other">Bài mẫu về chủ đề khác</string>
+    <string name="speak_switch">Đổi chủ đề</string>
+    <string name="speak_follow">Trong trường hợp nào lời giải thích của bạn cần có ngoại lệ?</string>
+    <string name="speak_follow_advanced">Bạn sẽ giải thích sự khác biệt này thế nào cho người còn hoài nghi?</string>
+    <string name="speak_play_first">Nghe bản ghi đầu</string>
+    <string name="speak_play_latest">Nghe bản ghi mới nhất</string>
+    <string name="speak_return">Trở lại đoạn vừa đọc</string>
+    <string name="speak_wait">Đang lấy bài mẫu về đoạn sách…</string>
 </resources>

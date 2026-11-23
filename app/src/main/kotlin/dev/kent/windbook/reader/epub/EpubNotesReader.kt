@@ -8,18 +8,24 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import dev.kent.windbook.learning.LearningTarget
+import dev.kent.windbook.learning.speaking.SpeakingViewModel
+import dev.kent.windbook.learning.speaking.SpeakingReaderSession
 import dev.kent.windbook.R
 import dev.kent.windbook.core.model.*
 import dev.kent.windbook.notes.*
 import dev.kent.windbook.reader.*
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.launch
 
 @Composable
 internal fun EpubNotesReader(bookId: String, session: ReaderSession, reader: ReaderViewModel,
     host: ReaderHostFragment?, selection: EpubTextAnchor?, selectedAi: Boolean, activeId: String?,
     annotationId: String?, revealRequestId: String?, clear: ()->Unit) {
+    val speaking = hiltViewModel<SpeakingViewModel>(key = "speaking:$bookId")
     val learning=hiltViewModel<dev.kent.windbook.learning.LearningViewModel>(key="learning:$bookId")
     var showLearning by remember(session,selection) {mutableStateOf(selectedAi)}
+    val scope = rememberCoroutineScope()
     val notes=hiltViewModel<NotesViewModel>(key="epub-notes:$bookId")
     val records by notes.annotations.collectAsStateWithLifecycle()
     val saved by notes.saved.collectAsStateWithLifecycle()
@@ -52,10 +58,13 @@ internal fun EpubNotesReader(bookId: String, session: ReaderSession, reader: Rea
         if(activeId!=null) records.find {it.id==activeId && it.bookId==bookId && it.fingerprint==fingerprint}?.let {notes.edit(it)}
     }
     LaunchedEffect(saved) { if(saved>0) {host?.clearSelection();clear()} }
-    if(selection!=null && !editorVisible && !showLearning) AlertDialog(onDismissRequest={if(!saving) clear()},
+    if(selection!=null && speaking.state.target == null && !editorVisible && !showLearning) AlertDialog(onDismissRequest={if(!saving) clear()},
         title={Text(stringResource(R.string.notes_highlight))},text={Column {
             Text(selection.quote,maxLines=8)
             TextButton(onClick={showLearning=true},enabled=fingerprint!=null) {Text(stringResource(R.string.ai_translate))}
+            TextButton(enabled = fingerprint != null, onClick = {
+                fingerprint?.let { speaking.open(LearningTarget(bookId, it, epub = selection)); clear() }
+            }) { Text(stringResource(R.string.speak_action)) }
             dev.kent.windbook.learning.PronounceButton(selection.quote)
             AnnotationColor.entries.forEach {color -> TextButton(enabled=!saving,onClick={
                 val sha=fingerprint
@@ -66,6 +75,11 @@ internal fun EpubNotesReader(bookId: String, session: ReaderSession, reader: Rea
             if(sha==null) unavailable=true else notes.beginEpub(bookId,sha,selection)
         }) {Text(stringResource(R.string.notes_note))}},dismissButton={TextButton(onClick=clear) {Text(stringResource(R.string.close))}})
     dev.kent.windbook.learning.LearningCard(learning,onClose={showLearning=false;clear()})
+    SpeakingReaderSession(speaking, verified, fingerprint) { target ->
+        target.epub?.let { anchor -> scope.launch {
+            if (host == null || host.navigate(anchor.locatorJson) == NavigationResult.FAILED) unavailable = true
+        } }
+    }
     AnnotationEditor(notes,onClosed=clear)
     if(unavailable) AlertDialog(onDismissRequest={unavailable=false},text={Text(stringResource(R.string.notes_unavailable))},
         confirmButton={TextButton(onClick={unavailable=false}) {Text(stringResource(R.string.close))}})

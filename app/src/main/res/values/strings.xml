@@ -281,6 +281,14 @@
     <string name="ai_remove_key">Remove saved key</string>
     <string name="ai_answers">Saved AI explanations</string>
     <string name="ai_vocabulary_empty">No saved words or phrases yet.</string>
+    <string-array name="speak_english_prompts">
+        <item>Name one idea in the passage. Say how it connects to you.</item>
+        <item>Tell a story about something that changed for you.</item>
+        <item>Relate the idea to an experience. Add one detail your listener can picture.</item>
+        <item>Explain the idea in your own words and illustrate it with an experience.</item>
+        <item>Explain the idea to someone new to it. Develop a specific example.</item>
+        <item>Explain a fine distinction to a beginner. Adapt it to a sceptical listener after your turn.</item>
+    </string-array>
     <string-array name="speak_prompts">
         <item>Name one idea in the passage. Say how it connects to you.</item>
         <item>Tell a story about something that changed for you.</item>
@@ -313,4 +321,33 @@
         <item>Think of a city map as a promise about distance. It says very little about effort. When I planned my first commute by bike, the shortest line ran straight up a hill. A longer route followed the river. I arrived sooner and less tired. For a beginner, planning a route means asking which difficulty the map leaves out.</item>
         <item>A timetable describes an intention while a journey record describes what happened. A bus that leaves its depot on time may still arrive too late for a connection. For a new passenger I would sketch that missed connection. For someone who doubts the distinction matters, I would compare two services with identical average delays and ask which one gets more passengers to their trains.</item>
     </string-array>
+    <string name="speak_action">Speaking practice</string>
+    <string name="speak_goal">Speak for two minutes about this idea</string>
+    <string name="speak_pick">Choose a target band</string>
+    <string name="speak_band">Target band %1$s</string>
+    <string name="speak_hint">Show a hint</string>
+    <string name="speak_notes">Preparation keywords</string>
+    <string name="speak_prep_time">Plan for up to one minute before you speak.</string>
+    <string name="speak_silent">Speak without recording</string>
+    <string name="speak_record">Record a turn</string>
+    <string name="speak_retention">Recordings stay on this device until you close this practice session.</string>
+    <string name="speak_permission">Microphone access is unavailable. You can still speak without recording.</string>
+    <string name="speak_audio_error">Audio is unavailable. Try again or speak without recording.</string>
+    <string name="speak_clock">%1$d:%2$02d</string>
+    <string name="speak_recording">Recording your turn</string>
+    <string name="speak_no_mic">Speaking without recording</string>
+    <string name="speak_finish">Finish turn</string>
+    <string name="speak_cancel">Cancel this turn</string>
+    <string name="speak_review">Review your turn</string>
+    <string name="speak_review_tip">Choose one improvement for your next turn.</string>
+    <string name="speak_own">Passage answer · Gemini online</string>
+    <string name="speak_disclosure">Requesting the passage answer sends the selected text, prompt and target band to Gemini.</string>
+    <string name="speak_other">Example on another topic</string>
+    <string name="speak_switch">Switch topic</string>
+    <string name="speak_follow">When might your explanation need an exception?</string>
+    <string name="speak_follow_advanced">How would you explain this distinction to someone who doubts it?</string>
+    <string name="speak_play_first">Play first recording</string>
+    <string name="speak_play_latest">Play latest recording</string>
+    <string name="speak_return">Return to this passage</string>
+    <string name="speak_wait">Requesting passage answer…</string>
 </resources>

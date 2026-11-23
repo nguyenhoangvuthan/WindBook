@@ -12,6 +12,9 @@ import androidx.compose.material3.TextButton
 import androidx.compose.ui.res.stringResource
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import dev.kent.windbook.learning.LearningTarget
+import dev.kent.windbook.learning.speaking.SpeakingViewModel
+import dev.kent.windbook.learning.speaking.SpeakingReaderSession
 import dev.kent.windbook.R
 import dev.kent.windbook.core.model.*
 import dev.kent.windbook.notes.*
@@ -23,6 +26,7 @@ import kotlin.math.abs
 @Composable
 internal fun PdfNotesReader(bookId: String,session: PdfSession,reader: ReaderViewModel,display: EffectiveDisplay,
     initialPage: Int,annotationId: String?,revealRequestId: String?, pageJump: PdfPageJump? = null, onPageJumpApplied: (Long,Boolean)->Unit = {_,_->}) {
+    val speaking = hiltViewModel<SpeakingViewModel>(key = "speaking:$bookId")
     val learning=hiltViewModel<dev.kent.windbook.learning.LearningViewModel>(key="learning:$bookId")
     val learningState by learning.state.collectAsStateWithLifecycle()
     DisposableEffect(session) {onDispose {learning.detach()}}
@@ -80,6 +84,12 @@ internal fun PdfNotesReader(bookId: String,session: PdfSession,reader: ReaderVie
             pageJump=pageJump,onPageJumpApplied=onPageJumpApplied,initialZoom=display.zoom,initialZoomX=display.zoomX,onZoomChanged=reader::setPdfZoom,reveal=reveal,fitRequestId=fitRequestId,
             annotations=PdfAnnotationUi(marks,selection,active,
                 onSelect={selection=it;message=null;if(it!=null) active=emptyList()},onExisting={active=it;if(it.isNotEmpty()) selection=null},
+                onSpeak = {
+                    val anchor = selection?.anchor ?: marks.singleOrNull { it.id in active }?.anchor
+                    val sha = fingerprint
+                    if (anchor == null || sha == null) message = R.string.notes_unavailable
+                    else { speaking.open(LearningTarget(bookId, sha, pdf = anchor)); clear() }
+                },
                 onAi={
                     val existing=marks.singleOrNull {it.id in active}
                     val anchor=existing?.anchor ?: selection?.anchor
@@ -89,11 +99,14 @@ internal fun PdfNotesReader(bookId: String,session: PdfSession,reader: ReaderVie
                 },onNote={prepare(true)},onColor={color -> if(prepare(false)) notes.highlight(color)},
                 onDelete={deleting=it},onClear=clear,
                 onNoText={unavailable -> message=if(unavailable) R.string.notes_text_unavailable else R.string.notes_no_text},
-                saving=saving,editorVisible=editorVisible || learningState.target!=null,failed=failed,
+                saving=saving,editorVisible=editorVisible || learningState.target!=null || speaking.state.target != null,failed=failed,
                 pronounce={quote,padding -> dev.kent.windbook.learning.PronounceButton(quote,showHint=false,contentPadding=padding)}))
         message?.let { Snackbar(modifier=Modifier.align(Alignment.BottomCenter),action={TextButton(onClick={message=null}) {Text(stringResource(R.string.notes_cancel))}}) {Text(stringResource(it))} }
     }
     dev.kent.windbook.learning.LearningCard(learning,onClose=clear)
+    SpeakingReaderSession(speaking, verified, fingerprint) { target ->
+        target.pdf?.let { reveal = PdfRevealRequest(java.util.UUID.randomUUID().toString(), it) }
+    }
     AnnotationEditor(notes)
     DeleteAnnotationDialog(deleting,onCancel={deleting=null},onConfirm={id->deleting=null;notes.delete(id)})
 }

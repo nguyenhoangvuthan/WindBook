@@ -36,6 +36,13 @@ class PdfSelectionActionsTest {
         compose.onNodeWithText("Note").assertHasClickAction()
     }
 
+    @Test fun practiceActionOpensFromTheSelectionBar() {
+        var clicks = 0
+        compose.setContent { PdfSelectionActions(listOf(saved), ui(false).copy(onSpeak = { clicks++ })) }
+        compose.onNodeWithText("Speaking practice").performClick()
+        assertEquals(1, clicks)
+    }
+
     @Test fun pronounceSlotReceivesTheSelectedQuote() {
         val ui = ui(ai = true).copy(pronounce = { quote, _ -> androidx.compose.material3.Text("Speak: $quote") })
         compose.setContent { PdfSelectionActions(listOf(saved), ui) }

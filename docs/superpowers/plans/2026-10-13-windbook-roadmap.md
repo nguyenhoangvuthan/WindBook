@@ -85,3 +85,5 @@ Main integration (2026-11-16): owner requested "push to main". Fast-forward from
 `b17c541` through `620fc6a` includes all cumulative work through0.1.9. Application
 content is identical to the verified trial commit; existing CI/device/review
 evidence and open manual checks remain applicable. The push scope is main only.
+
+Speaking from books (2026-11-23). Implemented on the local `speaking-from-books` branch for the approved six-family Speaking design. Reader selections open offline practice with optional private recordings. After the first turn the learner can request a passage-specific Gemini response or a bundled example on another topic. See [verification and remaining trials](../../testing/speaking-from-books-checklist.md).

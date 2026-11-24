@@ -17,3 +17,5 @@ Branch `speaking-from-books`, Android 0.1.16 development baseline. All device tr
 | Learning outcome | Pending owner trial on a fresh passage. Record how far the learner can develop the idea and which hints they need. |
 
 Final CI passed 633 JVM tests (78 model, 165 data, 95 reader, 295 app). Offline lint reported 0 errors and the same 9 warnings as the local baseline. The first API 37 reader suite run passed 58 of 59. The previously observed EPUB selection test expected the selected word and received null. A fresh full run passed all 59 on November 24.
+
+Delivery on November 24: APK version 0.1.17 (code 18) passed 633 JVM tests; offline lint reported 0 errors and 3 existing warnings. The exported four-ABI APK passed signature and SHA-256 verification and installed over the previous emulator installation.

@@ -2,6 +2,7 @@
 
 Date: 2026-11-17
 Status: approved by the owner on 2026-11-17 (phases 0–3). The Learn tab and saved vocabulary opened on 2026-11-25 using the existing schema. Backup and daily review are pending.
+Superseded on 2026-11-26 by `2026-11-26-book-grammar-design.md`: word review is merged into that design; frequency levels and chapter suggestions are deferred there.
 Baseline: 0.1.11 (Updraft rename, 3D icon, PDF crop default), database v10.
 
 ## 1. Intent

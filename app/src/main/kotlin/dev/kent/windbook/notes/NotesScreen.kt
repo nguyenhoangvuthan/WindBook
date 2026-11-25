@@ -20,14 +20,12 @@ import dev.kent.windbook.core.model.*
 import dev.kent.windbook.ui.components.*
 
 @Composable
-fun NotesRoute(onOpen: (String,String)->Unit) {
+fun NotesRoute(onOpen: (String, String) -> Unit, onVocabulary: () -> Unit) {
     val viewModel=hiltViewModel<NotesViewModel>()
     val records by viewModel.annotations.collectAsStateWithLifecycle()
     val failed by viewModel.failed.collectAsStateWithLifecycle()
-    var vocabulary by rememberSaveable {mutableStateOf(false)}
     var deleting by rememberSaveable { mutableStateOf<String?>(null) }
-    NotesScreen(records,onOpen={ onOpen(it.bookId,it.id) },onEdit={viewModel.edit(it)},onDelete={deleting=it.id},onVocabulary={vocabulary=true},extraContent={dev.kent.windbook.learning.SavedLearningAnswers(viewModel,it.id)})
-    if(vocabulary) dev.kent.windbook.learning.VocabularyDialog(viewModel,onClose={vocabulary=false},onOpen={book,id->vocabulary=false;onOpen(book,id)})
+    NotesScreen(records,onOpen={ onOpen(it.bookId,it.id) },onEdit={viewModel.edit(it)},onDelete={deleting=it.id},onVocabulary=onVocabulary,extraContent={dev.kent.windbook.learning.SavedLearningAnswers(viewModel,it.id)})
     if(failed) Snackbar { Text(stringResource(R.string.notes_failed)) }
     AnnotationEditor(viewModel)
     DeleteAnnotationDialog(deleting,onCancel={deleting=null},onConfirm={id -> deleting=null;viewModel.delete(id)})

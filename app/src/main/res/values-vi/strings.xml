@@ -56,6 +56,7 @@
     <string name="tab_notes">Ghi chú</string>
     <string name="notes_empty_title">Highlight của bạn sẽ nằm ở đây</string>
     <string name="notes_empty_body">Những đoạn bạn highlight và ghi chú khi đọc sẽ hiện ở màn hình này.</string>
+    <string name="tab_learn">Học</string>
     <string name="tab_settings">Cài đặt</string>
     <string name="settings_language">Ngôn ngữ</string>
     <string name="language_system">Tự động (theo hệ thống)</string>
@@ -274,6 +275,11 @@
     <string name="ai_key">API key Gemini</string>
     <string name="ai_remove_key">Xóa key đã lưu</string>
     <string name="ai_answers">Giải thích AI đã lưu</string>
+    <string name="learn_title">Học tiếng Anh</string>
+    <string name="learn_search">Tìm từ vựng đã lưu</string>
+    <string name="learn_empty_body">Lưu từ vựng từ thẻ AI khi đọc sách.</string>
+    <string name="learn_no_matches">Không tìm thấy từ hoặc cụm từ phù hợp.</string>
+    <string name="learn_delete_failed">Không xóa được từ đã lưu. Hãy thử lại.</string>
     <string name="ai_vocabulary_empty">Chưa có từ hoặc cụm từ đã lưu.</string>
     <string-array name="speak_english_prompts">
         <item>Name one idea in the passage. Say how it connects to you.</item>

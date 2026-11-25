@@ -4,11 +4,12 @@ import androidx.annotation.StringRes
 import androidx.navigation3.runtime.NavKey
 import dev.kent.windbook.R
 
-/** The four bottom-bar destinations. Order here is the order on screen. */
+/** The bottom-bar destinations. Order here is the order on screen. */
 enum class TopLevelTab(val key: NavKey, @StringRes val label: Int) {
     LIBRARY(LibraryKey, R.string.tab_library),
     READING(ReadingKey, R.string.tab_reading),
     NOTES(NotesKey, R.string.tab_notes),
+    LEARN(LearnKey, R.string.tab_learn),
     SETTINGS(SettingsKey, R.string.tab_settings),
 }
 

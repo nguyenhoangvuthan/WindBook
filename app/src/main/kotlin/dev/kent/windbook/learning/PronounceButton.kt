@@ -62,8 +62,18 @@ fun Accent.labelRes(): Int = when (this) {
 @Composable
 fun PronounceButton(text: String, modifier: Modifier = Modifier, viewModel: PronunciationViewModel = hiltViewModel(),
     showHint: Boolean = true, contentPadding: PaddingValues = ButtonDefaults.TextButtonContentPadding) {
-    val missing by viewModel.missingVoice.collectAsStateWithLifecycle()
-    val unavailable by viewModel.unavailable.collectAsStateWithLifecycle()
+    PronunciationAction(text, viewModel, modifier, showHint, contentPadding)
+    PronunciationFeedback(viewModel)
+}
+
+@Composable
+internal fun PronunciationAction(
+    text: String,
+    viewModel: PronunciationViewModel,
+    modifier: Modifier = Modifier,
+    showHint: Boolean = true,
+    contentPadding: PaddingValues = ButtonDefaults.TextButtonContentPadding,
+) {
     val allowed = isPronounceable(text)
     val hint = stringResource(R.string.pronounce_too_long)
     val button = @Composable {
@@ -71,6 +81,12 @@ fun PronounceButton(text: String, modifier: Modifier = Modifier, viewModel: Pron
             modifier = modifier.semantics { if (!allowed) contentDescription = hint }) { Text(stringResource(R.string.pronounce)) }
     }
     if (showHint && !allowed) Column { button(); Text(hint, style = MaterialTheme.typography.bodySmall) } else button()
+}
+
+@Composable
+internal fun PronunciationFeedback(viewModel: PronunciationViewModel) {
+    val missing by viewModel.missingVoice.collectAsStateWithLifecycle()
+    val unavailable by viewModel.unavailable.collectAsStateWithLifecycle()
     missing?.let { accent ->
         val context = LocalContext.current
         AlertDialog(onDismissRequest = viewModel::dismissMissingVoice,

@@ -37,5 +37,6 @@ private fun TopLevelTab.icon(): ImageVector = when (this) {
     TopLevelTab.LIBRARY -> WindBookIcons.Shelf
     TopLevelTab.READING -> WindBookIcons.OpenBook
     TopLevelTab.NOTES -> WindBookIcons.Note
+    TopLevelTab.LEARN -> WindBookIcons.Learn
     TopLevelTab.SETTINGS -> WindBookIcons.Settings
 }

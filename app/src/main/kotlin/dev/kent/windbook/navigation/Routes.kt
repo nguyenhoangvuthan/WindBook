@@ -16,6 +16,9 @@ data object ReadingKey : NavKey
 data object NotesKey : NavKey
 
 @Serializable
+data object LearnKey : NavKey
+
+@Serializable
 data object SettingsKey : NavKey
 
 @Serializable

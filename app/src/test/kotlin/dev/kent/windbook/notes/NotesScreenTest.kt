@@ -24,13 +24,16 @@ class NotesScreenTest {
         compose.setContent { NotesScreen() }
         compose.onNodeWithText("Ghi chú").assertIsDisplayed()
     }
-    @Test fun vocabularyButtonAlignsWithTheTitle() {
-        compose.setContent { NotesScreen(onVocabulary={}) }
+    @Test fun vocabularyButtonAlignsWithTitleAndInvokesNavigation() {
+        var openedVocabulary = false
+        compose.setContent { NotesScreen(onVocabulary = { openedVocabulary = true }) }
         // TextButton pads its text by 12 dp; a 4 dp start offset puts the text on the title's 16 dp gutter.
         // (Robolectric measures glyphs too narrowly to compare the text itself, so compare the button edge.)
         val title=compose.onNodeWithText("Notes",useUnmergedTree=true).getBoundsInRoot().left
         val button=compose.onNodeWithText("Vocabulary").getBoundsInRoot().left
         assertEquals(title.value,(button+12.dp).value,0.5f)
+        compose.onNodeWithText("Vocabulary").performClick()
+        assertEquals(true, openedVocabulary)
     }
     @Test fun showsSavedQuoteBodyAndOpensSpecificAnnotation() {
         var opened=""

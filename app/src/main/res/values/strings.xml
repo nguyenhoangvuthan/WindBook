@@ -58,6 +58,7 @@
     <string name="tab_notes">Notes</string>
     <string name="notes_empty_title">Your highlights live here</string>
     <string name="notes_empty_body">Highlights and notes you make while reading will appear on this screen.</string>
+    <string name="tab_learn">Learn</string>
     <string name="tab_settings">Settings</string>
     <string name="settings_language">Language</string>
     <string name="language_system">Automatic (system)</string>
@@ -280,6 +281,11 @@
     <string name="ai_key">Gemini API key</string>
     <string name="ai_remove_key">Remove saved key</string>
     <string name="ai_answers">Saved AI explanations</string>
+    <string name="learn_title">Learn English</string>
+    <string name="learn_search">Search saved vocabulary</string>
+    <string name="learn_empty_body">Save words from the AI card while reading.</string>
+    <string name="learn_no_matches">No matching words or phrases.</string>
+    <string name="learn_delete_failed">Could not delete the saved word. Try again.</string>
     <string name="ai_vocabulary_empty">No saved words or phrases yet.</string>
     <string-array name="speak_english_prompts">
         <item>Name one idea in the passage. Say how it connects to you.</item>

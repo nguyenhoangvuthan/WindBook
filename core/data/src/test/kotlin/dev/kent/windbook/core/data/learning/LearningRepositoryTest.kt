@@ -30,7 +30,10 @@ class LearningRepositoryTest {
         assertEquals("handwritten",db.annotationDao().find(note)!!.body)
         repeat(2) {repo.addWord("result","quote","trích dẫn")}
         assertEquals(1,repo.vocabulary().first().size)
-        assertEquals(note,repo.vocabulary().first().single().annotationId)
+        val word = repo.vocabulary().first().single()
+        assertEquals(note, word.annotationId)
+        assertEquals("b", word.bookId)
+        assertEquals(anchor.quote, word.quote)
     }
     @Test fun staleAnswerCannotCreateAnnotationOrDurableData()=runTest {
         assertTrue(runCatching {repo.accept("result","b","stale",anchor,null,null,answer,"passage-only")}.isFailure)

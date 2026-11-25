@@ -19,7 +19,6 @@ data class AnnotationDraft(val bookId: String, val fingerprint: String, val anch
 @HiltViewModel
 class NotesViewModel @Inject constructor(db: WindBookDatabase): ViewModel() {
     val learning=dev.kent.windbook.core.data.learning.LearningRepository(db)
-    val vocabulary=learning.vocabulary().stateIn(viewModelScope,SharingStarted.WhileSubscribed(5_000),emptyList())
     private val repository=AnnotationRepository(db)
     val annotations=repository.observe().stateIn(viewModelScope,SharingStarted.WhileSubscribed(5_000),emptyList())
     private val _editor=MutableStateFlow<AnnotationDraft?>(null)
@@ -53,9 +52,6 @@ class NotesViewModel @Inject constructor(db: WindBookDatabase): ViewModel() {
     }
     fun saveWord(answerId:String,word:dev.kent.windbook.core.data.learning.LearningWord) {viewModelScope.launch {
         try {learning.addWord(answerId,word.term,word.meaning)} catch(e:CancellationException){throw e} catch(_:Exception){_failed.value=true}
-    }}
-    fun deleteWord(id:String) {viewModelScope.launch {
-        try {learning.deleteWord(id)} catch(e:CancellationException){throw e} catch(_:Exception){_failed.value=true}
     }}
     fun changeColor(color:AnnotationColor) {if(!_saving.value) _editor.update {it?.copy(color=color)}}
     fun changeBody(body: String) { if(!_saving.value) _editor.update { it?.copy(body=body.take(65_536)) } }

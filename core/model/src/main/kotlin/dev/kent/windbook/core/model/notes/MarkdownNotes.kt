@@ -15,7 +15,8 @@ data class ExportNote(val quote: String, val body: String?, val color: String, v
 
 data class ExportBook(val title: String, val author: String?, val notes: List<ExportNote>)
 
-private const val SPECIALS = "\\`*_[]#<>"
+// `~` stops fenced blocks and strikethrough; `&` stops HTML entities such as &lt; from being decoded.
+private const val SPECIALS = "\\`*_[]#<>~&"
 private val LINE_BREAK = Regex("\r\n|\r|\n")
 private val LEADING_NUMBER = Regex("^(\\d+)([.)])")
 private val TIME_FORMAT = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm", Locale.ROOT)

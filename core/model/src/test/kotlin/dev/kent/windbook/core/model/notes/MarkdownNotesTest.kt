@@ -114,6 +114,23 @@ class MarkdownNotesTest {
         assertTrue(md, md.contains("3\\) Body step\n10\\) Another\n"))
     }
 
+    @Test fun tildeFenceAndStrikethroughAreEscaped() {
+        val md = render(ExportBook("T", null, listOf(note("~~~ not a fence", "~~~\nkeep ~~this~~ plain\n~~~"))))
+        assertTrue(md, md.contains("> \\~\\~\\~ not a fence\n"))
+        assertTrue(md, md.contains("\\~\\~\\~\nkeep \\~\\~this\\~\\~ plain\n\\~\\~\\~\n"))
+        // Nothing after the note can be swallowed by an unclosed fence: no line starts with an unescaped tilde.
+        assertTrue(md, md.lines().none { it.trimStart('>', ' ').startsWith("~") })
+    }
+
+    @Test fun ampersandEntitiesStayLiteral() {
+        val raw = "&lt;div&gt; &amp; &#169; Tom & Jerry"
+        val md = render(ExportBook("A & B", null, listOf(note(raw))))
+        assertTrue(md, md.contains("> \\&lt;div\\&gt; \\&amp; \\&\\#169; Tom \\& Jerry\n"))
+        assertTrue(md, md.contains("# A \\& B\n"))
+        val quoteLine = md.lines().first { it.startsWith("> ") }.removePrefix("> ")
+        assertEquals(raw, quoteLine.replace(Regex("""\\([~&#])"""), "$1"))
+    }
+
     @Test fun authorLineIsEscapedLikeAnyOtherLine() {
         fun authorLine(author: String) = render(ExportBook("T", author, listOf(note("q")))).lines().let { it[it.indexOf("# T") + 2] }
         assertEquals("\\- x", authorLine("- x"))

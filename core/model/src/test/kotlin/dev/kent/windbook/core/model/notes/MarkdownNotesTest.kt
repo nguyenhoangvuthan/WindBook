@@ -107,4 +107,20 @@ class MarkdownNotesTest {
         val shifted = renderMarkdown(emptyList(), at, ZoneId.of("Asia/Ho_Chi_Minh"))
         assertTrue(shifted, shifted.contains("2026-11-28 14:05"))
     }
+
+    @Test fun parenthesisNumberingIsEscapedAtLineStartInQuoteAndBody() {
+        val md = render(ExportBook("T", null, listOf(note("1) Install the package\nthen 2) later", "3) Body step\n10) Another"))))
+        assertTrue(md, md.contains("> 1\\) Install the package\n> then 2) later\n"))
+        assertTrue(md, md.contains("3\\) Body step\n10\\) Another\n"))
+    }
+
+    @Test fun authorLineIsEscapedLikeAnyOtherLine() {
+        fun authorLine(author: String) = render(ExportBook("T", author, listOf(note("q")))).lines().let { it[it.indexOf("# T") + 2] }
+        assertEquals("\\- x", authorLine("- x"))
+        assertEquals("\\+ x", authorLine("+ x"))
+        assertEquals("1\\. x", authorLine("1. x"))
+        assertEquals("1\\) x", authorLine("1) x"))
+        assertEquals("\\===", authorLine("==="))
+        assertEquals("Nguyễn \\*Á\\*", authorLine("Nguyễn *Á*"))
+    }
 }

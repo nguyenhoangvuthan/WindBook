@@ -17,7 +17,7 @@ data class ExportBook(val title: String, val author: String?, val notes: List<Ex
 
 private const val SPECIALS = "\\`*_[]#<>"
 private val LINE_BREAK = Regex("\r\n|\r|\n")
-private val LEADING_NUMBER = Regex("^(\\d+)\\.")
+private val LEADING_NUMBER = Regex("^(\\d+)([.)])")
 private val TIME_FORMAT = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm", Locale.ROOT)
 
 /** Backslash-escapes inline Markdown syntax. Text is otherwise untouched, so Vietnamese diacritics and emoji survive. */
@@ -33,7 +33,7 @@ private fun escapeLine(line: String): String {
     val text = escapeInline(line.trimStart())
     return when {
         text.startsWith("-") || text.startsWith("+") || text.startsWith("=") -> "\\$text"
-        else -> LEADING_NUMBER.replace(text) { "${it.groupValues[1]}\\." }
+        else -> LEADING_NUMBER.replace(text) { "${it.groupValues[1]}\\${it.groupValues[2]}" }
     }
 }
 
@@ -78,7 +78,7 @@ fun renderMarkdown(books: List<ExportBook>, exportedAt: Long, zone: ZoneId): Str
     append("This file is not a backup. It cannot be restored into the app.\n")
     for (book in books.sortedWith(bookOrder)) {
         append("\n# ").append(escapeInline(book.title.replace(LINE_BREAK, " ").trim())).append('\n')
-        book.author?.replace(LINE_BREAK, " ")?.trim()?.takeIf { it.isNotEmpty() }?.let { append('\n').append(escapeInline(it)).append('\n') }
+        book.author?.replace(LINE_BREAK, " ")?.trim()?.takeIf { it.isNotEmpty() }?.let { append('\n').append(escapeLine(it)).append('\n') }
         for (note in book.notes.sortedWith(noteOrder)) {
             append('\n')
             if (note.quote.isNotBlank()) {

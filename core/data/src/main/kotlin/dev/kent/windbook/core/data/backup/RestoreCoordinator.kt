@@ -16,6 +16,7 @@ import androidx.room3.useReaderConnection
 import androidx.room3.withWriteTransaction
 import dev.kent.windbook.core.data.AnnotationAnchors
 import dev.kent.windbook.core.data.LibraryPreferences
+import dev.kent.windbook.core.data.ReaderPreferencesRepository
 import dev.kent.windbook.core.data.db.WindBookDatabase
 import dev.kent.windbook.core.data.files.BookFileStore
 import dev.kent.windbook.core.data.folders.FolderScanCoordinator
@@ -35,6 +36,10 @@ import dev.kent.windbook.core.model.backup.derivedId
 import dev.kent.windbook.core.model.backup.planRestore
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.job
 import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.withContext
@@ -111,10 +116,17 @@ internal class RestoreCoordinator(
             if (snapshot.archiveId in prefs.restoredArchives.first()) return@withContext RestoreResult.AlreadyRestored
             val schema = db.useReaderConnection { c -> BackupTables.DURABLE.associate { it.name to c.liveColumns(it.name) } }
             validate(snapshot, schema)
-            val preview = scans.withScansStopped { commit(archive, schema) }
-            withContext(NonCancellable) {
-                store.edit { mergePreferences(it, snapshot) }
-                db.invalidationTracker.refreshAsync()
+            val caller = currentCoroutineContext().job
+            // From the first file move until the preferences are merged nothing may be cancelled from outside: a
+            // cancellation that lands after COMMIT would otherwise delete files that committed rows point at. The
+            // caller's cancellation is honoured cooperatively inside the transaction instead, before it commits.
+            val preview = scans.withScansStopped {
+                withContext(NonCancellable) {
+                    commit(archive, schema, caller).also {
+                        store.edit { mergePreferences(it, snapshot) }
+                        db.invalidationTracker.refreshAsync()
+                    }
+                }
             }
             RestoreResult.Restored(preview, snapshot.appLanguageTag)
         } catch (cancelled: CancellationException) {
@@ -126,27 +138,46 @@ internal class RestoreCoordinator(
         }
     }
 
-    private suspend fun commit(archive: InspectedArchive, schema: Map<String, List<LiveColumn>>): RestorePreview {
+    /**
+     * Runs in a non-cancellable context. [caller] is checked before the files move, before each table and once more
+     * after the last one; past that final check the transaction always commits.
+     */
+    private suspend fun commit(archive: InspectedArchive, schema: Map<String, List<LiveColumn>>, caller: Job): RestorePreview {
         val moved = ArrayList<File>()
         try {
             return db.withWriteTransaction {
                 val local = RoomLocalState.read(this)
                 val included = IncludedFiles(archive.bookFiles.keys, archive.coverFiles.keys)
                 val plan = planRestore(archive.snapshot, local, included, clock())
+                caller.ensureActive()
                 val paths = moveFiles(archive, plan.files, moved)
                 val rows = withPaths(plan, paths)
                 val byTable = rows.groupBy({ it.first }, { it.second })
                 for (spec in BackupTables.DURABLE) {
-                    beforeTable(spec.name)
+                    caller.ensureActive()
+                    // The test hook may suspend; it runs as the caller's child so the caller's cancellation reaches it.
+                    withContext(caller) { beforeTable(spec.name) }
                     val columns = schema.getValue(spec.name).mapTo(HashSet()) { it.name }
                     for (row in byTable[spec.name].orEmpty()) insert(spec.name, row, columns)
                 }
+                caller.ensureActive()
                 plan.preview
             }
         } catch (t: Throwable) {
-            // The transaction has rolled back; only the files this restore created are removed.
-            for (file in moved) file.delete()
+            // Normally the transaction has rolled back. Should it have committed anyway, a file a committed row
+            // points at is kept; only files nothing references are removed.
+            for (file in moved) if (!referenced(file.absolutePath)) file.delete()
             throw t
+        }
+    }
+
+    private suspend fun referenced(path: String): Boolean = db.useReaderConnection { c ->
+        c.usePrepared(
+            "SELECT EXISTS(SELECT 1 FROM books WHERE file_path = ?1 OR cover_path = ?1) " +
+                "OR EXISTS(SELECT 1 FROM book_sources WHERE local_path = ?1)",
+        ) { s ->
+            s.bindText(1, path)
+            s.step() && s.getLong(0) != 0L
         }
     }
 
@@ -216,8 +247,14 @@ internal class RestoreCoordinator(
         target[LibraryPreferences.RESTORED_ARCHIVES] = target[LibraryPreferences.RESTORED_ARCHIVES].orEmpty() + snapshot.archiveId
     }
 
-    /** Writes one absent key with its recorded type; a value that does not parse is skipped, never guessed. */
+    /**
+     * Writes one absent key with its recorded type. A key this app already reads keeps the type it reads it with:
+     * an entry that records another type is skipped, because typed DataStore reads are unchecked casts and a wrong
+     * type would crash every read. A value that does not parse is skipped too, never guessed.
+     */
     private fun write(target: MutablePreferences, entry: PreferenceEntry) {
+        val expected = KNOWN_PREFERENCE_TYPES[entry.key]
+        if (expected != null && expected != entry.type) return
         val v = entry.value
         when (entry.type) {
             PreferenceType.STRING -> target[stringPreferencesKey(entry.key)] = v
@@ -232,6 +269,11 @@ internal class RestoreCoordinator(
     }
 
     companion object {
+        /** Every preference key the app reads from the library store, with the type it reads. */
+        private val KNOWN_PREFERENCE_TYPES: Map<String, PreferenceType> by lazy {
+            LibraryPreferences.KEY_TYPES + ReaderPreferencesRepository.KEY_TYPES
+        }
+
         /**
          * Rejects, before any mutation, an archive whose rows name a column this database lacks, omit a required
          * column, or carry an annotation anchor the existing parsers cannot read. Unknown future anchor kinds pass,

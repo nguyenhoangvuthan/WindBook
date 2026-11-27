@@ -13,6 +13,7 @@ import dev.kent.windbook.core.model.BookFormat
 import dev.kent.windbook.core.data.folders.availableFormats
 import androidx.datastore.preferences.preferencesDataStore
 import dev.kent.windbook.core.model.ScanOptions
+import dev.kent.windbook.core.model.backup.PreferenceType
 import dev.kent.windbook.core.model.LibraryLayout
 import dev.kent.windbook.core.model.LibrarySort
 import kotlinx.coroutines.flow.Flow
@@ -87,6 +88,20 @@ class LibraryPreferences(private val dataStore: DataStore<Preferences>) {
     companion object {
         const val RESTORED_ARCHIVES_KEY = "restored_archives"
         internal val RESTORED_ARCHIVES = stringSetPreferencesKey(RESTORED_ARCHIVES_KEY)
+
+        /** The type each key this class reads is stored with; a restore must never write one of them with another type. */
+        internal val KEY_TYPES: Map<String, PreferenceType> by lazy {
+            mapOf(
+                RESTORED_ARCHIVES.name to PreferenceType.STRING_SET,
+                SPEAKING_TARGET.name to PreferenceType.INT,
+                SCAN_EXTENSIONS.name to PreferenceType.STRING_SET,
+                SCAN_RECURSIVE.name to PreferenceType.BOOLEAN,
+                SORT.name to PreferenceType.STRING,
+                LAYOUT.name to PreferenceType.STRING,
+                TAP_HINT_SEEN.name to PreferenceType.BOOLEAN,
+                ACCENT.name to PreferenceType.STRING,
+            )
+        }
         private val SPEAKING_TARGET = intPreferencesKey("speaking_target_half_bands")
         private val SCAN_EXTENSIONS = stringSetPreferencesKey("scan_extensions")
         private val SCAN_RECURSIVE = booleanPreferencesKey("scan_recursive")

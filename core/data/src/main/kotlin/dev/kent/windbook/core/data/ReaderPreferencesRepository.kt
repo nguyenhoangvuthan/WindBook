@@ -34,7 +34,13 @@ class BookTypographyRepository(private val dao: BookPreferencesDao) {
     private fun root(json: String?): JSONObject = try {JSONObject(json ?: "{}")} catch(_: Exception) {JSONObject()}
 }
 class ReaderPreferencesRepository(private val store: DataStore<Preferences>) {
-    private val key=stringPreferencesKey("reader_typography")
+    private val key=KEY
+
+    companion object {
+        internal val KEY=stringPreferencesKey("reader_typography")
+        /** The type each key this class reads is stored with, for backup restore. */
+        internal val KEY_TYPES=mapOf(KEY.name to dev.kent.windbook.core.model.backup.PreferenceType.STRING)
+    }
     val typography=store.data.map {TypographyCodec.decode(it[key])}
     suspend fun set(value: ReaderTypography) = update {value}
     suspend fun update(change: (ReaderTypography)->ReaderTypography) {store.edit {prefs ->

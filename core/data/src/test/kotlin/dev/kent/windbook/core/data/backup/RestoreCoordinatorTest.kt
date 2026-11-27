@@ -161,6 +161,64 @@ class RestoreCoordinatorTest {
         assertFalse(ready.archive.scratch.exists())
     }
 
+    @Test fun cancellationDuringLastTableNeverSplitsRowsFromFiles() = runTest {
+        val a = device("a", backgroundScope)
+        populate(a)
+        // The last table has no rows, so nothing after the cancellation suspends before the transaction ends.
+        a.db.learningDao().deletePreparation("b1")
+        val bytes = a.backupBytes(includeBooks = true)
+        val b = device("b", backgroundScope)
+        val ready = b.ready(bytes)
+        val job = CompletableDeferred<kotlinx.coroutines.Job>()
+        // Cancels the restore without suspending while the last table is being written.
+        val coordinator = b.coordinator { table -> if (table == BackupTables.DURABLE.last().name) job.await().cancel() }
+        val restoring = launch(Dispatchers.Default, start = kotlinx.coroutines.CoroutineStart.LAZY) { coordinator.restore(ready.archive) }
+        job.complete(restoring)
+        restoring.start()
+        real { restoring.join() }
+
+        val restored = b.db.libraryDao().findById("b1")
+        if (restored == null) {
+            assertTrue(b.counts().values.all { it == 0 })
+            assertTrue(b.libraryFiles().isEmpty())
+            assertTrue(b.prefs.restoredArchives.first().isEmpty())
+        } else {
+            // Committed: every row it points at has its file, and the restore is recorded as done.
+            assertTrue(File(requireNotNull(restored.filePath)).isFile)
+            assertTrue(File(requireNotNull(restored.coverPath)).isFile)
+            val owned = b.rows("book_sources").single { text(it, "kind") == "OWNED" }
+            assertTrue(File(requireNotNull(text(owned, "local_path"))).isFile)
+            assertEquals(a.counts(), b.counts())
+            assertEquals(setOf(ready.archive.snapshot.archiveId), b.prefs.restoredArchives.first())
+        }
+    }
+
+    @Test fun wronglyTypedKnownPreferenceIsSkipped() = runTest {
+        val b = device("b", backgroundScope)
+        val snapshot = SnapshotCapture(b.db, b.store).capture("typed", "0.1.18", null, 1).copy(
+            preferences = listOf(
+                PreferenceEntry("sort", PreferenceType.INT, "3"),
+                PreferenceEntry("scan_recursive", PreferenceType.STRING, "no"),
+                PreferenceEntry("speaking_target_half_bands", PreferenceType.STRING, "13"),
+                PreferenceEntry("reader_typography", PreferenceType.BOOLEAN, "true"),
+                PreferenceEntry("layout", PreferenceType.STRING, "LIST"),
+            ),
+            tables = BackupTables.DURABLE.associate { it.name to emptyList() },
+        )
+        val out = ByteArrayOutputStream()
+        BackupArchive().write(out, snapshot, emptyMap(), emptyMap())
+
+        assertTrue(real { b.repo.restore(b.ready(out.toByteArray())) } is RestoreResult.Restored)
+
+        assertEquals(dev.kent.windbook.core.model.LibrarySort.RECENT, b.prefs.sort.first())
+        assertEquals(ScanOptions(), b.prefs.scanOptions.first())
+        assertNull(b.prefs.speakingTarget.first())
+        dev.kent.windbook.core.data.ReaderPreferencesRepository(b.store).typography.first()
+        assertEquals(dev.kent.windbook.core.model.LibraryLayout.LIST, b.prefs.layout.first())
+        val names = b.store.data.first().asMap().keys.map { it.name }.toSet()
+        assertEquals(setOf("layout", "restored_archives"), names)
+    }
+
     @Test fun runningScanIsStoppedAndJoinedBeforeRowsAreWritten() = runTest {
         val a = device("a", backgroundScope)
         populate(a)

@@ -177,6 +177,7 @@ class BackupArchiveTest {
         val snapEntry = JSONObject().put("name", "snapshot.json").put("size", snap.size.toLong()).put("sha256", sha(snap))
         val zip = crafted(listOf("snapshot.json" to snap, "books/a.epub" to big), listed = listOf(snapEntry, declared))
         assertEquals(ArchiveProblem.TOO_LARGE, problemOf { BackupArchive().inspect(zip, scratchDir(), plenty) })
+        assertFalse(scratchDir().exists())
     }
 
     @Test fun entryBeyondTheConfiguredLimitIsTooLarge() {
@@ -252,6 +253,7 @@ class BackupArchiveTest {
         )
         val zip = crafted(listOf("snapshot.json" to snap, "covers/b1.webp" to byteArrayOf(1)), listed = listed)
         assertEquals(ArchiveProblem.HASH_MISMATCH, problemOf { BackupArchive().inspect(zip, scratchDir(), plenty) })
+        assertFalse(scratchDir().exists())
     }
 
     @Test fun snapshotHashMismatchIsRejected() {
@@ -347,6 +349,45 @@ class BackupArchiveTest {
         BackupArchive().write(sink, snapshot(emptyList()), emptyMap(), emptyMap())
         assertFalse(closed)
         assertTrue(sink.size() > 0)
+    }
+
+    /** Two books whose manifest and row hashes agree, but whose stored second file differs: fails during extraction. */
+    private fun midExtractionFailure(): File {
+        val b1 = ByteArray(2000) { 3 }
+        val b2 = ByteArray(2000) { 4 }
+        val snap = snapshotBytes(snapshot(listOf(bookRow("b1", sha(b1)), bookRow("b2", sha(b2)))))
+        val listed = listOf(
+            JSONObject().put("name", "snapshot.json").put("size", snap.size.toLong()).put("sha256", sha(snap)),
+            JSONObject().put("name", "books/b1.epub").put("size", 2000L).put("sha256", sha(b1)),
+            JSONObject().put("name", "books/b2.epub").put("size", 2000L).put("sha256", sha(b2)),
+        )
+        return crafted(listOf("snapshot.json" to snap, "books/b1.epub" to b1, "books/b2.epub" to ByteArray(2000) { 5 }), listed = listed)
+    }
+
+    @Test fun failureAfterExtractionStartedRemovesScratchThatDidNotExist() {
+        val zip = midExtractionFailure()
+        assertEquals(ArchiveProblem.HASH_MISMATCH, problemOf { BackupArchive().inspect(zip, scratchDir(), plenty) })
+        assertFalse(scratchDir().exists())
+    }
+
+    @Test fun failureAfterExtractionStartedKeepsOnlyTheCallersFilesInAnExistingScratch() {
+        val zip = midExtractionFailure()
+        val existing = scratchDir().also { it.mkdirs() }
+        File(existing, "keep.txt").writeText("mine")
+        assertEquals(ArchiveProblem.HASH_MISMATCH, problemOf { BackupArchive().inspect(zip, existing, plenty) })
+        assertEquals(listOf("keep.txt"), existing.list()!!.toList())
+    }
+
+    @Test fun futureArchiveWithNewEntryKindsIsAFutureVersionNotUnsafe() {
+        val snap = snapshotBytes(snapshot(emptyList()))
+        val zip = crafted(listOf("snapshot.json" to snap, "audio/b1.ogg" to byteArrayOf(1)), manifestExtras = mapOf("formatVersion" to 2))
+        assertEquals(ArchiveProblem.FUTURE_VERSION, problemOf { BackupArchive().inspect(zip, scratchDir(), plenty) })
+        assertFalse(scratchDir().exists())
+    }
+
+    @Test fun foreignZipWithItsOwnManifestIsNotABackupEvenWithOtherEntries() {
+        val zip = crafted(listOf("readme.md" to byteArrayOf(1)), manifestExtras = mapOf("format" to "someone-else"))
+        assertEquals(ArchiveProblem.NOT_A_BACKUP, problemOf { BackupArchive().inspect(zip, scratchDir(), plenty) })
     }
 
     @Test fun anyFailureDeletesScratch() {

@@ -173,9 +173,9 @@ class BackupArchive(private val limits: ArchiveLimits = ArchiveLimits()) {
                 if (!names.add(name)) throw InvalidArchiveException(ArchiveProblem.CORRUPT, "Duplicate entry")
             }
             if (MANIFEST !in names) throw InvalidArchiveException(ArchiveProblem.NOT_A_BACKUP, "No manifest")
-            for (name in names) if (!isAllowedName(name)) throw InvalidArchiveException(ArchiveProblem.UNSAFE_ENTRY, "Unexpected entry")
-
+            // Format and version come first: a newer archive may add entry kinds this build does not know.
             val manifest = readManifest(z, z.getEntry(MANIFEST))
+            for (name in names) if (!isAllowedName(name)) throw InvalidArchiveException(ArchiveProblem.UNSAFE_ENTRY, "Unexpected entry")
             val declared = manifest.entries
             val declaredNames = declared.map { it.name }
             if (declaredNames.toSet().size != declaredNames.size) throw InvalidArchiveException(ArchiveProblem.CORRUPT, "Duplicate manifest entry")

@@ -99,7 +99,8 @@ class BackupArchive(private val limits: ArchiveLimits = ArchiveLimits()) {
             if (finished) {
                 zip.close()
             } else {
-                try { zip.close() } catch (_: IOException) { /* the original failure is already propagating */ }
+                // The original failure is already propagating; a broken deflater may throw IllegalStateException here.
+                try { zip.close() } catch (_: Exception) { }
             }
         }
     }

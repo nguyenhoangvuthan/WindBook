@@ -17,6 +17,9 @@ class BookFileStore(private val root: File) {
     val coversDir = File(root, "covers")
     val tempDir = File(root, "import-tmp")
 
+    /** Where a backup being inspected or restored is copied and extracted; each attempt uses its own subdirectory. */
+    val restoreDir = File(root, "restore-tmp")
+
     /** Streams [input] into a temp file while hashing; never holds the whole book in memory. */
     fun copyToTemp(input: InputStream, maxBytes: Long): CopiedFile {
         tempDir.mkdirs()

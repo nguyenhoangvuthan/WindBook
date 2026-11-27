@@ -77,13 +77,22 @@ class LibraryPreferences(private val dataStore: DataStore<Preferences>) {
         dataStore.edit { it[SPEAKING_TARGET] = halfBands }
     }
 
-    private companion object {
-        val SPEAKING_TARGET = intPreferencesKey("speaking_target_half_bands")
-        val SCAN_EXTENSIONS = stringSetPreferencesKey("scan_extensions")
-        val SCAN_RECURSIVE = booleanPreferencesKey("scan_recursive")
-        val SORT = stringPreferencesKey("sort")
-        val LAYOUT = stringPreferencesKey("layout")
-        val TAP_HINT_SEEN = booleanPreferencesKey("tap_hint_seen")
-        val ACCENT = stringPreferencesKey("pronunciation_accent")
+    /** Ids of backup archives already restored on this device. Device-local: never backed up, never restored. */
+    val restoredArchives: Flow<Set<String>> = dataStore.data.map { prefs -> prefs[RESTORED_ARCHIVES].orEmpty() }
+
+    suspend fun markRestored(id: String) {
+        dataStore.edit { it[RESTORED_ARCHIVES] = it[RESTORED_ARCHIVES].orEmpty() + id }
+    }
+
+    companion object {
+        const val RESTORED_ARCHIVES_KEY = "restored_archives"
+        internal val RESTORED_ARCHIVES = stringSetPreferencesKey(RESTORED_ARCHIVES_KEY)
+        private val SPEAKING_TARGET = intPreferencesKey("speaking_target_half_bands")
+        private val SCAN_EXTENSIONS = stringSetPreferencesKey("scan_extensions")
+        private val SCAN_RECURSIVE = booleanPreferencesKey("scan_recursive")
+        private val SORT = stringPreferencesKey("sort")
+        private val LAYOUT = stringPreferencesKey("layout")
+        private val TAP_HINT_SEEN = booleanPreferencesKey("tap_hint_seen")
+        private val ACCENT = stringPreferencesKey("pronunciation_accent")
     }
 }

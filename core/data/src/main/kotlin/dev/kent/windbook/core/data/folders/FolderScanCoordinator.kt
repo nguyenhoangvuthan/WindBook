@@ -160,6 +160,16 @@ class FolderScanCoordinator(
         }
     }
 
+    /**
+     * Stops any running scan, waits until its job and cleanup have ended, then runs [block] while holding the lock that
+     * [start] and [startIfIdle] take: no scan can begin until [block] returns. [block] must not call [start], [startIfIdle]
+     * or [stop] itself.
+     */
+    suspend fun <T> withScansStopped(block: suspend () -> T): T = controls.withLock {
+        withContext(NonCancellable) { stopActive() }
+        block()
+    }
+
     suspend fun stop(runId: String) = controls.withLock {
         withContext(NonCancellable) {
             // Invalidate durably before cancelling: even non-cooperative late writers cannot commit.

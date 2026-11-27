@@ -51,8 +51,11 @@ class BookImporter(
             }
 
             val existing = dao.findBySha(copied.sha256)
-            if (existing != null && existing.deletedAt == null) {
-                return@withContext ImportResult.Duplicate(existing.id)
+            // A live book with neither a file nor a source was restored from a backup without its file: adding the
+            // same file again gives it to that book, keeping its notes and progress, instead of reporting a duplicate.
+            val attachTo = existing?.takeIf { it.deletedAt == null }
+            if (attachTo != null && (attachTo.filePath != null || dao.hasSources(attachTo.id))) {
+                return@withContext ImportResult.Duplicate(attachTo.id)
             }
 
             val id = existing?.id ?: newId()
@@ -64,7 +67,8 @@ class BookImporter(
                     bookFile.delete()
                     return@withContext ImportResult.Failed(ImportError.UNREADABLE)
                 }
-                coverPath = meta.coverWebp?.let { files.writeCover(id, it).absolutePath }
+                // A restored book keeps the cover it already has.
+                if (attachTo?.coverPath == null) coverPath = meta.coverWebp?.let { files.writeCover(id, it).absolutePath }
                 val now = clock()
                 val entity = BookEntity(
                     id = id,
@@ -84,12 +88,23 @@ class BookImporter(
                     updatedAt = now,
                     deletedAt = null,
                 )
-                val result = if (existing != null) {
-                    // Re-import of a tombstoned book: revive the same row.
-                    dao.updateOwned(entity)
-                    ImportResult.Imported(id)
-                } else {
-                    insertOrDuplicate(entity, bookFile, coverPath)
+                val result = when {
+                    attachTo != null ->
+                        if (dao.attachOwnedFile(attachTo, bookFile.absolutePath, copied.size, coverPath, now)) ImportResult.Imported(id)
+                        else {
+                            // The book gained a file or source meanwhile: this copy is a duplicate after all. A parallel
+                            // import of the same file may have attached this very path, which then stays.
+                            val winner = dao.findIncludingHidden(id)
+                            if (winner?.filePath != bookFile.absolutePath) bookFile.delete()
+                            if (winner?.coverPath != coverPath) files.delete(coverPath)
+                            ImportResult.Duplicate(id)
+                        }
+                    existing != null -> {
+                        // Re-import of a tombstoned book: revive the same row.
+                        dao.updateOwned(entity)
+                        ImportResult.Imported(id)
+                    }
+                    else -> insertOrDuplicate(entity, bookFile, coverPath)
                 }
                 published = result is ImportResult.Imported
                 if (published) meta.pdfContents?.let { outline ->

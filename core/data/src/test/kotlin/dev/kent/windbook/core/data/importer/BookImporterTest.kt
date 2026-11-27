@@ -135,6 +135,90 @@ class BookImporterTest {
         assertEquals(revived.filePath, db.sourceDao().forBook("id1").single().localPath)
     }
 
+    private fun sha(file: File) = java.security.MessageDigest.getInstance("SHA-256").digest(file.readBytes())
+        .joinToString("") { "%02x".format(it) }
+
+    /** A book a data-only backup restored: its row, reading data and cover survive, but it has no file and no source. */
+    private suspend fun restoredWithoutFile(file: File, coverPath: String? = null) {
+        db.libraryDao().insert(dev.kent.windbook.core.data.db.BookEntity("restored", "Restored title", "Restored author", "EPUB",
+            null, 5, sha(file), coverPath, null, "READING", 11, 12, 13, null))
+        db.libraryDao().upsertProgress(dev.kent.windbook.core.data.db.ReadingProgressEntity("restored", """{"href":"c.xhtml"}""", 0.4, 14))
+    }
+
+    @Test fun import_ofRestoredBookWithoutFile_attachesTheFileToThatBook() = runTest {
+        val file = TestBooks.epub(tmp.root)
+        restoredWithoutFile(file)
+
+        val result = importer().import(source(file))
+
+        assertEquals(ImportResult.Imported("restored"), result)
+        assertEquals(0, ids) // no new book
+        val book = db.libraryDao().findById("restored")!!
+        assertEquals("Restored title", book.title)
+        assertEquals("Restored author", book.author)
+        assertEquals("READING", book.status)
+        assertEquals(11L, book.addedAt)
+        assertEquals(file.length(), book.fileSize)
+        assertTrue(File(book.filePath!!).isFile)
+        assertTrue(File(book.coverPath!!).isFile) // it had none, so the extracted cover is used
+        val owned = db.sourceDao().forBook("restored").single()
+        assertEquals("OWNED", owned.kind)
+        assertEquals(book.filePath, owned.localPath)
+        assertEquals(sha(file), owned.verifiedSha256)
+        assertEquals(0.4, db.libraryDao().progress("restored")!!.progression, 0.0)
+        assertTrue(store.tempDir.listFiles().orEmpty().isEmpty())
+    }
+
+    @Test fun import_ofRestoredBookWithCover_keepsItsCover() = runTest {
+        val file = TestBooks.epub(tmp.root)
+        val cover = File(tmp.newFolder("restored-covers"), "restored.webp").apply { writeBytes(byteArrayOf(1, 2, 3)) }
+        restoredWithoutFile(file, coverPath = cover.absolutePath)
+
+        assertEquals(ImportResult.Imported("restored"), importer().import(source(file)))
+
+        assertEquals(cover.absolutePath, db.libraryDao().findById("restored")!!.coverPath)
+        assertTrue(store.coversDir.listFiles().orEmpty().isEmpty())
+    }
+
+    @Test fun concurrentImportsOntoRestoredBook_keepTheAttachedFile() = runTest {
+        val file = TestBooks.epub(tmp.root)
+        restoredWithoutFile(file)
+        val ready = kotlinx.coroutines.CompletableDeferred<Unit>()
+        val release = kotlinx.coroutines.CompletableDeferred<Unit>()
+        val entered = java.util.concurrent.atomic.AtomicInteger()
+        val parallel = BookImporter(db.libraryDao(), store, MetadataExtractor { _, _ ->
+            if (entered.incrementAndGet() == 2) ready.complete(Unit)
+            release.await()
+            Result.success(ExtractedMetadata("Synthetic", null, byteArrayOf(1)))
+        }, newId = { error("No new book expected") })
+        val first = async(kotlinx.coroutines.Dispatchers.IO) { parallel.import(source(file)) }
+        val second = async(kotlinx.coroutines.Dispatchers.IO) { parallel.import(source(file)) }
+        ready.await() // Both imports chose to attach before either commits.
+        release.complete(Unit)
+        val results = listOf(first.await(), second.await())
+
+        assertEquals(1, results.count { it is ImportResult.Imported })
+        assertEquals(1, results.count { it is ImportResult.Duplicate })
+        val book = db.libraryDao().findById("restored")!!
+        assertTrue(File(book.filePath!!).isFile)
+        assertTrue(File(book.coverPath!!).isFile)
+        assertEquals(book.filePath, db.sourceDao().forBook("restored").single().localPath)
+        assertTrue(store.tempDir.listFiles().orEmpty().isEmpty())
+    }
+
+    @Test fun import_ofSameShaAsFolderBookWithoutFile_staysDuplicate() = runTest {
+        val file = TestBooks.epub(tmp.root)
+        restoredWithoutFile(file)
+        db.sourceDao().insert(dev.kent.windbook.core.data.db.BookSourceEntity("ext", "restored", "EXTERNAL",
+            uri = "content://test/doc", authority = "test", documentId = "doc"))
+
+        assertEquals(ImportResult.Duplicate("restored"), importer().import(source(file)))
+
+        assertNull(db.libraryDao().findById("restored")!!.filePath)
+        assertTrue(store.booksDir.listFiles().orEmpty().isEmpty())
+        assertTrue(store.coversDir.listFiles().orEmpty().isEmpty())
+    }
+
     @Test fun import_blankMetadataTitle_fallsBackToFileName() = runTest {
         metadata = MetadataExtractor { _, _ -> Result.success(ExtractedMetadata("  ", null, null)) }
         importer().import(source(TestBooks.epub(tmp.root, name = "My Novel.epub")))

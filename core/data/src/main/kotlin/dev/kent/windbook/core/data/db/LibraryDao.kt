@@ -68,6 +68,31 @@ interface LibraryDao {
         upsertOwnedSource(book.ownedSource())
     }
 
+    @Query("SELECT EXISTS(SELECT 1 FROM book_sources WHERE book_id = :id)")
+    suspend fun hasSources(id: String): Boolean
+
+    /** Sets the file of a live book that has neither a file nor any source; never replaces a path or cover it has. */
+    @Query(
+        """
+        UPDATE books SET file_path = :filePath, file_size = :fileSize, cover_path = COALESCE(cover_path, :coverPath),
+            updated_at = :now
+        WHERE id = :id AND deleted_at IS NULL AND file_path IS NULL
+            AND NOT EXISTS (SELECT 1 FROM book_sources WHERE book_id = :id)
+        """,
+    )
+    suspend fun fillMissingFile(id: String, filePath: String, fileSize: Long, coverPath: String?, now: Long): Int
+
+    /**
+     * Gives a book restored without its file (no path, no source) the file the learner added again, with the owned
+     * source a normal import writes. Returns false, changing nothing, when the book no longer qualifies.
+     */
+    @Transaction
+    suspend fun attachOwnedFile(book: BookEntity, filePath: String, fileSize: Long, coverPath: String?, now: Long): Boolean {
+        if (fillMissingFile(book.id, filePath, fileSize, coverPath, now) != 1) return false
+        upsertOwnedSource(book.copy(filePath = filePath, fileSize = fileSize).ownedSource())
+        return true
+    }
+
     @Insert
     suspend fun insert(book: BookEntity)
 

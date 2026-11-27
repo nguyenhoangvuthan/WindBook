@@ -21,7 +21,9 @@ import java.io.FilterOutputStream
 import java.io.IOException
 import java.io.InputStream
 import java.io.OutputStream
+import java.security.MessageDigest
 import java.util.UUID
+import java.util.concurrent.atomic.AtomicBoolean
 
 sealed interface BackupResult {
     data class Saved(val bytes: Long, val books: Int, val includedBookFiles: Int) : BackupResult
@@ -43,8 +45,12 @@ sealed interface RestoreResult {
 
 /**
  * The app's single entry point for backups. Writing reads one consistent snapshot; book files are added only for
- * owned books (a file inside the book store with a known SHA-256), never for folder books. Inspecting copies the
- * chosen document into `restore-tmp/<uuid>/` under the book store's root and validates it there.
+ * owned books (a file inside the book store whose bytes still match the book's SHA-256), never for folder books.
+ * Inspecting copies the chosen document into `restore-tmp/<uuid>/` under the book store's root and validates it there.
+ *
+ * The app holds one instance per process. Its first inspection empties `restore-tmp/` before it creates its own
+ * attempt: scratch found then was left by an earlier process (killed while a preview was open) because nothing in
+ * this process can hold a preview yet. Later inspections never sweep, so a preview this process still holds is safe.
  */
 class BackupRepository(
     private val db: WindBookDatabase,
@@ -56,6 +62,7 @@ class BackupRepository(
 ) {
     private val archive = BackupArchive()
     private val coordinator = RestoreCoordinator(db, store, files, scans, prefs, clock)
+    private val swept = AtomicBoolean(false)
 
     /** Approximate archive size: the encoded snapshot plus every file [write] would add. */
     suspend fun estimate(includeBooks: Boolean): Long = withContext(Dispatchers.IO) {
@@ -73,7 +80,8 @@ class BackupRepository(
         withContext(Dispatchers.IO) {
             try {
                 val snapshot = capture(appVersion, languageTag)
-                val (books, covers) = filesFor(snapshot, includeBooks)
+                val (candidates, covers) = filesFor(snapshot, includeBooks)
+                val books = matchingHash(snapshot, candidates)
                 val counting = CountingOutputStream(out)
                 archive.write(counting, snapshot, books, covers)
                 counting.flush()
@@ -92,6 +100,7 @@ class BackupRepository(
      * Every file this call created is deleted on failure.
      */
     suspend fun inspect(input: InputStream): InspectResult = withContext(Dispatchers.IO) {
+        if (swept.compareAndSet(false, true)) files.restoreDir.listFiles()?.forEach { it.deleteRecursively() }
         val attempt = File(files.restoreDir, UUID.randomUUID().toString())
         try {
             if (!attempt.mkdirs()) throw IOException("Cannot create restore directory")
@@ -140,6 +149,31 @@ class BackupRepository(
             inside((row["cover_path"] as? CellValue.Text)?.v, files.coversDir)?.let { covers[id] = it }
         }
         return books to covers
+    }
+
+    /**
+     * Keeps only book files whose bytes still hash to their row's SHA-256. A file changed on disk since import is left
+     * out, so the book travels as a book without its file instead of making restore refuse the whole archive.
+     * This reads each included file once more before writing; backups with book files are rare and explicit.
+     */
+    private fun matchingHash(snapshot: BackupSnapshot, books: Map<String, File>): Map<String, File> {
+        val shaById = snapshot.tables["books"].orEmpty().associate { row ->
+            (row["id"] as? CellValue.Text)?.v to (row["sha256"] as? CellValue.Text)?.v?.lowercase()
+        }
+        return books.filter { (id, file) -> shaById[id] != null && sha256(file) == shaById[id] }
+    }
+
+    private fun sha256(file: File): String {
+        val digest = MessageDigest.getInstance("SHA-256")
+        file.inputStream().use { input ->
+            val buffer = ByteArray(64 * 1024)
+            while (true) {
+                val read = input.read(buffer)
+                if (read < 0) break
+                digest.update(buffer, 0, read)
+            }
+        }
+        return digest.digest().joinToString("") { "%02x".format(it) }
     }
 
     private fun inside(path: String?, dir: File): File? {

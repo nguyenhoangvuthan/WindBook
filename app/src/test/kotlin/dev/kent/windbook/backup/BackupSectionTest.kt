@@ -18,7 +18,7 @@ import org.robolectric.annotation.Config
 @RunWith(RobolectricTestRunner::class)
 class BackupSectionTest {
     @get:Rule val compose = createComposeRule()
-    private val preview = RestorePreview(2, 1, 3, 4, 5, 6, 7, 8, listOf("Synthetic duplicate"))
+    private val preview = RestorePreview(2, 1, 3, 4, 5, 6, 7, 8, listOf("Synthetic duplicate"), 9, 10)
 
     private fun show(state: BackupUiState, onSaveChosen: (Boolean) -> Unit = {}, onRestore: () -> Unit = {}, onDismiss: () -> Unit = {}) =
         compose.setContent { BackupDialogs(state, onSaveChosen, onRestore, onDismiss) }

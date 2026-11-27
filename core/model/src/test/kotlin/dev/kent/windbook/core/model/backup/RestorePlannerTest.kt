@@ -68,6 +68,9 @@ class RestorePlannerTest {
             rows["book_sources"].orEmpty().any {
                 it["authority"] == CellValue.Text(authority) && it["document_id"] == CellValue.Text(documentId)
             }
+
+        override fun bookHasSource(bookId: String): Boolean =
+            rows["book_sources"].orEmpty().any { it["book_id"] == CellValue.Text(bookId) }
     }
 
     private fun RestorePlan.of(table: String): List<Row> = inserts.filter { it.first == table }.map { it.second }
@@ -96,7 +99,7 @@ class RestorePlannerTest {
             plan.inserts,
         )
         assertTrue(plan.files.isEmpty())
-        assertEquals(RestorePreview(1, 0, 1, 1, 1, 0, 0, 1, emptyList()), plan.preview)
+        assertEquals(RestorePreview(1, 0, 1, 1, 1, 0, 0, 1, emptyList(), 0, 0), plan.preview)
     }
 
     @Test fun sameIdSameShaReusesLocalBookAndAttachesNewNotes() {
@@ -110,7 +113,7 @@ class RestorePlannerTest {
         )
 
         assertEquals(listOf("annotations" to annotation("a1", "b1")), plan.inserts)
-        assertEquals(RestorePreview(0, 1, 1, 0, 0, 0, 0, 0, emptyList()), plan.preview)
+        assertEquals(RestorePreview(0, 1, 1, 0, 0, 0, 0, 0, emptyList(), 0, 0), plan.preview)
         assertTrue(plan.files.isEmpty())
     }
 
@@ -141,7 +144,7 @@ class RestorePlannerTest {
         assertEquals(bookmark("k1", newBook), plan.of("bookmarks").single())
         assertEquals(answer("ans1", newNote), plan.of("learning_answers").single())
         assertEquals(word("v1", "ans1"), plan.of("vocabulary").single())
-        assertEquals(RestorePreview(1, 0, 1, 1, 1, 2, 0, 1, emptyList()), plan.preview)
+        assertEquals(RestorePreview(1, 0, 1, 1, 1, 2, 0, 1, emptyList(), 0, 0), plan.preview)
     }
 
     @Test fun sameShaDifferentIdIsReportedAsPossibleDuplicateNotMerged() {
@@ -209,7 +212,9 @@ class RestorePlannerTest {
         assertEquals(t("content://tree/docs"), plan.of("folders").single()["tree_uri"])
         assertEquals(t("DISCONNECTED"), plan.of("book_sources").single()["availability"])
         assertEquals(membership("f1", "s1"), plan.of("folder_memberships").single())
-        assertEquals(1, plan.preview.needReconnect)
+        // A folder book comes back by choosing its folder again, not by reconnecting a single file.
+        assertEquals(0, plan.preview.needReconnect)
+        assertEquals(1, plan.preview.folderBooksToReconnect)
     }
 
     @Test fun existingFolderTreeMapsToLocalFolderAndKeepsItsConnection() {
@@ -286,10 +291,10 @@ class RestorePlannerTest {
 
         assertTrue(plan.inserts.isEmpty())
         assertTrue(plan.files.isEmpty())
-        assertEquals(RestorePreview(0, 1, 0, 0, 0, 0, 0, 0, emptyList()), plan.preview)
+        assertEquals(RestorePreview(0, 1, 0, 0, 0, 0, 0, 0, emptyList(), 0, 0), plan.preview)
     }
 
-    @Test fun reusedBookNeverGetsAnOwnedSourceOrPlannedFile() {
+    @Test fun reusedBookThatHasItsFileGetsNoOwnedSourceOrPlannedFile() {
         val local = FakeLocal(mapOf("books" to listOf(book("b1", "S1", filePath = "/data/b1.epub"))))
         val plan = planRestore(
             snapshot(
@@ -301,6 +306,103 @@ class RestorePlannerTest {
 
         assertTrue(plan.inserts.isEmpty())
         assertTrue(plan.files.isEmpty())
+        assertTrue(plan.fills.isEmpty())
+        assertEquals(0, plan.preview.filesAttached)
+    }
+
+    @Test fun reusedBookLeftWithoutFileGetsTheIncludedFileAndItsOwnedSource() {
+        // An earlier data-only restore left b1 without its file and without any source.
+        val local = FakeLocal(mapOf("books" to listOf(book("b1", "S1"))))
+        val plan = planRestore(
+            snapshot(
+                "books" to listOf(book("b1", "S1", filePath = "/old/b1.epub")),
+                "book_sources" to listOf(owned("s1", "b1", "/old/b1.epub").plus("availability" to t("MISSING"))),
+                "annotations" to listOf(annotation("a1", "b1")),
+            ),
+            local, IncludedFiles(setOf("b1"), setOf("b1")), now = 1,
+        )
+
+        assertEquals(listOf(PlannedFile(FileKind.BOOK, "b1", "b1")), plan.files)
+        assertEquals(listOf("b1"), plan.fills)
+        assertTrue(plan.of("books").isEmpty()) // the local row is only filled, never replaced
+        val source = plan.of("book_sources").single()
+        assertEquals(t("s1"), source["id"])
+        assertEquals(t("b1"), source["book_id"])
+        assertEquals(CellValue.Null, source["local_path"]) // the coordinator fills it after the move
+        assertEquals(t("AVAILABLE"), source["availability"])
+        assertEquals(listOf(annotation("a1", "b1")), plan.of("annotations"))
+        assertEquals(RestorePreview(0, 1, 1, 0, 0, 0, 0, 0, emptyList(), 1, 0), plan.preview)
+    }
+
+    @Test fun reusedCopyUnderDerivedIdIsFilledUnderThatId() {
+        val derived = derivedId("arch-1", "books", "b1")
+        val local = FakeLocal(mapOf("books" to listOf(book("b1", "OTHER"), book(derived, "S1"))))
+        val plan = planRestore(
+            snapshot(
+                "books" to listOf(book("b1", "S1", filePath = "/old/b1.epub")),
+                "book_sources" to listOf(owned("s1", "b1", "/old/b1.epub")),
+            ),
+            local, IncludedFiles(setOf("b1"), emptySet()), now = 1,
+        )
+
+        assertEquals(listOf(PlannedFile(FileKind.BOOK, "b1", derived)), plan.files)
+        assertEquals(listOf(derived), plan.fills)
+        assertEquals(t(derived), plan.of("book_sources").single()["book_id"])
+        assertEquals(1, plan.preview.filesAttached)
+    }
+
+    @Test fun filledBookWithoutOwnedSourceInArchiveGetsOne() {
+        val local = FakeLocal(mapOf("books" to listOf(book("b1", "S1"))))
+        val plan = planRestore(
+            snapshot("books" to listOf(book("b1", "S1", filePath = "/old/b1.epub").plus("file_size" to i(42)))),
+            local, IncludedFiles(setOf("b1"), emptySet()), now = 1,
+        )
+
+        assertEquals(listOf("b1"), plan.fills)
+        val source = plan.of("book_sources").single()
+        assertEquals(t("owned:b1"), source["id"])
+        assertEquals(t("b1"), source["book_id"])
+        assertEquals(t("OWNED"), source["kind"])
+        assertEquals(CellValue.Null, source["local_path"])
+        assertEquals(i(42), source["size"])
+        assertEquals(t("S1"), source["verified_sha256"])
+        assertEquals(t("AVAILABLE"), source["availability"])
+    }
+
+    @Test fun reusedBookWithoutFileButWithSourceOrHiddenIsNotFilled() {
+        val local = FakeLocal(
+            mapOf(
+                "books" to listOf(book("b1", "S1"), book("b2", "S2").plus("deleted_at" to i(9))),
+                "book_sources" to listOf(external("LS", "b1", "auth", "doc1")),
+            ),
+        )
+        val plan = planRestore(
+            snapshot(
+                "books" to listOf(book("b1", "S1"), book("b2", "S2")),
+                "book_sources" to listOf(owned("s1", "b1", "/old/b1.epub"), owned("s2", "b2", "/old/b2.epub")),
+            ),
+            local, IncludedFiles(setOf("b1", "b2"), emptySet()), now = 1,
+        )
+
+        assertTrue(plan.inserts.isEmpty())
+        assertTrue(plan.files.isEmpty())
+        assertTrue(plan.fills.isEmpty())
+        assertEquals(0, plan.preview.filesAttached)
+    }
+
+    @Test fun insertedBooksWithoutFileAreSplitIntoImportedAndFolderBooks() {
+        val plan = planRestore(
+            snapshot(
+                "books" to listOf(book("own", "S1"), book("fold", "S2"), book("bare", "S3")),
+                "folders" to listOf(folder("f1", "content://tree/docs")),
+                "book_sources" to listOf(owned("so", "own", "/old/own.epub"), external("se", "fold", "auth", "doc")),
+                "folder_memberships" to listOf(membership("f1", "se")),
+            ),
+            FakeLocal(), none, now = 1,
+        )
+
+        assertEquals(2, plan.preview.needReconnect) // "own" and "bare" (no source at all)
+        assertEquals(1, plan.preview.folderBooksToReconnect)
     }
 
     @Test fun includedFilesProducePlannedMoves() {

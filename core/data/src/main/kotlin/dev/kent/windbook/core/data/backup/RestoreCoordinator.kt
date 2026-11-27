@@ -58,11 +58,13 @@ internal class RoomLocalState private constructor(
     private val idsBySha: Map<String, List<String>>,
     private val folderByTree: Map<String, String>,
     private val sources: Set<Pair<String, String>>,
+    private val booksWithSources: Set<String>,
 ) : LocalState {
     override fun row(table: String, key: List<CellValue>): Row? = byKey[table]?.get(key)
     override fun bookIdsWithSha(sha: String): List<String> = idsBySha[sha].orEmpty()
     override fun folderIdForTree(treeUri: String): String? = folderByTree[treeUri]
     override fun sourceExists(authority: String, documentId: String): Boolean = (authority to documentId) in sources
+    override fun bookHasSource(bookId: String): Boolean = bookId in booksWithSources
 
     companion object {
         suspend fun read(connection: PooledConnection): RoomLocalState {
@@ -82,7 +84,8 @@ internal class RoomLocalState private constructor(
                 val documentId = row.text("document_id") ?: return@mapNotNull null
                 authority to documentId
             }.toSet()
-            return RoomLocalState(byKey, idsBySha, folderByTree, sources)
+            val booksWithSources = tables.getValue("book_sources").mapNotNullTo(HashSet()) { it.text("book_id") }
+            return RoomLocalState(byKey, idsBySha, folderByTree, sources, booksWithSources)
         }
     }
 }
@@ -152,6 +155,7 @@ internal class RestoreCoordinator(
                 caller.ensureActive()
                 val paths = moveFiles(archive, plan.files, moved)
                 val rows = withPaths(plan, paths)
+                fillMissingFiles(plan, paths)
                 val byTable = rows.groupBy({ it.first }, { it.second })
                 for (spec in BackupTables.DURABLE) {
                     caller.ensureActive()
@@ -226,6 +230,21 @@ internal class RestoreCoordinator(
                 else -> row
             }
         }
+
+    /**
+     * Gives each planned book its moved file. Only a null path is set, so no local value is ever replaced; the plan was
+     * made in this same transaction, so the row is still pathless here.
+     */
+    private suspend fun PooledConnection.fillMissingFiles(plan: RestorePlan, paths: Map<Pair<FileKind, String>, String>) {
+        for (bookId in plan.fills) {
+            val path = paths[FileKind.BOOK to bookId] ?: error("A filled book has no moved file")
+            usePrepared("UPDATE books SET file_path = ?1 WHERE id = ?2 AND file_path IS NULL") { s ->
+                s.bindText(1, path)
+                s.bindText(2, bookId)
+                s.step()
+            }
+        }
+    }
 
     private suspend fun PooledConnection.insert(table: String, row: Row, live: Set<String>) {
         val columns = row.keys.toList()

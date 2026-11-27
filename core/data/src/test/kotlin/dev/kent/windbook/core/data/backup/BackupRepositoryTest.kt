@@ -116,6 +116,53 @@ class BackupRepositoryTest {
         assertTrue(b.counts().values.all { it == 0 })
     }
 
+    @Test fun firstInspectSweepsScratchLeftByAnEarlierProcessButNeverALiveOne() = runTest {
+        val a = device("a", backgroundScope)
+        populate(a)
+        val bytes = a.backupBytes(includeBooks = true)
+        val b = device("b", backgroundScope)
+        // An earlier process died while a preview was open: its extracted archive is still on disk.
+        val stale = File(b.files.restoreDir, "dead-attempt/content/books/b1.epub")
+            .also { it.parentFile!!.mkdirs(); it.writeBytes(ByteArray(1024)) }
+        val strayFile = File(b.files.restoreDir, "stray.zip").also { it.writeBytes(ByteArray(16)) }
+
+        val first = b.ready(bytes)
+
+        assertFalse(stale.exists())
+        assertFalse(File(b.files.restoreDir, "dead-attempt").exists())
+        assertFalse(strayFile.exists())
+        assertTrue(first.archive.scratch.isDirectory)
+
+        // A later inspection in the same process leaves the earlier, still held preview alone.
+        val second = b.ready(bytes)
+        assertTrue(first.archive.scratch.isDirectory)
+        assertTrue(second.archive.scratch.isDirectory)
+        b.repo.discard(first)
+        b.repo.discard(second)
+        assertTrue(b.files.restoreDir.listFiles().orEmpty().isEmpty())
+    }
+
+    @Test fun bookFileThatNoLongerMatchesItsHashIsLeftOut() = runTest {
+        val a = device("a", backgroundScope)
+        populate(a)
+        // b7's file was changed on disk after import, so its bytes no longer match the recorded SHA-256.
+        val changed = a.bookFile("b7", "changed bytes".toByteArray())
+        a.db.libraryDao().insert(book("b7", filePath = changed.absolutePath, sha = sha("original bytes".toByteArray())))
+        val out = ByteArrayOutputStream()
+
+        val result = a.repo.write(out, includeBooks = true, appVersion = "0.1.18", languageTag = null)
+
+        assertTrue("$result", result is BackupResult.Saved)
+        assertEquals(1, (result as BackupResult.Saved).includedBookFiles)
+        assertEquals(4, result.books) // b7 is still backed up, as a book without its file
+        assertEquals(listOf("books/b1.epub"), entries(out.toByteArray()).filter { it.startsWith("books/") })
+        // The archive is accepted by restore instead of being refused for a hash mismatch.
+        val b = device("b", backgroundScope)
+        assertTrue(b.repo.restore(b.ready(out.toByteArray())) is RestoreResult.Restored)
+        assertNull(b.db.libraryDao().findById("b7")!!.filePath)
+        assertNotNull(b.db.libraryDao().findById("b1")!!.filePath)
+    }
+
     @Test fun failingOutputStreamIsReportedAsFailed() = runTest {
         val a = device("a", backgroundScope)
         populate(a)

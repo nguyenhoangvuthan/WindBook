@@ -116,6 +116,53 @@ class RestoreCoordinatorTest {
         assertEquals("Edited locally", b.db.annotationDao().find("a1")!!.body)
     }
 
+    @Test fun laterArchiveWithBooksGivesTheFileToABookLeftWithoutIt() = runTest {
+        val a = device("a", backgroundScope)
+        val (bookBytes, _) = populate(a)
+        val dataOnly = a.backupBytes(includeBooks = false)
+        val withBooks = a.backupBytes(includeBooks = true)
+        val b = device("b", backgroundScope)
+        val first = b.ready(dataOnly)
+        // b1 is imported (owned source), b3 has no source at all; b2 comes from a folder.
+        assertEquals(2, first.preview.needReconnect)
+        assertEquals(1, first.preview.folderBooksToReconnect)
+        assertTrue(real { b.repo.restore(first) } is RestoreResult.Restored)
+        assertNull(b.db.libraryDao().findById("b1")!!.filePath)
+        assertTrue(b.db.sourceDao().forBook("b1").isEmpty())
+        AnnotationRepository(b.db) { 77 }.update("a1", AnnotationColor.PINK, "Edited locally")
+        val before = b.db.libraryDao().findById("b1")!!
+
+        val second = b.ready(withBooks)
+        assertEquals(1, second.preview.filesAttached)
+        assertEquals(0, second.preview.needReconnect)
+        assertEquals(0, second.preview.newBooks)
+        assertTrue(real { b.repo.restore(second) } is RestoreResult.Restored)
+
+        val filled = b.db.libraryDao().findById("b1")!!
+        val path = File(b.files.booksDir, "b1.epub").absolutePath
+        assertEquals(before.copy(filePath = path), filled) // only the missing path was filled
+        assertArrayEquals(bookBytes, File(path).readBytes())
+        val owned = b.db.sourceDao().forBook("b1").single()
+        assertEquals("OWNED", owned.kind)
+        assertEquals(path, owned.localPath)
+        assertEquals("AVAILABLE", owned.availability)
+        assertEquals("Edited locally", b.db.annotationDao().find("a1")!!.body)
+        assertTrue(b.files.restoreDir.listFiles().orEmpty().isEmpty())
+
+        // A third archive with the same book finds it complete and leaves it alone. (The locally edited note is kept
+        // beside the incoming one for every different archive, ruling R9, so only books, sources and files are compared.)
+        val books = b.rows("books")
+        val sources = b.rows("book_sources")
+        val files = b.libraryFiles()
+        val third = b.ready(a.backupBytes(includeBooks = true))
+        assertEquals(0, third.preview.filesAttached)
+        assertTrue(real { b.repo.restore(third) } is RestoreResult.Restored)
+        assertEquals(books, b.rows("books"))
+        assertEquals(sources, b.rows("book_sources"))
+        assertEquals(files, b.libraryFiles())
+        assertEquals(filled, b.db.libraryDao().findById("b1"))
+    }
+
     @Test fun failureDuringInsertRollsBackAndDeletesOnlyMovedFiles() = runTest {
         val a = device("a", backgroundScope)
         populate(a)

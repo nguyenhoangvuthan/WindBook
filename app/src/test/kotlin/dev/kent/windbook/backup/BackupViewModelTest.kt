@@ -27,7 +27,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 
-private val PREVIEW = RestorePreview(2, 1, 3, 4, 5, 1, 1, 1, listOf("Synthetic title"))
+private val PREVIEW = RestorePreview(2, 1, 3, 4, 5, 1, 1, 1, listOf("Synthetic title"), 0, 0)
 
 private fun ready(alreadyRestored: Boolean = false) = InspectResult.Ready(
     InspectedArchive(BackupSnapshot(1, "a", 0, "0", 1, emptyMap(), emptyList(), null), emptyMap(), emptyMap(), File("scratch")),

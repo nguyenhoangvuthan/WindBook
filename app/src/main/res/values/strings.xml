@@ -140,6 +140,12 @@
     <string name="folder_sort_title_desc">Title (Z–A)</string>
     <string name="folder_sort_added_newest">Added to Updraft (newest first)</string>
     <string name="folder_sort_added_oldest">Added to Updraft (oldest first)</string>
+    <string name="notes_export">Export Markdown</string>
+    <string name="notes_export_title">Export notes as Markdown</string>
+    <string name="notes_export_all">All books</string>
+    <string name="notes_export_hint">Markdown is for reading and sharing. It is not a backup and cannot be restored into Updraft.</string>
+    <string name="notes_export_done">Notes exported.</string>
+    <string name="notes_export_failed">Could not export. No file was kept.</string>
     <string name="notes_search">Search notes and quotes</string>
     <string name="notes_page">Page %1$d</string>
     <string name="notes_highlight">Highlight</string>

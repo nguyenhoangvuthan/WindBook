@@ -25,7 +25,26 @@ fun NotesRoute(onOpen: (String, String) -> Unit, onVocabulary: () -> Unit) {
     val records by viewModel.annotations.collectAsStateWithLifecycle()
     val failed by viewModel.failed.collectAsStateWithLifecycle()
     var deleting by rememberSaveable { mutableStateOf<String?>(null) }
-    NotesScreen(records,onOpen={ onOpen(it.bookId,it.id) },onEdit={viewModel.edit(it)},onDelete={deleting=it.id},onVocabulary=onVocabulary,extraContent={dev.kent.windbook.learning.SavedLearningAnswers(viewModel,it.id)})
+    val exporting by viewModel.exporting.collectAsStateWithLifecycle()
+    val outcome by viewModel.exportOutcome.collectAsStateWithLifecycle()
+    var choosing by rememberSaveable { mutableStateOf(false) }
+    // "" means all books; a document picker may outlive a rotation, so the choice is saved.
+    var pendingBook by rememberSaveable { mutableStateOf<String?>(null) }
+    val resolver=androidx.compose.ui.platform.LocalContext.current.contentResolver
+    val creator=androidx.activity.compose.rememberLauncherForActivityResult(androidx.activity.result.contract.ActivityResultContracts.CreateDocument("text/markdown")) { uri ->
+        val scope=pendingBook; pendingBook=null
+        if(uri!=null && scope!=null) viewModel.exportTo(resolver,uri,scope.ifEmpty { null })
+    }
+    NotesScreen(records,onOpen={ onOpen(it.bookId,it.id) },onEdit={viewModel.edit(it)},onDelete={deleting=it.id},onVocabulary=onVocabulary,
+        onExport=if(exporting) null else {{choosing=true}},extraContent={dev.kent.windbook.learning.SavedLearningAnswers(viewModel,it.id)})
+    if(choosing) ExportNotesDialog(exportChoices(records),onChoose={ book ->
+        choosing=false; pendingBook=book.orEmpty(); creator.launch(exportFileName(System.currentTimeMillis(),java.time.ZoneId.systemDefault()))
+    },onDismiss={choosing=false})
+    outcome?.let { result ->
+        AlertDialog(onDismissRequest=viewModel::dismissExportOutcome,
+            text={Text(stringResource(if(result==ExportOutcome.DONE) R.string.notes_export_done else R.string.notes_export_failed))},
+            confirmButton={TextButton(onClick=viewModel::dismissExportOutcome) {Text(stringResource(R.string.close))}})
+    }
     if(failed) Snackbar { Text(stringResource(R.string.notes_failed)) }
     AnnotationEditor(viewModel)
     DeleteAnnotationDialog(deleting,onCancel={deleting=null},onConfirm={id -> deleting=null;viewModel.delete(id)})
@@ -34,12 +53,15 @@ fun NotesRoute(onOpen: (String, String) -> Unit, onVocabulary: () -> Unit) {
 @Composable
 fun NotesScreen(annotations: List<PdfTextAnnotation> = emptyList(), onOpen: (PdfTextAnnotation)->Unit = {},
     onEdit: (PdfTextAnnotation)->Unit = {},onDelete: (PdfTextAnnotation)->Unit = {},
-    onVocabulary:(()->Unit)?=null,extraContent:@Composable (PdfTextAnnotation)->Unit = {}) {
+    onVocabulary:(()->Unit)?=null,onExport:(()->Unit)?=null,extraContent:@Composable (PdfTextAnnotation)->Unit = {}) {
     var query by rememberSaveable { mutableStateOf("") }
     Column(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).windowInsetsPadding(TabScreenInsets)) {
         ScreenTitle(stringResource(R.string.tab_notes))
         // 4 dp + the button's 12 dp text padding = the 16 dp gutter of the title.
-        onVocabulary?.let {TextButton(onClick=it,modifier=Modifier.padding(start=4.dp)) {Text(stringResource(R.string.ai_vocabulary))}}
+        Row(Modifier.padding(start=4.dp)) {
+            onVocabulary?.let {TextButton(onClick=it) {Text(stringResource(R.string.ai_vocabulary))}}
+            if(annotations.isNotEmpty()) onExport?.let {TextButton(onClick=it) {Text(stringResource(R.string.notes_export))}}
+        }
         // Same pill and search icon as the Library search field.
         OutlinedTextField(value=query,onValueChange={query=it},label={Text(stringResource(R.string.notes_search))},
             leadingIcon={androidx.compose.material3.Icon(dev.kent.windbook.ui.icons.WindBookIcons.Search,contentDescription=null)},

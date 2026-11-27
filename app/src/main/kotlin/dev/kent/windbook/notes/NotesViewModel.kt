@@ -15,9 +15,11 @@ data class AnnotationDraft(val bookId: String, val fingerprint: String, val anch
     val color: AnnotationColor = AnnotationColor.GOLD, val body: String = "", val originalBody: String = body,
     val quote: String = anchor?.quote.orEmpty(), val epubAnchor: EpubTextAnchor? = null)
 
+enum class ExportOutcome { DONE, FAILED }
+
 /** Owns drafts independently of the page composition, so rotation and failed writes retain input. */
 @HiltViewModel
-class NotesViewModel @Inject constructor(db: WindBookDatabase): ViewModel() {
+class NotesViewModel @Inject constructor(private val db: WindBookDatabase): ViewModel() {
     val learning=dev.kent.windbook.core.data.learning.LearningRepository(db)
     private val repository=AnnotationRepository(db)
     val annotations=repository.observe().stateIn(viewModelScope,SharingStarted.WhileSubscribed(5_000),emptyList())
@@ -31,6 +33,39 @@ class NotesViewModel @Inject constructor(db: WindBookDatabase): ViewModel() {
     val editorVisible=_editorVisible.asStateFlow()
     private val _saved=MutableStateFlow(0L)
     val saved=_saved.asStateFlow()
+
+    private val _exporting=MutableStateFlow(false)
+    val exporting=_exporting.asStateFlow()
+    private val _exportOutcome=MutableStateFlow<ExportOutcome?>(null)
+    val exportOutcome=_exportOutcome.asStateFlow()
+    fun dismissExportOutcome() { _exportOutcome.value=null }
+
+    /** Highlights and notes of one book, or of every visible book when [bookId] is null, as Markdown. */
+    suspend fun exportMarkdown(bookId: String?,now: Long=System.currentTimeMillis(),zone: java.time.ZoneId=java.time.ZoneId.systemDefault()): String {
+        val items=repository.observe(bookId).first()
+        val authors=items.map {it.bookId}.distinct().associateWith {db.libraryDao().findById(it)?.author}
+        return dev.kent.windbook.core.model.notes.renderMarkdown(exportBooks(items,authors),now,zone)
+    }
+    /** Runs in the view model scope so rotation cannot cancel a write half way; a failed write deletes the new document. */
+    fun exportTo(resolver: android.content.ContentResolver,uri: android.net.Uri,bookId: String?) {
+        if(_exporting.value) return
+        _exporting.value=true; _exportOutcome.value=null
+        viewModelScope.launch {
+            var ok=false
+            try {
+                val markdown=try {exportMarkdown(bookId)}
+                    catch(e: CancellationException) {discardQuietly(resolver,uri); throw e}
+                    catch(_: Exception) {null}
+                if(markdown==null) discardQuietly(resolver,uri)
+                else ok=kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {writeMarkdownDocument(resolver,uri,markdown)}
+            } finally {
+                _exporting.value=false
+                _exportOutcome.value=if(ok) ExportOutcome.DONE else ExportOutcome.FAILED
+            }
+        }
+    }
+    private suspend fun discardQuietly(resolver: android.content.ContentResolver,uri: android.net.Uri) =
+        kotlinx.coroutines.withContext(kotlinx.coroutines.NonCancellable+kotlinx.coroutines.Dispatchers.IO) {discardDocument(resolver,uri)}
 
     suspend fun find(id: String): PdfTextAnnotation? = repository.find(id)
 

@@ -153,6 +153,12 @@
     <string name="notes_discard">Bỏ thay đổi?</string>
     <string name="notes_discard_confirm">Ghi chú chưa lưu sẽ bị mất.</string>
     <string name="notes_open">Đến đoạn trích</string>
+    <string name="notes_export">Xuất Markdown</string>
+    <string name="notes_export_title">Xuất ghi chú sang Markdown</string>
+    <string name="notes_export_all">Tất cả sách</string>
+    <string name="notes_export_hint">Markdown dùng để đọc và chia sẻ. Đây không phải bản sao lưu và không thể khôi phục vào Updraft.</string>
+    <string name="notes_export_done">Đã xuất ghi chú.</string>
+    <string name="notes_export_failed">Không xuất được. Không có tệp nào được giữ lại.</string>
     <string name="notes_failed">Không lưu được. Bản nháp vẫn còn; hãy thử lại.</string>
     <string name="notes_unavailable">Không thể tìm lại đoạn trích này.</string>
     <string name="notes_text_unavailable">Chọn văn bản PDF cần Android 15 trở lên.</string>

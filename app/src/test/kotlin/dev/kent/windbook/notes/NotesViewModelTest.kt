@@ -66,4 +66,17 @@ class NotesViewModelTest {
         assertEquals(AnnotationColor.BLUE,repo.find(id)!!.color);assertNull(repo.find(id)!!.body)
     }
 
+    @Test fun exportMarkdownCoversOneBookOrAllWithAuthor()=runTest {
+        db.libraryDao().insert(BookEntity("e","Epub Book","Tác giả","EPUB",null,1,"sha",null,null,"TO_READ",1,null,1,null))
+        val repo=dev.kent.windbook.core.data.AnnotationRepository(db)
+        repo.saveEpub("e","sha",EpubTextAnchor(href="c.xhtml",locatorJson="""{"href":"c.xhtml","type":"application/xhtml+xml","locations":{"totalProgression":0.4},"text":{"highlight":"Epub quote"}}""",quote="Epub quote"),AnnotationColor.GREEN,"Epub body")
+        repo.save("b","sha",anchor,AnnotationColor.GOLD,null)
+        val zone=java.time.ZoneId.of("UTC")
+        val one=vm.exportMarkdown("e",0L,zone)
+        assertTrue(one,one.contains("# Epub Book\n\nTác giả\n"))
+        assertTrue(one,one.contains("> Epub quote\n\nc.xhtml · 40% · green\n\nEpub body\n"))
+        assertFalse(one,one.contains("Quote"))
+        val all=vm.exportMarkdown(null,0L,zone)
+        assertTrue(all,all.contains("# Book\n") && all.contains("# Epub Book\n") && all.contains("Page 1 · gold"))
+    }
 }

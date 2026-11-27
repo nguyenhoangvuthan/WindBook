@@ -136,6 +136,19 @@ object AppModule {
     fun keyEventDispatcher(): KeyEventDispatcher = KeyEventDispatcher()
 
     @Provides @Singleton
+    fun backupRepository(db: WindBookDatabase, @ApplicationContext context: Context, files: BookFileStore,
+        scans: FolderScanCoordinator, prefs: LibraryPreferences): dev.kent.windbook.core.data.backup.BackupRepository =
+        dev.kent.windbook.core.data.backup.BackupRepository(db, context.libraryDataStore, files, scans, prefs)
+
+    @Provides @Singleton
+    fun backupService(repository: dev.kent.windbook.core.data.backup.BackupRepository): dev.kent.windbook.backup.BackupService =
+        dev.kent.windbook.backup.RepositoryBackupService(repository)
+
+    @Provides @Singleton
+    fun backupDocuments(@ApplicationContext context: Context): dev.kent.windbook.backup.BackupDocuments =
+        dev.kent.windbook.backup.ResolverBackupDocuments(context.contentResolver)
+
+    @Provides @Singleton
     fun appLocales(): AppLocaleController = AppCompatLocaleController()
 
     @Provides @Singleton

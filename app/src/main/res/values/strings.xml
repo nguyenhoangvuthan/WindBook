@@ -362,4 +362,46 @@
     <string name="speak_play_latest">Play latest recording</string>
     <string name="speak_return">Return to this passage</string>
     <string name="speak_wait">Requesting passage answer…</string>
+
+    <!-- Backup and restore -->
+    <string name="settings_backup">Backup</string>
+    <string name="backup_hint">Save your library data, reading progress, notes, bookmarks and words to a file you keep. Nothing is sent anywhere.</string>
+    <string name="backup_save">Save backup</string>
+    <string name="backup_restore">Restore backup</string>
+    <string name="backup_save_title">Save backup</string>
+    <string name="backup_include_books">Include imported books (≈ %1$s)</string>
+    <string name="backup_data_only">Book files are not included. Keep your original files to restore them.</string>
+    <string name="backup_with_books">Imported book files are included, so the backup file is larger.</string>
+    <string name="backup_choose_location">Choose where to save</string>
+    <string name="backup_estimating">Calculating size…</string>
+    <string name="backup_writing">Saving backup…</string>
+    <string name="backup_inspecting">Checking backup…</string>
+    <string name="backup_restoring">Restoring… this can take a while.</string>
+    <string name="backup_saved">Backup saved (%1$s). Books: %2$d, with their files: %3$d.</string>
+    <string name="backup_preview_title">Restore this backup?</string>
+    <string name="backup_preview_note">Restoring adds to your library. Nothing you already have is overwritten.</string>
+    <string name="backup_preview_new_books">New books: %1$d</string>
+    <string name="backup_preview_reused_books">Books already here: %1$d</string>
+    <string name="backup_preview_notes">Notes: %1$d</string>
+    <string name="backup_preview_bookmarks">Bookmarks: %1$d</string>
+    <string name="backup_preview_words">Words: %1$d</string>
+    <string name="backup_preview_renamed">Renamed to avoid clashes: %1$d</string>
+    <string name="backup_preview_kept_local">Kept as on this phone: %1$d</string>
+    <string name="backup_preview_reconnect">Books to reconnect (file not included): %1$d</string>
+    <string name="backup_preview_duplicates">Possible duplicates (same file already here):</string>
+    <string name="backup_preview_already">This backup was already restored on this phone.</string>
+    <string name="backup_restore_confirm">Restore</string>
+    <string name="backup_restored">Backup restored.</string>
+    <string name="backup_restored_reconnect">Reconnect the books that need their files by adding the original files again.</string>
+    <string name="backup_error_write">Could not save the backup. No file was kept.</string>
+    <string name="backup_error_restore">Could not restore the backup. Your library was left unchanged.</string>
+    <string name="backup_error_generic">Something went wrong. Please try again.</string>
+    <string name="backup_error_already_restored">This backup was already restored. Nothing was changed.</string>
+    <string name="backup_problem_not_a_backup">This file is not an Updraft backup.</string>
+    <string name="backup_problem_future_version">This backup was made by a newer version of Updraft. Update the app to restore it.</string>
+    <string name="backup_problem_corrupt">This backup file is damaged or incomplete.</string>
+    <string name="backup_problem_unsafe">This backup contains unsafe content and was refused.</string>
+    <string name="backup_problem_too_large">This backup is too large to restore.</string>
+    <string name="backup_problem_no_space">There is not enough free space to restore this backup.</string>
+    <string name="backup_problem_hash">This backup failed its integrity check and may be damaged.</string>
 </resources>

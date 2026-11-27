@@ -356,4 +356,46 @@
     <string name="speak_play_latest">Nghe bản ghi mới nhất</string>
     <string name="speak_return">Trở lại đoạn vừa đọc</string>
     <string name="speak_wait">Đang lấy bài mẫu về đoạn sách…</string>
+
+    <!-- Backup and restore -->
+    <string name="settings_backup">Sao lưu</string>
+    <string name="backup_hint">Lưu dữ liệu thư viện, tiến độ đọc, ghi chú, dấu trang và từ vựng vào một tệp do bạn giữ. Không có gì được gửi đi đâu cả.</string>
+    <string name="backup_save">Lưu bản sao lưu</string>
+    <string name="backup_restore">Khôi phục bản sao lưu</string>
+    <string name="backup_save_title">Lưu bản sao lưu</string>
+    <string name="backup_include_books">Gồm cả sách đã nhập (≈ %1$s)</string>
+    <string name="backup_data_only">Tệp sách không được đưa vào. Hãy giữ các tệp gốc để khôi phục chúng.</string>
+    <string name="backup_with_books">Các tệp sách đã nhập được đưa vào, nên tệp sao lưu sẽ lớn hơn.</string>
+    <string name="backup_choose_location">Chọn nơi lưu</string>
+    <string name="backup_estimating">Đang tính dung lượng…</string>
+    <string name="backup_writing">Đang lưu bản sao lưu…</string>
+    <string name="backup_inspecting">Đang kiểm tra bản sao lưu…</string>
+    <string name="backup_restoring">Đang khôi phục… việc này có thể mất một lúc.</string>
+    <string name="backup_saved">Đã lưu bản sao lưu (%1$s). Số sách: %2$d, có kèm tệp: %3$d.</string>
+    <string name="backup_preview_title">Khôi phục bản sao lưu này?</string>
+    <string name="backup_preview_note">Khôi phục chỉ bổ sung vào thư viện. Những gì bạn đang có sẽ không bị ghi đè.</string>
+    <string name="backup_preview_new_books">Sách mới: %1$d</string>
+    <string name="backup_preview_reused_books">Sách đã có sẵn: %1$d</string>
+    <string name="backup_preview_notes">Ghi chú: %1$d</string>
+    <string name="backup_preview_bookmarks">Dấu trang: %1$d</string>
+    <string name="backup_preview_words">Từ vựng: %1$d</string>
+    <string name="backup_preview_renamed">Đổi mã để tránh trùng: %1$d</string>
+    <string name="backup_preview_kept_local">Giữ nguyên như trên máy này: %1$d</string>
+    <string name="backup_preview_reconnect">Sách cần nối lại tệp (không có tệp kèm): %1$d</string>
+    <string name="backup_preview_duplicates">Có thể trùng (cùng tệp đã có sẵn):</string>
+    <string name="backup_preview_already">Bản sao lưu này đã được khôi phục trên máy này.</string>
+    <string name="backup_restore_confirm">Khôi phục</string>
+    <string name="backup_restored">Đã khôi phục bản sao lưu.</string>
+    <string name="backup_restored_reconnect">Hãy nối lại các sách cần tệp bằng cách thêm lại tệp gốc.</string>
+    <string name="backup_error_write">Không lưu được bản sao lưu. Không có tệp nào được giữ lại.</string>
+    <string name="backup_error_restore">Không khôi phục được bản sao lưu. Thư viện của bạn không bị thay đổi.</string>
+    <string name="backup_error_generic">Đã xảy ra lỗi. Vui lòng thử lại.</string>
+    <string name="backup_error_already_restored">Bản sao lưu này đã được khôi phục. Không có gì thay đổi.</string>
+    <string name="backup_problem_not_a_backup">Đây không phải bản sao lưu của Updraft.</string>
+    <string name="backup_problem_future_version">Bản sao lưu này do phiên bản Updraft mới hơn tạo ra. Hãy cập nhật ứng dụng để khôi phục.</string>
+    <string name="backup_problem_corrupt">Tệp sao lưu này bị hỏng hoặc không đầy đủ.</string>
+    <string name="backup_problem_unsafe">Bản sao lưu này chứa nội dung không an toàn nên đã bị từ chối.</string>
+    <string name="backup_problem_too_large">Bản sao lưu này quá lớn để khôi phục.</string>
+    <string name="backup_problem_no_space">Không đủ dung lượng trống để khôi phục bản sao lưu này.</string>
+    <string name="backup_problem_hash">Bản sao lưu này không qua được bước kiểm tra toàn vẹn và có thể đã hỏng.</string>
 </resources>

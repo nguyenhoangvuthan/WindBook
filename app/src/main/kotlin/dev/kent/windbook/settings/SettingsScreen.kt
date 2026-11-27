@@ -63,7 +63,7 @@ fun SettingsRoute(viewModel: SettingsViewModel = hiltViewModel(), onFolders: () 
         onScanRecursiveChange = { viewModel.setScanRecursive(it) },
         onScanExtensionToggle = { viewModel.toggleScanExtension(it) },
         onScanExtensionsChange = { viewModel.setScanExtensions(it) },onReadingDefaults={readingDefaults=true},onAiSettings={aiSettings=true},
-        onAccentChange = { viewModel.setAccent(it) })
+        onAccentChange = { viewModel.setAccent(it) },backupContent={dev.kent.windbook.backup.BackupSectionRoute()})
     if(aiSettings) dev.kent.windbook.learning.AiSettingsDialog {aiSettings=false}
     if(readingDefaults) dev.kent.windbook.reader.ReaderTypographySheet(typography,typography,{readingDefaults=false},
         {value,_->viewModel.setReadingTypography(value)},globalOnly=true)
@@ -73,7 +73,7 @@ fun SettingsRoute(viewModel: SettingsViewModel = hiltViewModel(), onFolders: () 
 fun SettingsScreen(state: SettingsUiState, onLanguageChange: (AppLanguage) -> Unit,
     onFolders: () -> Unit = {}, onScanRecursiveChange: (Boolean) -> Unit = {},
     onScanExtensionToggle: (BookFormat) -> Unit = {}, onScanExtensionsChange: (Set<BookFormat>) -> Unit = {}, onReadingDefaults: (() -> Unit)? = null, onAiSettings: (() -> Unit)? = null,
-    onAccentChange: (dev.kent.windbook.core.model.Accent) -> Unit = {}) {
+    onAccentChange: (dev.kent.windbook.core.model.Accent) -> Unit = {}, backupContent: (@Composable () -> Unit)? = null) {
     var showLicences by rememberSaveable { mutableStateOf(false) }
     val context = LocalContext.current
     Column(
@@ -146,6 +146,8 @@ fun SettingsScreen(state: SettingsUiState, onLanguageChange: (AppLanguage) -> Un
         if(onAiSettings!=null) SettingsGroup(stringResource(R.string.ai_settings)) {
             TextButton(onClick=onAiSettings,modifier=Modifier.padding(horizontal=16.dp).heightIn(min=48.dp)) {Text(stringResource(R.string.ai_settings))}
         }
+
+        if(backupContent!=null) SettingsGroup(stringResource(R.string.settings_backup)) { backupContent() }
 
         SettingsGroup(stringResource(R.string.settings_storage)) {
             ValueRow(stringResource(R.string.storage_books), state.bookCount.toString())

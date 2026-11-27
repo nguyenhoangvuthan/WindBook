@@ -19,13 +19,19 @@ import org.robolectric.annotation.Config
 class BackupSectionTest {
     @get:Rule val compose = createComposeRule()
     private val preview = RestorePreview(2, 1, 3, 4, 5, 6, 7, 8, listOf("Synthetic duplicate"), 9, 10)
+    private val reconnectHint = "Open each one and tap Reconnect file, or restore a backup that includes imported books."
+    private val folderHint = "Choose the same folder again in Settings → Book folders."
 
     private fun show(state: BackupUiState, onSaveChosen: (Boolean) -> Unit = {}, onRestore: () -> Unit = {}, onDismiss: () -> Unit = {}) =
         compose.setContent { BackupDialogs(state, onSaveChosen, onRestore, onDismiss) }
 
     @Test fun previewShowsReconnectAndDuplicateCounts() {
         show(BackupUiState.Preview(preview, alreadyRestored = false))
-        compose.onNodeWithText("Books to reconnect (file not included): 8").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Imported books without their file: 8").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText(reconnectHint).performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Folder books to reconnect: 10").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText(folderHint).performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Books here that get their file back: 9").performScrollTo().assertIsDisplayed()
         compose.onNodeWithText("Synthetic duplicate", substring = true).performScrollTo().assertIsDisplayed()
         compose.onNodeWithText("New books: 2").performScrollTo().assertIsDisplayed()
         compose.onNodeWithText("Books already here: 1").performScrollTo().assertIsDisplayed()
@@ -41,10 +47,41 @@ class BackupSectionTest {
     @Config(qualifiers = "vi")
     @Test fun previewShowsReconnectAndDuplicateCountsInVietnamese() {
         show(BackupUiState.Preview(preview, alreadyRestored = false))
-        compose.onNodeWithText("Sách cần nối lại tệp (không có tệp kèm): 8").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Sách đã nhập chưa có tệp: 8").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Mở từng cuốn và chạm Kết nối lại tệp, hoặc khôi phục một bản sao lưu có kèm sách đã nhập.")
+            .performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Sách trong thư mục cần nối lại: 10").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Chọn lại đúng thư mục đó trong Cài đặt → Thư mục sách.").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithText("Sách đã có được nhận lại tệp: 9").performScrollTo().assertIsDisplayed()
         compose.onNodeWithText("Synthetic duplicate", substring = true).performScrollTo().assertIsDisplayed()
         compose.onNodeWithText("Sách mới: 2").performScrollTo().assertIsDisplayed()
         compose.onNodeWithText("Khôi phục").assertIsDisplayed()
+    }
+
+    @Test fun restoredMessageGivesTheRightActionForImportedAndFolderBooks() {
+        show(BackupUiState.Restored(preview))
+        compose.onNodeWithText("Backup restored.", substring = true).assertIsDisplayed()
+        compose.onNodeWithText("Imported books without their file: 8", substring = true).assertIsDisplayed()
+        compose.onNodeWithText(reconnectHint, substring = true).assertIsDisplayed()
+        compose.onNodeWithText("Folder books to reconnect: 10", substring = true).assertIsDisplayed()
+        compose.onNodeWithText(folderHint, substring = true).assertIsDisplayed()
+        compose.onNodeWithText("Books here that get their file back: 9", substring = true).assertIsDisplayed()
+        // Adding the books again is not the instruction any more.
+        compose.onNodeWithText("adding the original files again", substring = true).assertDoesNotExist()
+    }
+
+    @Test fun restoredMessageOmitsHintsThatDoNotApply() {
+        show(BackupUiState.Restored(preview.copy(needReconnect = 0, folderBooksToReconnect = 3, filesAttached = 0)))
+        compose.onNodeWithText(folderHint, substring = true).assertIsDisplayed()
+        compose.onNodeWithText(reconnectHint, substring = true).assertDoesNotExist()
+        compose.onNodeWithText("get their file back", substring = true).assertDoesNotExist()
+    }
+
+    @Config(qualifiers = "vi")
+    @Test fun restoredMessageInVietnamese() {
+        show(BackupUiState.Restored(preview))
+        compose.onNodeWithText("Chọn lại đúng thư mục đó trong Cài đặt → Thư mục sách.", substring = true).assertIsDisplayed()
+        compose.onNodeWithText("Sách đã nhập chưa có tệp: 8", substring = true).assertIsDisplayed()
     }
 
     @Test fun alreadyRestoredPreviewOffersNoRestoreButton() {

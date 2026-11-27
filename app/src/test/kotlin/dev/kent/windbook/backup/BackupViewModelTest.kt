@@ -41,6 +41,7 @@ private class FakeService : BackupService {
     var estimateBytes = 1234L
     val discards = mutableListOf<InspectResult.Ready>()
     var restores = 0
+    var restoreGate: kotlinx.coroutines.CompletableDeferred<Unit>? = null
     var lastLanguageTag: String? = "unset"
     var lastVersion: String? = null
     override suspend fun estimate(includeBooks: Boolean) = estimateBytes
@@ -50,7 +51,7 @@ private class FakeService : BackupService {
         return writeResult()
     }
     override suspend fun inspect(input: InputStream) = inspectResult
-    override suspend fun restore(ready: InspectResult.Ready): RestoreResult { restores++; return restoreResult }
+    override suspend fun restore(ready: InspectResult.Ready): RestoreResult { restores++; restoreGate?.await(); return restoreResult }
     override fun discard(ready: InspectResult.Ready) { discards += ready }
 }
 
@@ -153,6 +154,23 @@ class BackupViewModelTest {
         vm.restore()
         assertEquals(BackupUiState.Restored(PREVIEW), vm.state.first { it !is BackupUiState.Restoring })
         vm.dismiss()
+        assertTrue(service.discards.isEmpty())
+    }
+
+    @Test fun clearingTheViewModelDuringRestoreNeverDiscardsTheArchiveBeingRestored() = runTest {
+        val gate = kotlinx.coroutines.CompletableDeferred<Unit>()
+        service.restoreGate = gate
+        val vm = vm()
+        vm.inspect(uri); vm.state.first { it is BackupUiState.Preview }
+        vm.restore()
+        vm.state.first { it is BackupUiState.Restoring }
+
+        // The screen goes away while the coordinator is still moving files out of the scratch directory.
+        BackupViewModel::class.java.getDeclaredMethod("onCleared").apply { isAccessible = true }.invoke(vm)
+
+        assertTrue(service.discards.isEmpty())
+        gate.complete(Unit)
+        assertEquals(BackupUiState.Restored(PREVIEW), vm.state.first { it !is BackupUiState.Restoring })
         assertTrue(service.discards.isEmpty())
     }
 

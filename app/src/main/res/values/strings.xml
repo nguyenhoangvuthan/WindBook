@@ -387,12 +387,15 @@
     <string name="backup_preview_words">Words: %1$d</string>
     <string name="backup_preview_renamed">Renamed to avoid clashes: %1$d</string>
     <string name="backup_preview_kept_local">Kept as on this phone: %1$d</string>
-    <string name="backup_preview_reconnect">Books to reconnect (file not included): %1$d</string>
+    <string name="backup_preview_reconnect">Imported books without their file: %1$d</string>
+    <string name="backup_reconnect_hint">Open each one and tap Reconnect file, or restore a backup that includes imported books.</string>
+    <string name="backup_preview_folder_books">Folder books to reconnect: %1$d</string>
+    <string name="backup_folder_hint">Choose the same folder again in Settings → Book folders.</string>
+    <string name="backup_preview_files_attached">Books here that get their file back: %1$d</string>
     <string name="backup_preview_duplicates">Possible duplicates (same file already here):</string>
     <string name="backup_preview_already">This backup was already restored on this phone.</string>
     <string name="backup_restore_confirm">Restore</string>
     <string name="backup_restored">Backup restored.</string>
-    <string name="backup_restored_reconnect">Reconnect the books that need their files by adding the original files again.</string>
     <string name="backup_error_write">Could not save the backup. No file was kept.</string>
     <string name="backup_error_restore">Could not restore the backup. Your library was left unchanged.</string>
     <string name="backup_error_generic">Something went wrong. Please try again.</string>

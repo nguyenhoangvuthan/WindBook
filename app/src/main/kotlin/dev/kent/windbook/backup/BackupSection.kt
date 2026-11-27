@@ -112,11 +112,26 @@ fun BackupDialogs(state: BackupUiState, onSaveChosen: (includeBooks: Boolean) ->
         )
         is BackupUiState.Preview -> PreviewDialog(state, onRestore, onDismiss)
         is BackupUiState.Restored -> MessageDialog(
-            stringResource(R.string.backup_restored) +
-                if (state.preview.needReconnect > 0) "\n\n" + stringResource(R.string.backup_restored_reconnect) else "",
+            (listOf(stringResource(R.string.backup_restored)) + followUps(state.preview)).joinToString("\n\n"),
             onDismiss,
         )
         is BackupUiState.Error -> MessageDialog(stringResource(state.messageRes), onDismiss)
+    }
+}
+
+/**
+ * What the learner may still need to do after a restore, each count with the action that works for it: imported
+ * books are reconnected one by one (or by restoring a backup with their files), folder books by choosing the folder
+ * again. Books that received their file are only reported.
+ */
+@Composable
+private fun followUps(preview: RestorePreview): List<String> = buildList {
+    if (preview.filesAttached > 0) add(stringResource(R.string.backup_preview_files_attached, preview.filesAttached))
+    if (preview.needReconnect > 0) {
+        add(stringResource(R.string.backup_preview_reconnect, preview.needReconnect) + "\n" + stringResource(R.string.backup_reconnect_hint))
+    }
+    if (preview.folderBooksToReconnect > 0) {
+        add(stringResource(R.string.backup_preview_folder_books, preview.folderBooksToReconnect) + "\n" + stringResource(R.string.backup_folder_hint))
     }
 }
 
@@ -202,7 +217,15 @@ private fun PreviewContent(preview: RestorePreview, alreadyRestored: Boolean) {
         Text(stringResource(R.string.backup_preview_words, preview.words), style = body)
         if (preview.renamed > 0) Text(stringResource(R.string.backup_preview_renamed, preview.renamed), style = body)
         if (preview.keptLocal > 0) Text(stringResource(R.string.backup_preview_kept_local, preview.keptLocal), style = body)
-        if (preview.needReconnect > 0) Text(stringResource(R.string.backup_preview_reconnect, preview.needReconnect), style = body)
+        if (preview.filesAttached > 0) Text(stringResource(R.string.backup_preview_files_attached, preview.filesAttached), style = body)
+        if (preview.needReconnect > 0) {
+            Text(stringResource(R.string.backup_preview_reconnect, preview.needReconnect), style = body)
+            Text(stringResource(R.string.backup_reconnect_hint), style = MaterialTheme.typography.bodyMedium)
+        }
+        if (preview.folderBooksToReconnect > 0) {
+            Text(stringResource(R.string.backup_preview_folder_books, preview.folderBooksToReconnect), style = body)
+            Text(stringResource(R.string.backup_folder_hint), style = MaterialTheme.typography.bodyMedium)
+        }
         if (preview.possibleDuplicates.isNotEmpty()) {
             Text(stringResource(R.string.backup_preview_duplicates), style = body, modifier = Modifier.padding(top = 8.dp))
             preview.possibleDuplicates.forEach { Text("• $it", style = MaterialTheme.typography.bodyMedium) }

@@ -182,6 +182,9 @@ class BackupViewModel @Inject constructor(
     fun restore() {
         val archive = ready ?: return
         if (busy() || archive.alreadyRestored) return
+        // Taken before launching: the coordinator owns the scratch from here on and deletes it whatever happens, so
+        // onCleared() must not delete it while files are still being moved out of it.
+        ready = null
         _state.value = BackupUiState.Restoring
         viewModelScope.launch {
             val result = try {
@@ -191,8 +194,6 @@ class BackupViewModel @Inject constructor(
             } catch (e: Exception) {
                 RestoreResult.Failed(e)
             }
-            // The coordinator deletes the scratch directory whatever the outcome.
-            ready = null
             _state.value = when (result) {
                 is RestoreResult.Restored -> {
                     applyLanguage(result.appLanguageTag)

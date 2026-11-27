@@ -381,12 +381,15 @@
     <string name="backup_preview_words">Từ vựng: %1$d</string>
     <string name="backup_preview_renamed">Đổi mã để tránh trùng: %1$d</string>
     <string name="backup_preview_kept_local">Giữ nguyên như trên máy này: %1$d</string>
-    <string name="backup_preview_reconnect">Sách cần nối lại tệp (không có tệp kèm): %1$d</string>
+    <string name="backup_preview_reconnect">Sách đã nhập chưa có tệp: %1$d</string>
+    <string name="backup_reconnect_hint">Mở từng cuốn và chạm Kết nối lại tệp, hoặc khôi phục một bản sao lưu có kèm sách đã nhập.</string>
+    <string name="backup_preview_folder_books">Sách trong thư mục cần nối lại: %1$d</string>
+    <string name="backup_folder_hint">Chọn lại đúng thư mục đó trong Cài đặt → Thư mục sách.</string>
+    <string name="backup_preview_files_attached">Sách đã có được nhận lại tệp: %1$d</string>
     <string name="backup_preview_duplicates">Có thể trùng (cùng tệp đã có sẵn):</string>
     <string name="backup_preview_already">Bản sao lưu này đã được khôi phục trên máy này.</string>
     <string name="backup_restore_confirm">Khôi phục</string>
     <string name="backup_restored">Đã khôi phục bản sao lưu.</string>
-    <string name="backup_restored_reconnect">Hãy nối lại các sách cần tệp bằng cách thêm lại tệp gốc.</string>
     <string name="backup_error_write">Không lưu được bản sao lưu. Không có tệp nào được giữ lại.</string>
     <string name="backup_error_restore">Không khôi phục được bản sao lưu. Thư viện của bạn không bị thay đổi.</string>
     <string name="backup_error_generic">Đã xảy ra lỗi. Vui lòng thử lại.</string>

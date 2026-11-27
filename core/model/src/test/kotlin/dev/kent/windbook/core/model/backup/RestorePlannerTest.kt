@@ -249,7 +249,7 @@ class RestorePlannerTest {
         assertEquals(listOf(membership("f1", "s2")), plan.of("folder_memberships"))
     }
 
-    @Test fun missingOwnedFileLeavesPathNullAndSourceMissing() {
+    @Test fun missingOwnedFileInsertsNoOwnedSourceAndLeavesBookPathNull() {
         val plan = planRestore(
             snapshot(
                 "books" to listOf(book("b1", "S1", filePath = "/old/b1.epub", coverPath = "/old/b1.webp")),
@@ -261,11 +261,46 @@ class RestorePlannerTest {
         val b = plan.of("books").single()
         assertEquals(CellValue.Null, b["file_path"])
         assertEquals(CellValue.Null, b["cover_path"])
-        val s = plan.of("book_sources").single()
-        assertEquals(CellValue.Null, s["local_path"])
-        assertEquals(t("MISSING"), s["availability"])
+        assertTrue(plan.of("book_sources").isEmpty())
         assertTrue(plan.files.isEmpty())
         assertEquals(1, plan.preview.needReconnect)
+        assertEquals(0, plan.preview.keptLocal)
+        assertEquals(0, plan.preview.renamed)
+    }
+
+    @Test fun ownedSourceWhoseLocalRowChangedIsNotDuplicatedOnRepeat() {
+        val localSource = owned("s1", "b1", "/data/books/b1.epub")
+        val local = FakeLocal(
+            mapOf(
+                "books" to listOf(book("b1", "S1", filePath = "/data/books/b1.epub")),
+                "book_sources" to listOf(localSource),
+            ),
+        )
+        val plan = planRestore(
+            snapshot(
+                "books" to listOf(book("b1", "S1", filePath = "/old/b1.epub")),
+                "book_sources" to listOf(owned("s1", "b1", "/old/b1.epub").plus("availability" to t("MISSING"))),
+            ),
+            local, IncludedFiles(setOf("b1"), setOf("b1")), now = 1,
+        )
+
+        assertTrue(plan.inserts.isEmpty())
+        assertTrue(plan.files.isEmpty())
+        assertEquals(RestorePreview(0, 1, 0, 0, 0, 0, 0, 0, emptyList()), plan.preview)
+    }
+
+    @Test fun reusedBookNeverGetsAnOwnedSourceOrPlannedFile() {
+        val local = FakeLocal(mapOf("books" to listOf(book("b1", "S1", filePath = "/data/b1.epub"))))
+        val plan = planRestore(
+            snapshot(
+                "books" to listOf(book("b1", "S1")),
+                "book_sources" to listOf(owned("s9", "b1", "/old/b1.epub")),
+            ),
+            local, IncludedFiles(setOf("b1"), setOf("b1")), now = 1,
+        )
+
+        assertTrue(plan.inserts.isEmpty())
+        assertTrue(plan.files.isEmpty())
     }
 
     @Test fun includedFilesProducePlannedMoves() {
@@ -296,8 +331,9 @@ class RestorePlannerTest {
         // Paths from the old device are never kept; the coordinator fills them after the move.
         assertTrue(plan.of("books").all { it["file_path"] == CellValue.Null && it["cover_path"] == CellValue.Null })
         val sources = plan.of("book_sources").associateBy { (it["id"] as CellValue.Text).v }
+        assertEquals(setOf("s1"), sources.keys) // b3 has no file, so no owned source is inserted for it
+        assertEquals(CellValue.Null, sources.getValue("s1")["local_path"]) // the coordinator fills it after the move
         assertEquals(t("AVAILABLE"), sources.getValue("s1")["availability"])
-        assertEquals(t("MISSING"), sources.getValue("s3")["availability"])
         assertEquals(1, plan.preview.needReconnect) // only b3 has no file
     }
 

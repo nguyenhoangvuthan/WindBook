@@ -53,6 +53,9 @@ private class RestorePlanner(
     private val planned = mutableListOf<PlannedFile>()
     private val duplicates = mutableListOf<String>()
 
+    // Incoming ids of books this restore inserts (not reused); only these may receive an owned source.
+    private val insertedBooks = HashSet<String>()
+
     // (table, column) -> incoming value -> value in the restored database.
     private val remapped = HashMap<Pair<String, String>, HashMap<String, String>>()
 
@@ -93,6 +96,17 @@ private class RestorePlanner(
                 record(spec, original, row + ("id" to CellValue.Text(localId)))
                 return
             }
+        }
+        if (spec.name == "book_sources" && text(row, "kind") == "OWNED") {
+            // An owned source exists only beside a book file this restore moves in. The coordinator fills local_path
+            // after the move. Otherwise the book stays in the Reconnect state and re-adding its file recreates the source.
+            val bookId = text(original, "book_id")
+            if (bookId != null && bookId in insertedBooks && bookId in files.bookFileFor) {
+                insert(spec, original, row, renamedRow = false)
+            } else {
+                drop(spec, original)
+            }
+            return
         }
         if (spec.name == "book_sources" && sourceIsTaken(spec, row)) {
             drop(spec, original)
@@ -150,7 +164,7 @@ private class RestorePlanner(
         val final = when (spec.name) {
             "books" -> prepareBook(original, row)
             "folders" -> row + ("disconnected_at" to CellValue.Integer(now))
-            "book_sources" -> prepareSource(original, row)
+            "book_sources" -> prepareSource(row)
             else -> row
         }
         if (renamedRow) renamed++
@@ -167,6 +181,7 @@ private class RestorePlanner(
         val incomingId = text(original, "id") ?: ""
         val targetId = text(row, "id") ?: incomingId
         newBooks++
+        insertedBooks += incomingId
         if (incomingId in files.bookFileFor) planned += PlannedFile(FileKind.BOOK, incomingId, targetId) else needReconnect++
         if (incomingId in files.coverFor) planned += PlannedFile(FileKind.COVER, incomingId, targetId)
         val sha = text(row, "sha256")
@@ -176,16 +191,9 @@ private class RestorePlanner(
         return row + mapOf("file_path" to CellValue.Null, "cover_path" to CellValue.Null)
     }
 
-    private fun prepareSource(original: Row, row: Row): Row = when (text(row, "kind")) {
+    private fun prepareSource(row: Row): Row = when (text(row, "kind")) {
         "EXTERNAL" -> row + ("availability" to CellValue.Text("DISCONNECTED"))
-        "OWNED" -> {
-            val bookHasFile = text(original, "book_id") in files.bookFileFor
-            val unchanged = row["availability"] ?: CellValue.Text("MISSING")
-            row + mapOf(
-                "local_path" to CellValue.Null,
-                "availability" to if (bookHasFile) unchanged else CellValue.Text("MISSING"),
-            )
-        }
+        "OWNED" -> row + ("local_path" to CellValue.Null)
         else -> row
     }
 

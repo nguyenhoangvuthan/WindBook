@@ -347,6 +347,8 @@ subset; do not mark all reading-comfort/navigation features complete.
 
 ## C. Backup/export branch
 
+Superseded for DB v11 by `docs/superpowers/plans/2026-11-26-backup-export.md` (implemented on branch `backup-export`, 0.1.18); the C1 to C3 tasks below are the original October design.
+
 ### C1. Versioned portable snapshot and deterministic additive import
 
 New core/model/.../backup/WindBookSnapshot.kt, SnapshotValidation.kt and

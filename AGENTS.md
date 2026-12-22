@@ -2,7 +2,7 @@
 
 Read this file first. It is shared by every AI agent working in this repo (Claude Code, Codex, …) and is the single place for project context, rules, current status and the task queue. **Keep it current:** when you finish or hand off work, update §8 "Current state" and §9 "Task queue" in the same commit as the work.
 
-Last updated: 2026-11-28 (0.1.18 backup, restore and Markdown export, plus the Learn tab, fast-forwarded into `main` and pushed to `origin/main` at the owner's request; no tags).
+Last updated: 2026-12-23 (EPUB display spec and machine setup, see §9; before that 0.1.18 backup, restore and Markdown export, plus the Learn tab, fast-forwarded into `main` and pushed to `origin/main` at the owner's request; no tags).
 
 ---
 
@@ -154,6 +154,8 @@ Four Gradle modules. Dependencies point downward only: `:app` → `:reader` → 
 
 ## 9. Task queue
 
+- **EPUB display fixes come first (2026-12-23, branch `epub-layout-fidelity`).** The owner reported wrong alignment, lost headings, broken pictures and joined words, and chose approach 1 (detect per paragraph when a chapter opens). Spec `docs/superpowers/specs/2026-12-23-epub-layout-fidelity-design.md` awaits approval; next is its plan. Survey scripts and the prototype are in `.superpowers/research/epub-layout/` (ignored).
+- Machine setup checked 2026-12-23: SDK `platforms/android-37.0` installed with `~/Android/Sdk/cmdline-tools/latest/bin/android sdk install`; baseline `main` passes 778 JVM tests, lint 0 errors and 26 warnings (version notices, `PluralsCandidate`, `DataExtractionRules`). Library for tests: `/home/kent/Library` (read-only). AVD `Medium_Phone_API_37.0`. **This machine generated a new debug key** (SHA-256 `723bf39c…0df0`), not `60b0034d…dfd1`: its APKs cannot update the app already on the phone until the old `~/.android/debug.keystore` is copied here.
 - Backup/export (0.1.18) and the Learn tab are implemented, reviewed, verified on the emulator, fast-forwarded into `main` and pushed to `origin/main` (owner request 2026-11-28; no tags). Local `epub-speaking-entry` remains unmerged with uncommitted work in the root checkout. Next: write the pilot plan for `docs/superpowers/specs/2026-11-26-book-grammar-design.md` (about 12 C1 structures, then AI grading after a desktop trial). Open device risks for the owner: Zip64 for with-books archives over 4 GiB is unverified, saving to Google Drive (`wt` mode) is unverified, the physical phone is unchecked, inspect needs about twice the archive size in free space, and data-only estimate and write peaks at about 119 MB Java heap at a 1,400-book / 5,000-note scale. The Learn tab and saved vocabulary are implemented locally; the November 17 review/levels/suggestions tasks are superseded.
 
 - Speaking implementation and independent review are complete on the local branch. The owner authorized the main push and APK export on November 24; the 0.1.17 test build is ready for the phone trial. Live Gemini quality trial requires a configured key. Include the saved Speaking target in preference backup when implementing the approved backup/export work.

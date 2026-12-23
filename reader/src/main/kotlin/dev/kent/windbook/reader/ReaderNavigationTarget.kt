@@ -28,6 +28,8 @@ private fun targetScript(target: Locator,scroll: Boolean,rangeOperation:String?=
     require((selector?.length ?: 0)<=4096 && (fragment?.length ?: 0)<=4096 && quote.length<=4096)
     val root=selector?.let {"document.querySelector(${JSONObject.quote(it)})"}
         ?: fragment?.let {"document.getElementById(${JSONObject.quote(it)})"} ?: "document.body"
+    // A bare `#id` often names an empty `<a id="x"></a>`: its box has no area, but it still has a place on a page.
+    val point=selector==null && quote.isEmpty()
     val offset=(target.locations.otherLocations["windbookTextOffset"] as? Number)?.toInt() ?: -1
     return """
         (function(){try{
@@ -67,9 +69,10 @@ private fun targetScript(target: Locator,scroll: Boolean,rangeOperation:String?=
           }
           ${rangeOperation.orEmpty()}
           const rects=Array.from(range.getClientRects());
-          const visible=()=>rects.some(r=>r.width>0&&r.height>0&&r.left<innerWidth&&r.right>0&&r.top<innerHeight&&r.bottom>0);
+          const box=r=>$point||r.width>0&&r.height>0;
+          const visible=()=>rects.some(r=>box(r)&&r.left<innerWidth&&r.top<innerHeight&&($point?r.right>=0&&r.bottom>=0:r.right>0&&r.bottom>0));
           if(${scroll}&&!visible()){
-            const rect=rects.find(r=>r.width>0&&r.height>0);if(!rect)return false;
+            const rect=rects.find(box);if(!rect)return false;
             const style=getComputedStyle(document.documentElement),element=document.scrollingElement;
             const horizontal=element.scrollWidth>innerWidth+1;
             const reverse=style.direction==='rtl'||style.writingMode.startsWith('vertical-rl');

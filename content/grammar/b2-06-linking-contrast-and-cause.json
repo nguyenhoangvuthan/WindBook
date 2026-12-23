@@ -1,0 +1,186 @@
+{
+ "id": "b2-06-linking-contrast-and-cause",
+ "level": "B2",
+ "title": {
+  "en": "Linking contrast and cause",
+  "vi": "Nối ý tương phản và nguyên nhân"
+ },
+ "pattern": "although + clause · despite + noun / V-ing · because + clause · because of + noun",
+ "rule": [
+  {
+   "en": "Before a clause use although, even though, while, because, since. Before a noun or V-ing use despite, in spite of, because of, due to.",
+   "vi": "Trước mệnh đề dùng although, even though, while, because, since. Trước danh từ hoặc V-ing dùng despite, in spite of, because of, due to."
+  },
+  {
+   "en": "One link is enough. English does not use although … but or because … so in one sentence.",
+   "vi": "Chỉ dùng một từ nối. Tiếng Việt nói \"tuy … nhưng\", \"vì … nên\", còn tiếng Anh không dùng although … but hay because … so trong cùng một câu."
+  },
+  {
+   "en": "However, therefore and as a result link two sentences, not two clauses: put a full stop or a semicolon before them and a comma after.",
+   "vi": "However, therefore, as a result nối hai câu chứ không nối hai mệnh đề: trước chúng là dấu chấm hoặc chấm phẩy, sau chúng là dấu phẩy."
+  }
+ ],
+ "examples": [
+  {
+   "text": "Although the test was long, most students finished it.",
+   "vi": "Tuy bài thi dài nhưng hầu hết sinh viên đều làm xong."
+  },
+  {
+   "text": "Despite the rain, the match went on.",
+   "vi": "Bất chấp trời mưa, trận đấu vẫn tiếp tục."
+  },
+  {
+   "text": "The flight was delayed because of thick fog.",
+   "vi": "Chuyến bay bị hoãn vì sương mù dày đặc."
+  },
+  {
+   "text": "Fuel prices rose. As a result, food became more expensive.",
+   "vi": "Giá nhiên liệu tăng. Hậu quả là thực phẩm đắt lên."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "Although he was ill, but he went to work.",
+   "right": "Although he was ill, he went to work.",
+   "why": {
+    "en": "Although already shows the contrast.",
+    "vi": "Đã có although thì bỏ but, dù tiếng Việt nói \"tuy … nhưng\"."
+   }
+  },
+  {
+   "wrong": "Despite it was cold, we swam.",
+   "right": "Although it was cold, we swam.",
+   "why": {
+    "en": "Despite cannot stand before a clause.",
+    "vi": "Sau despite không được là một mệnh đề."
+   }
+  },
+  {
+   "wrong": "Because the road was blocked, so we turned back.",
+   "right": "Because the road was blocked, we turned back.",
+   "why": {
+    "en": "Because already shows the cause.",
+    "vi": "Đã có because thì bỏ so."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "CHOICE",
+   "prompt": "____ the high price, the tickets sold out in an hour.",
+   "options": [
+    "Although",
+    "Even though",
+    "Despite",
+    "However"
+   ],
+   "answers": [
+    "Despite"
+   ],
+   "explain": {
+    "en": "The high price is a noun phrase, so despite is needed.",
+    "vi": "The high price là cụm danh từ nên dùng despite."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "Although the soil is poor, but some plants grow well here.",
+   "wrong": "but some plants",
+   "answers": [
+    "some plants"
+   ],
+   "explain": {
+    "en": "Although and but cannot stand in the same sentence.",
+    "vi": "Although và but không đi cùng nhau trong một câu."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "The match was cancelled ____ heavy snow.",
+   "hint": "because / because of",
+   "answers": [
+    "because of"
+   ],
+   "explain": {
+    "en": "Heavy snow is a noun phrase: because of.",
+    "vi": "Heavy snow là cụm danh từ nên dùng because of."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "Despite she had little money, she helped her neighbours.",
+   "wrong": "Despite",
+   "answers": [
+    "Although",
+    "Though",
+    "Even though",
+    "While"
+   ],
+   "explain": {
+    "en": "She had little money is a clause, so despite is wrong.",
+    "vi": "She had little money là một mệnh đề nên không dùng despite."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which sentence is correct?",
+   "options": [
+    "The city is growing, therefore it needs new schools.",
+    "The city is growing. Therefore, it needs new schools.",
+    "Because the city is growing, so it needs new schools.",
+    "The city is growing because of it needs new schools."
+   ],
+   "answers": [
+    "The city is growing. Therefore, it needs new schools."
+   ],
+   "explain": {
+    "en": "Therefore begins a new sentence and is followed by a comma.",
+    "vi": "Therefore mở đầu câu mới và theo sau là dấu phẩy. Các câu kia sai cách nối."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "In spite of ____ three alarms, he overslept.",
+   "hint": "set",
+   "answers": [
+    "setting",
+    "having set"
+   ],
+   "explain": {
+    "en": "In spite of ends in a preposition, so V-ing follows.",
+    "vi": "In spite of kết thúc bằng giới từ nên sau nó là V-ing."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "The harvest failed due to it did not rain for months.",
+   "wrong": "due to",
+   "answers": [
+    "because",
+    "as",
+    "since"
+   ],
+   "explain": {
+    "en": "It did not rain is a clause; due to needs a noun.",
+    "vi": "It did not rain là mệnh đề; due to chỉ đi với danh từ."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Coastal towns are getting warmer, ____ mountain villages have hardly changed.",
+   "options": [
+    "despite",
+    "however",
+    "whereas",
+    "because of"
+   ],
+   "answers": [
+    "whereas"
+   ],
+   "explain": {
+    "en": "Whereas joins two clauses and shows contrast.",
+    "vi": "Whereas nối hai mệnh đề và nêu sự tương phản. Despite và because of đi với danh từ, however không nối hai mệnh đề."
+   }
+  }
+ ]
+}

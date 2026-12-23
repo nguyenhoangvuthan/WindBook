@@ -21,11 +21,10 @@ class BuiltInGrammarTest {
     private val lessons = GrammarLessons.read(ApplicationProvider.getApplicationContext<Application>())
 
     @Test fun everyLessonIsUsable() {
-        assertTrue(lessons.isNotEmpty())
         for (lesson in lessons) assertNull(validate(lesson))
         assertEquals(lessons.size, lessons.distinctBy { it.id }.size)
         assertEquals(lessons.map { it.id }.sorted(), lessons.map { it.id })
-        assertEquals(GrammarLevel.entries, lessons.map { it.level }.distinct())
+        assertEquals(GrammarLevel.entries.associateWith { 6 }, lessons.groupingBy { it.level }.eachCount())
     }
 
     @Test fun everyKeyPassesAndEveryOriginalErrorFails() {

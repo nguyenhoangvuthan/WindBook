@@ -1,0 +1,196 @@
+{
+ "id": "b1-06-comparison",
+ "level": "B1",
+ "title": {
+  "en": "Comparison",
+  "vi": "So sánh"
+ },
+ "pattern": "-er / more … than · the -est / the most … · as … as",
+ "rule": [
+  {
+   "en": "Short adjectives take -er and the -est; longer ones take more and the most. Good, bad and far are irregular: better, worse, further.",
+   "vi": "Tính từ ngắn thêm -er và the -est; tính từ dài dùng more và the most. Good, bad, far là bất quy tắc: better, worse, further."
+  },
+  {
+   "en": "Never use more together with -er.",
+   "vi": "Không bao giờ dùng more chung với -er."
+  },
+  {
+   "en": "Make a comparison stronger or weaker with much, far, slightly or a little, not with very.",
+   "vi": "Muốn nói hơn nhiều hay hơn chút ít thì dùng much, far, slightly, a little, không dùng very."
+  },
+  {
+   "en": "Compare like with like: The population of Hue is smaller than that of Da Nang.",
+   "vi": "Phải so sánh hai thứ cùng loại: The population of Hue is smaller than that of Da Nang (dân số với dân số)."
+  }
+ ],
+ "examples": [
+  {
+   "text": "Trains are safer than motorbikes.",
+   "vi": "Tàu hỏa an toàn hơn xe máy."
+  },
+  {
+   "text": "This is the most useful book I have ever read.",
+   "vi": "Đây là cuốn sách hữu ích nhất tôi từng đọc."
+  },
+  {
+   "text": "The second test was not as hard as the first.",
+   "vi": "Bài kiểm tra thứ hai không khó bằng bài đầu."
+  },
+  {
+   "text": "Petrol is much more expensive than it was ten years ago.",
+   "vi": "Xăng đắt hơn nhiều so với mười năm trước."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "My room is more bigger than yours.",
+   "right": "My room is bigger than yours.",
+   "why": {
+    "en": "Bigger already means more big.",
+    "vi": "Bản thân bigger đã là \"to hơn\", không thêm more."
+   }
+  },
+  {
+   "wrong": "He is very taller than me.",
+   "right": "He is much taller than me.",
+   "why": {
+    "en": "Very does not go with a comparative.",
+    "vi": "Trước dạng so sánh hơn dùng much, không dùng very."
+   }
+  },
+  {
+   "wrong": "The weather in Hue is hotter than Da Lat.",
+   "right": "The weather in Hue is hotter than that in Da Lat.",
+   "why": {
+    "en": "Weather is compared with weather, not with a city.",
+    "vi": "Phải so thời tiết với thời tiết. Tiếng Việt lược được, tiếng Anh cần that in."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "GAP",
+   "prompt": "The new road is ____ than the old one, so trucks can pass.",
+   "hint": "wide",
+   "answers": [
+    "wider",
+    "much wider",
+    "far wider"
+   ],
+   "explain": {
+    "en": "Wide is a short adjective: wider.",
+    "vi": "Wide là tính từ ngắn nên thêm -r: wider."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "Today's exam was more easier than I expected.",
+   "wrong": "more easier",
+   "answers": [
+    "easier",
+    "much easier",
+    "far easier"
+   ],
+   "explain": {
+    "en": "Do not use more with an -er form.",
+    "vi": "Đã có đuôi -er thì không dùng more nữa."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "The price of rice is higher than ____ maize.",
+   "options": [
+    "those of",
+    "the one",
+    "that of",
+    "of"
+   ],
+   "answers": [
+    "that of"
+   ],
+   "explain": {
+    "en": "That stands for the price, which is singular.",
+    "vi": "That thay cho the price (số ít) để không phải lặp lại."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "Of the three brothers, Nam is ____.",
+   "hint": "young",
+   "answers": [
+    "the youngest"
+   ],
+   "explain": {
+    "en": "Three people are compared, so the superlative with the is needed.",
+    "vi": "So sánh trong ba người nên dùng so sánh nhất, có the."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "Living in the city is very more expensive than living in a village.",
+   "wrong": "very",
+   "answers": [
+    "much",
+    "far",
+    "a lot",
+    "even",
+    "significantly",
+    "considerably"
+   ],
+   "explain": {
+    "en": "Before a comparative use much or far, not very.",
+    "vi": "Trước dạng so sánh hơn dùng much hoặc far, không dùng very."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "\"Lan is not as tall as Hoa.\" What does it mean?",
+   "options": [
+    "Lan is taller than Hoa.",
+    "Hoa is taller than Lan.",
+    "Lan and Hoa are the same height.",
+    "Neither Lan nor Hoa is tall."
+   ],
+   "answers": [
+    "Hoa is taller than Lan."
+   ],
+   "explain": {
+    "en": "Not as … as means less than.",
+    "vi": "Not as … as nghĩa là \"không bằng\"."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "My cold is ____ today than it was yesterday, so I am going to the doctor.",
+   "hint": "bad",
+   "answers": [
+    "worse",
+    "much worse",
+    "even worse",
+    "far worse"
+   ],
+   "explain": {
+    "en": "The comparative of bad is worse.",
+    "vi": "So sánh hơn của bad là worse."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which sentence is correct?",
+   "options": [
+    "The more you practise, the better you become.",
+    "The more you practise, the best you become.",
+    "More you practise, better you become.",
+    "The more you practise, you become better."
+   ],
+   "answers": [
+    "The more you practise, the better you become."
+   ],
+   "explain": {
+    "en": "The + comparative …, the + comparative … shows two things that change together.",
+    "vi": "Cấu trúc the + so sánh hơn …, the + so sánh hơn … nghĩa là \"càng … càng …\"."
+   }
+  }
+ ]
+}

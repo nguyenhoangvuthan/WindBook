@@ -1,0 +1,186 @@
+{
+ "id": "c1-02-cleft-sentences",
+ "level": "C1",
+ "title": {
+  "en": "Cleft sentences",
+  "vi": "Câu chẻ"
+ },
+ "pattern": "It is / was X that … · What … is / was X",
+ "rule": [
+  {
+   "en": "A cleft sentence splits one idea into two parts so that one of them stands out. It + be + the important part + that / who …: It was the noise that woke me.",
+   "vi": "Câu chẻ tách một ý thành hai phần để làm nổi bật một phần. It + be + phần cần nhấn mạnh + that / who …: It was the noise that woke me."
+  },
+  {
+   "en": "What + clause + be + the important part: What we need is more time.",
+   "vi": "What + mệnh đề + be + phần cần nhấn mạnh: What we need is more time."
+  },
+  {
+   "en": "To stress an action: What she did was (to) call the police. All he did was smile.",
+   "vi": "Muốn nhấn mạnh hành động: What she did was (to) call the police. All he did was smile."
+  },
+  {
+   "en": "Use a cleft to correct or contrast, not in every sentence: It is not the cost but the delay that worries them.",
+   "vi": "Dùng câu chẻ khi muốn đính chính hoặc đối chiếu, đừng lạm dụng: It is not the cost but the delay that worries them."
+  }
+ ],
+ "examples": [
+  {
+   "text": "It was a farmer who found the ancient coins.",
+   "vi": "Chính một bác nông dân đã tìm thấy những đồng tiền cổ."
+  },
+  {
+   "text": "What surprised the researchers was how quickly the birds adapted.",
+   "vi": "Điều khiến các nhà nghiên cứu ngạc nhiên là lũ chim thích nghi nhanh đến vậy."
+  },
+  {
+   "text": "It was not until midnight that the fire was put out.",
+   "vi": "Mãi đến nửa đêm đám cháy mới được dập tắt."
+  },
+  {
+   "text": "All they wanted was a quiet place to work.",
+   "vi": "Họ chỉ muốn có một chỗ yên tĩnh để làm việc."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "It was because of the noise why we left.",
+   "right": "It was because of the noise that we left.",
+   "why": {
+    "en": "After the stressed part comes that, not why.",
+    "vi": "Sau phần được nhấn mạnh là that, không dùng why dù câu nói về lý do."
+   }
+  },
+  {
+   "wrong": "What I like it is the ending.",
+   "right": "What I like is the ending.",
+   "why": {
+    "en": "What is already the object of like.",
+    "vi": "What đã là tân ngữ của like, không thêm it. Lỗi này do dịch từng chữ \"cái mà tôi thích nó là\"."
+   }
+  },
+  {
+   "wrong": "Is the teachers who decide.",
+   "right": "It is the teachers who decide.",
+   "why": {
+    "en": "An English sentence needs a subject: it.",
+    "vi": "Tiếng Việt nói \"chính giáo viên mới quyết định\", không có chủ ngữ giả; tiếng Anh phải có it."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "CHOICE",
+   "prompt": "The speaker wants to stress the reason. Which sentence does this?",
+   "options": [
+    "The ferry that was late was in the fog.",
+    "It was the ferry that was late in the fog.",
+    "It was because of the fog that the ferry was late.",
+    "What the ferry was late was the fog."
+   ],
+   "answers": [
+    "It was because of the fog that the ferry was late."
+   ],
+   "explain": {
+    "en": "The stressed part, because of the fog, stands between it was and that.",
+    "vi": "Phần được nhấn mạnh, because of the fog, đứng giữa it was và that."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "____ is not more money but better planning.",
+   "hint": "what / the project / need",
+   "answers": [
+    "What the project needs"
+   ],
+   "explain": {
+    "en": "What + clause works as the subject of is.",
+    "vi": "What + mệnh đề đóng vai trò chủ ngữ của is. Trong mệnh đề giữ trật tự bình thường: the project needs."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "It was the mayor which opened the new bridge.",
+   "wrong": "which",
+   "answers": [
+    "who",
+    "that"
+   ],
+   "explain": {
+    "en": "The stressed part is a person: who or that.",
+    "vi": "Phần nhấn mạnh chỉ người nên dùng who hoặc that."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "What the engineers did it was to raise the road by a metre.",
+   "wrong": "did it was",
+   "answers": [
+    "did was"
+   ],
+   "explain": {
+    "en": "What is already the object of did, so it must go.",
+    "vi": "What đã là tân ngữ của did nên phải bỏ it."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "It was not until 1967 ____ the first operation of this kind was carried out.",
+   "options": [
+    "when",
+    "that",
+    "which",
+    "did"
+   ],
+   "answers": [
+    "that"
+   ],
+   "explain": {
+    "en": "It was not until + time + that + normal word order.",
+    "vi": "Mẫu câu: It was not until + thời gian + that + trật tự câu bình thường."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "____ the guard did was look at our tickets. He asked no questions.",
+   "hint": "all / it / which",
+   "answers": [
+    "All",
+    "What"
+   ],
+   "explain": {
+    "en": "All + clause + was means that he did this and nothing more.",
+    "vi": "All + mệnh đề + was nghĩa là anh ta chỉ làm đúng một việc đó."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "What worries the villagers are the rising price of water.",
+   "wrong": "are",
+   "answers": [
+    "is"
+   ],
+   "explain": {
+    "en": "The clause with what counts as singular, and the price is singular.",
+    "vi": "Mệnh đề what … được coi là số ít, và the price cũng là số ít."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "\"It is the soil that makes this wine special.\" What is the speaker saying?",
+   "options": [
+    "The soil is special because of the wine.",
+    "Many things make the wine special, including the soil.",
+    "The soil, and not something else, makes the difference.",
+    "The soil and the wine are equally special."
+   ],
+   "answers": [
+    "The soil, and not something else, makes the difference."
+   ],
+   "explain": {
+    "en": "The cleft singles out the soil and leaves out other explanations.",
+    "vi": "Câu chẻ chỉ đích danh đất trồng và loại các cách giải thích khác."
+   }
+  }
+ ]
+}

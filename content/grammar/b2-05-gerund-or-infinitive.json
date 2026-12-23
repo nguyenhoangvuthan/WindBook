@@ -1,0 +1,179 @@
+{
+ "id": "b2-05-gerund-or-infinitive",
+ "level": "B2",
+ "title": {
+  "en": "Gerund or infinitive",
+  "vi": "V-ing hay to V"
+ },
+ "pattern": "enjoy V-ing · decide to V · preposition + V-ing",
+ "rule": [
+  {
+   "en": "After a preposition always use V-ing: interested in learning, without asking, by practising.",
+   "vi": "Sau giới từ luôn dùng V-ing: interested in learning, without asking, by practising."
+  },
+  {
+   "en": "V-ing follows enjoy, avoid, finish, mind, consider, keep, risk. To V follows decide, hope, refuse, manage, afford, promise, tend.",
+   "vi": "Đi với V-ing: enjoy, avoid, finish, mind, consider, keep, risk. Đi với to V: decide, hope, refuse, manage, afford, promise, tend."
+  },
+  {
+   "en": "Some verbs take both, with a different meaning. Remember / forget / regret + V-ing looks back; + to V looks ahead. Stop V-ing = give up; stop to V = stop in order to do it.",
+   "vi": "Một số động từ đi được với cả hai nhưng khác nghĩa. Remember / forget / regret + V-ing nói về việc đã làm, + to V nói về việc cần làm. Stop V-ing là thôi không làm nữa; stop to V là dừng lại để làm việc khác."
+  },
+  {
+   "en": "In look forward to, be used to and object to, the word to is a preposition, so V-ing follows.",
+   "vi": "Trong look forward to, be used to, object to thì to là giới từ nên sau nó là V-ing."
+  }
+ ],
+ "examples": [
+  {
+   "text": "She avoided answering the question.",
+   "vi": "Cô ấy tránh trả lời câu hỏi."
+  },
+  {
+   "text": "We cannot afford to wait another year.",
+   "vi": "Chúng ta không thể chờ thêm một năm nữa."
+  },
+  {
+   "text": "I remember locking the door, but the key is gone.",
+   "vi": "Tôi nhớ là đã khóa cửa, nhưng chìa khóa đâu mất rồi."
+  },
+  {
+   "text": "He is used to working at night.",
+   "vi": "Anh ấy quen làm việc ban đêm rồi."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I look forward to hear from you.",
+   "right": "I look forward to hearing from you.",
+   "why": {
+    "en": "To is a preposition here.",
+    "vi": "To ở đây là giới từ nên theo sau phải là V-ing."
+   }
+  },
+  {
+   "wrong": "He is good at to solve problems.",
+   "right": "He is good at solving problems.",
+   "why": {
+    "en": "After the preposition at use V-ing.",
+    "vi": "Sau giới từ at dùng V-ing, không dùng to V."
+   }
+  },
+  {
+   "wrong": "They made him to wait.",
+   "right": "They made him wait.",
+   "why": {
+    "en": "Make somebody + base verb, without to.",
+    "vi": "Make sb đi với động từ nguyên mẫu không có to."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "GAP",
+   "prompt": "The company is considering ____ a second factory.",
+   "hint": "open",
+   "answers": [
+    "opening"
+   ],
+   "explain": {
+    "en": "Consider takes V-ing.",
+    "vi": "Consider đi với V-ing."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "She left without to say goodbye.",
+   "wrong": "to say",
+   "answers": [
+    "saying"
+   ],
+   "explain": {
+    "en": "Without is a preposition, so V-ing follows.",
+    "vi": "Without là giới từ nên sau nó là V-ing."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "On the way home we stopped ____ some petrol because the tank was empty.",
+   "options": [
+    "buying",
+    "to buy",
+    "buy",
+    "for buying"
+   ],
+   "answers": [
+    "to buy"
+   ],
+   "explain": {
+    "en": "They stopped in order to buy petrol.",
+    "vi": "Họ dừng lại để mua xăng, nên dùng stop to V."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "Despite the danger, the villagers refused ____ their homes.",
+   "hint": "leave",
+   "answers": [
+    "to leave"
+   ],
+   "explain": {
+    "en": "Refuse takes to + verb.",
+    "vi": "Refuse đi với to V."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "\"I regret telling him the truth.\" What happened?",
+   "options": [
+    "I did not tell him the truth, and now I am sorry.",
+    "I am sorry that I must tell him the truth now.",
+    "I told him the truth, and now I am sorry.",
+    "I will tell him the truth later."
+   ],
+   "answers": [
+    "I told him the truth, and now I am sorry."
+   ],
+   "explain": {
+    "en": "Regret + V-ing looks back at something that was done.",
+    "vi": "Regret + V-ing nói về việc đã làm rồi và giờ thấy tiếc."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "After two years in Oslo he is used to live in the cold.",
+   "wrong": "live",
+   "answers": [
+    "living"
+   ],
+   "explain": {
+    "en": "Be used to + V-ing means be accustomed to.",
+    "vi": "Be used to + V-ing nghĩa là \"đã quen với\"."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "Please remember ____ the lights when you leave.",
+   "hint": "switch off",
+   "answers": [
+    "to switch off"
+   ],
+   "explain": {
+    "en": "The action is still ahead, so use to + verb.",
+    "vi": "Việc còn ở phía trước, chưa làm, nên dùng remember to V."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "The storm made us to change our plans.",
+   "wrong": "to change",
+   "answers": [
+    "change"
+   ],
+   "explain": {
+    "en": "Make somebody + base verb.",
+    "vi": "Make sb + động từ nguyên mẫu, không có to."
+   }
+  }
+ ]
+}

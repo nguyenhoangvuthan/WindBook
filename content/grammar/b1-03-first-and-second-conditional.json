@@ -1,0 +1,186 @@
+{
+ "id": "b1-03-first-and-second-conditional",
+ "level": "B1",
+ "title": {
+  "en": "First and second conditional",
+  "vi": "Câu điều kiện loại 1 và loại 2"
+ },
+ "pattern": "If + present, will + V · If + past, would + V",
+ "rule": [
+  {
+   "en": "First conditional: something that may well happen. If + present simple, will / can / may + base verb.",
+   "vi": "Loại 1: việc hoàn toàn có thể xảy ra. If + hiện tại đơn, will / can / may + động từ nguyên mẫu."
+  },
+  {
+   "en": "Second conditional: something unreal or unlikely, now or in the future. If + past simple, would / could / might + base verb.",
+   "vi": "Loại 2: việc không có thật hoặc khó xảy ra ở hiện tại hay tương lai. If + quá khứ đơn, would / could / might + động từ nguyên mẫu."
+  },
+  {
+   "en": "The past form in the second conditional does not mean past time. With be, were is used for every subject in careful English.",
+   "vi": "Dạng quá khứ ở loại 2 không có nghĩa là chuyện đã qua. Với động từ be, văn viết chỉn chu dùng were cho mọi chủ ngữ."
+  },
+  {
+   "en": "Unless means if not: Unless it rains, we will walk.",
+   "vi": "Unless nghĩa là \"nếu không\": Unless it rains, we will walk."
+  }
+ ],
+ "examples": [
+  {
+   "text": "If the bus is late, I will call you.",
+   "vi": "Nếu xe buýt đến trễ, tôi sẽ gọi cho bạn."
+  },
+  {
+   "text": "If I had more time, I would learn to paint.",
+   "vi": "Nếu có nhiều thời gian hơn, tôi sẽ học vẽ."
+  },
+  {
+   "text": "If cities planted more trees, summers would be easier to bear.",
+   "vi": "Nếu các thành phố trồng nhiều cây hơn, mùa hè sẽ dễ chịu hơn."
+  },
+  {
+   "text": "You will not pass unless you practise.",
+   "vi": "Bạn sẽ không đậu nếu không luyện tập."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "If it will rain, we will stay at home.",
+   "right": "If it rains, we will stay at home.",
+   "why": {
+    "en": "The if-clause of a first conditional uses the present simple.",
+    "vi": "Dù đang nói về tương lai, vế if của loại 1 vẫn dùng hiện tại đơn, không dùng will."
+   }
+  },
+  {
+   "wrong": "If I am you, I would accept the offer.",
+   "right": "If I were you, I would accept the offer.",
+   "why": {
+    "en": "I am not you: the situation is unreal.",
+    "vi": "\"Nếu tôi là bạn\" là chuyện không có thật nên dùng loại 2."
+   }
+  },
+  {
+   "wrong": "Unless you do not hurry, you will miss the train.",
+   "right": "Unless you hurry, you will miss the train.",
+   "why": {
+    "en": "Unless is already negative.",
+    "vi": "Bản thân unless đã mang nghĩa phủ định, không thêm not nữa."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "GAP",
+   "prompt": "If the shop ____ closed tomorrow, we will order the book online.",
+   "hint": "be",
+   "answers": [
+    "is"
+   ],
+   "explain": {
+    "en": "A real possibility: present simple after if, although it is about tomorrow.",
+    "vi": "Việc có thể xảy ra thật: sau if dùng hiện tại đơn, dù nói về ngày mai."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "If I ____ a car, I would drive to work, but I cannot afford one.",
+   "options": [
+    "have",
+    "had",
+    "will have",
+    "would have"
+   ],
+   "answers": [
+    "had"
+   ],
+   "explain": {
+    "en": "The speaker has no car, so the situation is unreal: past simple after if.",
+    "vi": "Người nói không có xe, đây là chuyện không có thật nên sau if dùng quá khứ đơn."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "If you will heat ice, it melts.",
+   "wrong": "will heat",
+   "answers": [
+    "heat"
+   ],
+   "explain": {
+    "en": "No will after if; a general truth uses the present simple in both parts.",
+    "vi": "Sau if không dùng will; sự thật hiển nhiên thì cả hai vế đều ở hiện tại đơn."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "What would you do if you ____ a wallet in the street?",
+   "hint": "find",
+   "answers": [
+    "found"
+   ],
+   "explain": {
+    "en": "Would in the question shows an imagined situation, so the past simple follows if.",
+    "vi": "Would trong câu hỏi cho biết đây là tình huống tưởng tượng, nên sau if dùng quá khứ đơn."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "\"If Mai lived nearer, we would see her more often.\" What does it mean?",
+   "options": [
+    "Mai lived near us in the past.",
+    "Mai will move nearer to us soon.",
+    "Mai does not live near us.",
+    "Mai lives near us, and we often see her."
+   ],
+   "answers": [
+    "Mai does not live near us."
+   ],
+   "explain": {
+    "en": "The past form after if shows that the situation is unreal now.",
+    "vi": "Dạng quá khứ sau if cho biết điều đó không đúng với hiện tại."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "She would be healthier if she sleeps more.",
+   "wrong": "sleeps",
+   "answers": [
+    "slept",
+    "were sleeping"
+   ],
+   "explain": {
+    "en": "Would be goes with a past form after if.",
+    "vi": "Vế kết quả dùng would be nên vế if phải ở dạng quá khứ."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "You will not catch the last train ____.",
+   "options": [
+    "unless you leave now",
+    "unless you do not leave now",
+    "if you leave now",
+    "unless you will leave now"
+   ],
+   "answers": [
+    "unless you leave now"
+   ],
+   "explain": {
+    "en": "Unless you leave now = if you do not leave now.",
+    "vi": "Unless you leave now nghĩa là \"nếu bạn không đi ngay bây giờ\"."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "If governments spent more on buses, fewer people ____ to work by car. Sadly, they do not.",
+   "hint": "drive",
+   "answers": [
+    "would drive",
+    "might drive"
+   ],
+   "explain": {
+    "en": "The last sentence shows that this is unreal, so the result takes would.",
+    "vi": "Câu cuối cho thấy điều này không có thật, nên vế kết quả dùng would."
+   }
+  }
+ ]
+}

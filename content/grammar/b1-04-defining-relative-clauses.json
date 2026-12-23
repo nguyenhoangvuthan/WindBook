@@ -1,0 +1,189 @@
+{
+ "id": "b1-04-defining-relative-clauses",
+ "level": "B1",
+ "title": {
+  "en": "Defining relative clauses",
+  "vi": "Mệnh đề quan hệ xác định"
+ },
+ "pattern": "noun + who / which / that / whose / where + clause",
+ "rule": [
+  {
+   "en": "A defining clause tells us which person or thing we mean. Use who or that for people and which or that for things. No commas.",
+   "vi": "Mệnh đề quan hệ xác định cho biết đó là người nào, vật nào. Dùng who hoặc that cho người, which hoặc that cho vật. Không đặt dấu phẩy."
+  },
+  {
+   "en": "If the pronoun is the object, it can be left out: the book (that) I read. If it is the subject, it must stay: the man who called.",
+   "vi": "Đại từ làm tân ngữ thì có thể bỏ: the book (that) I read. Làm chủ ngữ thì phải giữ: the man who called."
+  },
+  {
+   "en": "Whose shows possession; where = in which, for places.",
+   "vi": "Whose chỉ sự sở hữu; where dùng cho nơi chốn, nghĩa là in which."
+  },
+  {
+   "en": "Do not repeat the noun with it, him or them inside the clause.",
+   "vi": "Trong mệnh đề quan hệ không nhắc lại danh từ bằng it, him, them nữa."
+  }
+ ],
+ "examples": [
+  {
+   "text": "The woman who lives upstairs is a violinist.",
+   "vi": "Người phụ nữ sống ở tầng trên là nghệ sĩ vĩ cầm."
+  },
+  {
+   "text": "This is the photo that I told you about.",
+   "vi": "Đây là tấm ảnh tôi đã kể với bạn."
+  },
+  {
+   "text": "Students whose parents read to them learn words faster.",
+   "vi": "Những học sinh được cha mẹ đọc sách cho nghe thì học từ nhanh hơn."
+  },
+  {
+   "text": "The village where he was born no longer exists.",
+   "vi": "Ngôi làng nơi ông sinh ra nay không còn nữa."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "The book which I bought it is very good.",
+   "right": "The book which I bought is very good.",
+   "why": {
+    "en": "Which already stands for the book.",
+    "vi": "Which đã thay cho the book, không thêm it nữa."
+   }
+  },
+  {
+   "wrong": "The man lives next door is a doctor.",
+   "right": "The man who lives next door is a doctor.",
+   "why": {
+    "en": "The clause needs a subject: who.",
+    "vi": "Tiếng Việt nói \"người đàn ông sống cạnh nhà\" không cần từ nối, nhưng tiếng Anh phải có who làm chủ ngữ."
+   }
+  },
+  {
+   "wrong": "The girl which called you is my cousin.",
+   "right": "The girl who called you is my cousin.",
+   "why": {
+    "en": "Use who or that for people.",
+    "vi": "Nói về người thì dùng who hoặc that, không dùng which."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "GAP",
+   "prompt": "Do you know the boy ____ is standing by the door?",
+   "hint": "who / which / whose",
+   "answers": [
+    "who",
+    "that"
+   ],
+   "explain": {
+    "en": "A person as the subject of the clause: who or that.",
+    "vi": "Chỉ người và làm chủ ngữ của mệnh đề: dùng who hoặc that."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "An orphan is a child ____ parents have died.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "who his"
+   ],
+   "answers": [
+    "whose"
+   ],
+   "explain": {
+    "en": "The parents belong to the child, so whose is needed.",
+    "vi": "Cha mẹ \"của\" đứa trẻ, nên dùng whose."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "The film that we watched it last night was too long.",
+   "wrong": "watched it",
+   "answers": [
+    "watched"
+   ],
+   "explain": {
+    "en": "That already stands for the film; it repeats it.",
+    "vi": "That đã thay cho the film rồi, thêm it là thừa."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "This is the town ____ my grandparents met in 1960.",
+   "hint": "which / where / who",
+   "answers": [
+    "where",
+    "in which"
+   ],
+   "explain": {
+    "en": "The clause is complete without a subject or object, so we need a word for the place.",
+    "vi": "Mệnh đề sau đã đủ chủ ngữ và tân ngữ, chỉ thiếu nơi chốn nên dùng where."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "In which sentence can \"that\" be left out?",
+   "options": [
+    "The dog that bit me has been caught.",
+    "The cake that you made was delicious.",
+    "The train that leaves at six is always full.",
+    "People that sleep badly make more mistakes."
+   ],
+   "answers": [
+    "The cake that you made was delicious."
+   ],
+   "explain": {
+    "en": "Only here is that the object (you made the cake). In the others it is the subject.",
+    "vi": "Chỉ ở câu này that làm tân ngữ (you made the cake). Ở các câu còn lại nó là chủ ngữ nên không bỏ được."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "People live near airports often sleep badly.",
+   "wrong": "live",
+   "answers": [
+    "who live",
+    "that live",
+    "living"
+   ],
+   "explain": {
+    "en": "The noun people needs a relative pronoun before this verb; often sleep is the main verb.",
+    "vi": "Động từ chính của câu là often sleep, nên live phải nằm trong mệnh đề quan hệ, có who hoặc that đứng trước."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "The machine who makes the bread is broken.",
+   "wrong": "who",
+   "answers": [
+    "which",
+    "that"
+   ],
+   "explain": {
+    "en": "A machine is a thing: which or that.",
+    "vi": "Máy là đồ vật nên dùng which hoặc that."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which sentence is correct?",
+   "options": [
+    "The hotel where we stayed was near the beach.",
+    "The hotel where we stayed in it was near the beach.",
+    "The hotel which we stayed was near the beach.",
+    "The hotel we stayed was near the beach."
+   ],
+   "answers": [
+    "The hotel where we stayed was near the beach."
+   ],
+   "explain": {
+    "en": "Where = in which. With which, or with no pronoun, the preposition at or in must stay.",
+    "vi": "Where nghĩa là in which. Nếu dùng which hoặc bỏ đại từ thì phải giữ giới từ: which we stayed in."
+   }
+  }
+ ]
+}

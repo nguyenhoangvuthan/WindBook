@@ -1,0 +1,187 @@
+{
+ "id": "b1-05-passive-simple-tenses",
+ "level": "B1",
+ "title": {
+  "en": "The passive: simple tenses",
+  "vi": "Câu bị động ở các thì đơn"
+ },
+ "pattern": "S + am / is / are / was / were + V3 (+ by …)",
+ "rule": [
+  {
+   "en": "Use the passive when the action or its result matters more than who does it, or when we do not know who does it.",
+   "vi": "Dùng bị động khi hành động hay kết quả quan trọng hơn người làm, hoặc khi không biết ai làm."
+  },
+  {
+   "en": "Be shows the tense, and the main verb is always V3: is made, was made, will be made.",
+   "vi": "Động từ be mang thì của câu, còn động từ chính luôn ở dạng V3: is made, was made, will be made."
+  },
+  {
+   "en": "Add by only if the doer is important: The bridge was designed by a student.",
+   "vi": "Chỉ thêm by khi người thực hiện đáng được nhắc đến: The bridge was designed by a student."
+  },
+  {
+   "en": "Verbs without an object, such as happen, occur, rise, die and arrive, have no passive.",
+   "vi": "Những động từ không có tân ngữ như happen, occur, rise, die, arrive thì không có dạng bị động."
+  }
+ ],
+ "examples": [
+  {
+   "text": "Coffee is grown in the Central Highlands.",
+   "vi": "Cà phê được trồng ở Tây Nguyên."
+  },
+  {
+   "text": "The old theatre was built in 1911.",
+   "vi": "Nhà hát cũ được xây năm 1911."
+  },
+  {
+   "text": "These letters were written by a prisoner.",
+   "vi": "Những bức thư này do một người tù viết."
+  },
+  {
+   "text": "The results will be published in May.",
+   "vi": "Kết quả sẽ được công bố vào tháng Năm."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "The house built in 1950.",
+   "right": "The house was built in 1950.",
+   "why": {
+    "en": "Without was the sentence has no main verb.",
+    "vi": "Tiếng Việt nói \"ngôi nhà xây năm 1950\" không cần \"được\", nhưng tiếng Anh thiếu was là thiếu động từ chính."
+   }
+  },
+  {
+   "wrong": "The accident was happened at noon.",
+   "right": "The accident happened at noon.",
+   "why": {
+    "en": "Happen has no object, so it has no passive.",
+    "vi": "Happen không có tân ngữ nên không chia bị động, dù tiếng Việt nói \"bị xảy ra\"."
+   }
+  },
+  {
+   "wrong": "The window was broke by a ball.",
+   "right": "The window was broken by a ball.",
+   "why": {
+    "en": "The passive needs V3, not V2.",
+    "vi": "Bị động cần V3 (broken), không dùng V2 (broke)."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "GAP",
+   "prompt": "Rice ____ in more than one hundred countries today.",
+   "hint": "grow",
+   "answers": [
+    "is grown"
+   ],
+   "explain": {
+    "en": "Present passive: is + V3. Rice is uncountable and singular.",
+    "vi": "Bị động ở hiện tại: is + V3. Rice không đếm được nên đi với is."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "This novel wrote in 1920 by an unknown author.",
+   "wrong": "wrote",
+   "answers": [
+    "was written"
+   ],
+   "explain": {
+    "en": "The novel did not write; somebody wrote it.",
+    "vi": "Cuốn tiểu thuyết không tự viết, nó \"được viết\", nên dùng was written."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "The earthquake ____ early in the morning.",
+   "options": [
+    "was occurred",
+    "is occurred",
+    "has been occurred",
+    "occurred"
+   ],
+   "answers": [
+    "occurred"
+   ],
+   "explain": {
+    "en": "Occur has no object and no passive.",
+    "vi": "Occur không có tân ngữ nên không có dạng bị động."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "The injured climbers ____ to hospital by helicopter last night.",
+   "hint": "take",
+   "answers": [
+    "were taken"
+   ],
+   "explain": {
+    "en": "Past passive with a plural subject: were + V3.",
+    "vi": "Bị động ở quá khứ, chủ ngữ số nhiều: were + V3."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which sentence is best when nobody knows who did it?",
+   "options": [
+    "My bicycle stole yesterday.",
+    "My bicycle was stolen yesterday.",
+    "My bicycle was stole yesterday.",
+    "My bicycle has stolen yesterday."
+   ],
+   "answers": [
+    "My bicycle was stolen yesterday."
+   ],
+   "explain": {
+    "en": "The doer is unknown, so use the passive: was + V3.",
+    "vi": "Không biết ai lấy nên dùng bị động: was + V3 (stolen)."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "The new rules will announce on Monday.",
+   "wrong": "will announce",
+   "answers": [
+    "will be announced",
+    "are going to be announced",
+    "are being announced",
+    "are to be announced"
+   ],
+   "explain": {
+    "en": "Rules are announced by somebody: will be + V3.",
+    "vi": "Quy định là thứ \"được công bố\" nên dùng will be + V3."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "English is speak in many hotels here.",
+   "wrong": "is speak",
+   "answers": [
+    "is spoken"
+   ],
+   "explain": {
+    "en": "After be the passive needs V3.",
+    "vi": "Sau be trong câu bị động phải là V3."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "\"They clean the pool every morning.\" Choose the passive.",
+   "options": [
+    "The pool is cleaned every morning.",
+    "The pool is cleaning every morning.",
+    "The pool was cleaned every morning.",
+    "The pool cleaned every morning."
+   ],
+   "answers": [
+    "The pool is cleaned every morning."
+   ],
+   "explain": {
+    "en": "The tense stays the same: present simple becomes is + V3.",
+    "vi": "Giữ nguyên thì của câu gốc: hiện tại đơn thành is + V3."
+   }
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "id": "b2-03-reporting-verbs-and-reported-speech",
+ "level": "B2",
+ "title": {
+  "en": "Reporting verbs and reported speech",
+  "vi": "Động từ tường thuật và câu gián tiếp"
+ },
+ "pattern": "say (that) · tell sb (that) · advise sb to V · suggest V-ing · deny V-ing",
+ "rule": [
+  {
+   "en": "After a past reporting verb the tense usually moves one step back: \"I am tired\" becomes She said she was tired; \"I will come\" becomes He said he would come.",
+   "vi": "Khi động từ tường thuật ở quá khứ, thì trong câu thường lùi một bậc: \"I am tired\" thành She said she was tired; \"I will come\" thành He said he would come."
+  },
+  {
+   "en": "A reported question has the word order of a statement and no question mark: She asked where I lived.",
+   "vi": "Câu hỏi gián tiếp dùng trật tự câu kể, không đảo và không có dấu hỏi: She asked where I lived."
+  },
+  {
+   "en": "Each verb has its own pattern. Somebody + to V: advise, warn, urge, persuade. V-ing: suggest, deny, admit, recommend. That-clause: claim, argue, admit, suggest, recommend.",
+   "vi": "Mỗi động từ có mẫu riêng. Đi với người + to V: advise, warn, urge, persuade. Đi với V-ing: suggest, deny, admit, recommend. Đi với that: claim, argue, admit, suggest, recommend."
+  }
+ ],
+ "examples": [
+  {
+   "text": "The minister said that taxes would not rise.",
+   "vi": "Bộ trưởng nói rằng thuế sẽ không tăng."
+  },
+  {
+   "text": "They asked us how long we had been waiting.",
+   "vi": "Họ hỏi chúng tôi đã chờ bao lâu rồi."
+  },
+  {
+   "text": "The doctor advised him to drink less coffee.",
+   "vi": "Bác sĩ khuyên anh ấy uống ít cà phê lại."
+  },
+  {
+   "text": "Some critics argue that exams measure only memory.",
+   "vi": "Một số người phản đối cho rằng thi cử chỉ đo được trí nhớ."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "She said me that she was busy.",
+   "right": "She told me that she was busy.",
+   "why": {
+    "en": "Say does not take a person directly; tell does.",
+    "vi": "Say không đi thẳng với người nghe; muốn nêu người nghe thì dùng tell me hoặc said to me."
+   }
+  },
+  {
+   "wrong": "He asked me where did I live.",
+   "right": "He asked me where I lived.",
+   "why": {
+    "en": "No inversion in a reported question.",
+    "vi": "Câu hỏi gián tiếp không đảo trợ động từ."
+   }
+  },
+  {
+   "wrong": "He suggested me to take a taxi.",
+   "right": "He suggested taking a taxi.",
+   "why": {
+    "en": "Suggest takes V-ing or a that-clause, never somebody to do something.",
+    "vi": "Suggest đi với V-ing hoặc mệnh đề that, không dùng mẫu suggest sb to V dù tiếng Việt nói \"đề nghị tôi đi\"."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "CORRECT",
+   "prompt": "The guide said us to stay on the path.",
+   "wrong": "said",
+   "answers": [
+    "told",
+    "asked",
+    "advised",
+    "warned",
+    "urged"
+   ],
+   "explain": {
+    "en": "Say cannot take a person and to + verb; tell can.",
+    "vi": "Say không dùng được với mẫu người + to V; tell thì được."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "\"I will call you tomorrow.\" She said that she ____ me the next day.",
+   "hint": "call",
+   "answers": [
+    "would call",
+    "was going to call"
+   ],
+   "explain": {
+    "en": "Will moves back to would after a past reporting verb.",
+    "vi": "Sau động từ tường thuật ở quá khứ, will lùi thành would."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "The tourist asked me ____.",
+   "options": [
+    "where was the station",
+    "where is the station",
+    "where the station was",
+    "that where the station was"
+   ],
+   "answers": [
+    "where the station was"
+   ],
+   "explain": {
+    "en": "A reported question keeps the order subject + verb.",
+    "vi": "Câu hỏi gián tiếp giữ trật tự chủ ngữ + động từ."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "The lawyer suggested him to sign the contract.",
+   "wrong": "him to sign",
+   "answers": [
+    "signing",
+    "that he sign",
+    "that he should sign",
+    "he sign",
+    "he should sign",
+    "that he signed"
+   ],
+   "explain": {
+    "en": "Suggest takes V-ing or a that-clause.",
+    "vi": "Suggest đi với V-ing hoặc mệnh đề that."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "The driver denied ____ the red light.",
+   "hint": "see",
+   "answers": [
+    "seeing",
+    "having seen",
+    "that he had seen",
+    "that he saw",
+    "he had seen"
+   ],
+   "explain": {
+    "en": "Deny takes V-ing or a that-clause, not to + verb.",
+    "vi": "Deny đi với V-ing hoặc mệnh đề that, không đi với to V."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which verb fits? \"The report ____ that sea levels are rising faster than expected.\"",
+   "options": [
+    "tells",
+    "claims",
+    "urges",
+    "persuades"
+   ],
+   "answers": [
+    "claims"
+   ],
+   "explain": {
+    "en": "Claim takes a that-clause directly. Tell, urge and persuade need a person.",
+    "vi": "Claim đi thẳng với mệnh đề that. Tell, urge và persuade phải có người đi kèm."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "They warned us ____ in the river after rain.",
+   "hint": "not / swim",
+   "answers": [
+    "not to swim"
+   ],
+   "explain": {
+    "en": "Warn somebody not to do something.",
+    "vi": "Mẫu câu: warn sb not to V."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "He wanted to know if did I speak French.",
+   "wrong": "did I speak",
+   "answers": [
+    "I spoke",
+    "I could speak"
+   ],
+   "explain": {
+    "en": "No did and no inversion after if; the tense moves back.",
+    "vi": "Sau if không dùng did, không đảo; động từ lùi về quá khứ."
+   }
+  }
+ ]
+}

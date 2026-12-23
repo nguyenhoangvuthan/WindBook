@@ -1,0 +1,184 @@
+{
+ "id": "c1-04-nominalisation",
+ "level": "C1",
+ "title": {
+  "en": "Nominalisation",
+  "vi": "Danh hóa"
+ },
+ "pattern": "verb / adjective → noun: decide → decision, able → ability",
+ "rule": [
+  {
+   "en": "Academic English often turns a verb or an adjective into a noun: The city grew rapidly → The rapid growth of the city.",
+   "vi": "Tiếng Anh học thuật hay biến động từ hoặc tính từ thành danh từ: The city grew rapidly → The rapid growth of the city."
+  },
+  {
+   "en": "The noun can then become the subject of a new sentence and carry the argument further: The river flooded. The flooding destroyed crops.",
+   "vi": "Danh từ đó có thể làm chủ ngữ cho câu sau để mạch lập luận nối tiếp: The river flooded. The flooding destroyed crops."
+  },
+  {
+   "en": "When the verb becomes a noun, its adverb becomes an adjective, and its object usually takes of.",
+   "vi": "Động từ thành danh từ thì trạng từ đi kèm phải thành tính từ, còn tân ngữ thường có of đứng trước."
+  },
+  {
+   "en": "Do not overdo it. Several such nouns in a row make a sentence heavy; a verb is often clearer.",
+   "vi": "Đừng lạm dụng: nhiều danh từ như vậy đi liền nhau sẽ làm câu nặng nề. Nhiều khi dùng động từ lại rõ hơn."
+  }
+ ],
+ "examples": [
+  {
+   "text": "The rapid growth of the city created a shortage of housing.",
+   "vi": "Thành phố phát triển nhanh đã gây ra tình trạng thiếu nhà ở."
+  },
+  {
+   "text": "Her refusal to answer raised doubts.",
+   "vi": "Việc cô ấy không chịu trả lời làm nảy sinh nghi ngờ."
+  },
+  {
+   "text": "The discovery of oil changed the region within ten years.",
+   "vi": "Việc phát hiện ra dầu mỏ đã làm vùng này thay đổi chỉ trong mười năm."
+  },
+  {
+   "text": "There has been a sharp decline in the number of bees.",
+   "vi": "Số lượng ong đã giảm mạnh."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "The quickly growth of tourism causes problems.",
+   "right": "The quick growth of tourism causes problems.",
+   "why": {
+    "en": "Growth is a noun, so it takes an adjective.",
+    "vi": "Growth là danh từ nên đi với tính từ quick, không đi với trạng từ quickly."
+   }
+  },
+  {
+   "wrong": "The destroy of the forest was fast.",
+   "right": "The destruction of the forest was fast.",
+   "why": {
+    "en": "Destroy is a verb; the noun is destruction.",
+    "vi": "Tiếng Việt thêm \"sự\", \"việc\" là thành danh từ; tiếng Anh phải đổi hẳn dạng từ."
+   }
+  },
+  {
+   "wrong": "The increase of population is a problem.",
+   "right": "The increase in population is a problem.",
+   "why": {
+    "en": "Increase, decrease, rise and fall take in before the thing that changes.",
+    "vi": "Increase, decrease, rise, fall đi với in trước thứ thay đổi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "GAP",
+   "prompt": "The ____ of the new vaccine took less than a year.",
+   "hint": "develop",
+   "answers": [
+    "development"
+   ],
+   "explain": {
+    "en": "After the and before of we need the noun.",
+    "vi": "Đứng sau the và trước of phải là danh từ: development."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "The suddenly closure of the factory shocked the town.",
+   "wrong": "suddenly",
+   "answers": [
+    "sudden"
+   ],
+   "explain": {
+    "en": "Closure is a noun, so the adverb becomes an adjective.",
+    "vi": "Closure là danh từ nên phải dùng tính từ sudden."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "\"Prices rose sharply. This surprised economists.\" Which sentence joins the two ideas best?",
+   "options": [
+    "The sharply rise of prices surprised economists.",
+    "The sharp rise in prices surprised economists.",
+    "The sharp rising prices it surprised economists.",
+    "Prices sharp rise surprised economists."
+   ],
+   "answers": [
+    "The sharp rise in prices surprised economists."
+   ],
+   "explain": {
+    "en": "Rise is now a noun with an adjective before it and in after it.",
+    "vi": "Rise thành danh từ: trước nó là tính từ sharp, sau nó là in."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "Scientists were surprised by the ____ of the birds to find their way in the dark.",
+   "hint": "able",
+   "answers": [
+    "ability"
+   ],
+   "explain": {
+    "en": "Able becomes the noun ability.",
+    "vi": "Tính từ able chuyển thành danh từ ability."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "There was a steady decrease of the number of smokers.",
+   "wrong": "of the number",
+   "answers": [
+    "in the number"
+   ],
+   "explain": {
+    "en": "Decrease takes in before the thing that changes.",
+    "vi": "Decrease đi với in trước thứ thay đổi."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "The committee's ____ to close the library was announced on Friday.",
+   "hint": "decide",
+   "answers": [
+    "decision"
+   ],
+   "explain": {
+    "en": "Decide becomes decision; to + verb stays.",
+    "vi": "Decide chuyển thành decision; phần to + động từ giữ nguyên."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "\"The government failed to act.\" Which noun phrase says the same?",
+   "options": [
+    "the failing government act",
+    "the government of failure to act",
+    "the failure of the government to act",
+    "the failed of the government to act"
+   ],
+   "answers": [
+    "the failure of the government to act"
+   ],
+   "explain": {
+    "en": "The verb fail becomes failure, its subject takes of, and to act stays.",
+    "vi": "Động từ fail thành failure, chủ ngữ đứng sau of, còn to act giữ nguyên."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which sentence is the clearest?",
+   "options": [
+    "We analysed the results and found an error.",
+    "The performance of an analysis of the results led to the finding of an error.",
+    "The analysis performance of the results resulted in an error finding.",
+    "An error was the finding of the performance of our analysis."
+   ],
+   "answers": [
+    "We analysed the results and found an error."
+   ],
+   "explain": {
+    "en": "Too many nouns hide who did what. Two plain verbs are better here.",
+    "vi": "Quá nhiều danh từ làm mờ đi ai làm gì. Ở đây hai động từ đơn giản rõ hơn nhiều."
+   }
+  }
+ ]
+}

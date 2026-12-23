@@ -1,0 +1,188 @@
+{
+ "id": "b1-02-articles-and-countable-nouns",
+ "level": "B1",
+ "title": {
+  "en": "Articles and countable nouns",
+  "vi": "Mạo từ và danh từ đếm được"
+ },
+ "pattern": "a / an + 1 · the + known · Ø + plural / uncountable",
+ "rule": [
+  {
+   "en": "A singular countable noun never stands alone: it needs a, an, the, my, this or a similar word.",
+   "vi": "Danh từ đếm được số ít không bao giờ đứng một mình: trước nó phải có a, an, the, my, this hoặc từ tương tự. Tiếng Việt nói \"tôi mua xe\" được, tiếng Anh thì không."
+  },
+  {
+   "en": "Use a / an when you mention one thing for the first time, and the when both sides know which one is meant.",
+   "vi": "Dùng a / an khi nhắc đến một thứ lần đầu; dùng the khi người nghe đã biết là thứ nào."
+  },
+  {
+   "en": "Use no article for plurals and uncountable nouns in general: Dogs need exercise. Water is precious.",
+   "vi": "Nói chung chung về cả loài, cả loại thì danh từ số nhiều và danh từ không đếm được không cần mạo từ: Dogs need exercise. Water is precious."
+  },
+  {
+   "en": "Information, advice, furniture, equipment, homework, luggage and research are uncountable: no a, no -s.",
+   "vi": "Information, advice, furniture, equipment, homework, luggage, research là danh từ không đếm được: không dùng a, không thêm -s."
+  }
+ ],
+ "examples": [
+  {
+   "text": "I bought a bicycle last week. The bicycle is already broken.",
+   "vi": "Tuần trước tôi mua một chiếc xe đạp. Chiếc xe ấy đã hỏng rồi."
+  },
+  {
+   "text": "Children learn languages faster than adults.",
+   "vi": "Trẻ em học ngôn ngữ nhanh hơn người lớn."
+  },
+  {
+   "text": "She gave me some useful advice.",
+   "vi": "Cô ấy cho tôi vài lời khuyên hữu ích."
+  },
+  {
+   "text": "He is an engineer in a small factory.",
+   "vi": "Anh ấy là kỹ sư ở một nhà máy nhỏ."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "My sister is teacher.",
+   "right": "My sister is a teacher.",
+   "why": {
+    "en": "A job is a singular countable noun here, so it needs a.",
+    "vi": "Tiếng Việt nói \"chị tôi là giáo viên\", nhưng teacher đếm được và ở số ít nên phải có a."
+   }
+  },
+  {
+   "wrong": "I need an advice about my homeworks.",
+   "right": "I need some advice about my homework.",
+   "why": {
+    "en": "Advice and homework are uncountable.",
+    "vi": "Advice và homework không đếm được, nên không dùng an và không thêm -s."
+   }
+  },
+  {
+   "wrong": "The life is short.",
+   "right": "Life is short.",
+   "why": {
+    "en": "Life in general takes no article.",
+    "vi": "Nói về cuộc đời nói chung thì không dùng the."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "GAP",
+   "prompt": "My brother is ____ in a children's hospital.",
+   "hint": "nurse",
+   "answers": [
+    "a nurse"
+   ],
+   "explain": {
+    "en": "A job in the singular needs a.",
+    "vi": "Nghề nghiệp ở số ít phải có mạo từ a."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "We saw a small house by the river. ____ had no windows.",
+   "options": [
+    "A house",
+    "The house",
+    "House",
+    "Houses"
+   ],
+   "answers": [
+    "The house"
+   ],
+   "explain": {
+    "en": "The house was mentioned in the sentence before, so both sides know which one.",
+    "vi": "Ngôi nhà đã được nhắc ở câu trước nên người đọc biết là nhà nào, vì thế dùng the."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "She gave me many informations about the course.",
+   "wrong": "many informations",
+   "answers": [
+    "a lot of information",
+    "lots of information",
+    "much information",
+    "plenty of information",
+    "some information"
+   ],
+   "explain": {
+    "en": "Information is uncountable: no plural -s and no many.",
+    "vi": "Information không đếm được: không thêm -s và không đi với many."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which sentence correctly describes teenagers and adults in general?",
+   "options": [
+    "The teenagers need more sleep than the adults.",
+    "Teenager needs more sleep than adult.",
+    "Teenagers need more sleep than adults.",
+    "Teenagers need more sleeps than adults."
+   ],
+   "answers": [
+    "Teenagers need more sleep than adults."
+   ],
+   "explain": {
+    "en": "Teenagers and adults in general take no article; sleep is uncountable here.",
+    "vi": "Nói về thiếu niên và người lớn nói chung thì dùng số nhiều, không mạo từ; sleep ở đây không đếm được."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "It took us ____ to cross the lake.",
+   "hint": "a / an / the + hour",
+   "answers": [
+    "an hour"
+   ],
+   "explain": {
+    "en": "Hour begins with a vowel sound because the h is silent.",
+    "vi": "Chữ h trong hour là âm câm, từ này bắt đầu bằng nguyên âm nên dùng an."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "He opened a door and found dog asleep on the floor.",
+   "wrong": "dog",
+   "answers": [
+    "a dog"
+   ],
+   "explain": {
+    "en": "Dog is singular, countable and new in the story.",
+    "vi": "Dog là danh từ đếm được, số ít, và mới xuất hiện lần đầu nên cần a."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "The museum spent a lot of money on ____.",
+   "options": [
+    "new equipment",
+    "new equipments",
+    "a new equipment",
+    "many new equipment"
+   ],
+   "answers": [
+    "new equipment"
+   ],
+   "explain": {
+    "en": "Equipment is uncountable: no a, no -s, no many.",
+    "vi": "Equipment không đếm được: không dùng a, không thêm -s, không đi với many."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "The happiness cannot be bought with money.",
+   "wrong": "The happiness",
+   "answers": [
+    "Happiness"
+   ],
+   "explain": {
+    "en": "Happiness in general takes no article.",
+    "vi": "Nói về hạnh phúc nói chung thì không dùng the."
+   }
+  }
+ ]
+}

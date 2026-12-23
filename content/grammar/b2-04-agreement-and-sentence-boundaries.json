@@ -1,0 +1,188 @@
+{
+ "id": "b2-04-agreement-and-sentence-boundaries",
+ "level": "B2",
+ "title": {
+  "en": "Agreement and sentence boundaries",
+  "vi": "Hòa hợp chủ vị và ranh giới câu"
+ },
+ "pattern": "one subject + one finite verb · clause + connector + clause",
+ "rule": [
+  {
+   "en": "The verb agrees with the head of the subject, not with the nearest noun: The price of these books is high.",
+   "vi": "Động từ chia theo danh từ chính của chủ ngữ, không theo danh từ đứng gần nó nhất: The price of these books is high."
+  },
+  {
+   "en": "Each, every, everyone and one of the … take a singular verb. A number of … is plural; the number of … is singular.",
+   "vi": "Each, every, everyone, one of the … đi với động từ số ít. A number of … là số nhiều; the number of … là số ít."
+  },
+  {
+   "en": "Every sentence needs a subject and one main verb. Two sentences cannot be joined by a comma alone: use a full stop, a semicolon or a conjunction.",
+   "vi": "Câu nào cũng cần chủ ngữ và một động từ chính. Không được nối hai câu chỉ bằng dấu phẩy: phải dùng dấu chấm, dấu chấm phẩy hoặc liên từ."
+  },
+  {
+   "en": "A clause that begins with because, although, which or when is not a sentence by itself.",
+   "vi": "Mệnh đề mở đầu bằng because, although, which, when chưa phải là một câu trọn vẹn."
+  }
+ ],
+ "examples": [
+  {
+   "text": "The number of students who work part-time has grown.",
+   "vi": "Số sinh viên đi làm thêm đã tăng lên."
+  },
+  {
+   "text": "A number of students were late.",
+   "vi": "Một số sinh viên đã đến muộn."
+  },
+  {
+   "text": "One of the oldest trees in the park is dying.",
+   "vi": "Một trong những cây già nhất công viên đang chết dần."
+  },
+  {
+   "text": "The shop was closed, so we went home.",
+   "vi": "Cửa hàng đóng cửa nên chúng tôi về nhà."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "The quality of the photos are poor.",
+   "right": "The quality of the photos is poor.",
+   "why": {
+    "en": "The head of the subject is quality, not photos.",
+    "vi": "Danh từ chính là quality (số ít), không phải photos."
+   }
+  },
+  {
+   "wrong": "She very tired after the trip.",
+   "right": "She was very tired after the trip.",
+   "why": {
+    "en": "An adjective needs be; it cannot be the verb.",
+    "vi": "Tiếng Việt nói \"cô ấy rất mệt\", tính từ đứng làm vị ngữ được. Tiếng Anh phải có động từ be."
+   }
+  },
+  {
+   "wrong": "It was raining, we stayed at home.",
+   "right": "It was raining, so we stayed at home.",
+   "why": {
+    "en": "A comma alone cannot join two sentences.",
+    "vi": "Tiếng Việt nối hai câu bằng dấu phẩy được, còn tiếng Anh cần thêm liên từ hoặc dùng dấu chấm."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "GAP",
+   "prompt": "The cost of repairing old buildings ____ often higher than people expect.",
+   "hint": "be, present tense",
+   "answers": [
+    "is"
+   ],
+   "explain": {
+    "en": "The head of the subject is cost, which is singular.",
+    "vi": "Danh từ chính là cost (số ít), không phải buildings."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "One of my friends have moved to Canada.",
+   "wrong": "have moved",
+   "answers": [
+    "has moved",
+    "moved",
+    "is moving"
+   ],
+   "explain": {
+    "en": "One of … is about one person, so the verb is singular.",
+    "vi": "One of … nói về một người nên động từ chia số ít."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which sentence is correct?",
+   "options": [
+    "The film was long, nobody left.",
+    "The film was long, but nobody left.",
+    "The film was long nobody left.",
+    "The film long, but nobody left."
+   ],
+   "answers": [
+    "The film was long, but nobody left."
+   ],
+   "explain": {
+    "en": "Two clauses need a connector, and each needs a verb.",
+    "vi": "Hai mệnh đề cần có từ nối, và mệnh đề nào cũng phải có động từ."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "The number of electric cars ____ doubled since 2020.",
+   "hint": "have",
+   "answers": [
+    "has"
+   ],
+   "explain": {
+    "en": "The number of … is singular. A number of … would be plural.",
+    "vi": "The number of … là số ít. A number of … mới là số nhiều."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which is a complete sentence?",
+   "options": [
+    "Because all flights were cancelled by the storm.",
+    "Which caused all flights to be cancelled.",
+    "Because of the storm, all flights were cancelled.",
+    "All flights cancelled because of the storm yesterday."
+   ],
+   "answers": [
+    "Because of the storm, all flights were cancelled."
+   ],
+   "explain": {
+    "en": "It has a subject (all flights) and a main verb (were cancelled).",
+    "vi": "Câu này có chủ ngữ (all flights) và động từ chính (were cancelled). Các câu kia hoặc chỉ là mệnh đề phụ, hoặc thiếu were."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "The streets very crowded during the festival last week.",
+   "wrong": "very crowded",
+   "answers": [
+    "were very crowded",
+    "got very crowded",
+    "became very crowded"
+   ],
+   "explain": {
+    "en": "Crowded is an adjective here, so the sentence needs were.",
+    "vi": "Crowded là tính từ nên phải có were mới thành câu."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "Everyone in the two villages know this story.",
+   "wrong": "know",
+   "answers": [
+    "knows"
+   ],
+   "explain": {
+    "en": "Everyone is singular, whatever stands between it and the verb.",
+    "vi": "Everyone luôn là số ít, dù giữa nó và động từ có danh từ số nhiều."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "How can you join these correctly? \"The bridge is old. It is still safe.\"",
+   "options": [
+    "The bridge is old; however, it is still safe.",
+    "The bridge is old, however it is still safe.",
+    "The bridge is old however, it is still safe.",
+    "The bridge is old, it is however still safe."
+   ],
+   "answers": [
+    "The bridge is old; however, it is still safe."
+   ],
+   "explain": {
+    "en": "However is an adverb and cannot join two sentences; use a semicolon or a full stop before it.",
+    "vi": "However là trạng từ, không nối được hai câu; trước nó phải là dấu chấm phẩy hoặc dấu chấm."
+   }
+  }
+ ]
+}

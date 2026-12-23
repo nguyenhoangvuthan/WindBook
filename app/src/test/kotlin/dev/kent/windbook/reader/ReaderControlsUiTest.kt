@@ -237,4 +237,23 @@ class ReaderControlsUiTest {
         compose.onNodeWithText("Use phone brightness").assertIsDisplayed()
         compose.onNodeWithContentDescription("Brightness").assertIsDisplayed()
     }
+
+    private fun phoneLight(value: Int)=android.provider.Settings.System.putInt(
+        org.robolectric.RuntimeEnvironment.getApplication().contentResolver,android.provider.Settings.System.SCREEN_BRIGHTNESS,value)
+    private fun sliderAt()=compose.onNodeWithContentDescription("Brightness").fetchSemanticsNode()
+        .config[androidx.compose.ui.semantics.SemanticsProperties.ProgressBarRangeInfo].current
+
+    @Test fun whileThePhoneDecidesTheSliderShowsThePhonesLight() {
+        phoneLight(255)
+        val changes=mutableListOf<dev.kent.windbook.core.model.ReaderBrightness>()
+        sheet(auto.copy(level=0)) {value,_->changes+=value}
+        assertEquals("not the darkest level kept from last night",100f,sliderAt(),0f)
+        compose.onNodeWithText("Use phone brightness").performScrollTo().performClick()
+        assertEquals("taking over changes nothing until the slider moves",listOf(auto.copy(followPhone=false,level=100)),changes)
+    }
+    @Test fun theReadersOwnLevelIsShownAsItIs() {
+        phoneLight(255)
+        sheet(auto.copy(followPhone=false,level=10))
+        assertEquals(10f,sliderAt(),0f)
+    }
 }

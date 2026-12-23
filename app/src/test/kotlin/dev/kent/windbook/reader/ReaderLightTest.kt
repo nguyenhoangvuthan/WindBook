@@ -71,4 +71,26 @@ class ReaderLightTest {
         compose.setContent { ReaderLight(bright) }
         compose.onNodeWithTag(READER_DIM_TAG).assertDoesNotExist()
     }
+
+    private val darkIcons get() = compose.runOnIdle {
+        androidx.core.view.WindowCompat.getInsetsController(compose.activity.window, compose.activity.window.decorView).isAppearanceLightStatusBars
+    }
+
+    @Test fun statusIconsSuitThePageAndGoBackWithTheReader() {
+        var readers by mutableStateOf(listOf("a"))
+        var page by mutableStateOf<Int?>(0xFF211D19.toInt())
+        compose.setContent { readers.forEach { key(it) { ReaderStatusIcons(page) } } }
+        assertEquals("light icons on a dark page", false, darkIcons)
+        compose.runOnIdle { page = 0xFFFAF4E8.toInt() }
+        assertEquals(true, darkIcons)
+        compose.runOnIdle { page = 0xFF000000.toInt() }
+        compose.runOnIdle { readers = listOf("a", "b") }
+        compose.runOnIdle { readers = listOf("b") }
+        assertEquals("the reader that leaves does not undo the one that stays", false, darkIcons)
+        compose.runOnIdle { page = null }
+        assertEquals("no page colour: the app's own light theme", true, darkIcons)
+        compose.runOnIdle { page = 0xFF000000.toInt() }
+        compose.runOnIdle { readers = emptyList() }
+        assertEquals(true, darkIcons)
+    }
 }

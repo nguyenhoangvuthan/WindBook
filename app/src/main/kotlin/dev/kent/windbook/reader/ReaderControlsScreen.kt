@@ -27,11 +27,15 @@ import dev.kent.windbook.core.data.db.BookmarkEntity
 import dev.kent.windbook.reader.pdf.*
 import kotlinx.coroutines.launch
 
+@Composable
+internal fun readerControls(bookId: String): ReaderControlsViewModel =
+    hiltViewModel<ReaderControlsViewModel,ReaderControlsViewModel.Factory>(key="controls:$bookId",creationCallback={it.create(bookId)})
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 internal fun ReaderReadyScreen(bookId: String,current: ReaderUiState.Ready,reader: ReaderViewModel,onBack: ()->Unit,
     annotationId: String?,revealRequestId: String?,onEncoding: ()->Unit) {
-    val controls=hiltViewModel<ReaderControlsViewModel,ReaderControlsViewModel.Factory>(key="controls:$bookId",creationCallback={it.create(bookId)})
+    val controls=readerControls(bookId)
     val overlay by reader.overlayVisible.collectAsStateWithLifecycle()
     val progression by reader.progression.collectAsStateWithLifecycle()
     val visibleLocator by reader.currentLocator.collectAsStateWithLifecycle()

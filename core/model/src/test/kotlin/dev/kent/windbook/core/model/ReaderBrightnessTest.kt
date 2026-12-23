@@ -39,4 +39,11 @@ class ReaderBrightnessTest {
         assertEquals(ReaderBrightness(false, 0).dim, ReaderBrightness(false, -5).dim, 0f)
         assertEquals(1f, ReaderBrightness(false, 500).window!!, 0f)
     }
+
+    /** The slider shows the phone's own light while it decides, and never "darkest" for a phone at its minimum. */
+    @Test fun thePhonesLightHasItsPlaceOnTheSlider() {
+        for (level in 25..100) assertEquals(level, ReaderBrightness.levelOf(ReaderBrightness(false, level).window!!))
+        assertEquals(25, ReaderBrightness.levelOf(0f))
+        assertEquals(100, ReaderBrightness.levelOf(1f))
+    }
 }

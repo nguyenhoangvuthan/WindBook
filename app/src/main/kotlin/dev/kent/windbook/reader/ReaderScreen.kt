@@ -125,7 +125,9 @@ fun ReaderRoute(bookId: String, onBack: () -> Unit, onReplaceReader: (String) ->
         text = { TextEncodingChoices { encodingPicker = false; viewModel.chooseTextEncoding(it) } },
         confirmButton = { TextButton(onClick = { encodingPicker = false }) { Text(stringResource(R.string.reader_encoding_cancel)) } },
     )
-    ReaderViewport {
+    val page = readerPageColor(bookId, state)
+    ReaderStatusIcons(page)
+    ReaderViewport(background = page?.let { Color(it) } ?: MaterialTheme.colorScheme.background) {
         when (val current = state) {
             ReaderUiState.Loading -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
             is ReaderUiState.Error -> ReaderErrorScreen(
@@ -158,15 +160,27 @@ fun ReaderRoute(bookId: String, onBack: () -> Unit, onReplaceReader: (String) ->
     ReaderLight(light)
 }
 
-/** Reserve real system-bar and camera bounds once for every reader state and format. */
+/** The page colour of an open EPUB or TXT book; null for a PDF and for the screens before a book is open. */
+@Composable
+private fun readerPageColor(bookId: String, state: ReaderUiState): Int? {
+    if (state !is ReaderUiState.Ready || state.session is PdfSession) return null
+    val typography by readerControls(bookId).typography.collectAsStateWithLifecycle()
+    return readerPageBackground(typography, isSystemInDarkTheme())
+}
+
+/**
+ * Reserve real system-bar and camera bounds once for every reader state and format. [background] also fills
+ * the strip behind the status bar.
+ */
 @Composable
 internal fun ReaderViewport(
     insets: WindowInsets = WindowInsets.safeDrawing,
+    background: Color = MaterialTheme.colorScheme.background,
     content: @Composable () -> Unit,
 ) {
     Box(
         Modifier.fillMaxSize()
-            .background(MaterialTheme.colorScheme.background)
+            .background(background)
             .windowInsetsPadding(insets),
     ) { content() }
 }

@@ -99,7 +99,7 @@ internal fun ReaderTypographySheet(book: ReaderTypography,global: ReaderTypograp
             if(!globalOnly && pagesLeft!=null) {
                 HorizontalDivider()
                 Row(Modifier.fillMaxWidth().heightIn(min=48.dp).toggleable(value=pagesLeft,role=Role.Switch,onValueChange=onPagesLeft),verticalAlignment=Alignment.CenterVertically) {
-                    Text(stringResource(R.string.reader_show_pages_left),Modifier.weight(1f))
+                    Text(stringResource(R.string.reader_show_pages_left),Modifier.weight(1f).padding(end=16.dp))
                     Switch(checked=pagesLeft,onCheckedChange=null)
                 }
             }

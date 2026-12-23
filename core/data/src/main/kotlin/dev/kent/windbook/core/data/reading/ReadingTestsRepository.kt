@@ -91,11 +91,19 @@ class ReadingTestsRepository(private val db: ReadingTestsDatabase, private val c
     }
 
     /** Saves one answer; a blank one is removed. Nothing changes after the attempt was submitted or its hour ran out. */
-    suspend fun answer(attemptId: String, questionId: String, value: String) {
+    suspend fun answer(attemptId: String, questionId: String, value: String) = answer(attemptId, mapOf(questionId to value))
+
+    suspend fun answer(attemptId: String, answers: Map<String, String>) {
         db.withWriteTransaction {
             val attempt = dao.findAttempt(attemptId) ?: return@withWriteTransaction
             if (attempt.submittedAt != null) return@withWriteTransaction
             if (attempt.scope == Scope.Full.encode() && remainingMillis(attempt.startedAt, clock()) == 0L) return@withWriteTransaction
+            write(attemptId, answers)
+        }
+    }
+
+    private suspend fun write(attemptId: String, answers: Map<String, String>) {
+        for ((questionId, value) in answers) {
             if (value.isBlank()) dao.deleteAnswer(attemptId, questionId)
             else dao.upsertAnswer(AnswerEntity(attemptId, questionId, value))
         }
@@ -105,10 +113,16 @@ class ReadingTestsRepository(private val db: ReadingTestsDatabase, private val c
         if (millis > 0) dao.addTime(attemptId, millis)
     }
 
-    suspend fun submit(attemptId: String) {
-        val attempt = dao.findAttempt(attemptId) ?: return
-        val full = attempt.scope == Scope.Full.encode()
-        dao.submit(attemptId, if (full) clock().coerceIn(attempt.startedAt, attempt.startedAt + FULL_TEST_MILLIS) else clock())
+    /** Ends the attempt with [answers], everything given on screen, so an answer that could not be saved earlier still counts. */
+    suspend fun submit(attemptId: String, answers: Map<String, String> = emptyMap()) {
+        db.withWriteTransaction {
+            val attempt = dao.findAttempt(attemptId) ?: return@withWriteTransaction
+            if (attempt.submittedAt != null) return@withWriteTransaction
+            write(attemptId, answers)
+            val end = attempt.startedAt + FULL_TEST_MILLIS
+            val full = attempt.scope == Scope.Full.encode()
+            dao.submit(attemptId, if (full) clock().coerceIn(minOf(attempt.startedAt + attempt.usedMillis, end), end) else clock())
+        }
     }
 
     /** Ends every full test whose hour has passed, as of the end of that hour. */
@@ -130,8 +144,13 @@ class ReadingTestsRepository(private val db: ReadingTestsDatabase, private val c
         ReadingBackupJson.encode(ReadingBackup(dao.allTests(), dao.allAttempts(), dao.allAnswers(), dao.allExcluded()))
     }
 
-    /** Throws when [backup] could not be merged. */
-    fun check(backup: String) { ReadingBackupJson.decode(backup) }
+    /** How many tests and submitted or unfinished attempts [merge] would add. Throws when [backup] could not be merged. */
+    suspend fun countNew(backup: String): Pair<Int, Int> {
+        val incoming = ReadingBackupJson.decode(backup)
+        return db.withReadTransaction {
+            incoming.tests.count { dao.test(it.id) == null } to incoming.attempts.count { dao.findAttempt(it.id) == null }
+        }
+    }
 
     /** Adds what is missing here and keeps everything already present; merging the same text again changes nothing. */
     suspend fun merge(backup: String) {

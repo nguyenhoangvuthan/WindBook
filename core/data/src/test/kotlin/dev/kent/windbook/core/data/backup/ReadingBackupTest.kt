@@ -71,6 +71,17 @@ class ReadingBackupTest {
         assertEquals(setOf("h2"), b.reading.excluded.first().of(test))
     }
 
+    @Test fun thePreviewCountsWhatIsNewHere() = runTest {
+        val a = device("a", backgroundScope)
+        fill(a)
+        val bytes = a.backupBytes(false)
+        val b = device("b", backgroundScope)
+        assertEquals(1 to 2, b.ready(bytes).preview.let { it.readingTests to it.readingResults })
+        b.reading.import(ReadingTestJson.encodeFile(listOf(test)).byteInputStream())
+        assertEquals(0 to 2, b.ready(bytes).preview.let { it.readingTests to it.readingResults })
+        assertEquals(0 to 0, a.ready(bytes).preview.let { it.readingTests to it.readingResults })
+    }
+
     @Test fun mergingTwiceChangesNothing() = runTest {
         val a = device("a", backgroundScope)
         fill(a)

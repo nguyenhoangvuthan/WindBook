@@ -1,5 +1,6 @@
 package dev.kent.windbook.learning.reading
 
+import androidx.room3.useWriterConnection
 import androidx.sqlite.driver.AndroidSQLiteDriver
 import androidx.test.core.app.ApplicationProvider
 import dev.kent.windbook.core.data.reading.ReadingTestJson
@@ -10,6 +11,7 @@ import dev.kent.windbook.core.model.reading.Scope
 import dev.kent.windbook.testing.MainDispatcherRule
 import dev.kent.windbook.testing.TestReading
 import java.io.File
+import kotlin.time.Duration.Companion.seconds
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -91,6 +93,61 @@ class ReadingAttemptViewModelTest {
         vm.tick()
         vm.state.first { it is ReadingAttemptState.Finished }
     }
+
+    @Test fun reopeningAfterTheClockMovedBackKeepsTheTimeAlreadyUsed() = runTest(timeout = 10.seconds) {
+        val id = repo.start("reading-a", Scope.Full)!!
+        val vm = open(id)
+        vm.onShown()
+        clock.pass(3_000_000)
+        vm.onHidden()
+        repo.attempt(id).first { it!!.usedMillis == 3_000_000L }
+        clock.wall -= 86_400_000
+        val again = open(id)
+        assertEquals(FULL_TEST_MILLIS - 3_000_000, again.millis())
+        again.onShown()
+        clock.running += 600_000
+        again.onHidden()
+        clock.wall -= 1_000
+        assertEquals(FULL_TEST_MILLIS, repo.attempt(id).first { it!!.submittedAt != null }!!.timeUsed)
+    }
+
+    @Test fun submittingAfterTheClockMovedBackStillShowsTheTimeUsed() = runTest(timeout = 10.seconds) {
+        val id = repo.start("reading-a", Scope.Full)!!
+        val vm = open(id)
+        vm.onShown()
+        clock.running += 600_000
+        clock.wall -= 86_400_000
+        vm.submit()
+        vm.onHidden()
+        assertEquals(600_000L, repo.attempt(id).first { it!!.submittedAt != null }!!.timeUsed)
+    }
+
+    @Test fun aFailedSaveIsShownAndMadeUpForLater() = runTest(timeout = 10.seconds) {
+        val id = repo.start("reading-a", Scope.OnePassage("harbour"))!!
+        val vm = open(id)
+        sql("CREATE TRIGGER full BEFORE INSERT ON attempt_answers BEGIN SELECT RAISE(ABORT, 'disk full'); END")
+        vm.answer("h1", "FALSE")
+        vm.state.first { (it as ReadingAttemptState.Open).notSaved }
+        assertEquals(emptyMap<String, String>(), repo.attempt(id).first()!!.answers)
+        sql("DROP TRIGGER full")
+        vm.answer("h2", "B")
+        vm.state.first { !(it as ReadingAttemptState.Open).notSaved }
+        assertEquals(mapOf("h1" to "FALSE", "h2" to "B"), repo.attempt(id).first()!!.answers)
+    }
+
+    @Test fun submittingWritesAnswersThatWereNotSavedBefore() = runTest(timeout = 10.seconds) {
+        val id = repo.start("reading-a", Scope.Full)!!
+        val vm = open(id)
+        sql("CREATE TRIGGER full BEFORE INSERT ON attempt_answers BEGIN SELECT RAISE(ABORT, 'disk full'); END")
+        vm.answer("h1", "FALSE")
+        vm.state.first { (it as ReadingAttemptState.Open).notSaved }
+        sql("DROP TRIGGER full")
+        vm.submit()
+        vm.state.first { it is ReadingAttemptState.Finished }
+        assertEquals(mapOf("h1" to "FALSE"), repo.attempt(id).first()!!.answers)
+    }
+
+    private suspend fun sql(text: String) = db.useWriterConnection { c -> c.usePrepared(text) { it.step() } }
 
     @Test fun anAttemptWhoseHourPassedOpensItsResult() = runTest {
         val id = repo.start("reading-a", Scope.Full)!!

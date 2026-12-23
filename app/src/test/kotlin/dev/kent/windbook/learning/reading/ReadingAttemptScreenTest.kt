@@ -60,6 +60,14 @@ class ReadingAttemptScreenTest {
         compose.onNodeWithText(TestReading.harbour.paragraphs[0]).assertDoesNotExist()
     }
 
+    @Test fun aFailedSaveIsShownAboveThePassage() {
+        show()
+        val warning = "Your answers are not being saved. Free up storage on this phone and keep this page open."
+        compose.onNodeWithText(warning).assertDoesNotExist()
+        state.value = state.value.copy(notSaved = true)
+        compose.onNodeWithText(warning).assertIsDisplayed()
+    }
+
     @Test fun everyQuestionTypeCanBeAnswered() {
         show()
         compose.onNodeWithText("Questions 0/3").performClick()

@@ -19,6 +19,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
 /** [now] is the phone's clock, which the owner can change; [elapsed] only ever runs forward. */
@@ -32,7 +33,13 @@ sealed interface ReadingAttemptState {
     data object Missing : ReadingAttemptState
 
     /** [millis] is the time left in a full test and the time used in an exercise. */
-    data class Open(val attempt: Attempt, val answers: Map<String, String>, val millis: Long) : ReadingAttemptState
+    data class Open(
+        val attempt: Attempt,
+        val answers: Map<String, String>,
+        val millis: Long,
+        /** The last save failed, for example because storage is full. */
+        val notSaved: Boolean = false,
+    ) : ReadingAttemptState
 
     /** Submitted: the result can be shown. */
     data object Finished : ReadingAttemptState
@@ -60,7 +67,7 @@ class ReadingAttemptViewModel @AssistedInject constructor(
     private var unsavedTime = 0L
 
     init {
-        writeScope.launch { for (write in writes) runCatching { write() } }
+        writeScope.launch { for (write in writes) save(write) }
         viewModelScope.launch {
             repository.submitExpired()
             val attempt = repository.attempt(attemptId).first()
@@ -69,7 +76,7 @@ class ReadingAttemptViewModel @AssistedInject constructor(
                 attempt.submittedAt != null -> ReadingAttemptState.Finished
                 else -> {
                     openedAt = clock.elapsed()
-                    leftWhenOpened = remainingMillis(attempt.startedAt, clock.now())
+                    leftWhenOpened = remainingMillis(attempt.startedAt, clock.now(), attempt.usedMillis)
                     ReadingAttemptState.Open(attempt, attempt.answers, if (attempt.scope == Scope.Full) leftWhenOpened else attempt.usedMillis)
                 }
             }
@@ -77,11 +84,20 @@ class ReadingAttemptViewModel @AssistedInject constructor(
     }
 
     fun answer(questionId: String, value: String) {
-        val open = _state.value as? ReadingAttemptState.Open ?: return
-        if (submitting) return
-        _state.value = open.copy(answers = open.answers + (questionId to value))
+        if (submitting || _state.value !is ReadingAttemptState.Open) return
+        updateOpen { it.copy(answers = it.answers + (questionId to value)) }
         writes.trySend { repository.answer(attemptId, questionId, value) }
     }
+
+    /** After a failed save every answer on screen is written again with the next one. */
+    private suspend fun save(write: suspend () -> Unit): Result<Unit> = runCatching {
+        val open = _state.value as? ReadingAttemptState.Open
+        if (open?.notSaved == true) repository.answer(attemptId, open.answers)
+        write()
+    }.also { result -> updateOpen { it.copy(notSaved = result.isFailure) } }
+
+    private fun updateOpen(change: (ReadingAttemptState.Open) -> ReadingAttemptState.Open) =
+        _state.update { if (it is ReadingAttemptState.Open) change(it) else it }
 
     fun onShown() {
         countedAt = clock.elapsed()
@@ -103,28 +119,35 @@ class ReadingAttemptViewModel @AssistedInject constructor(
 
     /** Updates the time shown; a full test submits itself when nothing is left. */
     internal fun tick() {
-        val elapsed = clock.elapsed()
         val open = _state.value as? ReadingAttemptState.Open ?: return
-        val shown = countedAt?.let { elapsed - it } ?: 0
-        if (countedAt != null) countedAt = elapsed
-        unsavedTime += shown
+        val elapsed = clock.elapsed()
+        val shown = countTime(elapsed)
         if (unsavedTime >= SAVE_TIME_EVERY) saveTime()
         if (open.attempt.scope == Scope.Full) {
             // The running clock still ends the test when the phone's clock was moved back.
             val left = minOf(remainingMillis(open.attempt.startedAt, clock.now()), leftWhenOpened - (elapsed - openedAt)).coerceAtLeast(0)
-            _state.value = open.copy(millis = left)
+            updateOpen { it.copy(millis = left) }
             if (left == 0L) submit()
         } else {
-            _state.value = open.copy(millis = open.millis + shown)
+            updateOpen { it.copy(millis = it.millis + shown) }
         }
     }
 
+    private fun countTime(elapsed: Long): Long {
+        val shown = countedAt?.let { elapsed - it } ?: 0
+        if (countedAt != null) countedAt = elapsed
+        unsavedTime += shown
+        return shown
+    }
+
     fun submit() {
-        if (submitting || _state.value !is ReadingAttemptState.Open) return
+        val open = _state.value as? ReadingAttemptState.Open ?: return
+        if (submitting) return
         submitting = true
+        countTime(clock.elapsed())
         saveTime()
         val submitted = CompletableDeferred<Result<Unit>>()
-        writes.trySend { submitted.complete(runCatching { repository.submit(attemptId) }) }
+        writes.trySend { runCatching { repository.submit(attemptId, open.answers) }.also(submitted::complete).getOrThrow() }
         viewModelScope.launch {
             submitted.await().onSuccess { _state.value = ReadingAttemptState.Finished }.onFailure { submitting = false }
         }

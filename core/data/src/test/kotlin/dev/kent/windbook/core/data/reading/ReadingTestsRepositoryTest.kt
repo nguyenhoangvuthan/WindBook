@@ -205,4 +205,15 @@ class ReadingTestsRepositoryTest {
         assertEquals(setOf("h1"), repo.excluded.first().of(test))
         assertEquals(emptySet<String>(), repo.excluded.first().of(test.copy(revision = 2)))
     }
+
+    @Test fun aFullTestUsedForAnHourEndsEvenWhenTheClockSaysOtherwise() = runTest {
+        repo.import(ReadingTestJson.encodeFile(listOf(TestReading.test)).byteInputStream())
+        val id = repo.start("reading-a", Scope.Full)!!
+        repo.addTime(id, FULL_TEST_MILLIS - 1)
+        repo.submitExpired()
+        assertNull(repo.attempt(id).first()!!.submittedAt)
+        repo.addTime(id, 1)
+        repo.submitExpired()
+        assertEquals(FULL_TEST_MILLIS, repo.attempt(id).first()!!.timeUsed)
+    }
 }

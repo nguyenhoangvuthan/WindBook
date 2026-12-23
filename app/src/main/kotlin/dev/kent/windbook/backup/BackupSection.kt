@@ -215,6 +215,9 @@ private fun PreviewContent(preview: RestorePreview, alreadyRestored: Boolean) {
         Text(stringResource(R.string.backup_preview_notes, preview.notes), style = body)
         Text(stringResource(R.string.backup_preview_bookmarks, preview.bookmarks), style = body)
         Text(stringResource(R.string.backup_preview_words, preview.words), style = body)
+        if (preview.readingTests + preview.readingResults > 0) {
+            Text(stringResource(R.string.backup_preview_reading, preview.readingTests, preview.readingResults), style = body)
+        }
         if (preview.renamed > 0) Text(stringResource(R.string.backup_preview_renamed, preview.renamed), style = body)
         if (preview.keptLocal > 0) Text(stringResource(R.string.backup_preview_kept_local, preview.keptLocal), style = body)
         if (preview.filesAttached > 0) Text(stringResource(R.string.backup_preview_files_attached, preview.filesAttached), style = body)

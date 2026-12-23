@@ -82,7 +82,8 @@ interface ReadingTestsDao {
     @Insert suspend fun insertAttempt(attempt: AttemptEntity)
     @Query("DELETE FROM attempts WHERE id = :id") suspend fun deleteAttempt(id: String)
     @Query("UPDATE attempts SET submitted_at = :at WHERE id = :id AND submitted_at IS NULL") suspend fun submit(id: String, at: Long)
-    @Query("UPDATE attempts SET submitted_at = started_at + :hour WHERE scope = 'full' AND submitted_at IS NULL AND started_at + :hour <= :now")
+    @Query("UPDATE attempts SET submitted_at = started_at + :hour WHERE scope = 'full' AND submitted_at IS NULL " +
+        "AND (started_at + :hour <= :now OR used_millis >= :hour)")
     suspend fun submitExpired(now: Long, hour: Long)
     @Query("UPDATE attempts SET used_millis = used_millis + :millis WHERE id = :id AND submitted_at IS NULL")
     suspend fun addTime(id: String, millis: Long)

@@ -44,6 +44,11 @@ class BackupSectionTest {
         compose.onNodeWithText("Cancel").assertIsDisplayed()
     }
 
+    @Test fun previewNamesNewReadingTestsAndResults() {
+        show(BackupUiState.Preview(preview.copy(readingTests = 3, readingResults = 2), alreadyRestored = false))
+        compose.onNodeWithText("New reading tests: 3, results: 2").performScrollTo().assertIsDisplayed()
+    }
+
     @Config(qualifiers = "vi")
     @Test fun previewShowsReconnectAndDuplicateCountsInVietnamese() {
         show(BackupUiState.Preview(preview, alreadyRestored = false))

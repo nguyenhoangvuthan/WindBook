@@ -37,6 +37,9 @@ data class RestorePreview(
     val possibleDuplicates: List<String>,
     val filesAttached: Int,
     val folderBooksToReconnect: Int,
+    /** Reading tests and results that are not on this phone yet. */
+    val readingTests: Int = 0,
+    val readingResults: Int = 0,
 )
 
 /**

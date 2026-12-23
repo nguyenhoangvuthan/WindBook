@@ -15,12 +15,12 @@
       {"en": "The same words can carry a different meaning: \"popularized\" is not \"invented\", and \"may\" is not \"will\".", "vi": "Cùng từ ngữ nhưng ý có thể khác: \"popularized\" không phải \"invented\", \"may\" không phải \"will\"."},
       {"en": "A comparison needs both sides. If the passage gives only one figure, a statement that compares two is NOT GIVEN.", "vi": "So sánh cần đủ hai vế. Bài chỉ cho một số liệu thì câu so sánh hai bên là NOT GIVEN."}
     ],
-    "text": ["The village bakery opened in 1962 and has never closed for a full day, not even during the floods of 1987. Its owner, Mrs Hale, bakes rye bread every morning and sells most of it before noon."],
+    "text": ["The village bakery opened in 1962 and has never closed, not even during the floods of 1987. Its owner, Mrs Hale, bakes rye bread every morning and sells most of it before noon."],
     "items": [
       {"prompt": "The bakery stayed open during the floods of 1987.", "options": [], "answer": "TRUE",
-        "explain": {"en": "\"Has never closed for a full day, not even during the floods\" says the same thing.", "vi": "\"Has never closed for a full day, not even during the floods\" nói đúng ý này."}},
-      {"prompt": "Mrs Hale sells most of her bread in the afternoon.", "options": [], "answer": "FALSE",
-        "explain": {"en": "She sells most of it before noon, so the afternoon is impossible.", "vi": "Bà bán gần hết trước buổi trưa, nên không thể là buổi chiều."}},
+        "explain": {"en": "\"Has never closed, not even during the floods\" says the same thing.", "vi": "\"Has never closed, not even during the floods\" nói đúng ý này."}},
+      {"prompt": "Mrs Hale sells most of her rye bread in the afternoon.", "options": [], "answer": "FALSE",
+        "explain": {"en": "She sells most of it before noon, so the afternoon is impossible.", "vi": "Bà bán phần lớn trước buổi trưa, nên không thể là buổi chiều."}},
       {"prompt": "Mrs Hale opened the bakery herself.", "options": [], "answer": "NOT GIVEN",
         "explain": {"en": "She owns it now. The passage does not say who opened it in 1962.", "vi": "Hiện bà là chủ. Bài không nói ai mở tiệm năm 1962."}}
     ]

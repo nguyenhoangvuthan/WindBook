@@ -111,10 +111,10 @@ class BackupRepository(
             val inspected = archive.inspect(zip, File(attempt, "content"), files.usableBytes())
             zip.delete()
             val snapshot = inspected.snapshot
-            snapshot.readingTests?.let(reading::check)
+            val (tests, results) = snapshot.readingTests?.let { reading.countNew(it) } ?: (0 to 0)
             val preview = db.useReaderConnection { c ->
                 planRestore(snapshot, RoomLocalState.read(c), IncludedFiles(inspected.bookFiles.keys, inspected.coverFiles.keys), clock())
-            }.preview
+            }.preview.copy(readingTests = tests, readingResults = results)
             InspectResult.Ready(inspected, preview, snapshot.archiveId in prefs.restoredArchives.first())
         } catch (cancelled: CancellationException) {
             attempt.deleteRecursively()

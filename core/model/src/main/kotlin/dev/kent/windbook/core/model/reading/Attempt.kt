@@ -36,6 +36,10 @@ const val FULL_TEST_MILLIS = 3_600_000L
 /** Time left in a full test. A clock that was moved back never gives more than the hour. */
 fun remainingMillis(startedAt: Long, now: Long): Long = (startedAt + FULL_TEST_MILLIS - now).coerceIn(0, FULL_TEST_MILLIS)
 
+/** Time left when an attempt that was already open for [usedMillis] is opened again: what is used stays used, whatever the clock says. */
+fun remainingMillis(startedAt: Long, now: Long, usedMillis: Long): Long =
+    minOf(remainingMillis(startedAt, now), FULL_TEST_MILLIS - usedMillis).coerceAtLeast(0)
+
 /** [test] is the copy the attempt started with, so a corrected or deleted test never changes a result. */
 data class Attempt(
     val id: String,

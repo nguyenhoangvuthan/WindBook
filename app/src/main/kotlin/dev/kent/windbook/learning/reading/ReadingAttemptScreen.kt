@@ -35,7 +35,9 @@ import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
@@ -109,6 +111,10 @@ internal fun ReadingAttemptScreen(
             Pill(stringResource(R.string.reading_tab_questions, asked.count { !state.answers[it.id].isNullOrBlank() }, asked.size),
                 onClick = { answering = true }, selected = answering)
         }
+        if (state.notSaved) Text(
+            stringResource(R.string.reading_not_saved), color = MaterialTheme.colorScheme.error,
+            modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp).semantics { liveRegion = LiveRegionMode.Polite },
+        )
         rememberSaveableStateHolder().SaveableStateProvider("${passage.id}/$answering") {
             if (answering) QuestionList(asked, numbers, state.answers, onAnswer) else PassageText(passage)
         }

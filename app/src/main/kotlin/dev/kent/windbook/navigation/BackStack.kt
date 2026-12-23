@@ -35,6 +35,11 @@ fun MutableList<NavKey>.showResult(attemptId: String) {
     if (lastOrNull() != ReadingResultKey(attemptId)) add(ReadingResultKey(attemptId))
 }
 
+/** After the exercises: back to the list of lessons, past the lesson itself. */
+fun MutableList<NavKey>.closeLesson(lessonId: String) {
+    removeAll { it == GrammarPracticeKey(lessonId) || it == GrammarLessonKey(lessonId) }
+}
+
 /** Adds [key] unless a double tap already did. */
 fun MutableList<NavKey>.openOnce(key: NavKey) {
     if (lastOrNull() != key) add(key)

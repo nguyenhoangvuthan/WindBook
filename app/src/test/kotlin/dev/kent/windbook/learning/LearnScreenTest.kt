@@ -3,18 +3,22 @@ package dev.kent.windbook.learning
 import androidx.compose.material3.Text
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsSelected
+import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.unit.dp
 import dev.kent.windbook.core.data.db.VocabularyEntity
 import dev.kent.windbook.core.data.db.VocabularyRow
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
 class LearnScreenTest {
@@ -27,16 +31,30 @@ class LearnScreenTest {
         compose.onNodeWithText("Save words from the AI card while reading.").assertIsDisplayed()
     }
 
-    @Test fun readingComesFirstAndSavedWordsAreOneTapAway() {
-        compose.setContent { LearnScreen(emptyList(), onOpen = { _, _ -> }, onDelete = {}, pronounce = {}, reading = { Text("Reading home") }) }
+    @Test fun readingComesFirstAndGrammarAndSavedWordsAreOneTapAway() {
+        compose.setContent {
+            LearnScreen(emptyList(), onOpen = { _, _ -> }, onDelete = {}, pronounce = {},
+                reading = { Text("Reading home") }, grammar = { Text("Grammar home") })
+        }
         compose.onNodeWithText("Reading home").assertIsDisplayed()
-        compose.onNodeWithText("Reading practice").assertIsSelected()
+        compose.onNodeWithText("Reading").assertIsSelected()
+        compose.onNodeWithText("Grammar").performClick()
+        compose.onNodeWithText("Grammar home").assertIsDisplayed()
+        compose.onNodeWithText("Reading home").assertDoesNotExist()
         compose.onNodeWithText("Vocabulary").performClick()
         compose.onNodeWithText("No saved words or phrases yet.").assertIsDisplayed()
-        compose.onNodeWithText("Reading home").assertDoesNotExist()
-        compose.onNodeWithText("Grammar").assertDoesNotExist()
-        compose.onNodeWithText("Reading practice").performClick()
+        compose.onNodeWithText("Grammar home").assertDoesNotExist()
+        compose.onNodeWithText("Reading").performClick()
         compose.onNodeWithText("Reading home").assertIsDisplayed()
+    }
+
+    @Test @Config(qualifiers = "vi-w360dp-h800dp", fontScale = 1.3f)
+    fun theThreeSwitchesStayOnANarrowScreenWithLargeVietnameseText() {
+        compose.setContent { LearnScreen(emptyList(), onOpen = { _, _ -> }, onDelete = {}, pronounce = {}) }
+        for (name in listOf("Luyện đọc", "Ngữ pháp", "Từ vựng")) {
+            compose.onNodeWithText(name).assertIsDisplayed()
+            assertTrue(name, compose.onNodeWithText(name).getUnclippedBoundsInRoot().right <= 344.dp)
+        }
     }
 
     @Test fun searchesByTermAndMeaningAndOpensTheSource() {

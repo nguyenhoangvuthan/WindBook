@@ -14,6 +14,9 @@ import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
 import dev.kent.windbook.core.model.reading.QuestionType
 import dev.kent.windbook.learning.LearnRoute
+import dev.kent.windbook.learning.grammar.GrammarHomeRoute
+import dev.kent.windbook.learning.grammar.GrammarLessonRoute
+import dev.kent.windbook.learning.grammar.GrammarPracticeRoute
 import dev.kent.windbook.learning.reading.ReadingAttemptRoute
 import dev.kent.windbook.learning.reading.ReadingHomeRoute
 import dev.kent.windbook.learning.reading.ReadingLessonRoute
@@ -74,6 +77,12 @@ fun WindBookNavHost() {
                 entry<ReadingResultKey> { key ->
                     ReadingResultRoute(key.attemptId, onResult = { backStack.openOnce(ReadingResultKey(it)) }, onBack = { backStack.removeLastOrNull() })
                 }
+                entry<GrammarLessonKey> { key ->
+                    GrammarLessonRoute(key.lessonId, onPractise = { backStack.openOnce(GrammarPracticeKey(key.lessonId)) }, onBack = { backStack.removeLastOrNull() })
+                }
+                entry<GrammarPracticeKey> { key ->
+                    GrammarPracticeRoute(key.lessonId, onDone = { backStack.closeLesson(key.lessonId) }, onBack = { backStack.removeLastOrNull() })
+                }
                 entry<SettingsKey> { SettingsRoute(onFolders = { backStack.add(FolderKey()) }) }
                 entry<FolderKey> { key ->
                     dev.kent.windbook.folders.FolderRoute(key.folderId, pickNewFolder = key.pickNewFolder,
@@ -97,11 +106,13 @@ fun WindBookNavHost() {
 private fun LearnEntry(backStack: MutableList<NavKey>, startWithWords: Boolean) = LearnRoute(
     onOpen = { bookId, annotationId -> backStack.openReader(bookId, annotationId) },
     startWithWords = startWithWords,
-) {
-    ReadingHomeRoute(
-        onLesson = { backStack.openOnce(ReadingLessonKey(it.name)) },
-        onNotes = { testId, passageId -> backStack.openOnce(ReadingNotesKey(testId, passageId)) },
-        onAttempt = { backStack.openOnce(ReadingAttemptKey(it)) },
-        onResult = { backStack.openOnce(ReadingResultKey(it)) },
-    )
-}
+    grammar = { GrammarHomeRoute(onLesson = { backStack.openOnce(GrammarLessonKey(it)) }) },
+    reading = {
+        ReadingHomeRoute(
+            onLesson = { backStack.openOnce(ReadingLessonKey(it.name)) },
+            onNotes = { testId, passageId -> backStack.openOnce(ReadingNotesKey(testId, passageId)) },
+            onAttempt = { backStack.openOnce(ReadingAttemptKey(it)) },
+            onResult = { backStack.openOnce(ReadingResultKey(it)) },
+        )
+    },
+)

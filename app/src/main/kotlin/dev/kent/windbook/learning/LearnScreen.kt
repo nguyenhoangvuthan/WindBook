@@ -1,5 +1,6 @@
 package dev.kent.windbook.learning
 
+import androidx.annotation.StringRes
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -41,7 +42,7 @@ import dev.kent.windbook.ui.icons.WindBookIcons
 import dev.kent.windbook.ui.theme.PillShape
 
 @Composable
-fun LearnRoute(onOpen: (String, String) -> Unit, startWithWords: Boolean, reading: @Composable () -> Unit) {
+fun LearnRoute(onOpen: (String, String) -> Unit, startWithWords: Boolean, reading: @Composable () -> Unit, grammar: @Composable () -> Unit) {
     val viewModel = hiltViewModel<LearnViewModel>()
     val pronunciation = hiltViewModel<PronunciationViewModel>()
     val words by viewModel.words.collectAsStateWithLifecycle()
@@ -49,7 +50,7 @@ fun LearnRoute(onOpen: (String, String) -> Unit, startWithWords: Boolean, readin
 
     LearnScreen(words, onOpen, viewModel::deleteWord,
         pronounce = { term -> PronunciationAction(term, pronunciation, showHint = false) },
-        startWithWords = startWithWords, reading = reading)
+        startWithWords = startWithWords, reading = reading, grammar = grammar)
     PronunciationFeedback(pronunciation)
     if (deletionFailed) {
         AlertDialog(
@@ -64,6 +65,12 @@ fun LearnRoute(onOpen: (String, String) -> Unit, startWithWords: Boolean, readin
     }
 }
 
+private enum class LearnSection(@StringRes val label: Int) {
+    READING(R.string.reading_segment),
+    GRAMMAR(R.string.grammar_segment),
+    WORDS(R.string.learn_words_segment),
+}
+
 @Composable
 internal fun LearnScreen(
     words: List<VocabularyRow>?,
@@ -72,21 +79,22 @@ internal fun LearnScreen(
     pronounce: @Composable (String) -> Unit,
     startWithWords: Boolean = false,
     reading: @Composable () -> Unit = {},
+    grammar: @Composable () -> Unit = {},
 ) {
     var query by rememberSaveable { mutableStateOf("") }
-    var showWords by rememberSaveable { mutableStateOf(startWithWords) }
+    var section by rememberSaveable { mutableStateOf(if (startWithWords) LearnSection.WORDS else LearnSection.READING) }
     Column(
         Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)
             .windowInsetsPadding(TabScreenInsets).imePadding(),
     ) {
         ScreenTitle(stringResource(R.string.learn_title))
         FlowRow(Modifier.padding(horizontal = 16.dp).selectableGroup(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Pill(stringResource(R.string.reading_segment), onClick = { showWords = false }, selected = !showWords)
-            Pill(stringResource(R.string.learn_words_segment), onClick = { showWords = true }, selected = showWords)
+            for (choice in LearnSection.entries) Pill(stringResource(choice.label), onClick = { section = choice }, selected = section == choice)
         }
-        if (!showWords) {
-            reading()
-            return@Column
+        when (section) {
+            LearnSection.READING -> { reading(); return@Column }
+            LearnSection.GRAMMAR -> { grammar(); return@Column }
+            LearnSection.WORDS -> Unit
         }
         if (words == null) return@Column
         if (words.isEmpty()) {

@@ -411,7 +411,7 @@
     <string name="backup_problem_hash">This backup failed its integrity check and may be damaged.</string>
 
     <!-- IELTS Reading -->
-    <string name="reading_segment">Reading practice</string>
+    <string name="reading_segment">Reading</string>
     <string name="learn_words_segment">Vocabulary</string>
     <string name="reading_notes_title">Words and grammar</string>
     <string name="reading_type_tfng">True / False / Not Given</string>
@@ -494,4 +494,39 @@
     <string name="reading_notes_phrases">Phrases</string>
     <string name="reading_notes_grammar">Grammar</string>
     <string name="reading_notes_none">This passage has no notes yet.</string>
+
+    <!-- Grammar -->
+    <string name="grammar_segment">Grammar</string>
+    <string name="grammar_level">%1$s · about band %2$s</string>
+    <string name="grammar_count">Learned %1$d/%2$d</string>
+    <string name="grammar_continue">Continue</string>
+    <string name="grammar_open">Open lesson</string>
+    <string name="grammar_learned">Learned</string>
+    <string name="grammar_due">Review due</string>
+    <string name="grammar_reviewed">Reviewed</string>
+    <string name="grammar_rule">Rule</string>
+    <string name="grammar_examples">Examples</string>
+    <string name="grammar_mistakes">Common mistakes</string>
+    <string name="grammar_wrong_form">Wrong: %1$s</string>
+    <string name="grammar_right_form">Right: %1$s</string>
+    <string name="grammar_start">Do the exercises</string>
+    <string name="grammar_do_choice">Choose the right answer</string>
+    <string name="grammar_do_gap">Fill the gap</string>
+    <string name="grammar_do_correct">Correct the mistake</string>
+    <string name="grammar_use">Use: %1$s</string>
+    <string name="grammar_replace">Replace: %1$s</string>
+    <string name="grammar_check">Check</string>
+    <string name="grammar_next">Next</string>
+    <string name="grammar_see_result">See result</string>
+    <string name="grammar_miss">Not quite</string>
+    <string name="grammar_also_fits">My answer also fits</string>
+    <string name="grammar_counted">Counted as correct</string>
+    <string name="grammar_rule_again">See the rule again</string>
+    <string name="grammar_learned_now">You have learned this lesson. It comes back for review after 3 days.</string>
+    <string name="grammar_reviewed_now">You still remember it. This lesson is reviewed.</string>
+    <string name="grammar_not_passed">You need 7 of 8 to pass. Read the rule once more, then try again.</string>
+    <string name="grammar_missed">Look at these again</string>
+    <string name="grammar_again">Try again</string>
+    <string name="grammar_done">Done</string>
+    <string name="grammar_not_saved">The result could not be saved. Free up storage on this phone, then try again.</string>
 </resources>

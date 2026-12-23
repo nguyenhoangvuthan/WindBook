@@ -42,6 +42,8 @@ class ReaderHostFragment : Fragment() {
         fun onDecorationActivated(id: String) {}
         /** The page moved because the reader tapped a link in it; called before the new place is reported. */
         fun onLinkFollowed() {}
+        /** The reader tapped a note marker; the page has not moved. */
+        fun onNote(note: ReaderNote) {}
         fun onCenterTap()
     }
 
@@ -124,7 +126,10 @@ class ReaderHostFragment : Fragment() {
                         }
                         /** A link that stays in the file; [href] is the attribute as the book wrote it. */
                         @android.webkit.JavascriptInterface fun follow(href:String) {
-                            view?.post {if(boundSession===readium) followLink(href)}
+                            view?.post {if(boundSession===readium) linkTarget(href)?.let(::openLink)}
+                        }
+                        @android.webkit.JavascriptInterface fun note(label:String,text:String,href:String) {
+                            view?.post {if(boundSession===readium) linkTarget(href)?.let {callbacks?.onNote(ReaderNote(label.take(16),text.take(4000),it.toString()))}}
                         }
                     }}
                     if(session.format==dev.kent.windbook.core.model.BookFormat.EPUB && ReaderNavigationController(session).reflowable) selectionActionModeCallback=selectionActions(readium)
@@ -153,11 +158,16 @@ class ReaderHostFragment : Fragment() {
         if(recolour) viewLifecycleOwner.lifecycleScope.launch {applyAnnotations(annotationRecords)}
     }
 
-    /** Follows a link of the page now shown, as a tap on it would; [href] is relative to this page. */
-    fun followLink(href: String): Boolean {
+    fun followNote(note: ReaderNote): Boolean = org.readium.r2.shared.util.Url(note.target)?.let(::openLink) ?: false
+
+    /** The place in the book that [href], as written on the page now shown, points at. */
+    private fun linkTarget(href: String): org.readium.r2.shared.util.Url? =
+        org.readium.r2.shared.util.Url(href)?.let {navigator?.currentLocator?.value?.href?.resolve(it)}
+
+    /** Follows a link as Readium would after a tap. */
+    private fun openLink(url: org.readium.r2.shared.util.Url): Boolean {
         val current=navigator as? EpubNavigatorFragment ?: return false
         val from=current.currentLocator.value
-        val url=org.readium.r2.shared.util.Url(href)?.let(from.href::resolve) ?: return false
         val target=boundSession?.publication?.locatorFromLink(org.readium.r2.shared.publication.Link(href=org.readium.r2.shared.publication.Href(url))) ?: return false
         readerMoved()
         linkFrom=from

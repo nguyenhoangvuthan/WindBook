@@ -183,6 +183,7 @@ internal fun ReaderSurface(state: ReaderUiState.Ready, viewModel: ReaderViewMode
             override fun onLocatorChanged(locatorJson: String, progression: Double, chapterTitle: String?) =
                 viewModel.onLocatorChanged(locatorJson, progression, chapterTitle, expectedSession = state.session)
             override fun onLinkFollowed() = controls.linkFollowed()
+            override fun onNote(note: ReaderNote) {controls.note.value=note}
             override fun onCenterTap() = viewModel.toggleOverlay()
             override fun onTextSelected(anchor: dev.kent.windbook.core.model.EpubTextAnchor,ai: Boolean) {selection=anchor;selectedAi=ai;activeNote=null}
             override fun onDecorationActivated(id: String) {activeNote=id;selection=null}
@@ -215,6 +216,11 @@ internal fun ReaderSurface(state: ReaderUiState.Ready, viewModel: ReaderViewMode
     if(state.session.format==dev.kent.windbook.core.model.BookFormat.EPUB) dev.kent.windbook.reader.epub.EpubNotesReader(
         bookId,state.session,viewModel,hostRef.value,selection,selectedAi,activeNote,annotationId,revealRequestId,
         clear={selection=null;activeNote=null;hostRef.value?.clearSelection()})
+
+    val note by controls.note.collectAsStateWithLifecycle()
+    note?.let {open ->
+        ReaderNoteSheet(open,onDismiss={controls.note.value=null},onGo={controls.note.value=null;hostRef.value?.followNote(open)})
+    }
 
     LaunchedEffect(hostRef.value,typography,darkTheme) {
         selection=null

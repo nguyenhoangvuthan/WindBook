@@ -65,6 +65,8 @@ class ReaderControlsViewModel @AssistedInject constructor(
     internal val canReturn=MutableStateFlow(false)
     /** The way back from a followed link is offered on the page itself. */
     internal val linkReturn=MutableStateFlow(false)
+    /** The book note now open; kept here so that it survives rotation. */
+    internal val note=MutableStateFlow<ReaderNote?>(null)
     internal val message=MutableStateFlow<Int?>(null)
     internal val canBookmark=MutableStateFlow(false)
     val bookTypography=bookPreferences.observe(bookId).stateIn(viewModelScope,SharingStarted.Eagerly,ReaderTypography())
@@ -76,7 +78,7 @@ class ReaderControlsViewModel @AssistedInject constructor(
         if(session===value) return
         binding?.cancel();bookmarkJob?.cancel();contentsJob?.cancel();cancelSearch();invalidateSeek()
         session=value;source=bookSource;sha=null;locator=initial;progression=fraction
-        history.clear();canReturn.value=false;endLinkReturn();request.value=null;contents.value=ContentsUi();bookmarks.value=emptyList();canBookmark.value=false
+        history.clear();canReturn.value=false;endLinkReturn();note.value=null;request.value=null;contents.value=ContentsUi();bookmarks.value=emptyList();canBookmark.value=false
         binding=viewModelScope.launch {
             try {
                 val fingerprint=value.fingerprint() ?: return@launch

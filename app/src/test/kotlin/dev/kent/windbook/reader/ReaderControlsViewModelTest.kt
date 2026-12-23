@@ -106,7 +106,9 @@ class ReaderControlsViewModelTest {
         assertFalse(vm.linkReturn.value)
         vm.linkFollowed();vm.track(place("m",0.0),.9,null)
         assertTrue(vm.linkReturn.value)
+        vm.note.value=ReaderNote("1","A note","m.xhtml#n")
         vm.bind(epub,null,place("b",0.0),0.0)
+        assertNull(vm.note.value)
         assertFalse(vm.linkReturn.value)
     }
     @Test fun repeatedBookmarkCreationUsesOneVerifiedAnchor()=runTest {

@@ -491,4 +491,6 @@
     <string name="reader_align_left">Căn trái</string>
     <string name="reader_color_soft_dark">Tối dịu</string>
     <string name="reader_link_return">Quay lại chỗ đang đọc</string>
+    <string name="reader_note">Chú thích %1$s</string>
+    <string name="reader_note_go">Đến chỗ chú thích</string>
 </resources>

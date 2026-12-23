@@ -207,6 +207,16 @@ class LayoutFidelityDeviceTest {
             return Array.from(document.querySelectorAll('table')).filter(t=>(t.getClientRects()[0].right%innerWidth+innerWidth)%innerWidth>right+1||t.getClientRects()[0].width>right).length;})()"""))
     }
 
+    /** The browser reports a negative margin for a centred or sized table that overflows its column. */
+    @Test fun centredTooWideTableStillBreaks() = LayoutPage(
+        css = "table{margin-left:auto;margin-right:auto;width:100%}",
+        body = "<table id=\"t\"><tr>${"<td>Internationalization</td>".repeat(8)}</tr></table><table id=\"n\" style=\"margin:0 0 0 -20px\"><tr>${"<td>Internationalization</td>".repeat(8)}</tr></table>$PROSE",
+    ).use { page ->
+        assertEquals("wide", page.mark("t", "table"))
+        assertEquals("wide", page.mark("n", "table"))
+        assertEquals("true", page.insideColumn("t"))
+    }
+
     @Test fun smallCellTextIsNotEnlarged() = LayoutPage(
         css = "td{font-size:.6em}",
         body = "<table id=\"t\"><tr><td id=\"cell\">Internationalization</td>${"<td>Internationalization</td>".repeat(7)}</tr></table>$PROSE",

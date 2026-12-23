@@ -74,7 +74,8 @@ function mark(){
 function fits(t){
  var box=t.parentElement;while(box.parentElement&&!box.clientWidth)box=box.parentElement;
  var s=getComputedStyle(box),own=getComputedStyle(t);
- return t.scrollWidth+parseFloat(own.marginLeft)+parseFloat(own.marginRight)<=box.clientWidth-parseFloat(s.paddingLeft)-parseFloat(s.paddingRight)+1;
+ // An overflowing table reports a negative margin that would hide the overflow.
+ return t.scrollWidth+Math.max(0,parseFloat(own.marginLeft))+Math.max(0,parseFloat(own.marginRight))<=box.clientWidth-parseFloat(s.paddingLeft)-parseFloat(s.paddingRight)+1;
 }
 function tables(){
  queued=false;

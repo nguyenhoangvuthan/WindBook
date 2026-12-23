@@ -1,6 +1,6 @@
 # WindBook Roadmap (plan index)
 
-EPUB layout fidelity (2026-12-23, 0.1.19): implemented on local branch `epub-layout-fidelity`, awaiting the owner's merge decision. See the [design](../specs/2026-12-23-epub-layout-fidelity-design.md) and [checklist](../../testing/epub-layout-fidelity-checklist.md).
+EPUB layout fidelity (2026-12-23, 0.1.19): implemented and merged into local `main`. See the [design](../specs/2026-12-23-epub-layout-fidelity-design.md) and [checklist](../../testing/epub-layout-fidelity-checklist.md).
 
 Current priority amendment (2026-11-16): owner selected B — EPUB selection/highlights/notes → single-book AI trial for EPUB/text PDF → backup/export. The [AI specification](../specs/2026-11-16-single-book-ai-design.md) is a draft for review; the prior blanket AI exclusion is lifted only for this scoped design. Library-wide AI and related books remain deferred. Existing EPUB scope approval stands; the optional desktop upload experiment remains unanswered. Historical ordering below records earlier decisions.
 

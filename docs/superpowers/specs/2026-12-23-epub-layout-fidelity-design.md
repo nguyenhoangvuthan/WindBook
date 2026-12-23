@@ -1,7 +1,7 @@
 # EPUB clean layout that keeps headings, alignment and tables
 
 Date: 2026-12-23
-Status: approach 1 chosen and this document approved by the owner on 2026-12-23. Plan: `docs/superpowers/plans/2026-12-23-epub-layout-fidelity.md`.
+Status: approach 1 chosen and this document approved by the owner on 2026-12-23. Plan: `docs/superpowers/plans/2026-12-23-epub-layout-fidelity.md`. Implemented in 0.1.19; section 5 describes the rules as built.
 Baseline: `main` `454b84e` (0.1.18).
 
 ## 1. Intent
@@ -70,17 +70,19 @@ A small script is injected into each EPUB chapter through the existing `wrapHtml
 path, next to the `wb-layout` style. It runs once, before the chapter is first shown:
 
 1. Temporarily turn off the clean-layout flag on the root element, read computed styles, restore it.
-2. Find the chapter's body alignment and body size: the values covering the most characters.
+2. Find the chapter's body alignment and body size from its long paragraphs (over 160 characters), at the
+   reader's 100 % text size.
 3. Mark elements with `data-wb-*` attributes. It never adds, removes or moves nodes or text, so
    locators, CSS selectors and text offsets stay valid.
 
 | Mark | Rule | Effect in clean layout |
 |---|---|---|
-| Alignment | `p` or leaf `div`, centred or right, at most 300 characters; at most 80 when that alignment is also the chapter's body alignment | Keeps centre or right |
+| Alignment | `p` or leaf `div`, centred or right, no line over 300 characters. When the chapter's running text has that alignment too, only headings, images and lines without letters count | Keeps centre or right |
+| Body text | Other centred or right-aligned text outside tables, also when a wrapper centres it | Justified |
 | Heading | `p` or leaf `div`, not in a table, at most 160 characters, at least 1.15× body size | Keeps relative size (capped at 1.75×, follows the reader's size setting), space above and below, no hyphenation, not separated from the next paragraph |
 | Image paragraph | Only an image, centred by the book | Keeps centring |
 | Tight text | Negative letter spacing | Normal letter spacing |
-| Wide table | Table still wider than the column with whole words | Slightly smaller text and breaking allowed |
+| Wide table | Table still wider than the column with whole words | Breaking allowed; text above 0.85 rem reduced to that |
 
 Every effect sits behind Readium's `readium-advanced-on` selector, so "Keep original formatting"
 switches it off with no reload. The existing overflow guarantee stays: long links, dot leaders and

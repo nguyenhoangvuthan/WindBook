@@ -14,10 +14,11 @@ def bare(text):
     return re.sub(r'^(the|a|an) ', '', norm(text))
 
 
-def gap_sentence(before, after):
-    before, after = (re.sub(r'_{2,}', ' ', part).strip() for part in (before, after))
-    joined = f'{before} {GAP} {after}'.strip()
-    return re.sub(rf'{GAP} ([,.;:!?])', rf'{GAP}\1', joined)
+def gap_sentence(sentence, answer):
+    """Replaces [answer] in [sentence] with a gap, or returns None unless it occurs exactly once as whole words."""
+    pattern = r'(?<!\w)' + re.escape(answer.strip()).replace('’', "'").replace("'", "['’]") + r'(?!\w)'
+    gapped, count = re.subn(pattern, GAP, sentence, flags=re.I)
+    return gapped if count == 1 else None
 
 
 def reject(question, passage, blind):

@@ -20,3 +20,6 @@ metadata_books.json
 
 # Local APK delivery files
 /publish/
+
+# Python bytecode
+__pycache__/

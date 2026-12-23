@@ -58,9 +58,12 @@ class RejectTest(unittest.TestCase):
     def test_blind_answer_must_agree(self):
         self.assertEqual(reject(question(), PASSAGE, 'NOT GIVEN'), 'blind')
 
-    def test_gap_sentence_never_repeats_the_gap(self):
-        self.assertEqual(gap_sentence('Storms broke the', 'on the coast.'), 'Storms broke the ____ on the coast.')
-        self.assertEqual(gap_sentence('Storms broke the ____', ', then calm came.'), 'Storms broke the ____, then calm came.')
+    def test_the_gap_replaces_the_answer_once(self):
+        self.assertEqual(gap_sentence('Storms broke the Harbour wall on the coast.', 'harbour wall'), 'Storms broke the ____ on the coast.')
+        self.assertEqual(gap_sentence('Storms broke the keeper’s hut.', "keeper's hut"), 'Storms broke the ____.')
+        self.assertIsNone(gap_sentence('Storms broke the wall.', 'harbour wall'))
+        self.assertIsNone(gap_sentence('The wall met the wall.', 'wall'))
+        self.assertIsNone(gap_sentence('The walls fell.', 'wall'))
 
 
 class PassageTest(unittest.TestCase):

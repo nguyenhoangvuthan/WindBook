@@ -130,6 +130,9 @@ object AppModule {
     fun builtInTests(@ApplicationContext context: Context): dev.kent.windbook.learning.reading.BuiltInTests =
         dev.kent.windbook.learning.reading.BuiltInTests { context.assets.open("learn/reading-tests.json") }
 
+    @Provides @Singleton
+    fun grammarProgress(@ApplicationContext context: Context) = dev.kent.windbook.core.data.learning.GrammarProgress(context.libraryDataStore)
+
     @Provides
     fun readingClock(): dev.kent.windbook.learning.reading.ReadingClock = object : dev.kent.windbook.learning.reading.ReadingClock {
         override fun now() = System.currentTimeMillis()

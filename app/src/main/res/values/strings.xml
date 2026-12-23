@@ -365,7 +365,7 @@
 
     <!-- Backup and restore -->
     <string name="settings_backup">Backup</string>
-    <string name="backup_hint">Save your library data, reading progress, notes, bookmarks, words and reading tests to a file you keep. Nothing is sent anywhere.</string>
+    <string name="backup_hint">Save your library data, reading progress, notes, bookmarks, words, reading tests and grammar lessons to a file you keep. Nothing is sent anywhere.</string>
     <string name="backup_save">Save backup</string>
     <string name="backup_restore">Restore backup</string>
     <string name="backup_save_title">Save backup</string>

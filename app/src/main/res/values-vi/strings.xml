@@ -165,7 +165,7 @@
     <string name="notes_no_text">Không có văn bản chọn được tại đây.</string>
     <string name="notes_start_handle">Đầu vùng chọn</string>
     <string name="notes_end_handle">Cuối vùng chọn</string>
-    <string name="licences_body">Phông chữ Literata: SIL Open Font License 1.1\nReadium Kotlin Toolkit: BSD 3-Clause\nAndroidX, Hilt, Coil, Kotlin: Apache License 2.0</string>
+    <string name="licences_body">Phông chữ Literata: SIL Open Font License 1.1\nReadium Kotlin Toolkit: BSD 3-Clause\nAndroidX, Hilt, Coil, Kotlin: Apache License 2.0\n\nUpdraft không liên kết với đơn vị sở hữu IELTS.</string>
     <string name="folder_preparing_covers">Đang lấy ảnh bìa…</string>
     <plurals name="folder_cover_checks">
         <item quantity="other">Đã kiểm tra %1$d bìa</item>
@@ -405,16 +405,31 @@
     <string name="backup_problem_hash">Bản sao lưu này không qua được bước kiểm tra toàn vẹn và có thể đã hỏng.</string>
 
     <!-- IELTS Reading -->
-    <string name="reading_segment">IELTS Reading</string>
-    <string name="learn_words_segment">Từ của tôi</string>
-    <string name="reading_learning">Học</string>
-    <string name="reading_exam">Thi</string>
-    <string name="reading_types_title">Cách làm từng dạng câu hỏi</string>
-    <string name="reading_notes_title">Từ vựng và ngữ pháp theo bài đọc</string>
+    <string name="reading_segment">Luyện đọc</string>
+    <string name="learn_words_segment">Từ vựng</string>
+    <string name="reading_notes_title">Từ và ngữ pháp</string>
     <string name="reading_type_tfng">True / False / Not Given</string>
     <string name="reading_type_choice">Trắc nghiệm</string>
     <string name="reading_type_completion">Điền từ vào câu</string>
     <string name="reading_type_heading">Nối tiêu đề với đoạn</string>
+    <string name="reading_tests">Đề thi</string>
+    <string name="reading_how">Cách làm bài</string>
+    <string name="reading_test_number">Đề %1$d</string>
+    <string name="reading_full_label">Cả đề</string>
+    <string name="reading_again">Làm lại</string>
+    <string name="reading_parts">Luyện từng phần</string>
+    <string name="reading_topic_cities">Thành phố</string>
+    <string name="reading_topic_work">Công việc</string>
+    <string name="reading_topic_mind">Tâm trí</string>
+    <string name="reading_topic_nature">Thiên nhiên</string>
+    <string name="reading_topic_history">Lịch sử</string>
+    <string name="reading_topic_technology">Công nghệ</string>
+    <string name="reading_topic_health">Sức khỏe</string>
+    <string name="reading_topic_science">Khoa học</string>
+    <string name="reading_topic_education">Giáo dục</string>
+    <string name="reading_topic_space">Vũ trụ</string>
+    <string name="reading_topic_money">Tiền bạc</string>
+    <string name="reading_topic_language">Ngôn ngữ</string>
     <string name="reading_unavailable">Chưa tải được đề. Hãy giải phóng bộ nhớ máy rồi mở lại ứng dụng.</string>
     <plurals name="reading_passages">
         <item quantity="other">%d bài đọc</item>
@@ -423,11 +438,9 @@
         <item quantity="other">%d câu hỏi</item>
     </plurals>
     <string name="reading_hour">60 phút</string>
-    <string name="reading_full_test">Thi cả đề</string>
-    <string name="reading_exercises">Bài tập lẻ</string>
+    <string name="reading_full_test">Làm cả đề</string>
     <string name="reading_by_passage">Theo bài đọc</string>
     <string name="reading_by_type">Theo dạng câu hỏi</string>
-    <string name="reading_unfinished">Đang làm dở</string>
     <string name="reading_ends_at">Hết giờ lúc %1$s</string>
     <string name="reading_time_used">Đã làm %1$s</string>
     <string name="reading_resume">Làm tiếp</string>

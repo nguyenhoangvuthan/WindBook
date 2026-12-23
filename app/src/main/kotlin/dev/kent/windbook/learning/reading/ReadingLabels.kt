@@ -27,9 +27,12 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import dev.kent.windbook.R
 import dev.kent.windbook.core.model.reading.Attempt
+import dev.kent.windbook.core.model.reading.Passage
 import dev.kent.windbook.core.model.reading.QuestionType
+import dev.kent.windbook.core.model.reading.ReadingTest
 import dev.kent.windbook.core.model.reading.Scope
 import dev.kent.windbook.core.model.reading.Score
+import dev.kent.windbook.core.model.reading.builtInNumber
 import dev.kent.windbook.ui.icons.WindBookIcons
 
 internal fun QuestionType.labelRes(): Int = when (this) {
@@ -39,10 +42,34 @@ internal fun QuestionType.labelRes(): Int = when (this) {
     QuestionType.HEADING -> R.string.reading_type_heading
 }
 
-/** "Reading test 1 · Full test", or the passage or question type of an exercise. */
+/** The number of a test that comes with the app, in the language of the app, or the title of an imported one. */
 @Composable
-internal fun Attempt.label(): String = test.title + " · " + when (val covered = scope) {
-    Scope.Full -> stringResource(R.string.reading_full_test)
+internal fun ReadingTest.name(): String = builtInNumber?.let { stringResource(R.string.reading_test_number, it) } ?: title
+
+/** The name of the subject [source] of a built-in passage. Null for an imported passage, which names its book. */
+internal fun topicRes(source: String): Int? = when (source) {
+    "cities" -> R.string.reading_topic_cities
+    "work" -> R.string.reading_topic_work
+    "mind" -> R.string.reading_topic_mind
+    "nature" -> R.string.reading_topic_nature
+    "history" -> R.string.reading_topic_history
+    "technology" -> R.string.reading_topic_technology
+    "health" -> R.string.reading_topic_health
+    "science" -> R.string.reading_topic_science
+    "education" -> R.string.reading_topic_education
+    "space" -> R.string.reading_topic_space
+    "money" -> R.string.reading_topic_money
+    "language" -> R.string.reading_topic_language
+    else -> null
+}
+
+@Composable
+internal fun Passage.topic(): String = topicRes(source)?.let { stringResource(it) } ?: source
+
+/** "Test 1 · Full test", or the passage or question type of an exercise. */
+@Composable
+internal fun Attempt.label(): String = test.name() + " · " + when (val covered = scope) {
+    Scope.Full -> stringResource(R.string.reading_full_label)
     is Scope.OnePassage -> test.passages.firstOrNull { it.id == covered.id }?.title.orEmpty()
     is Scope.OneType -> stringResource(covered.type.labelRes())
 }

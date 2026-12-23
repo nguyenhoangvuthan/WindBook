@@ -71,7 +71,7 @@
     <string name="settings_about">About</string>
     <string name="version">Version %1$s</string>
     <string name="licences">Open-source licences</string>
-    <string name="licences_body">Literata typeface: SIL Open Font License 1.1\nReadium Kotlin Toolkit: BSD 3-Clause\nAndroidX, Hilt, Coil, Kotlin: Apache License 2.0</string>
+    <string name="licences_body">Literata typeface: SIL Open Font License 1.1\nReadium Kotlin Toolkit: BSD 3-Clause\nAndroidX, Hilt, Coil, Kotlin: Apache License 2.0\n\nUpdraft is not connected with the owners of IELTS.</string>
     <string name="close">Close</string>
     <string name="cd_view_mode">View</string>
     <string name="layout_vertical">Vertical scroll</string>
@@ -411,16 +411,31 @@
     <string name="backup_problem_hash">This backup failed its integrity check and may be damaged.</string>
 
     <!-- IELTS Reading -->
-    <string name="reading_segment">IELTS Reading</string>
-    <string name="learn_words_segment">My words</string>
-    <string name="reading_learning">Learning</string>
-    <string name="reading_exam">Exam</string>
-    <string name="reading_types_title">How each question type works</string>
-    <string name="reading_notes_title">Words and grammar by passage</string>
+    <string name="reading_segment">Reading practice</string>
+    <string name="learn_words_segment">Vocabulary</string>
+    <string name="reading_notes_title">Words and grammar</string>
     <string name="reading_type_tfng">True / False / Not Given</string>
     <string name="reading_type_choice">Multiple choice</string>
     <string name="reading_type_completion">Sentence completion</string>
     <string name="reading_type_heading">Matching headings</string>
+    <string name="reading_tests">Tests</string>
+    <string name="reading_how">How to answer</string>
+    <string name="reading_test_number">Test %1$d</string>
+    <string name="reading_full_label">Full test</string>
+    <string name="reading_again">Do it again</string>
+    <string name="reading_parts">Practise parts</string>
+    <string name="reading_topic_cities">Cities</string>
+    <string name="reading_topic_work">Work</string>
+    <string name="reading_topic_mind">Mind</string>
+    <string name="reading_topic_nature">Nature</string>
+    <string name="reading_topic_history">History</string>
+    <string name="reading_topic_technology">Technology</string>
+    <string name="reading_topic_health">Health</string>
+    <string name="reading_topic_science">Science</string>
+    <string name="reading_topic_education">Education</string>
+    <string name="reading_topic_space">Space</string>
+    <string name="reading_topic_money">Money</string>
+    <string name="reading_topic_language">Language</string>
     <string name="reading_unavailable">The tests could not be loaded. Free up storage on this phone, then open the app again.</string>
     <plurals name="reading_passages">
         <item quantity="one">%d passage</item>
@@ -432,10 +447,8 @@
     </plurals>
     <string name="reading_hour">60 minutes</string>
     <string name="reading_full_test">Full test</string>
-    <string name="reading_exercises">Exercises</string>
     <string name="reading_by_passage">By passage</string>
     <string name="reading_by_type">By question type</string>
-    <string name="reading_unfinished">Unfinished</string>
     <string name="reading_ends_at">Ends at %1$s</string>
     <string name="reading_time_used">Time used %1$s</string>
     <string name="reading_resume">Resume</string>

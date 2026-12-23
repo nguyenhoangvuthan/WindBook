@@ -30,11 +30,12 @@ class LearnScreenTest {
     @Test fun readingComesFirstAndSavedWordsAreOneTapAway() {
         compose.setContent { LearnScreen(emptyList(), onOpen = { _, _ -> }, onDelete = {}, pronounce = {}, reading = { Text("Reading home") }) }
         compose.onNodeWithText("Reading home").assertIsDisplayed()
-        compose.onNodeWithText("IELTS Reading").assertIsSelected()
-        compose.onNodeWithText("My words").performClick()
+        compose.onNodeWithText("Reading practice").assertIsSelected()
+        compose.onNodeWithText("Vocabulary").performClick()
         compose.onNodeWithText("No saved words or phrases yet.").assertIsDisplayed()
         compose.onNodeWithText("Reading home").assertDoesNotExist()
-        compose.onNodeWithText("IELTS Reading").performClick()
+        compose.onNodeWithText("Grammar").assertDoesNotExist()
+        compose.onNodeWithText("Reading practice").performClick()
         compose.onNodeWithText("Reading home").assertIsDisplayed()
     }
 

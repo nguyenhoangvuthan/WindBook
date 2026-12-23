@@ -57,6 +57,7 @@ class SettingsScreenTest {
         compose.setContent { SettingsScreen(state, onLanguageChange = {}) }
         compose.onNodeWithText("Open-source licences").performScrollTo().performClick()
         compose.onNodeWithText("Literata", substring = true).assertIsDisplayed()
+        compose.onNodeWithText("Updraft is not connected with the owners of IELTS.", substring = true).assertIsDisplayed()
     }
 
     @Test fun licencesRowIsAnnouncedAsAButton() {

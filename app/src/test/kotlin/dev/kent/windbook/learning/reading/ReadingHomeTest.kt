@@ -11,6 +11,7 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.unit.dp
 import dev.kent.windbook.core.model.reading.Attempt
 import dev.kent.windbook.core.model.reading.QuestionType
 import dev.kent.windbook.core.model.reading.Scope
@@ -37,6 +38,14 @@ class ReadingHomeTest {
     )
     private val unfinished = Attempt("u", test, Scope.OneType(QuestionType.TFNG), 0, null, 125_000, emptyMap())
 
+    private val builtIn = test.copy(id = "updraft-2", title = "ignored")
+    private val topics = builtIn.copy(passages = listOf(TestReading.lamp.copy(source = "cities"), TestReading.harbour))
+    private val results = listOf(
+        Attempt("x", builtIn, Scope.OnePassage("harbour"), 30, 31, 0, emptyMap()) to Score(5, 5),
+        Attempt("y", builtIn, Scope.Full, 20, 21, 0, emptyMap()) to Score(28, 40),
+        Attempt("z", builtIn, Scope.Full, 10, 11, 0, emptyMap()) to Score(20, 40),
+    )
+
     private fun show(state: ReadingHomeState) = compose.setContent { ReadingHome(state, actions) }
     private fun tap(text: String) {
         compose.onNodeWithTag(READING_HOME_TAG).performScrollToNode(hasText(text))
@@ -53,30 +62,87 @@ class ReadingHomeTest {
         compose.onNodeWithText(message).assertIsDisplayed()
     }
 
-    @Test fun learningComesBeforeTheExam() {
-        show(ReadingHomeState(tests = emptyList()))
-        val learning = compose.onNodeWithText("Learning").getUnclippedBoundsInRoot().top
-        assertTrue(learning < compose.onNodeWithText("Exam").getUnclippedBoundsInRoot().top)
+    @Test fun testsComeBeforeTheLessons() {
+        show(ReadingHomeState(tests = listOf(builtIn.copy(passages = listOf(TestReading.lamp)))))
+        val tests = compose.onNodeWithText("Tests").getUnclippedBoundsInRoot().top
+        assertTrue(tests < compose.onNodeWithText("How to answer").getUnclippedBoundsInRoot().top)
         tap("Matching headings")
         assertEquals(listOf<Any>(QuestionType.HEADING), calls)
     }
 
-    @Test fun aTestOffersTheExamExercisesAndNotes() {
+    @Test fun aBuiltInTestIsNamedByNumberAndCannotBeDeleted() {
+        show(ReadingHomeState(tests = listOf(builtIn)))
+        compose.onNodeWithText("Test 2").assertIsDisplayed()
+        compose.onAllNodesWithText("ignored").assertCountEquals(0)
+        compose.onAllNodesWithText("Delete test").assertCountEquals(0)
+    }
+
+    @Test fun anImportedTestKeepsItsTitleAndCanBeDeleted() {
         show(ReadingHomeState(tests = listOf(test)))
-        compose.onNodeWithTag(READING_HOME_TAG).performScrollToNode(hasText("Full test"))
+        compose.onNodeWithText("Reading test A").assertIsDisplayed()
+        compose.onNodeWithText("Delete test").assertExists()
+    }
+
+    @Test fun builtInTestsAreInOrderBeforeImportedOnes() {
+        val short = builtIn.copy(passages = listOf(TestReading.lamp))
+        show(ReadingHomeState(tests = listOf(test.copy(passages = short.passages), short.copy(id = "updraft-10"), short)))
+        fun top(text: String) = compose.onNodeWithText(text).getUnclippedBoundsInRoot().top
+        assertTrue(top("Test 2") < top("Test 10"))
+        assertTrue(top("Test 10") < top("Reading test A"))
+    }
+
+    @Test fun topicsAreTranslatedAndUnknownOnesShownAsWritten() {
+        show(ReadingHomeState(tests = listOf(topics)))
+        compose.onNodeWithText("Cities · Invented harbour book").assertIsDisplayed()
+    }
+
+    @Config(qualifiers = "vi-w411dp-h891dp")
+    @Test fun topicsAreTranslatedToVietnamese() {
+        show(ReadingHomeState(tests = listOf(topics)))
+        compose.onNodeWithText("Thành phố · Invented harbour book").assertIsDisplayed()
+        compose.onNodeWithText("Đề 2").assertIsDisplayed()
+    }
+
+    @Test fun theCardShowsTheNewestFullResultOnly() {
+        show(ReadingHomeState(tests = listOf(builtIn), finished = results))
+        compose.onNodeWithText("Correct: 28/40").assertIsDisplayed()
+        compose.onNodeWithText("Do it again").assertIsDisplayed()
+        compose.onAllNodesWithText("Full test").assertCountEquals(0)
+        compose.onAllNodesWithText("Correct: 5/5").assertCountEquals(0)
+    }
+
+    @Test fun aResultWithoutCountedQuestionsIsNotShownOnTheCard() {
+        show(ReadingHomeState(tests = listOf(builtIn), finished = listOf(results[1].first to Score(0, 0))))
+        compose.onNodeWithText("Do it again").assertIsDisplayed()
+        compose.onAllNodesWithText("No questions counted").assertCountEquals(0)
+    }
+
+    @Test fun partsOfferPassagesTypesAndNotes() {
+        show(ReadingHomeState(tests = listOf(builtIn)))
         compose.onNodeWithText("2 passages · 5 questions · 60 minutes").assertExists()
         tap("Full test")
-        tap("Exercises")
+        tap("Practise parts")
         tap("The lamp")
         tap("Multiple choice · 1")
-        assertEquals(listOf<Any>("reading-a" to Scope.Full, "reading-a" to Scope.OnePassage("lamp"),
-            "reading-a" to Scope.OneType(QuestionType.CHOICE)), calls)
+        assertEquals(listOf<Any>("updraft-2" to Scope.Full, "updraft-2" to Scope.OnePassage("lamp"),
+            "updraft-2" to Scope.OneType(QuestionType.CHOICE)), calls)
         calls.clear()
-        // Only a passage with notes is offered under Learning.
-        compose.onNodeWithTag(READING_HOME_TAG).performScrollToNode(hasText("Words and grammar by passage"))
-        tap("Invented harbour book")
-        assertEquals(listOf<Any>("reading-a" to "harbour"), calls)
-        compose.onAllNodesWithText("Invented lamp book").assertCountEquals(0)
+        compose.onNodeWithTag(READING_HOME_TAG).performScrollToNode(hasText("Words and grammar"))
+        // Only the harbour has notes, so its title is there twice and the lamp's once.
+        compose.onAllNodesWithText("The lamp").assertCountEquals(1)
+        compose.onAllNodesWithText("The harbour").assertCountEquals(2)[1].performClick()
+        assertEquals(listOf<Any>("updraft-2" to "harbour"), calls)
+    }
+
+    @Config(qualifiers = "vi-w360dp-h800dp", fontScale = 1.5f)
+    @Test fun withLargeTextTheResultAndButtonsStayOnTheScreen() {
+        show(ReadingHomeState(tests = listOf(topics), finished = results))
+        for (text in listOf("Đề 2", "Đúng 28/40", "Làm lại", "Luyện từng phần")) {
+            compose.onNodeWithTag(READING_HOME_TAG).performScrollToNode(hasText(text))
+            compose.onNodeWithText(text).assertIsDisplayed()
+            val bounds = compose.onNodeWithText(text).getUnclippedBoundsInRoot()
+            assertTrue("$text ends at ${bounds.right}", bounds.left >= 0.dp && bounds.right <= 360.dp)
+        }
     }
 
     @Test fun anUnfinishedAttemptCanBeResumedOrDiscardedAfterAsking() {

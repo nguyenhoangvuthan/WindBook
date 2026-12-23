@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.Button
@@ -33,6 +34,7 @@ import dev.kent.windbook.core.model.reading.QuestionType
 import dev.kent.windbook.core.model.reading.ReadingTest
 import dev.kent.windbook.core.model.reading.Scope
 import dev.kent.windbook.core.model.reading.Score
+import dev.kent.windbook.core.model.reading.builtInNumber
 import dev.kent.windbook.ui.components.Pill
 import java.text.DateFormat
 import java.util.Date
@@ -78,29 +80,17 @@ internal fun ReadingHome(state: ReadingHomeState, actions: ReadingHomeActions) {
         contentPadding = PaddingValues(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        item { SectionHeading(stringResource(R.string.reading_learning)) }
-        item {
-            ReadingCard {
-                Text(stringResource(R.string.reading_types_title), style = MaterialTheme.typography.titleMedium)
-                for (type in QuestionType.entries) Link(stringResource(type.labelRes())) { actions.onLesson(type) }
-            }
-        }
-        val noted = state.tests.orEmpty().flatMap { test -> test.passages.filter { it.notes.isNotEmpty() }.map { test.id to it } }
-        if (noted.isNotEmpty()) item {
-            ReadingCard {
-                Text(stringResource(R.string.reading_notes_title), style = MaterialTheme.typography.titleMedium)
-                for ((testId, passage) in noted) Link(passage.title, passage.source) { actions.onNotes(testId, passage.id) }
-            }
-        }
-        item { SectionHeading(stringResource(R.string.reading_exam)) }
-        if (state.unfinished.isNotEmpty()) {
-            item { Text(stringResource(R.string.reading_unfinished), style = MaterialTheme.typography.titleMedium) }
-            items(state.unfinished, key = { "unfinished-${it.id}" }) { UnfinishedCard(it, actions.onResume) { discarding = it.id } }
-        }
+        items(state.unfinished, key = { "unfinished-${it.id}" }) { UnfinishedCard(it, actions.onResume) { discarding = it.id } }
+        item { SectionHeading(stringResource(R.string.reading_tests)) }
         if (state.unavailable) item {
             Text(stringResource(R.string.reading_unavailable), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
-        items(state.tests.orEmpty(), key = { "test-${it.id}" }) { TestCard(it, actions.onStart) { deleting = it.id } }
+        items(state.tests.orEmpty().sortedBy { it.builtInNumber ?: Int.MAX_VALUE }, key = { "test-${it.id}" }) { test ->
+            val newest = state.finished.firstOrNull { (attempt, _) -> attempt.test.id == test.id && attempt.scope == Scope.Full }
+            TestCard(test, newest?.second, actions) { deleting = test.id }
+        }
+        item { SectionHeading(stringResource(R.string.reading_how)) }
+        item { ReadingCard { for (type in QuestionType.entries) Link(stringResource(type.labelRes())) { actions.onLesson(type) } } }
         if (state.finished.isNotEmpty()) {
             item { SectionHeading(stringResource(R.string.reading_results)) }
             items(state.finished, key = { "result-${it.first.id}" }) { (attempt, score) -> FinishedAttempt(attempt, score, actions.onResult) }
@@ -117,14 +107,9 @@ internal fun ReadingHome(state: ReadingHomeState, actions: ReadingHomeActions) {
 }
 
 @Composable
-private fun Link(label: String, detail: String? = null, onClick: () -> Unit) =
+private fun Link(label: String, onClick: () -> Unit) =
     // Without side padding the usual round button shape would cut off the corners of a long text.
-    TextButton(onClick = onClick, shape = RectangleShape, contentPadding = PaddingValues(vertical = 8.dp)) {
-        Column {
-            Text(label)
-            detail?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
-        }
-    }
+    TextButton(onClick = onClick, shape = RectangleShape, contentPadding = PaddingValues(vertical = 8.dp)) { Text(label) }
 
 @Composable
 private fun UnfinishedCard(attempt: Attempt, onResume: (String) -> Unit, onDiscard: () -> Unit) = ReadingCard {
@@ -142,32 +127,44 @@ private fun UnfinishedCard(attempt: Attempt, onResume: (String) -> Unit, onDisca
     }
 }
 
+/** [result] is the newest result of the full test, or null when it was never finished. */
 @Composable
-private fun TestCard(test: ReadingTest, onStart: (String, Scope) -> Unit, onDelete: () -> Unit) = ReadingCard {
-    var exercises by rememberSaveable { mutableStateOf(false) }
-    Text(test.title, style = MaterialTheme.typography.titleMedium)
+private fun TestCard(test: ReadingTest, result: Score?, actions: ReadingHomeActions, onDelete: () -> Unit) = ReadingCard {
+    var parts by rememberSaveable { mutableStateOf(false) }
+    FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+        Text(test.name(), style = MaterialTheme.typography.titleMedium)
+        if (result != null && result.total > 0) Text(result.label(), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+    }
+    Text(test.passages.map { it.topic() }.joinToString(" · "), style = MaterialTheme.typography.bodyMedium)
     Text(
         pluralStringResource(R.plurals.reading_passages, test.passages.size, test.passages.size) + " · " +
             pluralStringResource(R.plurals.reading_questions, test.questions.size, test.questions.size) + " · " + stringResource(R.string.reading_hour),
         style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
     )
     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        Button(onClick = { onStart(test.id, Scope.Full) }) { Text(stringResource(R.string.reading_full_test)) }
-        Pill(stringResource(R.string.reading_exercises), onClick = { exercises = !exercises }, selected = exercises)
+        Button(onClick = { actions.onStart(test.id, Scope.Full) }) {
+            Text(stringResource(if (result == null) R.string.reading_full_test else R.string.reading_again))
+        }
+        Pill(stringResource(R.string.reading_parts), onClick = { parts = !parts }, selected = parts)
     }
-    if (exercises) Column {
+    if (parts) Column {
         Text(stringResource(R.string.reading_by_passage), style = MaterialTheme.typography.labelLarge)
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            for (passage in test.passages) Pill(passage.title, onClick = { onStart(test.id, Scope.OnePassage(passage.id)) })
+            for (passage in test.passages) Pill(passage.title, onClick = { actions.onStart(test.id, Scope.OnePassage(passage.id)) })
         }
         Text(stringResource(R.string.reading_by_type), style = MaterialTheme.typography.labelLarge)
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             for ((type, questions) in test.questions.groupBy { it.type }.toSortedMap()) {
-                Pill("${stringResource(type.labelRes())} · ${questions.size}", onClick = { onStart(test.id, Scope.OneType(type)) })
+                Pill("${stringResource(type.labelRes())} · ${questions.size}", onClick = { actions.onStart(test.id, Scope.OneType(type)) })
             }
         }
+        val noted = test.passages.filter { it.notes.isNotEmpty() }
+        if (noted.isNotEmpty()) {
+            Text(stringResource(R.string.reading_notes_title), style = MaterialTheme.typography.labelLarge)
+            for (passage in noted) Link(passage.title) { actions.onNotes(test.id, passage.id) }
+        }
     }
-    Link(stringResource(R.string.reading_delete_test), onClick = onDelete)
+    if (test.builtInNumber == null) Link(stringResource(R.string.reading_delete_test), onClick = onDelete)
 }
 
 /** One submitted attempt, opening its result. Also used for earlier attempts on the result screen. */

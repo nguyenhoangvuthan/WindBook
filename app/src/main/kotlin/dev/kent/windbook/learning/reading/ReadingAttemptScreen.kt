@@ -97,12 +97,14 @@ internal fun ReadingAttemptScreen(
         Text(time, style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { contentDescription = spoken })
         TextButton(onClick = { if (empty > 0) asking = true else onSubmit() }) { Text(stringResource(R.string.reading_submit)) }
     }) {
-        FlowRow(Modifier.padding(horizontal = 16.dp).selectableGroup(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            if (passages.size > 1) passages.forEachIndexed { index, _ ->
+        if (passages.size > 1) Row(Modifier.padding(horizontal = 16.dp).selectableGroup(), Arrangement.spacedBy(8.dp)) {
+            passages.forEachIndexed { index, _ ->
                 val name = stringResource(R.string.reading_passage_number, index + 1, passages.size)
                 Pill("${index + 1}", onClick = { current = index }, selected = passages[index] == passage,
                     modifier = Modifier.semantics { contentDescription = name })
             }
+        }
+        FlowRow(Modifier.padding(horizontal = 16.dp).selectableGroup(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Pill(stringResource(R.string.reading_tab_passage), onClick = { answering = false }, selected = !answering)
             Pill(stringResource(R.string.reading_tab_questions, asked.count { !state.answers[it.id].isNullOrBlank() }, asked.size),
                 onClick = { answering = true }, selected = answering)

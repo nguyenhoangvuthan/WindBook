@@ -1,7 +1,7 @@
 # Learning content that ships inside the app
 
 Date: 2026-12-23
-Status: written for the owner's approval. Nothing in this document is implemented.
+Status: approved by the owner on 2026-12-23. Nothing in this document is implemented yet.
 Baseline: 0.1.21, `windbook.db` v11, `reading_tests.db` v1.
 Replaces: the "Add tests" flow of `2026-12-23-ielts-reading-design.md`, and the C1 grammar pilot of
 `2026-11-26-book-grammar-design.md` (its practice on book sentences is not part of this design).

@@ -3494,10 +3494,10 @@
      "title": "The First Coins",
      "source": "money",
      "paragraphs": [
-      "Cities, temples and armies managed without coins for some two thousand years. People settled their debts in grain, in cloth or in metal, and silver was simply weighed. There was nothing primitive about this. A merchant carried scales, cut a piece from a bar or a ring, and handed over the amount that had been agreed. The weak point was quality. Scales can tell a buyer how heavy a lump is, but not whether copper has been hidden inside it, so a careful trader also had to test whatever he was given.",
+      "Cities, temples and armies managed without coins for many centuries. People settled their debts in grain, in cloth or in metal, and silver was simply weighed. There was nothing primitive about this. A merchant carried scales, cut a piece from a bar or a ring, and handed over the amount that had been agreed. The weak point was quality. Scales can tell a buyer how heavy a lump is, but not whether copper has been hidden inside it, so a careful trader also had to test whatever he was given.",
       "The first coins in the western world appeared around 650 BC in Lydia, a kingdom in what is now western Turkey, and in the Greek cities on the coast beside it. They were small lumps of electrum, a pale mixture of gold and silver that is found naturally in the region. Each lump was made to a fixed weight and then struck with a hammer, which left the mark of a punch on one side. Later ones carried a picture as well, often the head of a lion. Hardly any had writing. A rare exception announces in Greek that it is the sign of Phanes, although nobody can now say who Phanes was.",
-      "Electrum was an odd choice. The share of gold in it varies from one place to the next and cannot be judged by eye. Modern analysis has made the puzzle stranger still. The natural metal of the region is between seventy and ninety per cent gold, but in the early coins the figure is only about half. The Lydians were evidently adding silver. Some scholars suspect a trick, by which the royal workshop kept part of the gold and gave out coins for more than they were worth. Others see a service: a controlled recipe made each coin like the next, and the royal mark was a promise to stand behind it.",
-      "Who needed such objects? For a long time the usual answer was trade. Herodotus, a Greek historian writing some two centuries later, reported that the Lydians were the first people to use gold and silver coins and also the first to keep shops, and it is tempting to connect the two. Yet the coins fit this picture badly. One of full weight was worth about a month's pay for a soldier, far too much for a loaf of bread. The smallest, on the other hand, weighed roughly 0.15 grams. Change as tiny as that is no use for paying an army, and suggests that at least some people were buying ordinary things with it.",
+      "Electrum was an odd choice. The share of gold in it varies from one place to the next and cannot be judged by eye. Modern analysis has made the puzzle stranger still. The natural metal of the region is thought to be more than seventy per cent gold, but in the early coins the figure is little more than half. The Lydians were evidently adding silver. Some scholars suspect a trick, by which the royal workshop kept part of the gold and gave out coins for more than they were worth. Others see a service: a controlled recipe made each coin like the next, and the royal mark was a promise to stand behind it.",
+      "Who needed such objects? For a long time the usual answer was trade. Herodotus, a Greek historian writing some two centuries later, reported that the Lydians were the first people to use gold and silver coins and also the first to keep shops, and it is tempting to connect the two. Yet the coins fit this picture badly. The commonest, a third of the full weight, is generally thought to have been worth about a month's living, far too much for a loaf of bread. The smallest, on the other hand, weighed roughly 0.15 grams. Change as tiny as that is no use for paying an army, and suggests that at least some people were buying ordinary things with it.",
       "Many historians therefore look to the state rather than the market. A ruler with soldiers to pay had to make a great many equal payments, and counting out a hundred identical pieces is quicker than weighing a hundred portions of metal. The same pieces could later come back to him as taxes. Others think of religion. Some of the oldest coins ever found lay in the foundations of the temple of Artemis at Ephesus, where they were probably offerings, and it has been argued that the earliest were closer to medals than to money. These explanations do not exclude one another. An object made for one purpose is often borrowed for a second.",
       "The doubt about electrum was removed in the middle of the sixth century BC. Under Croesus, the last king of Lydia, workers in the capital learned to separate the two metals. They heated thin sheets of the mixture with brick dust and salt, which drew out the silver and left the gold behind. The king could then issue some coins of pure gold and others of pure silver, and anyone could work out what they were worth from their weight. When the Persians conquered Lydia, they did not abolish this system. They went on striking the same coins, with the same lion and bull.",
       "Lydia was not the only place to have the idea. At Guanzhuang in central China, archaeologists have excavated a workshop that began casting bronze coins at some time between 640 and 550 BC. These were poured into clay moulds rather than struck, contained no precious metal, and had the shape of small spades. No link between the two regions has been shown, so money of a fixed size and form may well have been invented more than once. What the lions and the spades had in common was not the metal but the guarantee. A stranger no longer needed to test every piece, because somebody powerful had put his name to it."
@@ -3714,29 +3714,29 @@
        "answers": [
         "C"
        ],
-       "evidence": "The natural metal of the region is between seventy and ninety per cent gold, but in the early coins the figure is only about half.",
+       "evidence": "The natural metal of the region is thought to be more than seventy per cent gold, but in the early coins the figure is little more than half.",
        "explain": {
-        "en": "The natural metal is 70 to 90 per cent gold, the coins only about half.",
-        "vi": "Kim loại tự nhiên có 70 đến 90 phần trăm vàng, còn đồng tiền chỉ khoảng một nửa."
+        "en": "The natural metal is more than 70 per cent gold, the coins little more than half.",
+        "vi": "Kim loại tự nhiên có hơn 70 phần trăm vàng, còn đồng tiền chỉ hơn một nửa một chút."
        }
       },
       {
        "id": "updraft-4-p1-q07",
        "type": "CHOICE",
-       "prompt": "Why does the writer compare a coin with a soldier's pay?",
+       "prompt": "Why does the writer say how much the commonest coin was worth?",
        "options": [
-        "To show that large coins did not suit small purchases",
+        "To show that it did not suit small purchases",
         "To prove that armies were the first to ask for coins",
         "To explain how the Lydians conquered their neighbours",
-        "To suggest that soldiers in Lydia were badly paid for their work"
+        "To suggest that people in Lydia were badly paid for their work"
        ],
        "answers": [
         "A"
        ],
        "evidence": "far too much for a loaf of bread",
        "explain": {
-        "en": "A coin worth a month's pay was far too much for everyday shopping.",
-        "vi": "Một đồng tiền bằng cả tháng lương thì quá lớn để mua những món lặt vặt."
+        "en": "A coin worth a month's living was far too much for everyday shopping.",
+        "vi": "Một đồng tiền đủ sống cả tháng thì quá lớn để mua những món lặt vặt."
        }
       },
       {
@@ -3837,7 +3837,7 @@
      "paragraphs": [
       "Until the middle of the last century a storm at sea could be seen only by the ships that were unlucky enough to be in it. Forecasters worked from reports sent in by weather stations, balloons, ships and aircraft. On land these formed a reasonable net. Over the oceans, deserts and polar regions, which make up most of the planet, the net had enormous holes, and nobody could draw what was happening inside them.",
       "On 1 April 1960 the United States launched TIROS-1, a drum about a metre across with two small television cameras. It could send pictures straight down to a ground station or keep them on tape until one came within range. The satellite stopped working properly after only 78 days. By then it had returned more than 22,000 pictures, and among them forecasters could recognise whole storms, arranged in patterns that no one had ever seen complete. After that, few people asked whether such machines were worth their cost.",
-      "Many of its successors follow a similar path, though a higher one. They circle some 850 kilometres above the ground and pass close to both poles on each trip. While the satellite goes round, the Earth turns beneath it, so that every circuit covers a new band of the surface, and any given place is viewed twice a day. Because these satellites fly low, their pictures are rich in detail. Their weakness is the gap between visits. A thunderstorm can be born, do its damage and die before the next one arrives.",
+      "Many of its successors follow a similar path, though a higher one. They circle between 800 and 900 kilometres above the ground and pass close to both poles on each trip. While the satellite goes round, the Earth turns beneath it, so that every circuit covers a new band of the surface, and any given place is viewed twice a day. Because these satellites fly low, their pictures are rich in detail. Their weakness is the gap between visits. A thunderstorm can be born, do its damage and die before the next one arrives.",
       "The remedy is to go much further out. At a height of almost 36,000 kilometres above the equator, a satellite takes exactly one day to go round. Since the Earth takes the same time to turn, the satellite appears to hang motionless above one spot. From there it watches nearly half the globe at once, and the newest European models complete a full picture every ten minutes. Run together, the pictures show clouds swelling and drifting as in a film. The price is distance. Fine detail is harder to obtain, and the regions around the poles are seen at a poor angle or not at all.",
       "Ordinary cameras need daylight, but weather does not stop at sunset. Satellites therefore also record infrared radiation, which everything gives off according to its temperature. In such a picture the ground is warm and the cloud above it is cooler. Air grows colder with height, so the coldest cloud tops are also the tallest, and very tall clouds usually mean violent weather. A forecaster can thus judge at midnight which part of a storm deserves most attention. In a hurricane, the contrast between the warm eye and the cold cloud around it even gives an estimate of its strength.",
       "Between the clouds the air looks empty, yet it is full of water in the form of gas. No eye can see it. It does, however, absorb and give off infrared radiation in a narrow band, and an instrument tuned to that band shows moist air as pale and dry air as dark. The resulting images look like smoke in a slow river. As the moisture is carried along by the wind, it also reveals how air is moving several kilometres up, in places where there is no cloud to follow.",
@@ -4203,20 +4203,20 @@
       {
        "id": "updraft-4-p2-q10",
        "type": "CHOICE",
-       "prompt": "Why does a satellite at almost 36,000 kilometres seem to stand still?",
+       "prompt": "What disadvantage do the satellites in paragraph D have, compared with those in paragraph C?",
        "options": [
-        "It is too far away for its movement to be noticed.",
-        "Its engines hold it in one place.",
-        "It moves only when a picture is complete.",
-        "It goes round in the time the Earth needs to turn."
+        "They return to the same place less often.",
+        "They can see only a narrow band at a time.",
+        "They send pictures only while the sun is up.",
+        "They show small features less clearly."
        ],
        "answers": [
         "D"
        ],
-       "evidence": "Since the Earth takes the same time to turn",
+       "evidence": "Fine detail is harder to obtain",
        "explain": {
-        "en": "Both take one day, so the satellite stays above one spot.",
-        "vi": "Cả hai đều mất một ngày để quay hết một vòng nên vệ tinh luôn ở trên một điểm."
+        "en": "The price of the greater distance is that fine detail is harder to obtain.",
+        "vi": "Cái giá của khoảng cách xa là khó thấy được chi tiết nhỏ."
        }
       },
       {
@@ -4283,13 +4283,13 @@
      "title": "When a Language Falls Silent",
      "source": "language",
      "paragraphs": [
-      "On 10 June 1898 an explosion during the building of a road on the island of Krk, in the Adriatic Sea, killed a man of seventy-four named Tuone Udaina. As far as anyone could discover, he was the last person able to hold a conversation in Dalmatian, a language that had grown out of Latin along that coast. The year before, a young linguist called Matteo Bartoli had sat with him and written down his words and stories. Udaina was not an ideal witness. He had picked up the language as a boy by listening to what his parents said privately to each other, and he had not spoken it for about twenty years. Yet almost everything that is known about the Dalmatian of the island rests on his memory.",
+      "On 10 June 1898 an explosion during the building of a road on the island of Krk, in the Adriatic Sea, killed a man of seventy-four named Tuone Udaina. As far as anyone could discover, he was the last person able to hold a conversation in Dalmatian, a language that had grown out of Latin along that coast. The year before, a young linguist called Matteo Bartoli had sat with him and written down his words and stories. Udaina was not an ideal witness. He had picked up the language as a boy from older members of his family, and he had not spoken it for about twenty years. Yet almost everything that is known about the Dalmatian of the island rests on his memory.",
       "Stories like this are popular because they give the end of a language a date and a face. They are also misleading. A language with one speaker has already stopped doing what languages do, since there is nobody left to answer. By the time a last speaker is found and photographed, the decisive event lies decades in the past, and no one recorded it because it did not look like an event. It took place in kitchens, when parents who had two languages used only one of them to their children.",
       "That quiet decision is now being taken on a very large scale. There are about 7,000 languages in the world, and in 2021 a team led by the Australian National University warned that 1,500 of them might no longer be spoken by the end of this century. The researchers compared thousands of languages to learn which conditions go together with decline. Some results were unexpected. Living beside speakers of other languages was not in itself a danger. Two things that most governments are proud of were: the more roads a region had, and the more years its people had spent at school, the greater the risk to its smaller languages.",
       "It would be foolish to conclude that roads and schools are harmful. They bring work, medicine and news. What they alter is the calculation that a family makes. Once a village is an hour from a town, the language of the town is the language of wages, and if lessons are given in it too, a child who speaks anything else seems to start with a handicap. Nor has the calculation always been free. In Hawaii a law of 1896 made English the language of teaching in schools, and children were punished for speaking Hawaiian there. To say that such families chose English is true only in the sense that a person chooses to leave a house that is on fire.",
       "Between the generation that speaks the old language and the one that does not, there is usually a third, and linguists find it the most revealing. Its members follow a grandmother's story without difficulty but reply in the other language. Their vocabulary shrinks to food, greetings and jokes. Rare grammatical forms go first, because nobody corrects their absence. Asked whether they speak the language, such people often say no, out of shame at their mistakes, and so they do not use it to their own children. The chain is broken by the very people who could still have repaired it.",
       "Does it matter? Some argue that it does not, and that a world with fewer languages would be a world with fewer misunderstandings. But this supposes that a person must give up one language in order to gain another, whereas in much of Africa and Asia it is quite ordinary to use two or three. Defenders of small languages usually answer that each contains knowledge found nowhere else, such as names for plants, or ways of describing the sea. That is so, but it is a visitor's argument. It values a language for what outsiders might learn from it. Speakers themselves more often mention something simpler, namely that there are songs, prayers and insults which do not survive translation, and people to whom they would like to address them.",
-      "Decline can sometimes be reversed. Dolly Pentreath, who sold fish and died in Cornwall in 1777, was long described as the last speaker of Cornish, though recent research has found it in use throughout the following century. A handbook published by Henry Jenner in 1904 is commonly treated as the start of its revival, and today several hundred people speak it fluently, most of whom learned it as adults. In Hawaii the attempt began with the very young. In 1984 a group of teachers opened a nursery where elders talked to children in Hawaiian all day long. It was illegal at the time, and the ban on teaching in Hawaiian was not lifted until two years later. Schools followed, and some of the first pupils have since become parents who use the language at home.",
+      "Decline can sometimes be reversed. Dolly Pentreath, who sold fish and died in Cornwall in 1777, was long described as the last speaker of Cornish, though recent research has found it in use throughout the following century. A handbook published by Henry Jenner in 1904 is commonly treated as the start of its revival, and today several hundred people speak it fluently, nearly all of them as a second language. In Hawaii the attempt began with the very young. In 1984 a group of teachers opened a nursery where elders talked to children in Hawaiian all day long. It was illegal at the time, and the ban on teaching in Hawaiian was not lifted until two years later. Schools followed, and many thousands of people in the islands now speak the language at home.",
       "The two cases suggest what matters most. Dictionaries and recordings are precious, and without Bartoli's notebooks Dalmatian would be little more than a name. But a recording keeps a language as a museum keeps a boat, dry and complete and going nowhere. What Cornish enthusiasts lacked for a long time, and what the Hawaiian nursery set out to create, was a place where the language was needed for something. A language is safe not when it has been written down, but when a child uses it to complain about supper."
      ],
      "notes": [
@@ -4805,7 +4805,7 @@
       {
        "id": "updraft-5-p1-q02",
        "type": "TFNG",
-       "prompt": "In the German office landscape, people doing the same work were placed near each other.",
+       "prompt": "In the German office landscape, colleagues who worked with one another had their desks near each other.",
        "options": [],
        "answers": [
         "TRUE"
@@ -4994,12 +4994,12 @@
      "source": "nature",
      "paragraphs": [
       "An Arctic tern that had been marked as a chick on the Farne Islands, off the coast of England, was found three months later in Melbourne, Australia, more than 22,000 kilometres away by sea. Nobody had shown it the route. Feats of this kind are usually described as finding the way, but that phrase covers two separate tasks. One is to keep a direction, as a walker does with a compass. The other is to know where one is, for which a compass is of no use without a map.",
-      "In the 1950s the Dutch scientist Albert Perdeck found a simple way to tell the two apart. He caught thousands of starlings that were passing through the Netherlands on their autumn journey, put them on an aeroplane, and let them go in Switzerland. Birds that had made the trip in earlier years corrected for the change and headed for their usual winter home. Those on their first journey did not. They flew on in the direction that would have been right from the Netherlands, and so arrived in countries where their relatives never spent the winter.",
+      "In 1958 the Dutch scientist Albert Perdeck described a simple way to tell the two apart. Thousands of starlings that were passing through the Netherlands on their autumn journey had been caught, put on an aeroplane, and let go in Switzerland. Birds that had made the trip in earlier years corrected for the change and headed for their usual winter home. Those on their first journey did not. They flew on in the direction that would have been right from the Netherlands, and so missed the region where their relatives spent the winter.",
       "The obvious conclusion was that young starlings inherit a direction while older ones have learned a place. But starlings are sociable, and critics pointed out that the released birds might simply have joined local flocks and gone wherever those were going. In 2024 a team in the Netherlands returned to the original records and added data on starlings that lived near the places of release. The young strangers had not gone the way of the locals. After more than sixty years, Perdeck's explanation had survived.",
       "How is a direction kept? By day many birds rely on the sun, but this is less easy than it sounds, for the sun does not stand still. A bird that wants to go south must keep it on the left in the morning and on the right in the afternoon, at least in Europe. It can do so only if it has some sense of the hour. Animals carry such a sense inside them, and it goes on running even when they are kept away from daylight.",
       "Small birds often travel after dark, when they can use the stars. In 1970 Stephen Emlen reported what happened when he raised young buntings by hand and controlled what they saw of the sky. Those that had never seen it could not choose a direction in autumn. Those that had watched a normal sky turning in a planetarium went south. The third group had been shown a false sky that revolved around the wrong star, and they set off in a direction that would have been correct if that star had marked the north. They had not been born with a map of the stars. They had learned which part of the sky does not move.",
       "Even under thick cloud, many birds in a closed cage still hop towards the side where they ought to be going. In 1972 two German researchers reported that robins could be turned round by changing the magnetic field about them. The birds do not read it as we read a compass, since they respond to the angle at which the field meets the ground and not to the difference between north and south. How they detect it is still debated. The leading idea involves a protein in the eye that reacts to blue light, which would mean that a robin in some way sees the field.",
-      "A practical difficulty led to one of the oddest findings in this area. At the University of Oldenburg, robins kept in wooden huts on the campus failed to find any direction at all, although the same tests had worked elsewhere. The researchers covered the walls with aluminium and connected it to the earth. The birds recovered their sense of direction, and lost it again whenever the protection was removed. What had confused them was weak electromagnetic noise, of the kind given off by ordinary electrical equipment in a town.",
+      "A practical difficulty led to one of the oddest findings in this area. At the University of Oldenburg, robins kept in wooden huts on the campus failed to find the direction in which they should have been going. The researchers covered the walls with aluminium and connected it to the earth. The birds recovered their sense of direction, and lost it again whenever the protection was removed. What had confused them was weak electromagnetic noise, of the kind given off by ordinary electrical equipment in a town.",
       "None of these methods is perfect. Clouds hide the sun and stars, and a compass of any kind says nothing about position. Pigeons, which have been studied more closely than most, also make use of smells and of roads, rivers and other features they remember. It seems that birds do not depend on a single instrument but compare several, trusting whichever is most reliable at the moment. A pilot with one failed gauge does much the same."
      ],
      "notes": [
@@ -5079,7 +5079,7 @@
        "kind": "PHRASE",
        "text": "tell apart",
        "meaning_vi": "phân biệt",
-       "sentence": "In the 1950s the Dutch scientist Albert Perdeck found a simple way to tell the two apart."
+       "sentence": "In 1958 the Dutch scientist Albert Perdeck described a simple way to tell the two apart."
       },
       {
        "kind": "PHRASE",
@@ -5441,13 +5441,13 @@
      "title": "A Vaccine That Can Travel",
      "source": "science",
      "paragraphs": [
-      "On 30 November 1803 a ship left the Spanish port of Corunna with twenty-two boys on board, most of them orphans and none older than ten. They were not passengers so much as containers. The king of Spain wished to send the new vaccine against smallpox to his colonies in America, but the material kept its strength for only a short time outside a living body. The doctor in charge, Francisco Balmis, therefore vaccinated the children one after another during the voyage. When a blister formed on one child's arm, fluid from it was passed to the next, and in this way the vaccine reached the other side of the ocean alive. The expedition is still admired for its results. It also states, more sharply than any textbook, a problem that medicine has never quite escaped: it is of little use to possess a vaccine that cannot travel.",
+      "On 30 November 1803 a ship left the Spanish port of Corunna with twenty-two boys on board, most of them orphans and none older than ten. They were not passengers so much as containers. The king of Spain wished to send the new vaccine against smallpox to his colonies in America, but the material kept its strength for only a short time outside a living body. The doctor in charge, Francisco Balmis, therefore vaccinated the children in turn during the voyage, two at a time. When blisters formed on their arms, fluid from these was passed to the next pair, and in this way the vaccine reached the other side of the ocean alive. The expedition is still admired for its results. It also states, more sharply than any textbook, a problem that medicine has never quite escaped: it is of little use to possess a vaccine that cannot travel.",
       "For smallpox the answer was found by a London scientist, Leslie Collier, about a century and a half later. By freezing the vaccine and then removing the water, he obtained a powder that survived for long periods in tropical heat. This was what made it sensible to think of wiping out the disease everywhere. The campaign had many other needs, among them money, patience and good maps, but a health worker could now walk for days with the vaccine in a bag. The last person to catch smallpox naturally fell ill in Somalia in October 1977.",
       "Success brought ambition. In 1974 the World Health Organization had already launched a programme to protect the world's children against several more diseases, including measles, polio and tetanus. Most of these vaccines could not be turned into a powder that tolerated heat. They had to be held between two and eight degrees Celsius from the factory to the moment of injection, and that journey led through airports, regional stores, district clinics and, finally, villages without electricity. The term \"cold chain\" was well chosen. A chain is as good as its worst link, and here a broken link leaves no trace, for a vaccine that has been spoiled by warmth looks exactly like one that has not.",
       "One of the first people to examine the chain in detail was John Lloyd, who reported in 1977 on a trial in Ghana. What he described was less a shortage of science than a shortage of dependable refrigerators. In the districts the electricity came and went or did not exist, and refrigerators that burned kerosene were known for their poor performance. His proposals were modest. Store a permanent reserve of ice in the cabinet, so that a power cut does not matter for some hours. Pack boxes with enough ice to stay cold for a week if nobody opens them. The principle behind both was that equipment should be designed for the day on which things go wrong.",
       "Cold, however, can be overdone. Several common vaccines contain aluminium salts, which strengthen their effect, and if these vaccines freeze, the salts separate out and the protection is lost for good. For decades the training of staff had dwelt on the danger of heat, and in their anxiety to avoid it many surrounded their vials with too much ice. In 2007 a review of studies from around the world found freezing at every stage of the chain. Between 14 and 35 per cent of the refrigerators and shipments examined had exposed vaccine to temperatures below zero. The damage was the more serious because hardly anybody had been looking for it.",
       "What was missing was a witness, something that would travel with the vaccine and report on how it had been treated. The solution came into use in 1996 and is about the size of a fingernail. It is a label with a circle on it, and inside the circle is a pale square that slowly darkens in the warmth, and faster the hotter it is. As long as the square is lighter than the ring around it, the vaccine may be given. Once the two match, the vial must be thrown away. Such a label cannot reveal freezing, but it did something that no refrigerator could. It moved the decision from the laboratory to the nurse, who no longer had to choose between destroying good vaccine out of caution and giving bad vaccine out of hope.",
-      "Machines have improved too. Early solar refrigerators depended on batteries, which soon wore out in hot climates or were borrowed for other purposes. Many newer ones have no battery for cooling at all. When the sun shines they make ice, and at night the ice keeps the cabinet cold, so that Lloyd's reserve has in effect been combined with a free supply of power. Yet the demands grow as well. Some of the vaccines against Covid-19 at first had to be kept at about minus seventy degrees, a requirement that even hospitals in rich countries found hard to meet, and one that was plainly not written with a village clinic in mind.",
+      "Machines have improved too. Early solar refrigerators depended on batteries, which needed constant care and wore out within a few years. Many newer ones have no battery for cooling at all. When the sun shines they make ice, and at night the ice keeps the cabinet cold, so that Lloyd's reserve has in effect been combined with a free supply of power. Yet the demands grow as well. Some of the vaccines against Covid-19 at first had to be kept at about minus seventy degrees, a requirement that even hospitals in rich countries found hard to meet, and one that was plainly not written with a village clinic in mind.",
       "It would be easy to tell this story as a victory of engineering, and in part it is. But the inventions that changed most were seldom those that produced more cold. Collier's powder removed the need for it. The label admitted that the chain would sometimes fail, and made the failure visible. There is a lesson here for whoever designs the next vaccine. The conditions in which it can be stored are usually treated as a detail to be settled at the end, when the science is complete. For the child at the far end of the road they may decide whether there is a vaccine at all."
      ],
      "notes": [
@@ -5527,7 +5527,7 @@
        "kind": "PHRASE",
        "text": "in charge",
        "meaning_vi": "phụ trách",
-       "sentence": "The doctor in charge, Francisco Balmis, therefore vaccinated the children one after another during the voyage."
+       "sentence": "The doctor in charge, Francisco Balmis, therefore vaccinated the children in turn during the voyage, two at a time."
       },
       {
        "kind": "PHRASE",
@@ -5557,7 +5557,7 @@
        "kind": "PHRASE",
        "text": "wear out",
        "meaning_vi": "mòn, hỏng dần",
-       "sentence": "Early solar refrigerators depended on batteries, which soon wore out in hot climates or were borrowed for other purposes."
+       "sentence": "Early solar refrigerators depended on batteries, which needed constant care and wore out within a few years."
       },
       {
        "kind": "GRAMMAR",
@@ -5587,10 +5587,10 @@
        "answers": [
         "FALSE"
        ],
-       "evidence": "vaccinated the children one after another during the voyage",
+       "evidence": "vaccinated the children in turn during the voyage",
        "explain": {
-        "en": "They were vaccinated one after another during the voyage.",
-        "vi": "Các em được tiêm lần lượt trong suốt chuyến đi."
+        "en": "They were vaccinated in turn, two at a time, during the voyage.",
+        "vi": "Các em được chủng lần lượt, mỗi lần hai em, trong suốt chuyến đi."
        }
       },
       {
@@ -5810,12 +5810,12 @@
      "title": "The Return of the Tram",
      "source": "cities",
      "paragraphs": [
-      "On the first of May 1960 the last tram in Strasbourg made its final journey with a black wreath on the front, as if it were being driven to its own funeral. Buses took over the next day. Nantes, at the other end of France, had closed its lines two years earlier, and Paris had done so before the war. Only a handful of places, among them Lille and Saint-Étienne, kept part of what they had. In most of the country the tram was now something that grandparents talked about, like coal fires and steam trains.",
-      "The reasons had seemed convincing. Rails were expensive to maintain, and a line could not be moved when people did. A bus could go wherever there was a road. Above all, governments had been spending on roads since the 1930s, and the private car was regarded as the future. What few people foresaw was the effect of success. As cars multiplied, the buses that were supposed to be so flexible stood in the same queues as everybody else.",
-      "In 1975, with oil suddenly expensive, a French minister invited eight cities to consider some form of electric transport running along a fixed route. Nantes was not on his list. It went ahead all the same, and in January 1985 opened what is generally regarded as the first modern tramway in the country. Grenoble, which had been invited, followed two years later with vehicles whose low floors allowed wheelchairs and prams to roll straight in from the platform. Neither city was imitating the past. The new trams were long and quiet, and for much of the way they had a track to themselves, out of reach of the traffic.",
-      "Strasbourg took longer to make up its mind. During the local elections of 1989 one side wanted a small automatic metro, while the other wanted trams, and pointed out that a kilometre of the metro would cost as much as four kilometres of tramway. The second side won. But price was only half of the argument. A metro would have hidden public transport underground and left the streets to the car, whereas a tramway obliged the city to decide what its streets were for. Cars were shut out of the city centre in 1992, and the first line opened in November 1994.",
-      "Steel wheels on steel rails roll with very little resistance, so a tram can carry a heavy load for a modest amount of energy, and one long vehicle does the work of several buses. Yet engineers and planners give different accounts of why the tram succeeded. For planners the great merit of rails is the very thing that once condemned them. Since a line cannot easily be moved, families and businesses dare to settle beside it. In Lyon, car use for trips in the areas served by trams has dropped by between 20 and 25 per cent. Today 28 French cities have modern networks.",
-      "Not every project has gone well. Edinburgh began building in 2008 and carried its first passengers only in 2014, years late and far over budget, after a long series of delays and disputes. In Caen and Nancy, vehicles that were guided by a rail but ran on rubber tyres proved so troublesome that both cities gave them up. Other towns have asked whether tracks are needed at all. A bus with its own lane, wide doors and priority at traffic lights offers many of the same advantages at a lower price, and several French towns have chosen exactly that.",
+      "On the first of May 1960 the last tram in Strasbourg made its final journey, and buses took over. Nantes, at the other end of France, had closed its lines two years earlier, and Paris had done so before the war. Only a handful of places, among them Lille and Saint-Étienne, kept part of what they had. In most of the country the tram was now something that grandparents talked about, like coal fires and steam trains.",
+      "The reasons had seemed convincing. Rails were expensive to maintain, and a line could not be moved when people did. A bus could go wherever there was a road. Above all, governments had been spending on roads since the 1930s, and the private car was regarded as the future. What few people foresaw was the effect of success. As cars multiplied, the buses that were supposed to be so flexible stood in the same queues as everybody else, as if they were nothing more than large cars.",
+      "In 1975, with oil suddenly expensive, a French minister invited a number of large cities to consider some form of electric transport running along a fixed route. Nantes was not on his list. It went ahead all the same, and in January 1985 opened what is generally regarded as the first modern tramway in the country. Grenoble, which had been invited, followed two years later with vehicles whose low floors allowed wheelchairs and prams to roll straight in from the platform. Neither city was imitating the past. The new trams were long and quiet, and for much of the way they had a track to themselves, out of reach of the traffic.",
+      "Strasbourg took longer to make up its mind. During the local elections of 1989 one side wanted a small automatic metro, while the other wanted trams, and pointed out that these would cost far less for every kilometre. The second side won. The new mayor, Catherine Trautmann, made it her aim both to improve public transport and to reduce the number of cars. Price was only half of the argument. A metro would have hidden public transport underground and left the streets to the car, whereas a tramway obliged the city to decide what its streets were for. From 1992 cars were kept out of more and more of the city centre, and the first line opened in November 1994.",
+      "Steel wheels on steel rails roll with very little resistance, so a tram can carry a heavy load for a modest amount of energy, and one long vehicle does the work of several buses. Yet engineers and planners give different accounts of why the tram succeeded. For planners the great merit of rails is the very thing that once condemned them. Since a line cannot easily be moved, families and businesses dare to settle beside it. In Lyon, people use their cars less in the areas served by trams. Today 28 French cities have modern networks.",
+      "Not every project has gone well. Edinburgh's new trams carried their first passengers only in 2014, years late and far over budget, after a long series of delays and disputes. In Caen and Nancy, vehicles that were guided by a rail but ran on rubber tyres proved so troublesome that both cities gave them up, Caen in favour of ordinary trams and Nancy in favour of trolleybuses. Other towns have asked whether tracks are needed at all. A bus with its own lane, wide doors and priority at traffic lights offers many of the same advantages at a lower price, and several French towns have chosen exactly that.",
       "The most instructive case may be a city that had nothing to bring back. Melbourne kept its trams through the years when others were scrapping theirs, partly because its streets were wide enough for everyone, and partly because the unions resisted. There was also a less heroic reason. The tracks were set in concrete, and the head of the tramways argued successfully that it would cost too much to rip them out. With some 250 kilometres of route, Melbourne now has the largest tram network in the world. Its good fortune suggests a certain modesty. Cities are shaped by great plans, but also by things that happened to be too much trouble to remove."
      ],
      "notes": [
@@ -5835,7 +5835,7 @@
        "kind": "WORD",
        "text": "flexible",
        "meaning_vi": "linh hoạt",
-       "sentence": "As cars multiplied, the buses that were supposed to be so flexible stood in the same queues as everybody else."
+       "sentence": "As cars multiplied, the buses that were supposed to be so flexible stood in the same queues as everybody else, as if they were nothing more than large cars."
       },
       {
        "kind": "WORD",
@@ -5871,7 +5871,7 @@
        "kind": "WORD",
        "text": "troublesome",
        "meaning_vi": "gây rắc rối",
-       "sentence": "In Caen and Nancy, vehicles that were guided by a rail but ran on rubber tyres proved so troublesome that both cities gave them up."
+       "sentence": "In Caen and Nancy, vehicles that were guided by a rail but ran on rubber tyres proved so troublesome that both cities gave them up, Caen in favour of ordinary trams and Nancy in favour of trolleybuses."
       },
       {
        "kind": "WORD",
@@ -5895,7 +5895,7 @@
        "kind": "PHRASE",
        "text": "take over",
        "meaning_vi": "thay thế, tiếp quản",
-       "sentence": "Buses took over the next day."
+       "sentence": "On the first of May 1960 the last tram in Strasbourg made its final journey, and buses took over."
       },
       {
        "kind": "PHRASE",
@@ -5919,7 +5919,7 @@
        "kind": "PHRASE",
        "text": "give up",
        "meaning_vi": "từ bỏ",
-       "sentence": "In Caen and Nancy, vehicles that were guided by a rail but ran on rubber tyres proved so troublesome that both cities gave them up."
+       "sentence": "In Caen and Nancy, vehicles that were guided by a rail but ran on rubber tyres proved so troublesome that both cities gave them up, Caen in favour of ordinary trams and Nancy in favour of trolleybuses."
       },
       {
        "kind": "PHRASE",
@@ -5929,15 +5929,15 @@
       },
       {
        "kind": "GRAMMAR",
-       "text": "as if it were ...",
+       "text": "as if they were ...",
        "meaning_vi": "as if + quá khứ: như thể là ... (không có thật)",
-       "sentence": "On the first of May 1960 the last tram in Strasbourg made its final journey with a black wreath on the front, as if it were being driven to its own funeral."
+       "sentence": "As cars multiplied, the buses that were supposed to be so flexible stood in the same queues as everybody else, as if they were nothing more than large cars."
       },
       {
        "kind": "GRAMMAR",
        "text": "so + adj + that ...",
        "meaning_vi": "quá ... đến nỗi ...",
-       "sentence": "In Caen and Nancy, vehicles that were guided by a rail but ran on rubber tyres proved so troublesome that both cities gave them up."
+       "sentence": "In Caen and Nancy, vehicles that were guided by a rail but ran on rubber tyres proved so troublesome that both cities gave them up, Caen in favour of ordinary trams and Nancy in favour of trolleybuses."
       },
       {
        "kind": "GRAMMAR",
@@ -6011,10 +6011,10 @@
        "answers": [
         "TRUE"
        ],
-       "evidence": "car use for trips in the areas served by trams has dropped by between 20 and 25 per cent",
+       "evidence": "people use their cars less in the areas served by trams",
        "explain": {
-        "en": "Car use there has dropped by 20 to 25 per cent.",
-        "vi": "Việc dùng ô tô ở đó đã giảm 20 đến 25 phần trăm."
+        "en": "People there use their cars less.",
+        "vi": "Người dân ở những khu đó dùng ô tô ít hơn trước."
        }
       },
       {
@@ -6077,30 +6077,30 @@
       {
        "id": "updraft-6-p1-q09",
        "type": "COMPLETION",
-       "prompt": "Strasbourg's last tram was decorated with a ____, as at a funeral.",
+       "prompt": "Besides wheelchairs, ____ could easily be taken onto the new trams in Grenoble.",
        "options": [],
        "answers": [
-        "wreath",
-        "black wreath"
+        "prams"
        ],
-       "evidence": "made its final journey with a black wreath on the front",
+       "evidence": "low floors allowed wheelchairs and prams to roll straight in from the platform",
        "explain": {
-        "en": "It carried a black wreath.",
-        "vi": "Đầu tàu treo một vòng hoa tang màu đen."
+        "en": "Prams and wheelchairs could roll straight in.",
+        "vi": "Xe đẩy trẻ em (prams) và xe lăn đều đi thẳng vào tàu được."
        }
       },
       {
        "id": "updraft-6-p1-q10",
        "type": "COMPLETION",
-       "prompt": "From 1992 drivers in Strasbourg could no longer enter the ____.",
+       "prompt": "From 1992 it became harder to drive through the ____ of Strasbourg.",
        "options": [],
        "answers": [
-        "city centre"
+        "city centre",
+        "centre"
        ],
-       "evidence": "Cars were shut out of the city centre in 1992",
+       "evidence": "From 1992 cars were kept out of more and more of the city centre",
        "explain": {
-        "en": "Cars were shut out of the city centre.",
-        "vi": "Ô tô bị cấm vào trung tâm thành phố."
+        "en": "Cars were kept out of more and more of the city centre.",
+        "vi": "Ô tô bị cấm ở ngày càng nhiều nơi trong trung tâm thành phố."
        }
       },
       {
@@ -6154,13 +6154,13 @@
      "source": "technology",
      "paragraphs": [
       "In 1817 a German nobleman, Karl von Drais, showed the public in Mannheim a wooden machine with two wheels, one behind the other, and a saddle between them. It had no pedals. The rider sat astride it and pushed against the ground with his feet, left and right in turn, as if running while seated. What Drais had really discovered was not a vehicle but a fact that nobody had expected, namely that a person could stay upright on two wheels by steering.",
-      "For a short while the running machine was all the rage. It reached Paris and London, where it was called the hobby-horse or dandy horse after the elegant young men who paraded on it in the parks. It was a toy for people with money and time, and it was of little use on a rough road or a hill. Riders took to the footpaths instead, to the annoyance of walkers, and many towns banned it there. Within a few years it had gone out of fashion, and for the next four decades little was heard of two-wheeled travel.",
+      "For a short while the running machine was all the rage. It reached Paris and London, where it was called the hobby-horse or dandy horse after the elegant young men who paraded on it in the parks. It was a toy for people with money and time, and it was of little use on a rough road or a hill. Riders took to the footpaths instead, to the annoyance of walkers, and several cities banned it. Within a few years it had gone out of fashion, and for the next four decades little was heard of two-wheeled travel.",
       "Or so it is usually said. In Scotland there is a tradition that a blacksmith, Kirkpatrick Macmillan, built a machine driven by foot levers in about 1839. The evidence is thin. A Glasgow newspaper reported that a gentleman riding a vehicle \"of ingenious design\" had knocked over a little girl and been fined five shillings, but it did not give his name, and the case for Macmillan was put forward by a relative half a century afterwards. Historians still disagree about how much of it to believe.",
       "What is certain is that in the 1860s mechanics in Paris fixed pedals to the front wheel. The new velocipede sold in large numbers, and indoor rinks were opened where people could learn to ride it. Its frame was stiff, its wheels were bound with iron, and the streets were paved with stones. The English name for it, boneshaker, needs no explanation.",
       "With pedals fixed directly to the wheel, one turn of the feet gave one turn of the wheel. The only way to go faster was therefore to make the wheel bigger, and in the 1870s it grew until its size was limited by nothing but the length of the rider's leg. The high bicycle was light and quick. But the rider sat almost directly above the front axle, and if the wheel struck a stone he went over the handlebars head first. This happened so often that there was a phrase for it: taking a header.",
       "The cure was a chain. If the pedals were placed between the wheels and connected to the rear one by a chain running over two toothed rings of different sizes, a small wheel could be made to turn several times for each turn of the feet. Speed no longer depended on height. Several inventors worked on the idea, and the Rover, which John Kemp Starley produced in Coventry in 1885, brought the parts together so well that it still looks familiar. It was sold as the safety bicycle, and the older type was soon a curiosity.",
       "Small wheels had one defect, which was that they shook the rider more than large ones. In 1888 John Boyd Dunlop, a Scottish animal doctor working in Belfast, came up with a rubber tyre filled with air. He had made it for his son's tricycle, and nothing suggested that it would interest serious riders. That changed in 1889, when a man named Willie Hume used the new tyres to win race after race, first in Ireland and then in England. Air, it turned out, was not only comfortable. It was fast.",
-      "The results went well beyond sport. A bicycle did not have to be fed or stabled, and it allowed people of ordinary means to live, work and look for friends further from home. Cyclists were among the first to demand smooth roads, from which motorists later profited. Women took to the safety bicycle in great numbers, and long heavy skirts gave way to clothes in which it was possible to move. In 1896 the American campaigner Susan B. Anthony, then aged 76, declared that cycling had done more to free women than anything else in the world. She may have exaggerated, but she had been fighting for that freedom for half a century and was in a position to judge."
+      "The results went well beyond sport. A bicycle did not have to be fed or stabled, and it allowed people of ordinary means to live, work and look for friends further from home. Cyclists were among the first to demand smooth roads, from which motorists later profited. Women took to the safety bicycle in great numbers, and long heavy skirts gave way to clothes in which it was possible to move. In 1896 the American campaigner Susan B. Anthony, then in her seventies, declared that cycling had done more to free women than anything else in the world. She may have exaggerated, but she had been fighting for that freedom for nearly half a century and was in a position to judge."
      ],
      "notes": [
       {
@@ -6233,7 +6233,7 @@
        "kind": "WORD",
        "text": "exaggerate",
        "meaning_vi": "phóng đại, nói quá",
-       "sentence": "She may have exaggerated, but she had been fighting for that freedom for half a century and was in a position to judge."
+       "sentence": "She may have exaggerated, but she had been fighting for that freedom for nearly half a century and was in a position to judge."
       },
       {
        "kind": "PHRASE",
@@ -6559,20 +6559,20 @@
       {
        "id": "updraft-6-p2-q12",
        "type": "CHOICE",
-       "prompt": "What problem was the air-filled tyre meant to solve?",
+       "prompt": "What does the writer say about the Rover?",
        "options": [
-        "Chains that broke on long journeys",
-        "Accidents caused by sudden stops",
-        "The rough ride on small wheels",
-        "The high price of solid rubber"
+        "It was the first bicycle ever to be driven by a chain.",
+        "It was slower than the bicycle that it replaced.",
+        "It made good use of an idea shared by others.",
+        "It looks strange to people who see it today."
        ],
        "answers": [
         "C"
        ],
-       "evidence": "they shook the rider more than large ones",
+       "evidence": "Several inventors worked on the idea, and the Rover",
        "explain": {
-        "en": "Small wheels shook the rider more than large ones.",
-        "vi": "Bánh nhỏ làm người đi bị xóc nhiều hơn bánh lớn."
+        "en": "Several inventors worked on the idea; the Rover brought the parts together well.",
+        "vi": "Nhiều nhà phát minh cùng theo đuổi ý tưởng này; chiếc Rover đã kết hợp các bộ phận lại thật khéo."
        }
       },
       {
@@ -6588,7 +6588,7 @@
        "answers": [
         "A"
        ],
-       "evidence": "She may have exaggerated, but she had been fighting for that freedom for half a century",
+       "evidence": "She may have exaggerated, but she had been fighting for that freedom for nearly half a century",
        "explain": {
         "en": "She may have exaggerated, but she was in a position to judge.",
         "vi": "Có thể bà nói hơi quá, nhưng bà đủ tư cách để đánh giá."
@@ -6603,7 +6603,7 @@
      "paragraphs": [
       "Most people have arrived home with no memory of having locked the office door. The door was locked nevertheless. In 2002 the psychologist Wendy Wood and her colleagues asked volunteers to note, hour by hour, what they were doing and what was on their minds. More than two fifths of the actions recorded were things that people did almost every day and usually in the same place, and while doing them they were often thinking about something else. That is a better definition of a habit than mere frequency. A habit is an action that has become attached to a situation, so that the situation can start it without asking us.",
       "How little our wishes come into it was shown by an experiment with popcorn. Visitors to a cinema were handed a bucket on their way in. Some buckets were fresh and others were a week old, and nobody could mistake one for the other. People who seldom ate popcorn at the cinema left most of the old kind, as one would expect. People who always ate it there finished about as much of the stale popcorn as of the fresh. They did not claim to like it. They simply went on.",
-      "Two further tests explained why. When the same offer was made in a meeting room where short films were being shown, even the regular popcorn eaters refused the stale kind, for nothing about a meeting room told their hands what to do. In the cinema itself, some visitors were asked to eat with the hand that they did not normally use. This small awkwardness was enough. They began to notice what was in their mouths and ate less of it. A strong habit had been interrupted neither by argument nor by effort, but by a change so slight that it would have seemed pointless in advance.",
+      "Two further tests explained why. When the same offer was made in a meeting room where music videos were being shown, even the regular popcorn eaters refused the stale kind, for nothing about a meeting room told their hands what to do. In the cinema itself, some visitors were asked to eat with the hand that they did not normally use. This small awkwardness was enough. They began to notice what was in their mouths and ate less of it. A strong habit had been interrupted neither by argument nor by effort, but by a change so slight that it would have seemed pointless in advance.",
       "If habits are so powerful, how long does it take to acquire one? A popular answer is twenty-one days. It can be traced to Maxwell Maltz, a plastic surgeon, who remarked in a book of 1960 that patients needed at least that long to get used to a new face. In the retelling, \"at least\" dropped out, and so did the face. The question was not properly examined until a group at University College London asked 96 volunteers to choose one simple action, such as drinking a glass of water after breakfast, and to do it daily for twelve weeks. Each day they reported how automatic it felt.",
       "On average the action became as automatic as it was going to be after 66 days. This figure has since replaced the older one on countless websites, and in the same careless way. Behind the average lay a range that ran from 18 days to 254, the last being an estimate, since the study was over by then. Easy actions settled sooner than demanding ones. More useful than any single number was the shape of the curve. The first repetitions made the greatest difference, later ones added less and less, and at last the line levelled off. Missing one day did no measurable harm, though people who missed many days did not get far.",
       "The brain has good reasons for working in this way. While an action is new, it has to be supervised step by step. As it is repeated in the same setting, control passes to structures deep inside the brain, among them the basal ganglia, and attention is set free for other things. The bargain is excellent as long as circumstances stay the same. Its price is that the deeper system does not ask whether the result is still worth having. Nor does it forget. A habit that has not been practised for years may lie quiet rather than disappear, and may wake when the old situation returns, as many former smokers discover at a party.",

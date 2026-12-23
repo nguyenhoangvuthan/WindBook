@@ -12,7 +12,12 @@
     "https://en.wikipedia.org/wiki/Action_Office",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6030579",
     "https://www.bps.org.uk/research-digest/open-plan-offices-drive-down-face-face-interactions-and-increase-use-email",
-    "https://www.sciencedaily.com/releases/2010/09/100921101344.htm"
+    "https://www.sciencedaily.com/releases/2010/09/100921101344.htm",
+    "https://news.cornell.edu/node/271809",
+    "https://99percentinvisible.org/article/office-space-time-loop-open-plans-cubicle-farms-back/",
+    "https://sloanreview.mit.edu/article/enter-the-cube-farm",
+    "https://www.history.com/articles/why-the-inventor-of-the-cubicle-came-to-despise-his-own-creation",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:21528171&format=json&resultType=core"
    ],
    "paragraphs": [
     "In the offices of the early twentieth century, clerks sat at rows of identical desks, facing the same way, where a supervisor could watch them all. The arrangement was borrowed from industry. Engineers had shown that a factory produced more when every movement was planned, and employers saw no reason why letters should be handled differently from machine parts. In the 1950s a German team tried something gentler. Their \"office landscape\" kept the large floor but broke up the rows. People who worked together sat close together, and the groups were separated by curved screens and large plants.",
@@ -170,7 +175,7 @@
     {
      "id": "updraft-5-p1-q02",
      "type": "TFNG",
-     "prompt": "In the German office landscape, people doing the same work were placed near each other.",
+     "prompt": "In the German office landscape, colleagues who worked with one another had their desks near each other.",
      "options": [],
      "answers": [
       "TRUE"
@@ -375,16 +380,21 @@
     "https://en.wikipedia.org/wiki/Magnetoreception",
     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMC11285401&format=json&resultType=core",
     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17744052&format=json&resultType=core",
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24805233&format=json&resultType=core"
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24805233&format=json&resultType=core",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11285401/fullTextXML",
+    "https://thefarneislands.blogspot.com/2015/05/dive-bombing-time.html",
+    "https://web.stanford.edu/group/stanfordbirds/text/uessays/uNavigation.html",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17784420&format=json&resultType=core",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3785833/fullTextXML"
    ],
    "paragraphs": [
     "An Arctic tern that had been marked as a chick on the Farne Islands, off the coast of England, was found three months later in Melbourne, Australia, more than 22,000 kilometres away by sea. Nobody had shown it the route. Feats of this kind are usually described as finding the way, but that phrase covers two separate tasks. One is to keep a direction, as a walker does with a compass. The other is to know where one is, for which a compass is of no use without a map.",
-    "In the 1950s the Dutch scientist Albert Perdeck found a simple way to tell the two apart. He caught thousands of starlings that were passing through the Netherlands on their autumn journey, put them on an aeroplane, and let them go in Switzerland. Birds that had made the trip in earlier years corrected for the change and headed for their usual winter home. Those on their first journey did not. They flew on in the direction that would have been right from the Netherlands, and so arrived in countries where their relatives never spent the winter.",
+    "In 1958 the Dutch scientist Albert Perdeck described a simple way to tell the two apart. Thousands of starlings that were passing through the Netherlands on their autumn journey had been caught, put on an aeroplane, and let go in Switzerland. Birds that had made the trip in earlier years corrected for the change and headed for their usual winter home. Those on their first journey did not. They flew on in the direction that would have been right from the Netherlands, and so missed the region where their relatives spent the winter.",
     "The obvious conclusion was that young starlings inherit a direction while older ones have learned a place. But starlings are sociable, and critics pointed out that the released birds might simply have joined local flocks and gone wherever those were going. In 2024 a team in the Netherlands returned to the original records and added data on starlings that lived near the places of release. The young strangers had not gone the way of the locals. After more than sixty years, Perdeck's explanation had survived.",
     "How is a direction kept? By day many birds rely on the sun, but this is less easy than it sounds, for the sun does not stand still. A bird that wants to go south must keep it on the left in the morning and on the right in the afternoon, at least in Europe. It can do so only if it has some sense of the hour. Animals carry such a sense inside them, and it goes on running even when they are kept away from daylight.",
     "Small birds often travel after dark, when they can use the stars. In 1970 Stephen Emlen reported what happened when he raised young buntings by hand and controlled what they saw of the sky. Those that had never seen it could not choose a direction in autumn. Those that had watched a normal sky turning in a planetarium went south. The third group had been shown a false sky that revolved around the wrong star, and they set off in a direction that would have been correct if that star had marked the north. They had not been born with a map of the stars. They had learned which part of the sky does not move.",
     "Even under thick cloud, many birds in a closed cage still hop towards the side where they ought to be going. In 1972 two German researchers reported that robins could be turned round by changing the magnetic field about them. The birds do not read it as we read a compass, since they respond to the angle at which the field meets the ground and not to the difference between north and south. How they detect it is still debated. The leading idea involves a protein in the eye that reacts to blue light, which would mean that a robin in some way sees the field.",
-    "A practical difficulty led to one of the oddest findings in this area. At the University of Oldenburg, robins kept in wooden huts on the campus failed to find any direction at all, although the same tests had worked elsewhere. The researchers covered the walls with aluminium and connected it to the earth. The birds recovered their sense of direction, and lost it again whenever the protection was removed. What had confused them was weak electromagnetic noise, of the kind given off by ordinary electrical equipment in a town.",
+    "A practical difficulty led to one of the oddest findings in this area. At the University of Oldenburg, robins kept in wooden huts on the campus failed to find the direction in which they should have been going. The researchers covered the walls with aluminium and connected it to the earth. The birds recovered their sense of direction, and lost it again whenever the protection was removed. What had confused them was weak electromagnetic noise, of the kind given off by ordinary electrical equipment in a town.",
     "None of these methods is perfect. Clouds hide the sun and stars, and a compass of any kind says nothing about position. Pigeons, which have been studied more closely than most, also make use of smells and of roads, rivers and other features they remember. It seems that birds do not depend on a single instrument but compare several, trusting whichever is most reliable at the moment. A pilot with one failed gauge does much the same."
    ],
    "notes": [
@@ -464,7 +474,7 @@
      "kind": "PHRASE",
      "text": "tell apart",
      "meaning_vi": "phân biệt",
-     "sentence": "In the 1950s the Dutch scientist Albert Perdeck found a simple way to tell the two apart."
+     "sentence": "In 1958 the Dutch scientist Albert Perdeck described a simple way to tell the two apart."
     },
     {
      "kind": "PHRASE",
@@ -846,16 +856,24 @@
     "https://en.wikipedia.org/wiki/Cold_chain",
     "https://en.wikipedia.org/wiki/Solar-powered_refrigerator",
     "https://www.gavi.org/vaccineswork/vaccine-cold-chain-history",
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17382434&format=json&resultType=core"
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17382434&format=json&resultType=core",
+    "https://www.discovermagazine.com/the-first-global-vaccination-expedition-set-sail-in-1803-44039",
+    "https://www.who.int/health-topics/smallpox",
+    "https://www.who.int/news-room/feature-stories/detail/the-unsung-vaccination-hero-whose-ingenuity-and-collaboration-has-saved-millions-of-lives",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMC2395592&format=json&resultType=core",
+    "https://www.path.org/our-impact/articles/vaccine-vial-monitor-worlds-smartest-sticker/",
+    "https://gavi.org/news/media-room/who-and-unicef-urge-donors-and-member-states-fund-and-expand-use-vaccine-vial",
+    "https://log.logcluster.org/sites/default/files/2024-08/WHO%20-%20Solar%20direct-drive%20vaccine%20refrigerators%20and%20freezers.pdf",
+    "https://qz.com/1904638/covid-19-vaccine-states-are-hunting-for-medical-deep-freezers"
    ],
    "paragraphs": [
-    "On 30 November 1803 a ship left the Spanish port of Corunna with twenty-two boys on board, most of them orphans and none older than ten. They were not passengers so much as containers. The king of Spain wished to send the new vaccine against smallpox to his colonies in America, but the material kept its strength for only a short time outside a living body. The doctor in charge, Francisco Balmis, therefore vaccinated the children one after another during the voyage. When a blister formed on one child's arm, fluid from it was passed to the next, and in this way the vaccine reached the other side of the ocean alive. The expedition is still admired for its results. It also states, more sharply than any textbook, a problem that medicine has never quite escaped: it is of little use to possess a vaccine that cannot travel.",
+    "On 30 November 1803 a ship left the Spanish port of Corunna with twenty-two boys on board, most of them orphans and none older than ten. They were not passengers so much as containers. The king of Spain wished to send the new vaccine against smallpox to his colonies in America, but the material kept its strength for only a short time outside a living body. The doctor in charge, Francisco Balmis, therefore vaccinated the children in turn during the voyage, two at a time. When blisters formed on their arms, fluid from these was passed to the next pair, and in this way the vaccine reached the other side of the ocean alive. The expedition is still admired for its results. It also states, more sharply than any textbook, a problem that medicine has never quite escaped: it is of little use to possess a vaccine that cannot travel.",
     "For smallpox the answer was found by a London scientist, Leslie Collier, about a century and a half later. By freezing the vaccine and then removing the water, he obtained a powder that survived for long periods in tropical heat. This was what made it sensible to think of wiping out the disease everywhere. The campaign had many other needs, among them money, patience and good maps, but a health worker could now walk for days with the vaccine in a bag. The last person to catch smallpox naturally fell ill in Somalia in October 1977.",
     "Success brought ambition. In 1974 the World Health Organization had already launched a programme to protect the world's children against several more diseases, including measles, polio and tetanus. Most of these vaccines could not be turned into a powder that tolerated heat. They had to be held between two and eight degrees Celsius from the factory to the moment of injection, and that journey led through airports, regional stores, district clinics and, finally, villages without electricity. The term \"cold chain\" was well chosen. A chain is as good as its worst link, and here a broken link leaves no trace, for a vaccine that has been spoiled by warmth looks exactly like one that has not.",
     "One of the first people to examine the chain in detail was John Lloyd, who reported in 1977 on a trial in Ghana. What he described was less a shortage of science than a shortage of dependable refrigerators. In the districts the electricity came and went or did not exist, and refrigerators that burned kerosene were known for their poor performance. His proposals were modest. Store a permanent reserve of ice in the cabinet, so that a power cut does not matter for some hours. Pack boxes with enough ice to stay cold for a week if nobody opens them. The principle behind both was that equipment should be designed for the day on which things go wrong.",
     "Cold, however, can be overdone. Several common vaccines contain aluminium salts, which strengthen their effect, and if these vaccines freeze, the salts separate out and the protection is lost for good. For decades the training of staff had dwelt on the danger of heat, and in their anxiety to avoid it many surrounded their vials with too much ice. In 2007 a review of studies from around the world found freezing at every stage of the chain. Between 14 and 35 per cent of the refrigerators and shipments examined had exposed vaccine to temperatures below zero. The damage was the more serious because hardly anybody had been looking for it.",
     "What was missing was a witness, something that would travel with the vaccine and report on how it had been treated. The solution came into use in 1996 and is about the size of a fingernail. It is a label with a circle on it, and inside the circle is a pale square that slowly darkens in the warmth, and faster the hotter it is. As long as the square is lighter than the ring around it, the vaccine may be given. Once the two match, the vial must be thrown away. Such a label cannot reveal freezing, but it did something that no refrigerator could. It moved the decision from the laboratory to the nurse, who no longer had to choose between destroying good vaccine out of caution and giving bad vaccine out of hope.",
-    "Machines have improved too. Early solar refrigerators depended on batteries, which soon wore out in hot climates or were borrowed for other purposes. Many newer ones have no battery for cooling at all. When the sun shines they make ice, and at night the ice keeps the cabinet cold, so that Lloyd's reserve has in effect been combined with a free supply of power. Yet the demands grow as well. Some of the vaccines against Covid-19 at first had to be kept at about minus seventy degrees, a requirement that even hospitals in rich countries found hard to meet, and one that was plainly not written with a village clinic in mind.",
+    "Machines have improved too. Early solar refrigerators depended on batteries, which needed constant care and wore out within a few years. Many newer ones have no battery for cooling at all. When the sun shines they make ice, and at night the ice keeps the cabinet cold, so that Lloyd's reserve has in effect been combined with a free supply of power. Yet the demands grow as well. Some of the vaccines against Covid-19 at first had to be kept at about minus seventy degrees, a requirement that even hospitals in rich countries found hard to meet, and one that was plainly not written with a village clinic in mind.",
     "It would be easy to tell this story as a victory of engineering, and in part it is. But the inventions that changed most were seldom those that produced more cold. Collier's powder removed the need for it. The label admitted that the chain would sometimes fail, and made the failure visible. There is a lesson here for whoever designs the next vaccine. The conditions in which it can be stored are usually treated as a detail to be settled at the end, when the science is complete. For the child at the far end of the road they may decide whether there is a vaccine at all."
    ],
    "notes": [
@@ -935,7 +953,7 @@
      "kind": "PHRASE",
      "text": "in charge",
      "meaning_vi": "phụ trách",
-     "sentence": "The doctor in charge, Francisco Balmis, therefore vaccinated the children one after another during the voyage."
+     "sentence": "The doctor in charge, Francisco Balmis, therefore vaccinated the children in turn during the voyage, two at a time."
     },
     {
      "kind": "PHRASE",
@@ -965,7 +983,7 @@
      "kind": "PHRASE",
      "text": "wear out",
      "meaning_vi": "mòn, hỏng dần",
-     "sentence": "Early solar refrigerators depended on batteries, which soon wore out in hot climates or were borrowed for other purposes."
+     "sentence": "Early solar refrigerators depended on batteries, which needed constant care and wore out within a few years."
     },
     {
      "kind": "GRAMMAR",
@@ -995,10 +1013,10 @@
      "answers": [
       "FALSE"
      ],
-     "evidence": "vaccinated the children one after another during the voyage",
+     "evidence": "vaccinated the children in turn during the voyage",
      "explain": {
-      "en": "They were vaccinated one after another during the voyage.",
-      "vi": "Các em được tiêm lần lượt trong suốt chuyến đi."
+      "en": "They were vaccinated in turn, two at a time, during the voyage.",
+      "vi": "Các em được chủng lần lượt, mỗi lần hai em, trong suốt chuyến đi."
      },
      "review": "accepted"
     },

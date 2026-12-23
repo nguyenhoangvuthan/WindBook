@@ -14,13 +14,18 @@
     "https://en.wikipedia.org/wiki/Phanes_coins",
     "https://coinweek.com/ancient-coins/the-ancient-coins-of-phanes/",
     "https://www.bbc.co.uk/ahistoryoftheworld/objects/7cEz771FSeOLptGIElaquA",
-    "https://www.smithsonianmag.com/smart-news/worlds-oldest-known-coin-mint-found-china-180978394/"
+    "https://www.smithsonianmag.com/smart-news/worlds-oldest-known-coin-mint-found-china-180978394/",
+    "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+    "https://sardisexpedition.org/en/essays/latw-greenewalt-gold-silver-refining",
+    "https://money.org/uploads/virtualexhibits/hom/case1/1-Lydia%20card.pdf",
+    "https://www.coinweek.com/ancient-coins-first-official-coin/",
+    "https://www.gutenberg.org/files/2707/2707-0.txt"
    ],
    "paragraphs": [
-    "Cities, temples and armies managed without coins for some two thousand years. People settled their debts in grain, in cloth or in metal, and silver was simply weighed. There was nothing primitive about this. A merchant carried scales, cut a piece from a bar or a ring, and handed over the amount that had been agreed. The weak point was quality. Scales can tell a buyer how heavy a lump is, but not whether copper has been hidden inside it, so a careful trader also had to test whatever he was given.",
+    "Cities, temples and armies managed without coins for many centuries. People settled their debts in grain, in cloth or in metal, and silver was simply weighed. There was nothing primitive about this. A merchant carried scales, cut a piece from a bar or a ring, and handed over the amount that had been agreed. The weak point was quality. Scales can tell a buyer how heavy a lump is, but not whether copper has been hidden inside it, so a careful trader also had to test whatever he was given.",
     "The first coins in the western world appeared around 650 BC in Lydia, a kingdom in what is now western Turkey, and in the Greek cities on the coast beside it. They were small lumps of electrum, a pale mixture of gold and silver that is found naturally in the region. Each lump was made to a fixed weight and then struck with a hammer, which left the mark of a punch on one side. Later ones carried a picture as well, often the head of a lion. Hardly any had writing. A rare exception announces in Greek that it is the sign of Phanes, although nobody can now say who Phanes was.",
-    "Electrum was an odd choice. The share of gold in it varies from one place to the next and cannot be judged by eye. Modern analysis has made the puzzle stranger still. The natural metal of the region is between seventy and ninety per cent gold, but in the early coins the figure is only about half. The Lydians were evidently adding silver. Some scholars suspect a trick, by which the royal workshop kept part of the gold and gave out coins for more than they were worth. Others see a service: a controlled recipe made each coin like the next, and the royal mark was a promise to stand behind it.",
-    "Who needed such objects? For a long time the usual answer was trade. Herodotus, a Greek historian writing some two centuries later, reported that the Lydians were the first people to use gold and silver coins and also the first to keep shops, and it is tempting to connect the two. Yet the coins fit this picture badly. One of full weight was worth about a month's pay for a soldier, far too much for a loaf of bread. The smallest, on the other hand, weighed roughly 0.15 grams. Change as tiny as that is no use for paying an army, and suggests that at least some people were buying ordinary things with it.",
+    "Electrum was an odd choice. The share of gold in it varies from one place to the next and cannot be judged by eye. Modern analysis has made the puzzle stranger still. The natural metal of the region is thought to be more than seventy per cent gold, but in the early coins the figure is little more than half. The Lydians were evidently adding silver. Some scholars suspect a trick, by which the royal workshop kept part of the gold and gave out coins for more than they were worth. Others see a service: a controlled recipe made each coin like the next, and the royal mark was a promise to stand behind it.",
+    "Who needed such objects? For a long time the usual answer was trade. Herodotus, a Greek historian writing some two centuries later, reported that the Lydians were the first people to use gold and silver coins and also the first to keep shops, and it is tempting to connect the two. Yet the coins fit this picture badly. The commonest, a third of the full weight, is generally thought to have been worth about a month's living, far too much for a loaf of bread. The smallest, on the other hand, weighed roughly 0.15 grams. Change as tiny as that is no use for paying an army, and suggests that at least some people were buying ordinary things with it.",
     "Many historians therefore look to the state rather than the market. A ruler with soldiers to pay had to make a great many equal payments, and counting out a hundred identical pieces is quicker than weighing a hundred portions of metal. The same pieces could later come back to him as taxes. Others think of religion. Some of the oldest coins ever found lay in the foundations of the temple of Artemis at Ephesus, where they were probably offerings, and it has been argued that the earliest were closer to medals than to money. These explanations do not exclude one another. An object made for one purpose is often borrowed for a second.",
     "The doubt about electrum was removed in the middle of the sixth century BC. Under Croesus, the last king of Lydia, workers in the capital learned to separate the two metals. They heated thin sheets of the mixture with brick dust and salt, which drew out the silver and left the gold behind. The king could then issue some coins of pure gold and others of pure silver, and anyone could work out what they were worth from their weight. When the Persians conquered Lydia, they did not abolish this system. They went on striking the same coins, with the same lion and bull.",
     "Lydia was not the only place to have the idea. At Guanzhuang in central China, archaeologists have excavated a workshop that began casting bronze coins at some time between 640 and 550 BC. These were poured into clay moulds rather than struck, contained no precious metal, and had the shape of small spades. No link between the two regions has been shown, so money of a fixed size and form may well have been invented more than once. What the lions and the spades had in common was not the metal but the guarantee. A stranger no longer needed to test every piece, because somebody powerful had put his name to it."
@@ -242,30 +247,30 @@
      "answers": [
       "C"
      ],
-     "evidence": "The natural metal of the region is between seventy and ninety per cent gold, but in the early coins the figure is only about half.",
+     "evidence": "The natural metal of the region is thought to be more than seventy per cent gold, but in the early coins the figure is little more than half.",
      "explain": {
-      "en": "The natural metal is 70 to 90 per cent gold, the coins only about half.",
-      "vi": "Kim loại tự nhiên có 70 đến 90 phần trăm vàng, còn đồng tiền chỉ khoảng một nửa."
+      "en": "The natural metal is more than 70 per cent gold, the coins little more than half.",
+      "vi": "Kim loại tự nhiên có hơn 70 phần trăm vàng, còn đồng tiền chỉ hơn một nửa một chút."
      },
      "review": "accepted"
     },
     {
      "id": "updraft-4-p1-q07",
      "type": "CHOICE",
-     "prompt": "Why does the writer compare a coin with a soldier's pay?",
+     "prompt": "Why does the writer say how much the commonest coin was worth?",
      "options": [
-      "To show that large coins did not suit small purchases",
+      "To show that it did not suit small purchases",
       "To prove that armies were the first to ask for coins",
       "To explain how the Lydians conquered their neighbours",
-      "To suggest that soldiers in Lydia were badly paid for their work"
+      "To suggest that people in Lydia were badly paid for their work"
      ],
      "answers": [
       "A"
      ],
      "evidence": "far too much for a loaf of bread",
      "explain": {
-      "en": "A coin worth a month's pay was far too much for everyday shopping.",
-      "vi": "Một đồng tiền bằng cả tháng lương thì quá lớn để mua những món lặt vặt."
+      "en": "A coin worth a month's living was far too much for everyday shopping.",
+      "vi": "Một đồng tiền đủ sống cả tháng thì quá lớn để mua những món lặt vặt."
      },
      "review": "accepted"
     },
@@ -376,12 +381,20 @@
     "https://www.ecmwf.int/en/about/media-centre/news/2026/satellite-data-weather-forecasts",
     "https://cimss.ssec.wisc.edu/goes/misc/wv/wv_intro.html",
     "https://en.wikipedia.org/wiki/Weather_satellite",
-    "https://en.wikipedia.org/wiki/TIROS-1"
+    "https://en.wikipedia.org/wiki/TIROS-1",
+    "https://science.nasa.gov/mission/tiros/",
+    "https://www.ospo.noaa.gov/Operations/POES/index.html",
+    "https://www.nesdis.noaa.gov/our-satellites/currently-flying/joint-polar-satellite-system",
+    "https://wmo.int/media/news/europes-most-advanced-weather-satellite-now-fully-operational",
+    "https://www.metoffice.gov.uk/blog/2024/operational-satellite-a-landmark-moment-for-weather-forecasts",
+    "https://www.aoml.noaa.gov/hrd-faq/",
+    "https://www.ecmwf.int/sites/default/files/elibrary/2015/11061-impact-satellite-data-nwp.pdf",
+    "https://www.ecmwf.int/sites/default/files/elibrary/2013/9301-impact-satellite-data.pdf"
    ],
    "paragraphs": [
     "Until the middle of the last century a storm at sea could be seen only by the ships that were unlucky enough to be in it. Forecasters worked from reports sent in by weather stations, balloons, ships and aircraft. On land these formed a reasonable net. Over the oceans, deserts and polar regions, which make up most of the planet, the net had enormous holes, and nobody could draw what was happening inside them.",
     "On 1 April 1960 the United States launched TIROS-1, a drum about a metre across with two small television cameras. It could send pictures straight down to a ground station or keep them on tape until one came within range. The satellite stopped working properly after only 78 days. By then it had returned more than 22,000 pictures, and among them forecasters could recognise whole storms, arranged in patterns that no one had ever seen complete. After that, few people asked whether such machines were worth their cost.",
-    "Many of its successors follow a similar path, though a higher one. They circle some 850 kilometres above the ground and pass close to both poles on each trip. While the satellite goes round, the Earth turns beneath it, so that every circuit covers a new band of the surface, and any given place is viewed twice a day. Because these satellites fly low, their pictures are rich in detail. Their weakness is the gap between visits. A thunderstorm can be born, do its damage and die before the next one arrives.",
+    "Many of its successors follow a similar path, though a higher one. They circle between 800 and 900 kilometres above the ground and pass close to both poles on each trip. While the satellite goes round, the Earth turns beneath it, so that every circuit covers a new band of the surface, and any given place is viewed twice a day. Because these satellites fly low, their pictures are rich in detail. Their weakness is the gap between visits. A thunderstorm can be born, do its damage and die before the next one arrives.",
     "The remedy is to go much further out. At a height of almost 36,000 kilometres above the equator, a satellite takes exactly one day to go round. Since the Earth takes the same time to turn, the satellite appears to hang motionless above one spot. From there it watches nearly half the globe at once, and the newest European models complete a full picture every ten minutes. Run together, the pictures show clouds swelling and drifting as in a film. The price is distance. Fine detail is harder to obtain, and the regions around the poles are seen at a poor angle or not at all.",
     "Ordinary cameras need daylight, but weather does not stop at sunset. Satellites therefore also record infrared radiation, which everything gives off according to its temperature. In such a picture the ground is warm and the cloud above it is cooler. Air grows colder with height, so the coldest cloud tops are also the tallest, and very tall clouds usually mean violent weather. A forecaster can thus judge at midnight which part of a storm deserves most attention. In a hurricane, the contrast between the warm eye and the cold cloud around it even gives an estimate of its strength.",
     "Between the clouds the air looks empty, yet it is full of water in the form of gas. No eye can see it. It does, however, absorb and give off infrared radiation in a narrow band, and an instrument tuned to that band shows moist air as pale and dry air as dark. The resulting images look like smoke in a slow river. As the moisture is carried along by the wind, it also reveals how air is moving several kilometres up, in places where there is no cloud to follow.",
@@ -756,20 +769,20 @@
     {
      "id": "updraft-4-p2-q10",
      "type": "CHOICE",
-     "prompt": "Why does a satellite at almost 36,000 kilometres seem to stand still?",
+     "prompt": "What disadvantage do the satellites in paragraph D have, compared with those in paragraph C?",
      "options": [
-      "It is too far away for its movement to be noticed.",
-      "Its engines hold it in one place.",
-      "It moves only when a picture is complete.",
-      "It goes round in the time the Earth needs to turn."
+      "They return to the same place less often.",
+      "They can see only a narrow band at a time.",
+      "They send pictures only while the sun is up.",
+      "They show small features less clearly."
      ],
      "answers": [
       "D"
      ],
-     "evidence": "Since the Earth takes the same time to turn",
+     "evidence": "Fine detail is harder to obtain",
      "explain": {
-      "en": "Both take one day, so the satellite stays above one spot.",
-      "vi": "Cả hai đều mất một ngày để quay hết một vòng nên vệ tinh luôn ở trên một điểm."
+      "en": "The price of the greater distance is that fine detail is harder to obtain.",
+      "vi": "Cái giá của khoảng cách xa là khó thấy được chi tiết nhỏ."
      },
      "review": "accepted"
     },
@@ -848,16 +861,25 @@
     "https://en.wikipedia.org/wiki/Hawaiian_language",
     "https://en.wikipedia.org/wiki/%CA%BBAha_P%C5%ABnana_Leo",
     "https://en.wikipedia.org/wiki/Cornish_language",
-    "https://news.exeter.ac.uk/faculty-of-humanities-arts-and-social-sciences/cornish-continued-to-be-used-throughout-the-19th-century-long-after-the-death-of-dolly-pentreath-new-book-shows/"
+    "https://news.exeter.ac.uk/faculty-of-humanities-arts-and-social-sciences/cornish-continued-to-be-used-throughout-the-19th-century-long-after-the-death-of-dolly-pentreath-new-book-shows/",
+    "https://ora.ox.ac.uk/objects/uuid:d720997d-0f39-4578-8bec-3591a24d8799/files/mf4b82194abedeb51592a92ea57afc4bb",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8825282",
+    "https://www.nlm.nih.gov/nativevoices/timeline/749.html",
+    "https://www.nlm.nih.gov/nativevoices/timeline/561.html",
+    "https://civilbeat.org/2026/06/makana-eyre-how-an-1896-ban-failed-to-kill-the-hawaiian-language/",
+    "https://www.ahapunanaleo.org/history-hl-1",
+    "https://www.omniglot.com/writing/cornish.htm",
+    "https://www.exeter.ac.uk/research/centres/ics/research/cornishlanguageanddialect/thestatusofthecornishlanguage1777-1904/",
+    "https://qz.com/969597/hebrew-was-the-only-language-ever-to-be-revived-from-extinction-there-may-soon-be-another"
    ],
    "paragraphs": [
-    "On 10 June 1898 an explosion during the building of a road on the island of Krk, in the Adriatic Sea, killed a man of seventy-four named Tuone Udaina. As far as anyone could discover, he was the last person able to hold a conversation in Dalmatian, a language that had grown out of Latin along that coast. The year before, a young linguist called Matteo Bartoli had sat with him and written down his words and stories. Udaina was not an ideal witness. He had picked up the language as a boy by listening to what his parents said privately to each other, and he had not spoken it for about twenty years. Yet almost everything that is known about the Dalmatian of the island rests on his memory.",
+    "On 10 June 1898 an explosion during the building of a road on the island of Krk, in the Adriatic Sea, killed a man of seventy-four named Tuone Udaina. As far as anyone could discover, he was the last person able to hold a conversation in Dalmatian, a language that had grown out of Latin along that coast. The year before, a young linguist called Matteo Bartoli had sat with him and written down his words and stories. Udaina was not an ideal witness. He had picked up the language as a boy from older members of his family, and he had not spoken it for about twenty years. Yet almost everything that is known about the Dalmatian of the island rests on his memory.",
     "Stories like this are popular because they give the end of a language a date and a face. They are also misleading. A language with one speaker has already stopped doing what languages do, since there is nobody left to answer. By the time a last speaker is found and photographed, the decisive event lies decades in the past, and no one recorded it because it did not look like an event. It took place in kitchens, when parents who had two languages used only one of them to their children.",
     "That quiet decision is now being taken on a very large scale. There are about 7,000 languages in the world, and in 2021 a team led by the Australian National University warned that 1,500 of them might no longer be spoken by the end of this century. The researchers compared thousands of languages to learn which conditions go together with decline. Some results were unexpected. Living beside speakers of other languages was not in itself a danger. Two things that most governments are proud of were: the more roads a region had, and the more years its people had spent at school, the greater the risk to its smaller languages.",
     "It would be foolish to conclude that roads and schools are harmful. They bring work, medicine and news. What they alter is the calculation that a family makes. Once a village is an hour from a town, the language of the town is the language of wages, and if lessons are given in it too, a child who speaks anything else seems to start with a handicap. Nor has the calculation always been free. In Hawaii a law of 1896 made English the language of teaching in schools, and children were punished for speaking Hawaiian there. To say that such families chose English is true only in the sense that a person chooses to leave a house that is on fire.",
     "Between the generation that speaks the old language and the one that does not, there is usually a third, and linguists find it the most revealing. Its members follow a grandmother's story without difficulty but reply in the other language. Their vocabulary shrinks to food, greetings and jokes. Rare grammatical forms go first, because nobody corrects their absence. Asked whether they speak the language, such people often say no, out of shame at their mistakes, and so they do not use it to their own children. The chain is broken by the very people who could still have repaired it.",
     "Does it matter? Some argue that it does not, and that a world with fewer languages would be a world with fewer misunderstandings. But this supposes that a person must give up one language in order to gain another, whereas in much of Africa and Asia it is quite ordinary to use two or three. Defenders of small languages usually answer that each contains knowledge found nowhere else, such as names for plants, or ways of describing the sea. That is so, but it is a visitor's argument. It values a language for what outsiders might learn from it. Speakers themselves more often mention something simpler, namely that there are songs, prayers and insults which do not survive translation, and people to whom they would like to address them.",
-    "Decline can sometimes be reversed. Dolly Pentreath, who sold fish and died in Cornwall in 1777, was long described as the last speaker of Cornish, though recent research has found it in use throughout the following century. A handbook published by Henry Jenner in 1904 is commonly treated as the start of its revival, and today several hundred people speak it fluently, most of whom learned it as adults. In Hawaii the attempt began with the very young. In 1984 a group of teachers opened a nursery where elders talked to children in Hawaiian all day long. It was illegal at the time, and the ban on teaching in Hawaiian was not lifted until two years later. Schools followed, and some of the first pupils have since become parents who use the language at home.",
+    "Decline can sometimes be reversed. Dolly Pentreath, who sold fish and died in Cornwall in 1777, was long described as the last speaker of Cornish, though recent research has found it in use throughout the following century. A handbook published by Henry Jenner in 1904 is commonly treated as the start of its revival, and today several hundred people speak it fluently, nearly all of them as a second language. In Hawaii the attempt began with the very young. In 1984 a group of teachers opened a nursery where elders talked to children in Hawaiian all day long. It was illegal at the time, and the ban on teaching in Hawaiian was not lifted until two years later. Schools followed, and many thousands of people in the islands now speak the language at home.",
     "The two cases suggest what matters most. Dictionaries and recordings are precious, and without Bartoli's notebooks Dalmatian would be little more than a name. But a recording keeps a language as a museum keeps a boat, dry and complete and going nowhere. What Cornish enthusiasts lacked for a long time, and what the Hawaiian nursery set out to create, was a place where the language was needed for something. A language is safe not when it has been written down, but when a child uses it to complain about supper."
    ],
    "notes": [

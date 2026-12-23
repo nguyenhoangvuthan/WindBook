@@ -21,9 +21,10 @@ def sound(count=(13, 13, 14)):
             number += 1
             kind, answer = [('TFNG', 'TRUE'), ('TFNG', 'FALSE'), ('TFNG', 'NOT GIVEN'), ('CHOICE', 'B')][i % 4]
             questions.append(question(number, kind, answer))
-        passages.append({'id': f'p{index}', 'title': f'Passage {index}', 'source': f'Invented book {index}',
+        passages.append({'id': f'p{index}', 'title': f'Passage {index}', 'source': ('cities', 'work', 'mind')[index],
+                         'facts': ['https://one.example/a', 'https://two.example/b'],
                          'paragraphs': ['The ships came home at night. ' + 'word ' * 794], 'questions': questions, 'notes': []})
-    return {'id': 'test-1', 'revision': 1, 'title': 'Test 1', 'passages': passages}
+    return {'id': 'updraft-1', 'revision': 1, 'title': 'Test 1', 'passages': passages}
 
 
 class PackTest(unittest.TestCase):
@@ -57,7 +58,7 @@ class PackTest(unittest.TestCase):
 
     def test_repeated_ids_books_and_missing_explanations_are_refused(self):
         self.refused(lambda t: t['passages'][1]['questions'][0].update(id='q1'))
-        self.refused(lambda t: t['passages'][1].update(source='Invented book 0'))
+        self.refused(lambda t: t['passages'][1].update(source='cities'))
         self.refused(lambda t: t['passages'][0]['questions'][0].update(explain={'en': 'Because.', 'vi': ''}))
 
     def test_a_correction_that_breaks_a_check_is_refused(self):
@@ -76,6 +77,40 @@ class PackTest(unittest.TestCase):
                 test['passages'][0]['notes'] = [note]
                 with self.assertRaises(PackError):
                     build([test])
+
+    def test_needs_two_fact_sources(self):
+        self.refused(lambda t: t['passages'][0].pop('facts'))
+        self.refused(lambda t: t['passages'][0].update(facts=['https://one.example/a']))
+        self.refused(lambda t: t['passages'][0].update(facts=['https://one.example/a'] * 2))
+        self.refused(lambda t: t['passages'][0].update(facts=['https://one.example/a', 'a book']))
+
+    def test_facts_and_allowed_are_not_shipped(self):
+        test = sound()
+        test['passages'][0]['allowed'] = ['a fixed term']
+        self.assertEqual(set(build([test])['tests'][0]['passages'][0]), {'id', 'title', 'source', 'paragraphs', 'notes', 'questions'})
+
+    def test_id_must_be_updraft_and_a_number(self):
+        for name in ('reading-1', 'updraft-', 'updraft-1b'):
+            self.refused(lambda t: t.update(id=name))
+
+    def test_unknown_topic_is_refused(self):
+        self.refused(lambda t: t['passages'][0].update(source='An invented book'))
+
+    def test_each_passage_needs_700_to_950_words(self):
+        self.refused(lambda t: t['passages'][0].update(paragraphs=['The ships came home at night. ' + 'word ' * 690]))
+        self.refused(lambda t: t['passages'][0].update(paragraphs=['The ships came home at night. ' + 'word ' * 950]))
+
+    def test_note_must_not_give_an_answer(self):
+        def spoil(test):
+            passage = test['passages'][0]
+            passage['questions'][0] = question(1, 'COMPLETION', 'home', prompt='The vessels returned ____ after dark.')
+            passage['questions'][1] = question(2, 'TFNG', 'TRUE')
+            passage['notes'] = [{'kind': 'PHRASE', 'text': 'come Home', 'meaning_vi': 'về nhà', 'sentence': 'The ships came home at night.'}]
+        self.refused(spoil)
+        test = sound()
+        spoil(test)
+        test['passages'][0]['notes'][0]['text'] = 'homeward'
+        build([test])
 
     def test_two_tests_need_different_ids(self):
         with self.assertRaises(PackError):

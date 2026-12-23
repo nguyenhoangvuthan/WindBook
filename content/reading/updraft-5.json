@@ -320,7 +320,7 @@
     {
      "id": "updraft-5-p1-q11",
      "type": "COMPLETION",
-     "prompt": "Workers in open offices may use ____ to shut themselves off from others.",
+     "prompt": "Some workers wear ____ to shut themselves off from others.",
      "options": [],
      "answers": [
       "headphones"
@@ -1020,7 +1020,7 @@
     {
      "id": "updraft-5-p3-q03",
      "type": "TFNG",
-     "prompt": "It is impossible to see that a vaccine has been damaged by heat.",
+     "prompt": "Nobody can recognise a vaccine damaged by heat from its appearance.",
      "options": [],
      "answers": [
       "TRUE"

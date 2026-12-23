@@ -1177,7 +1177,7 @@
     {
      "id": "updraft-4-p3-q12",
      "type": "COMPLETION",
-     "prompt": "Many in this generation say they cannot speak the language because they feel ____ about their errors.",
+     "prompt": "Many in this generation deny that they speak the language, because their errors fill them with ____.",
      "options": [],
      "answers": [
       "shame"

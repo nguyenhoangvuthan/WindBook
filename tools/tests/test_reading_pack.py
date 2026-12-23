@@ -64,6 +64,19 @@ class PackTest(unittest.TestCase):
         self.refused(lambda t: t['passages'][0]['questions'][0].update(evidence='ships never came'))
         self.refused(lambda t: t['passages'][0].update(paragraphs=['The ships came home at night.']))
 
+    def test_notes_must_have_what_the_app_reads(self):
+        good = {'kind': 'WORD', 'text': 'ship', 'meaning_vi': 'con tàu', 'sentence': 'The ships came home at night.'}
+        test = sound()
+        test['passages'][0]['notes'] = [good]
+        self.assertEqual(build([test])['tests'][0]['passages'][0]['notes'], [good])
+        bad = [{**good, 'kind': 'VERB'}, {**good, 'meaning_vi': ' '}, {**good, 'sentence': 'Not in the passage at all.'},
+               {'kind': 'WORD', 'text': 'ship', 'meaningVi': 'con tàu', 'sentence': good['sentence']}]
+        for note in bad:
+            with self.subTest(note=note):
+                test['passages'][0]['notes'] = [note]
+                with self.assertRaises(PackError):
+                    build([test])
+
     def test_two_tests_need_different_ids(self):
         with self.assertRaises(PackError):
             build([sound(), copy.deepcopy(sound())])

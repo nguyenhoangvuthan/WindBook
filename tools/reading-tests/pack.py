@@ -5,9 +5,11 @@ usage: pack.py <out.json> <reviewed test.json>...
 import json
 import sys
 
-from checks import reject
+from checks import norm, reject
 
 SIZES = [13, 13, 14]
+NOTE_KINDS = ('WORD', 'PHRASE', 'GRAMMAR')
+NOTE_FIELDS = {'kind', 'text', 'meaning_vi', 'sentence'}
 KEPT = ('id', 'type', 'prompt', 'options', 'answers', 'evidence', 'explain')
 
 
@@ -39,6 +41,11 @@ def build(tests):
                 need(q['explain']['en'].strip() and q['explain']['vi'].strip(), f"{q['id']}: no explanation")
                 reason = reject(q, p, q['answers'][0])
                 need(reason is None, f"{q['id']}: {reason}")
+            for note in p['notes']:
+                need(set(note) == NOTE_FIELDS and note['kind'] in NOTE_KINDS, f"{p['id']}: note with wrong fields {sorted(note)}")
+                need(note['text'].strip() and note['meaning_vi'].strip(), f"{p['id']}: blank note")
+                need(any(norm(note['sentence']) in norm(paragraph) for paragraph in p['paragraphs']),
+                     f"{p['id']}: the sentence of '{note['text']}' is not in the text")
         packed.append({**{k: test[k] for k in ('id', 'revision', 'title')}, 'passages': [
             {**{k: p[k] for k in ('id', 'title', 'source', 'paragraphs', 'notes')},
              'questions': [{k: q[k] for k in KEPT} for q in p['questions']]} for p in passages]})

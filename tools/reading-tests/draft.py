@@ -10,7 +10,7 @@ import sys
 import time
 import urllib.request
 
-from checks import gap_sentence, reject
+from checks import GAP, gap_sentence, reject, unnumbered
 
 SERVER, WORKER, MODEL = 'http://127.0.0.1:8080', 'http://127.0.0.1:5800', 'code-think'
 TEXT = {'type': 'string'}
@@ -89,20 +89,26 @@ Write 7 multiple-choice questions on ideas, reasons and purposes, not on single 
     for item in reply['questions']:
         options = [item['right'], *item['wrong']]
         shuffle.shuffle(options)
-        questions.append({'type': 'CHOICE', 'prompt': item['question'], 'options': options,
+        questions.append({'type': 'CHOICE', 'prompt': unnumbered(item['question']), 'options': options,
                           'answers': [chr(65 + options.index(item['right']))], 'evidence': item['evidence']})
     return questions
 
 
 def completions(passage, source, shuffle):
+    """One request per paragraph: asked about the whole passage at once, the model copies its first sentences."""
     questions = []
-    reply = ask(RULES + """
-Write 12 true statements that sum up an idea of the passage in new words and a new sentence structure. Spread them over the whole passage.
-Each statement contains exactly one term of one to three words taken unchanged from the passage: a specific noun phrase a reader has to find.
-"statement" is the complete sentence including that term. "term" repeats the term exactly as it stands in the statement.""" + source,
-                obj(questions=arr(obj(statement=TEXT, term=TEXT, evidence=TEXT), 12)), 1500)
-    questions += [{'type': 'COMPLETION', 'prompt': gap_sentence(q['statement'], q['term']) or q['statement'], 'options': [],
-                   'answers': [q['term']], 'evidence': q['evidence']} for q in reply['questions']]
+    for paragraph in passage['paragraphs']:
+        reply = ask(f"""You write sentence-completion questions for IELTS Academic Reading at band 7 to 8.
+From the paragraph below make 2 items, on two different sentences.
+"evidence": one sentence copied exactly from the paragraph.
+"term": a specific noun phrase of one to three words copied exactly from that evidence, the detail a reader has to find.
+"statement": what the evidence means, told to a friend in everyday words of your own. Change the word order, replace the verbs and adjectives
+with synonyms, and keep only the term unchanged. It must be a complete sentence that contains the term.
+
+PARAGRAPH
+{paragraph}""", obj(items=arr(obj(evidence=TEXT, term=TEXT, statement=TEXT), 2)), 500)
+        questions += [{'type': 'COMPLETION', 'prompt': gap_sentence(q['statement'], q['term']) or q['statement'], 'options': [],
+                       'answers': [q['term']], 'evidence': q['evidence']} for q in reply['items']]
     return questions
 
 
@@ -136,7 +142,8 @@ def draft(passage, kinds=tuple(WRITERS)):
             ('CHOICE', 'Answer with the letter of the only correct option.', {'enum': list('ABCD')}),
             ('COMPLETION', 'Fill each gap with one to three words copied from the passage.', TEXT),
             ('HEADING', 'Choose the letter of the heading that fits each paragraph.', {'enum': list('ABCDEFGHIJKLMNOP')})):
-        chosen = [i for i in order if questions[i]['type'] == kind]
+        # A completion without a gap has no answer to give and would shift the others.
+        chosen = [i for i in order if questions[i]['type'] == kind and (kind != 'COMPLETION' or GAP in questions[i]['prompt'])]
         if not chosen:
             continue
         lines = []
@@ -147,12 +154,12 @@ def draft(passage, kinds=tuple(WRITERS)):
         shown = '\n\nHEADINGS\n' + '\n'.join(f'{chr(65 + k)}. {o}' for k, o in enumerate(questions[chosen[0]]['options'])) if kind == 'HEADING' else ''
         reply = ask(f'Answer these IELTS Reading questions from the passage only. {how}{source}{shown}\n\nQUESTIONS\n' + '\n'.join(lines),
                     obj(answers=arr(answer, len(chosen))), 600)
-        blind.update(zip(chosen, reply['answers']))
+        blind.update(zip(chosen, map(unnumbered, reply['answers'])))
 
     for i, q in enumerate(questions):
         q['id'] = f"{passage['id']}-{q['type'][:2].lower()}{i + 1:02d}"
-        q['blind'] = blind[i]
-        q['rejected'] = reject(q, passage, blind[i])
+        q['blind'] = blind.get(i, '')
+        q['rejected'] = reject(q, passage, q['blind'])
     return {'passage': passage, 'questions': questions}
 
 

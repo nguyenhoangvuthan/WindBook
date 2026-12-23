@@ -2,7 +2,7 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'reading-tests'))
-from checks import reject, gap_sentence
+from checks import reject, gap_sentence, unnumbered
 from passages import clean, sections, stands_alone, runs
 
 PASSAGE = {'paragraphs': [
@@ -64,6 +64,14 @@ class RejectTest(unittest.TestCase):
         self.assertIsNone(gap_sentence('Storms broke the wall.', 'harbour wall'))
         self.assertIsNone(gap_sentence('The wall met the wall.', 'wall'))
         self.assertIsNone(gap_sentence('The walls fell.', 'wall'))
+
+
+class UnnumberedTest(unittest.TestCase):
+    def test_only_a_list_number_is_removed(self):
+        self.assertEqual(unnumbered('12. sea wall'), 'sea wall')
+        self.assertEqual(unnumbered(' 3) Why did it fail?'), 'Why did it fail?')
+        self.assertEqual(unnumbered('2.5 million years ago'), '2.5 million years ago')
+        self.assertEqual(unnumbered('1905 was a cold year'), '1905 was a cold year')
 
 
 class PassageTest(unittest.TestCase):

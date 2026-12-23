@@ -14,6 +14,11 @@ def bare(text):
     return re.sub(r'^(the|a|an) ', '', norm(text))
 
 
+def unnumbered(text):
+    """Drops the list number a model likes to put before a question or an answer."""
+    return re.sub(r'^\s*\d{1,2}[.)]\s+', '', text)
+
+
 def gap_sentence(sentence, answer):
     """Replaces [answer] in [sentence] with a gap, or returns None unless it occurs exactly once as whole words."""
     pattern = r'(?<!\w)' + re.escape(answer.strip()).replace('’', "'").replace("'", "['’]") + r'(?!\w)'

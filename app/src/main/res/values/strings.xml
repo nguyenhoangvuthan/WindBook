@@ -238,7 +238,7 @@
     <string name="reader_color_system">Follow system</string>
     <string name="reader_color_paper">Paper</string>
     <string name="reader_color_sepia">Sepia</string>
-    <string name="reader_color_dark">Dark</string>
+    <string name="reader_color_dark">Black</string>
     <string name="reader_defaults">Reading defaults</string>
     <string name="reader_search_limit">A section is too large to search safely. Other reading controls remain available.</string>
     <string name="add_books_files">Choose files</string>
@@ -494,4 +494,9 @@
     <string name="reading_notes_phrases">Phrases</string>
     <string name="reading_notes_grammar">Grammar</string>
     <string name="reading_notes_none">This passage has no notes yet.</string>
+    <!-- Reader comfort -->
+    <string name="reader_align">Alignment</string>
+    <string name="reader_align_justify">Justified</string>
+    <string name="reader_align_left">Left</string>
+    <string name="reader_color_soft_dark">Soft dark</string>
 </resources>

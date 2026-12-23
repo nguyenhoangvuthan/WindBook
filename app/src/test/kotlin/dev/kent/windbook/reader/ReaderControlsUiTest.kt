@@ -38,7 +38,7 @@ class ReaderControlsUiTest {
         compose.setContent {ReaderTypographySheet(dev.kent.windbook.core.model.ReaderTypography(),dev.kent.windbook.core.model.ReaderTypography(),{},
             onChange={edit,_->latest=edit(latest)})}
         compose.onNodeWithText("Literata").performScrollTo().performClick()
-        compose.onNodeWithText("Dark").performScrollTo().performClick()
+        compose.onNodeWithText("Black").performScrollTo().performClick()
         assertEquals(dev.kent.windbook.core.model.ReaderFont.LITERATA,latest.font)
         assertEquals(dev.kent.windbook.core.model.ReaderColors.DARK,latest.colors)
     }
@@ -93,13 +93,27 @@ class ReaderControlsUiTest {
         compose.onNodeWithText("Line height · Publisher default").assertExists()
         compose.onNodeWithTag(LINE_HEIGHT_SLIDER_TAG).assertIsNotEnabled()
     }
+    @Test fun alignmentAndSoftDarkAreChosenByName() {
+        var latest=dev.kent.windbook.core.model.ReaderTypography()
+        sheet(latest) {edit,_->latest=edit(latest)}
+        compose.onNodeWithText("Justified").assertIsSelected()
+        compose.onNodeWithText("Left").performScrollTo().performClick()
+        compose.onNodeWithText("Soft dark").performScrollTo().performClick()
+        assertEquals(dev.kent.windbook.core.model.ReaderAlign.LEFT,latest.align)
+        assertEquals(dev.kent.windbook.core.model.ReaderColors.SOFT_DARK,latest.colors)
+    }
+    @Test fun alignmentIsOffWhileTheBookKeepsItsOwnFormatting() {
+        sheet(dev.kent.windbook.core.model.ReaderTypography(originalLayout=true))
+        compose.onNodeWithText("Left").assertIsNotEnabled()
+        compose.onNodeWithText("Justified").assertIsNotEnabled()
+    }
     @Test fun noLayoutSwitchForFixedLayoutBooks() {
         compose.setContent {ReaderTypographySheet(dev.kent.windbook.core.model.ReaderTypography(),dev.kent.windbook.core.model.ReaderTypography(),{},{_,_->},reflowable=false)}
         compose.onNodeWithText("Keep original formatting").assertDoesNotExist()
     }
     @Test fun colourChipsCarrySwatches() {
         sheet(dev.kent.windbook.core.model.ReaderTypography())
-        listOf("PAPER","SEPIA","DARK").forEach {compose.onNodeWithTag("swatch:$it",useUnmergedTree=true).assertExists()}
+        listOf("PAPER","SEPIA","SOFT_DARK","DARK").forEach {compose.onNodeWithTag("swatch:$it",useUnmergedTree=true).assertExists()}
     }
     @Test fun seekingCommitsOnceOnRelease() {
         val jumps=mutableListOf<Double>()

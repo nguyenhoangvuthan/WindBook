@@ -1,6 +1,8 @@
 package dev.kent.windbook.reader
 
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import dev.kent.windbook.core.model.ReaderAlign
+import dev.kent.windbook.core.model.ReaderColors
 import dev.kent.windbook.core.model.ReaderTypography
 import dev.kent.windbook.reader.LayoutPage.Companion.PROSE
 import org.junit.Assert.assertEquals
@@ -55,6 +57,22 @@ class LayoutFidelityDeviceTest {
         assertEquals("short dialogue follows the body text", "justify", page.align("d"))
         assertEquals("center", page.align("t"))
         assertEquals("center", page.align("stars"))
+    }
+
+    @Test fun leftAlignmentReachesEveryRunningTextAndKeepsWhatTheBookSetsApart() = LayoutPage(
+        css = "body{text-align:center}.t{font-size:1.5em}",
+        body = "<p id=\"t\" class=\"t\">One</p><p id=\"d\">'Home,' he said.</p><p id=\"stars\">* * *</p>$PROSE",
+    ).use { page ->
+        page.apply(ReaderTypography(align = ReaderAlign.LEFT))
+        assertEquals("start", page.align("b1"))
+        assertEquals("start", page.align("d"))
+        assertEquals("center", page.align("t"))
+        assertEquals("center", page.align("stars"))
+        page.apply(ReaderTypography(align = ReaderAlign.LEFT, colors = ReaderColors.SOFT_DARK))
+        assertEquals("rgb(33, 29, 25)", page.eval("getComputedStyle(document.documentElement).backgroundColor"))
+        assertEquals("rgb(217, 206, 188)", page.css("b1", "color"))
+        page.apply(ReaderTypography())
+        assertEquals("justify", page.align("b1"))
     }
 
     @Test fun pageOfShortCentredLinesStaysCentred() = LayoutPage(

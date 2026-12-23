@@ -41,6 +41,11 @@ internal fun ReaderTypographySheet(book: ReaderTypography,global: ReaderTypograp
                 }
             }
             Text(stringResource(if(editingGlobal) R.string.reader_scope_hint_global else R.string.reader_scope_hint_book),style=MaterialTheme.typography.bodySmall)
+            Text(stringResource(R.string.reader_colors),style=MaterialTheme.typography.titleSmall)
+            FlowRow {listOf(ReaderColors.SYSTEM to R.string.reader_color_system,ReaderColors.PAPER to R.string.reader_color_paper,ReaderColors.SEPIA to R.string.reader_color_sepia,ReaderColors.SOFT_DARK to R.string.reader_color_soft_dark,ReaderColors.DARK to R.string.reader_color_dark).forEach {(color,label)->
+                FilterChip(selected=(effective.colors ?: ReaderColors.SYSTEM)==color,onClick={change {it.copy(colors=color)}},label={Text(stringResource(label))},modifier=Modifier.padding(end=8.dp),
+                    leadingIcon={ColorSwatch(color)})
+            }}
             if(!reflowable && !editingGlobal) Text(stringResource(R.string.reader_fixed_appearance)) else {
                 val original=effective.originalLayout==true
                 Row(Modifier.fillMaxWidth().heightIn(min=48.dp).toggleable(value=original,role=Role.Switch,onValueChange={on->change {it.copy(originalLayout=on)}}),
@@ -67,16 +72,18 @@ internal fun ReaderTypographySheet(book: ReaderTypography,global: ReaderTypograp
                 Slider(value=(shownLineHeight ?: 1.5).toFloat(),valueRange=1.2f..2f,steps=7,enabled=!original,modifier=Modifier.testTag(LINE_HEIGHT_SLIDER_TAG),
                     onValueChange={change {current -> current.copy(lineHeight=(it*10).roundToInt()/10.0)}})
                 if(lineHeight!=null && !original) TextButton(onClick={change {it.copy(lineHeight=0.0)}}) {Text(stringResource(R.string.reader_line_height_reset))}
+                Text(stringResource(R.string.reader_align),style=MaterialTheme.typography.titleSmall)
+                SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
+                    listOf(ReaderAlign.JUSTIFY to R.string.reader_align_justify,ReaderAlign.LEFT to R.string.reader_align_left).forEachIndexed {index,(align,label)->
+                        SegmentedButton(selected=(effective.align ?: ReaderAlign.JUSTIFY)==align,enabled=!original,onClick={change {it.copy(align=align)}},
+                            shape=SegmentedButtonDefaults.itemShape(index,2)) {Text(stringResource(label))}
+                    }
+                }
                 Text(stringResource(R.string.reader_margins),style=MaterialTheme.typography.titleSmall)
                 FlowRow {listOf(R.string.reader_margin_narrow,R.string.reader_margin_normal,R.string.reader_margin_wide).forEachIndexed {index,label->
                     FilterChip(selected=(effective.margin ?: 1)==index,onClick={change {it.copy(margin=index)}},label={Text(stringResource(label))},modifier=Modifier.padding(end=8.dp))
                 }}
             }
-            Text(stringResource(R.string.reader_colors),style=MaterialTheme.typography.titleSmall)
-            FlowRow {listOf(ReaderColors.SYSTEM to R.string.reader_color_system,ReaderColors.PAPER to R.string.reader_color_paper,ReaderColors.SEPIA to R.string.reader_color_sepia,ReaderColors.DARK to R.string.reader_color_dark).forEach {(color,label)->
-                FilterChip(selected=(effective.colors ?: ReaderColors.SYSTEM)==color,onClick={change {it.copy(colors=color)}},label={Text(stringResource(label))},modifier=Modifier.padding(end=8.dp),
-                    leadingIcon={ColorSwatch(color)})
-            }}
             TextButton(onClick={change {ReaderTypography()}}) {Text(stringResource(if(editingGlobal) R.string.reader_reset_defaults else R.string.reader_reset_global))}
         }
     }
@@ -88,6 +95,7 @@ private fun ColorSwatch(colors: ReaderColors) {
     val fill=when(colors) {
         ReaderColors.PAPER -> Color.White
         ReaderColors.SEPIA -> Color(0xFFFAF4E8)
+        ReaderColors.SOFT_DARK -> Color(0xFF211D19)
         ReaderColors.DARK -> Color.Black
         ReaderColors.SYSTEM -> Color.Transparent
     }

@@ -18,6 +18,12 @@ class ReaderTypographyTest {
         assertNull(value.lineHeight)
         assertEquals(2, value.margin)
     }
+    @Test fun alignmentInheritsAndCanBeOverriddenPerBook() {
+        val global = ReaderTypography(align = ReaderAlign.LEFT)
+        assertEquals(ReaderAlign.LEFT, ReaderTypography().resolveOver(global).align)
+        assertEquals(ReaderAlign.JUSTIFY, ReaderTypography(align = ReaderAlign.JUSTIFY).resolveOver(global).align)
+        assertNull(ReaderTypography().resolveOver(ReaderTypography()).align)
+    }
     @Test fun originalLayoutInheritsAndCanBeOverriddenPerBook() {
         val global = ReaderTypography(originalLayout = true)
         assertEquals(true, ReaderTypography().resolveOver(global).originalLayout)

@@ -129,7 +129,9 @@ class ReaderHostFragment : Fragment() {
         if(appliedTypography==next) return
         clearSelection()
         (navigator as? EpubNavigatorFragment)?.submitPreferences(typographyPreferences(value,darkTheme))
+        val recolour=highlightAlpha(appliedTypography?.first?.colors)!=highlightAlpha(value.colors)
         appliedTypography=next
+        if(recolour) viewLifecycleOwner.lifecycleScope.launch {applyAnnotations(annotationRecords)}
     }
 
     /** A deliberate jump completes only when its resource and requested anchor are visible. */
@@ -306,9 +308,10 @@ class ReaderHostFragment : Fragment() {
         annotationRecords=records
         val current=navigator as? EpubNavigatorFragment ?: return
         if(current.evaluateJavascript(setupExactHighlightsScript)!="true") return
-        val colors=listOf("#E7B63D","#78B77B","#70A8D9","#E891B1","#B28BD4")
+        val colors=HIGHLIGHT_COLORS
+        val alpha=highlightAlpha(appliedTypography?.first?.colors)
         val active=records.mapNotNull {a -> a.epubAnchor?.locatorJson?.toLocatorOrNull()?.takeIf {it.href==current.currentLocator.value.href}?.let {a to it}}
-        val styles=active.joinToString("\n") {(a,_) -> "::highlight(wb${a.id.replace(Regex("[^a-zA-Z0-9]"),"")}){background-color:${colors[a.color.ordinal]}80;}"}
+        val styles=active.joinToString("\n") {(a,_) -> "::highlight(wb${a.id.replace(Regex("[^a-zA-Z0-9]"),"")}){background-color:${colors[a.color.ordinal]}$alpha;}"}
         current.evaluateJavascript("(function(){let style=document.getElementById('wb-note-colors');if(!style){style=document.createElement('style');style.id='wb-note-colors';document.head.append(style);}style.textContent=${org.json.JSONObject.quote(styles)};return true;})()")
         active.forEach {(a,locator) ->
             exactHighlightScript(locator,"wb"+a.id.replace(Regex("[^a-zA-Z0-9]"),""),colors[a.color.ordinal])?.let {current.evaluateJavascript(it)}

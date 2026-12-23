@@ -50,6 +50,12 @@ class ReaderControlsRepositoryTest {
         assertEquals(false,TypographyCodec.decode(cleared).originalLayout)
         assertNull(TypographyCodec.decode(TypographyCodec.merge(cleared,ReaderTypography())).originalLayout)
     }
+    @Test fun alignmentAndSoftDarkRoundTripAndUnknownValuesInherit() = runTest {
+        val value=ReaderTypography(colors=ReaderColors.SOFT_DARK,align=ReaderAlign.LEFT)
+        assertEquals(value,TypographyCodec.decode(TypographyCodec.encode(value)))
+        // How any version reads a value it does not know, such as 0.1.22 reading SOFT_DARK.
+        assertEquals(ReaderTypography(size=120),TypographyCodec.decode("""{"size":120,"colors":"FROM_THE_FUTURE","align":"DIAGONAL"}"""))
+    }
     @Test fun atomicTypographyAndPdfUpdatesKeepUnknownKeys() = runTest {
         db.bookPreferencesDao().upsert(BookPreferencesEntity("b","{\"future\":7}",1))
         val typography=BookTypographyRepository(db.bookPreferencesDao())

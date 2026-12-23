@@ -50,7 +50,7 @@ private fun markCss(clean: String): String {
         HEADING_SIZES.withIndex().joinToString("") { (i, rem) -> "$strong [data-wb-head=\"${i + 1}\"]{font-size:${rem}rem!important}" } +
         "$strong [data-wb-align=center]{text-align:center!important}" +
         "$strong [data-wb-align=right]{text-align:right!important}" +
-        "$strong [data-wb-align=body]{text-align:justify!important}" +
+        "$strong [data-wb-align=body]{text-align:var(--USER__textAlign,justify)!important}" +
         "$strong [data-wb-tight]{letter-spacing:normal!important}"
 }
 

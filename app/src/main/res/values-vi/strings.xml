@@ -181,7 +181,7 @@
     <string name="reader_bookmark_saved">Đã lưu dấu trang</string>
     <string name="reader_bookmarks_empty">Chưa có dấu trang</string>
     <string name="reader_search">Tìm trong sách</string>
-    <string name="reader_appearance">Chỉnh chữ và màu nền (Aa)</string>
+    <string name="reader_appearance">Kiểu chữ và màu</string>
     <string name="reader_position">Vị trí đọc</string>
     <string name="reader_page_count">Trang %1$d / %2$d</string>
     <string name="reader_page_jump">Đi tới trang</string>
@@ -205,7 +205,7 @@
     <string name="reader_search_next">Kết quả tiếp theo</string>
     <string name="reader_search_loading">Đang tìm…</string>
     <string name="reader_scope_book">Sách này</string>
-    <string name="reader_scope_global">Tất cả sách</string>
+    <string name="reader_scope_global">Mọi sách</string>
     <string name="reader_scope_hint_book">Chỉ sách này thay đổi.</string>
     <string name="reader_scope_hint_global">Mọi sách đều thay đổi, trừ những sách bạn đã chỉnh riêng.</string>
     <string name="reader_value_publisher">Mặc định của sách</string>
@@ -228,11 +228,11 @@
     <string name="reader_margin_narrow">Hẹp</string>
     <string name="reader_margin_normal">Vừa</string>
     <string name="reader_margin_wide">Rộng</string>
-    <string name="reader_colors">Màu đọc</string>
+    <string name="reader_colors">Nền trang</string>
     <string name="reader_color_system">Theo hệ thống</string>
-    <string name="reader_color_paper">Giấy sáng</string>
-    <string name="reader_color_sepia">Giấy ngả vàng</string>
-    <string name="reader_color_dark">Tối</string>
+    <string name="reader_color_paper">Giấy trắng</string>
+    <string name="reader_color_sepia">Vàng ngà</string>
+    <string name="reader_color_dark">Đen</string>
     <string name="reader_defaults">Mặc định đọc</string>
     <string name="reader_search_limit">Có phần quá lớn để tìm kiếm an toàn. Anh vẫn có thể dùng các công cụ đọc khác.</string>
     <string name="add_books_files">Chọn tệp sách</string>
@@ -485,4 +485,9 @@
     <string name="reading_notes_phrases">Cụm từ</string>
     <string name="reading_notes_grammar">Ngữ pháp</string>
     <string name="reading_notes_none">Bài đọc này chưa có ghi chú.</string>
+    <!-- Reader comfort -->
+    <string name="reader_align">Căn chữ</string>
+    <string name="reader_align_justify">Đều hai bên</string>
+    <string name="reader_align_left">Căn trái</string>
+    <string name="reader_color_soft_dark">Tối dịu</string>
 </resources>

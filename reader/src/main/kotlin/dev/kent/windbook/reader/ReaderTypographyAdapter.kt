@@ -54,5 +54,12 @@ internal fun typographyPreferences(value: ReaderTypography,darkTheme: Boolean): 
 private const val DEFAULT_LINE_HEIGHT=1.5
 private const val PARAGRAPH_SPACING=0.5
 
+/** Keeps the app's small print quieter than the book's text and still above 4.5:1 on every page colour. */
+const val SMALL_PRINT_ALPHA=0.7f
+
+/** The colour of the book's text, for small print the app writes on the same page. */
+fun readerPageText(value: ReaderTypography,darkTheme: Boolean): Int =
+    if(value.colors==ReaderColors.SOFT_DARK) SOFT_DARK_TEXT else readingTheme(value,darkTheme).contentColor
+
 fun readerPageBackground(value: ReaderTypography,darkTheme: Boolean): Int =
     if(value.colors==ReaderColors.SOFT_DARK) SOFT_DARK_PAGE else readingTheme(value,darkTheme).backgroundColor

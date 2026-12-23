@@ -493,4 +493,9 @@
     <string name="reader_link_return">Quay lại chỗ đang đọc</string>
     <string name="reader_note">Chú thích %1$s</string>
     <string name="reader_note_go">Đến chỗ chú thích</string>
+    <string name="reader_show_pages_left">Hiện số trang còn lại</string>
+    <string name="reader_done">Xong</string>
+    <plurals name="reader_pages_left">
+        <item quantity="other">Còn %d trang trong phần này</item>
+    </plurals>
 </resources>

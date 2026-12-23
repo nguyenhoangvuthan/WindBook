@@ -1,5 +1,8 @@
 package dev.kent.windbook.reader
 
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createComposeRule
 import org.junit.Assert.*
@@ -177,5 +180,27 @@ class ReaderControlsUiTest {
             down(center);moveTo(centerRight);cancel()
         }
         assertTrue(jumps.isEmpty())
+    }
+
+    @Test fun thePagesLeftSwitchBelongsToThePhoneAndIsAbsentFromSettings() {
+        val changes=mutableListOf<Boolean>()
+        val none=dev.kent.windbook.core.model.ReaderTypography()
+        var inSettings by mutableStateOf(false)
+        compose.setContent {androidx.compose.runtime.key(inSettings) {
+            ReaderTypographySheet(none,none,{},{_,_->},globalOnly=inSettings,pagesLeft=true,onPagesLeft={changes+=it})
+        }}
+        compose.onNodeWithText("Show pages left").performScrollTo().assertIsOn().performClick()
+        assertEquals(listOf(false),changes)
+        compose.runOnIdle {inSettings=true}
+        compose.onNodeWithText("Show pages left").assertDoesNotExist()
+    }
+
+    @Test fun doneClosesTheAppearanceSheet() {
+        var closed=0
+        val none=dev.kent.windbook.core.model.ReaderTypography()
+        compose.setContent {ReaderTypographySheet(none,none,{closed++},{_,_->})}
+        compose.onNodeWithText("Done").performScrollTo().performClick()
+        compose.waitForIdle()
+        assertEquals(1,closed)
     }
 }

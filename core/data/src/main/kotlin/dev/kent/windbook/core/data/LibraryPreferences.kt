@@ -78,6 +78,13 @@ class LibraryPreferences(private val dataStore: DataStore<Preferences>) {
         dataStore.edit { it[SPEAKING_TARGET] = halfBands }
     }
 
+    /** The line with the pages left at the foot of a book page. */
+    val showPagesLeft: Flow<Boolean> = dataStore.data.map { prefs -> prefs[SHOW_PAGES_LEFT] ?: true }
+
+    suspend fun setShowPagesLeft(show: Boolean) {
+        dataStore.edit { it[SHOW_PAGES_LEFT] = show }
+    }
+
     /** Ids of backup archives already restored on this device. Device-local: never backed up, never restored. */
     val restoredArchives: Flow<Set<String>> = dataStore.data.map { prefs -> prefs[RESTORED_ARCHIVES].orEmpty() }
 
@@ -107,9 +114,11 @@ class LibraryPreferences(private val dataStore: DataStore<Preferences>) {
                 LAYOUT.name to PreferenceType.STRING,
                 TAP_HINT_SEEN.name to PreferenceType.BOOLEAN,
                 ACCENT.name to PreferenceType.STRING,
+                SHOW_PAGES_LEFT.name to PreferenceType.BOOLEAN,
                 COVER_READER_VERSION.name to PreferenceType.INT,
             )
         }
+        private val SHOW_PAGES_LEFT = booleanPreferencesKey("reader_pages_left")
         private val COVER_READER_VERSION = intPreferencesKey("cover_reader_version")
         private val SPEAKING_TARGET = intPreferencesKey("speaking_target_half_bands")
         private val SCAN_EXTENSIONS = stringSetPreferencesKey("scan_extensions")

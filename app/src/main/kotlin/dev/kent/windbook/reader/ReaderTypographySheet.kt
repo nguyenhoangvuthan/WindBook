@@ -20,6 +20,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import dev.kent.windbook.R
 import dev.kent.windbook.core.model.*
+import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 
 internal const val LINE_HEIGHT_SLIDER_TAG="line-height-slider"
@@ -27,12 +28,15 @@ internal const val LINE_HEIGHT_SLIDER_TAG="line-height-slider"
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 internal fun ReaderTypographySheet(book: ReaderTypography,global: ReaderTypography,onDismiss: ()->Unit,
-    onChange: ((ReaderTypography)->ReaderTypography,Boolean)->Unit,reflowable: Boolean=true,globalOnly: Boolean=false) {
+    onChange: ((ReaderTypography)->ReaderTypography,Boolean)->Unit,reflowable: Boolean=true,globalOnly: Boolean=false,
+    pagesLeft: Boolean?=null,onPagesLeft: (Boolean)->Unit={}) {
     var editingGlobal by rememberSaveable {mutableStateOf(globalOnly)}
     val value=if(editingGlobal) global else book
     val effective=if(editingGlobal) value else value.resolveOver(global)
     fun change(edit: (ReaderTypography)->ReaderTypography) = onChange(edit,editingGlobal)
-    ModalBottomSheet(onDismissRequest=onDismiss) {
+    val sheet=rememberModalBottomSheetState()
+    val scope=rememberCoroutineScope()
+    ModalBottomSheet(onDismissRequest=onDismiss,sheetState=sheet) {
         Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal=20.dp).padding(bottom=32.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {
             Text(stringResource(R.string.reader_appearance),style=MaterialTheme.typography.titleLarge)
             if(!globalOnly) SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
@@ -85,6 +89,15 @@ internal fun ReaderTypographySheet(book: ReaderTypography,global: ReaderTypograp
                 }}
             }
             TextButton(onClick={change {ReaderTypography()}}) {Text(stringResource(if(editingGlobal) R.string.reader_reset_defaults else R.string.reader_reset_global))}
+            // One choice for the phone, so it stands below everything the book selector governs.
+            if(!globalOnly && pagesLeft!=null) {
+                HorizontalDivider()
+                Row(Modifier.fillMaxWidth().heightIn(min=48.dp).toggleable(value=pagesLeft,role=Role.Switch,onValueChange=onPagesLeft),verticalAlignment=Alignment.CenterVertically) {
+                    Text(stringResource(R.string.reader_show_pages_left),Modifier.weight(1f))
+                    Switch(checked=pagesLeft,onCheckedChange=null)
+                }
+            }
+            Button(onClick={scope.launch {sheet.hide();onDismiss()}},modifier=Modifier.fillMaxWidth()) {Text(stringResource(R.string.reader_done))}
         }
     }
 }

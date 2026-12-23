@@ -44,6 +44,8 @@ class ReaderHostFragment : Fragment() {
         fun onLinkFollowed() {}
         /** The reader tapped a note marker; the page has not moved. */
         fun onNote(note: ReaderNote) {}
+        /** Pages after the one shown in this file of the book; null while it is unknown. */
+        fun onPagesLeft(count: Int?) {}
         fun onCenterTap()
     }
 
@@ -58,6 +60,8 @@ class ReaderHostFragment : Fragment() {
     private var restoreJob: Job? = null
     /** Where the page stood when the reader tapped a link, until the page has moved or been turned. */
     private var linkFrom: org.readium.r2.shared.publication.Locator? = null
+    /** Counts whatever may re-flow the page without Readium reporting a new location. */
+    private val layoutChanges = kotlinx.coroutines.flow.MutableStateFlow(0)
     private val linkListener = object : EpubNavigatorFragment.Listener {
         override fun shouldFollowInternalLink(link: org.readium.r2.shared.publication.Link, context: org.readium.r2.navigator.HyperlinkNavigator.LinkContext?): Boolean {
             readerMoved()
@@ -94,6 +98,9 @@ class ReaderHostFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+        view.addOnLayoutChangeListener {_,left,top,right,bottom,oldLeft,oldTop,oldRight,oldBottom ->
+            if(right-left!=oldRight-oldLeft || bottom-top!=oldBottom-oldTop) layoutChanges.value++
+        }
         pendingBind?.invoke()
         pendingBind = null
     }
@@ -155,6 +162,7 @@ class ReaderHostFragment : Fragment() {
         (navigator as? EpubNavigatorFragment)?.submitPreferences(typographyPreferences(value,darkTheme))
         val recolour=highlightAlpha(appliedTypography?.first?.colors)!=highlightAlpha(value.colors)
         appliedTypography=next
+        layoutChanges.value++
         if(recolour) viewLifecycleOwner.lifecycleScope.launch {applyAnnotations(annotationRecords)}
     }
 
@@ -307,10 +315,30 @@ class ReaderHostFragment : Fragment() {
                         reportLocation(current,current.currentLocator.value)
                     }
                 }
+                if(expected!=null && ReaderNavigationController(expected).reflowable) launch {countPages(current)}
                 var href: String?=null
                 current.currentLocator.collectLatest { locator ->
                     if(href!=null && href!=locator.href.toString()) clearSelection()
                     href=locator.href.toString();applyAnnotations(annotationRecords);reportLocation(current,locator)
+                }
+            }
+        }
+    }
+
+    /** Reports the pages left after every move and re-flow, watching each until the layout has come to rest. */
+    private suspend fun countPages(current: Navigator) {
+        val epub=current as? EpubNavigatorFragment ?: return
+        var file: String?=null
+        kotlinx.coroutines.flow.combine(epub.currentLocator,layoutChanges) {locator,_ ->locator.href.toString()}.collectLatest {href ->
+            if(href!=file) callbacks?.onPagesLeft(null)
+            file=href
+            val sampling=PageSampling(PAGE_REST_MS)
+            kotlinx.coroutines.withTimeoutOrNull(PAGE_SAMPLING_DEADLINE_MS) {
+                while(current===navigator) {
+                    val now=android.os.SystemClock.uptimeMillis()
+                    sampling.observe(now,parsePagePlace(epub.evaluateJavascript(pagePlaceScript)))?.let {callbacks?.onPagesLeft(it.left)}
+                    if(sampling.rested(now)) break
+                    kotlinx.coroutines.delay(PAGE_SAMPLE_MS)
                 }
             }
         }

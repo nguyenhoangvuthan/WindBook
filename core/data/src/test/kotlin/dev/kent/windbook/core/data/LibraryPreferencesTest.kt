@@ -80,4 +80,13 @@ class LibraryPreferencesTest {
         assertEquals(LibrarySort.TITLE, prefs.sort.first())
         assertEquals(LibraryLayout.LIST, prefs.layout.first())
     }
+
+    @Test fun pagesLeftAreShownUntilTurnedOff() = runTest {
+        val store = PreferenceDataStoreFactory.create(scope = backgroundScope) { java.io.File(tmp.root, "pages.preferences_pb") }
+        val prefs = LibraryPreferences(store)
+        assertEquals(true, prefs.showPagesLeft.first())
+        prefs.setShowPagesLeft(false)
+        assertEquals(false, LibraryPreferences(store).showPagesLeft.first())
+        assertEquals(dev.kent.windbook.core.model.backup.PreferenceType.BOOLEAN, LibraryPreferences.KEY_TYPES["reader_pages_left"])
+    }
 }

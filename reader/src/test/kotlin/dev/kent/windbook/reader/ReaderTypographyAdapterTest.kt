@@ -59,6 +59,14 @@ class ReaderTypographyAdapterTest {
         assertEquals("other colours keep the highlight they had","80",highlightAlpha(ReaderColors.DARK))
         assertEquals("80",highlightAlpha(null))
     }
+    @Test fun smallPrintOnThePageStaysReadableOnEveryColour() {
+        for(colors in ReaderColors.entries) for(dark in listOf(false,true)) {
+            val value=ReaderTypography(colors=colors)
+            val page=readerPageBackground(value,dark)
+            val print=androidx.core.graphics.ColorUtils.setAlphaComponent(readerPageText(value,dark),(255*SMALL_PRINT_ALPHA).toInt())
+            assertTrue("$colors dark=$dark ${contrast(print,page)}",contrast(print,page)>=4.5)
+        }
+    }
     private fun contrast(a: Int,b: Int)=androidx.core.graphics.ColorUtils.calculateContrast(a,b)
     @Test fun originalLayoutLeavesPublisherStylesAlone() {
         val prefs=typographyPreferences(ReaderTypography(originalLayout=true),false)

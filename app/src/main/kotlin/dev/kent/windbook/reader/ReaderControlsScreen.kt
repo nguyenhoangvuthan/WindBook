@@ -3,6 +3,7 @@ package dev.kent.windbook.reader
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -11,6 +12,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.selected
@@ -42,6 +44,10 @@ internal fun ReaderReadyScreen(bookId: String,current: ReaderUiState.Ready,reade
     val canBookmark by controls.canBookmark.collectAsStateWithLifecycle()
     val canReturn by controls.canReturn.collectAsStateWithLifecycle()
     val linkReturn by controls.linkReturn.collectAsStateWithLifecycle()
+    val pagesLeft by controls.pagesLeft.collectAsStateWithLifecycle()
+    val typography by controls.typography.collectAsStateWithLifecycle()
+    val comfort=hiltViewModel<ReaderComfortViewModel>()
+    val showPagesLeft by comfort.showPagesLeft.collectAsStateWithLifecycle()
     val message by controls.message.collectAsStateWithLifecycle()
     val bookTypography by controls.bookTypography.collectAsStateWithLifecycle()
     val globalTypography by controls.globalTypography.collectAsStateWithLifecycle()
@@ -53,6 +59,7 @@ internal fun ReaderReadyScreen(bookId: String,current: ReaderUiState.Ready,reade
     var showSearch by remember(current.session) {mutableStateOf(false)}
     var pageEntry by remember(current.session) {mutableStateOf(false)}
     val pdf=current.session as? PdfSession
+    val reflowable=remember(current.session) {ReaderNavigationController(current.session).reflowable}
     LaunchedEffect(current.session) {controls.bind(current.session,reader.readingSource(),reader.latestLocatorJson ?: current.initialLocatorJson,progression)}
     LaunchedEffect(current.session,display?.layout,bookTypography,globalTypography) {controls.invalidateSeek()}
     DisposableEffect(reader,controls,current.session) {
@@ -79,16 +86,18 @@ internal fun ReaderReadyScreen(bookId: String,current: ReaderUiState.Ready,reade
         }
     }) {
         Box(Modifier.fillMaxSize()) {
+            val page=if(pdf!=null) pdf.pageOf(visibleLocator)+1 else null
+            val sliderFraction=if(pdf!=null && pdf.pageCount>1) (page!!-1).toDouble()/(pdf.pageCount-1) else if(pdf!=null) 0.0 else LocatorCodec.seekFraction(visibleLocator,current.session.positionCount,progression)
             if(pdf!=null) display?.let {prefs ->
                 val initial=remember(pdf) {reader.initialPdfPage()}
                 PdfNotesReader(bookId,pdf,reader,prefs,initial,annotationId,revealRequestId,
                     pageJump=request?.let {PdfPageJump(it.id,pdf.pageOf(it.locatorJson))},onPageJumpApplied=controls::completed)
             } else {
                 ReaderSurface(current,reader,controls,bookId,annotationId,revealRequestId)
-                if(!overlay) ReaderFooter(linkReturn,controls::backToLocation,Modifier.align(Alignment.BottomCenter))
+                if(!overlay) ReaderFooter(linkReturn,controls::backToLocation,Modifier.align(Alignment.BottomCenter),
+                    pages=if(reflowable && showPagesLeft==true) FooterPages(pagesLeft,sliderFraction,
+                        Color(readerPageText(typography,isSystemInDarkTheme())).copy(alpha=SMALL_PRINT_ALPHA)) else null)
             }
-            val page=if(pdf!=null) pdf.pageOf(visibleLocator)+1 else null
-            val sliderFraction=if(pdf!=null && pdf.pageCount>1) (page!!-1).toDouble()/(pdf.pageCount-1) else if(pdf!=null) 0.0 else LocatorCodec.seekFraction(visibleLocator,current.session.positionCount,progression)
             key(current.session,display?.layout) {
             ReaderOverlay(visible=overlay,title=current.title,chapterTitle=chapter,progression=progression,
                 canMarkFinished=finished,onMarkFinished=reader::markFinished,onBack=onBack,
@@ -108,7 +117,8 @@ internal fun ReaderReadyScreen(bookId: String,current: ReaderUiState.Ready,reade
         }
     }
     if(pageEntry && pdf!=null) ReaderPageJumpDialog(pdf.pageOf(reader.latestLocatorJson)+1,pdf.pageCount,{pageEntry=false}) {pageEntry=false;controls.page(it)}
-    if(appearance) ReaderTypographySheet(bookTypography,globalTypography,{appearance=false},{value,global->controls.setTypography(value,global)},ReaderNavigationController(current.session).reflowable)
+    if(appearance) ReaderTypographySheet(bookTypography,globalTypography,{appearance=false},{value,global->controls.setTypography(value,global)},reflowable,
+        pagesLeft=showPagesLeft.takeIf {reflowable},onPagesLeft=comfort::setShowPagesLeft)
     if(showBookmarks) ReaderBookmarksDialog(bookmarks,{showBookmarks=false},{showBookmarks=false;controls.navigate(it.locatorJson)},controls::renameBookmark,controls::deleteBookmark)
     if(showSearch) ReaderSearchSheet(search,{showSearch=false;controls.cancelSearch()},controls::runSearch,controls::moreSearch) {hit ->showSearch=false;controls.cancelSearch();controls.navigate(hit.locatorJson)}
 }

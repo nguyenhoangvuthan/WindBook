@@ -184,6 +184,7 @@ internal fun ReaderSurface(state: ReaderUiState.Ready, viewModel: ReaderViewMode
                 viewModel.onLocatorChanged(locatorJson, progression, chapterTitle, expectedSession = state.session)
             override fun onLinkFollowed() = controls.linkFollowed()
             override fun onNote(note: ReaderNote) {controls.note.value=note}
+            override fun onPagesLeft(count: Int?) {controls.pagesLeft.value=count}
             override fun onCenterTap() = viewModel.toggleOverlay()
             override fun onTextSelected(anchor: dev.kent.windbook.core.model.EpubTextAnchor,ai: Boolean) {selection=anchor;selectedAi=ai;activeNote=null}
             override fun onDecorationActivated(id: String) {activeNote=id;selection=null}

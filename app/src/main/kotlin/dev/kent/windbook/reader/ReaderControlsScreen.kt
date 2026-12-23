@@ -47,6 +47,7 @@ internal fun ReaderReadyScreen(bookId: String,current: ReaderUiState.Ready,reade
     val pagesLeft by controls.pagesLeft.collectAsStateWithLifecycle()
     val typography by controls.typography.collectAsStateWithLifecycle()
     val comfort=hiltViewModel<ReaderComfortViewModel>()
+    val brightness by comfort.brightness.collectAsStateWithLifecycle()
     val showPagesLeft by comfort.showPagesLeft.collectAsStateWithLifecycle()
     val message by controls.message.collectAsStateWithLifecycle()
     val bookTypography by controls.bookTypography.collectAsStateWithLifecycle()
@@ -106,7 +107,8 @@ internal fun ReaderReadyScreen(bookId: String,current: ReaderUiState.Ready,reade
                 onContents={controls.loadContents();scope.launch {drawer.open()}},onBookmark=controls::bookmark,onBookmarks={showBookmarks=true},
                 onSearch={showSearch=true},onAppearance={appearance=true},onEncoding=if(current.session.textEncoding!=null) onEncoding else null,
                 canBookmark=canBookmark,onSeek=controls::seek,canSeek=current.session.positionCount>0 && request==null,pdfPage=page,pdfPageCount=pdf?.pageCount,onPageEntry={pageEntry=true},
-                canReturn=canReturn,onReturn=controls::backToLocation,seekFraction=sliderFraction)
+                canReturn=canReturn,onReturn=controls::backToLocation,seekFraction=sliderFraction,
+                brightness=brightness,onBrightness=comfort::setBrightness)
             }
             val hint=hiltViewModel<TapHintViewModel>()
             val hintSeen by hint.seen.collectAsStateWithLifecycle()
@@ -118,7 +120,7 @@ internal fun ReaderReadyScreen(bookId: String,current: ReaderUiState.Ready,reade
     }
     if(pageEntry && pdf!=null) ReaderPageJumpDialog(pdf.pageOf(reader.latestLocatorJson)+1,pdf.pageCount,{pageEntry=false}) {pageEntry=false;controls.page(it)}
     if(appearance) ReaderTypographySheet(bookTypography,globalTypography,{appearance=false},{value,global->controls.setTypography(value,global)},reflowable,
-        pagesLeft=showPagesLeft.takeIf {reflowable},onPagesLeft=comfort::setShowPagesLeft)
+        pagesLeft=showPagesLeft.takeIf {reflowable},onPagesLeft=comfort::setShowPagesLeft,brightness=brightness,onBrightness=comfort::setBrightness)
     if(showBookmarks) ReaderBookmarksDialog(bookmarks,{showBookmarks=false},{showBookmarks=false;controls.navigate(it.locatorJson)},controls::renameBookmark,controls::deleteBookmark)
     if(showSearch) ReaderSearchSheet(search,{showSearch=false;controls.cancelSearch()},controls::runSearch,controls::moreSearch) {hit ->showSearch=false;controls.cancelSearch();controls.navigate(hit.locatorJson)}
 }

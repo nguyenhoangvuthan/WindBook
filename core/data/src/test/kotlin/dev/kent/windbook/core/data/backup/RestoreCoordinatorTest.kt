@@ -352,6 +352,8 @@ class RestoreCoordinatorTest {
                 PreferenceEntry("scan_extensions", PreferenceType.STRING_SET, """["PDF","EPUB"]"""),
                 // A device-local ledger must never travel with an archive.
                 PreferenceEntry("restored_archives", PreferenceType.STRING_SET, """["foreign-archive"]"""),
+                PreferenceEntry("reader_brightness_follow_phone", PreferenceType.BOOLEAN, "false"),
+                PreferenceEntry("reader_brightness_level", PreferenceType.INT, "0"),
             ),
             tables = BackupTables.DURABLE.associate { it.name to emptyList() },
         )
@@ -368,6 +370,7 @@ class RestoreCoordinatorTest {
         assertEquals(1234567890123L, prefs[longPreferencesKey("future_long")])
         assertEquals(setOf("PDF", "EPUB"), prefs[stringSetPreferencesKey("scan_extensions")])
         assertEquals(setOf("earlier-archive", "incoming"), b.prefs.restoredArchives.first())
+        assertEquals("a foreign dark screen is not restored", dev.kent.windbook.core.model.ReaderBrightness(), b.prefs.brightness.first())
     }
 
     @Test fun invalidAnnotationAnchorRejectsArchiveBeforeMutation() = runTest {

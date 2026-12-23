@@ -15,6 +15,8 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.background
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -77,6 +79,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import dev.kent.windbook.R
 import dev.kent.windbook.core.model.EffectiveDisplay
 import dev.kent.windbook.core.model.PdfLayout
+import dev.kent.windbook.core.model.ReaderBrightness
 import dev.kent.windbook.input.KeyEventDispatcher
 import dev.kent.windbook.input.LocalKeyEventDispatcher
 import dev.kent.windbook.reader.pdf.PdfReaderView
@@ -151,6 +154,8 @@ fun ReaderRoute(bookId: String, onBack: () -> Unit, onReplaceReader: (String) ->
             is ReaderUiState.Ready -> ReaderReadyScreen(bookId,current,viewModel,onBack,annotationId,revealRequestId) {encodingPicker=true}
         }
     }
+    val light by hiltViewModel<ReaderComfortViewModel>().brightness.collectAsStateWithLifecycle()
+    ReaderLight(light)
 }
 
 /** Reserve real system-bar and camera bounds once for every reader state and format. */
@@ -293,6 +298,8 @@ fun ReaderOverlay(
     canReturn: Boolean = false,
     onReturn: () -> Unit = {},
     seekFraction: Double = progression,
+    brightness: ReaderBrightness? = null,
+    onBrightness: (ReaderBrightness, Boolean) -> Unit = { _, _ -> },
 ) {
     var preview by remember { mutableStateOf<Double?>(null) }
     val bar = MaterialTheme.colorScheme.surfaceContainerLow.copy(alpha = 0.97f)
@@ -323,7 +330,7 @@ fun ReaderOverlay(
                 }
                 IconButton(onClick=onContents) {Icon(WindBookIcons.List,contentDescription=stringResource(R.string.reader_contents))}
                 ReaderMoreMenu(pdfDisplay,onPdfLayoutChange,onCropMarginsChange,onFitPdfPage,
-                    onBookmark,onBookmarks,onSearch,onEncoding,canBookmark)
+                    onBookmark,onBookmarks,onSearch,onEncoding,canBookmark,brightness,onBrightness)
             }
             Column(
                 Modifier
@@ -376,7 +383,7 @@ fun ReaderOverlay(
 @Composable
 private fun ReaderMoreMenu(display: EffectiveDisplay?,onLayoutChange: (PdfLayout)->Unit,onCropChange: (Boolean)->Unit,
     onFitPage: ()->Unit,onBookmark: ()->Unit,onBookmarks: ()->Unit,onSearch: ()->Unit,
-    onEncoding: (() -> Unit)?,canBookmark: Boolean) {
+    onEncoding: (() -> Unit)?,canBookmark: Boolean,brightness: ReaderBrightness?,onBrightness: (ReaderBrightness,Boolean)->Unit) {
     var open by remember {mutableStateOf(false)}
     var showView by remember {mutableStateOf(false)}
     Box {
@@ -393,13 +400,15 @@ private fun ReaderMoreMenu(display: EffectiveDisplay?,onLayoutChange: (PdfLayout
             if(onEncoding!=null) DropdownMenuItem(text={Text(stringResource(R.string.reader_text_encoding))},onClick={open=false;onEncoding()})
         }
     }
-    if(showView && display!=null) ReaderViewDialog(display,onLayoutChange,onCropChange,onFitPage) {showView=false}
+    if(showView && display!=null) ReaderViewDialog(display,onLayoutChange,onCropChange,onFitPage,brightness,onBrightness) {showView=false}
 }
 
 @Composable
-private fun ReaderViewDialog(display: EffectiveDisplay,onLayoutChange: (PdfLayout)->Unit,onCropChange: (Boolean)->Unit,onFitPage: ()->Unit,onDismiss: ()->Unit) {
+private fun ReaderViewDialog(display: EffectiveDisplay,onLayoutChange: (PdfLayout)->Unit,onCropChange: (Boolean)->Unit,onFitPage: ()->Unit,
+    brightness: ReaderBrightness?,onBrightness: (ReaderBrightness,Boolean)->Unit,onDismiss: ()->Unit) {
     androidx.compose.material3.AlertDialog(onDismissRequest=onDismiss,title={Text(stringResource(R.string.cd_view_mode))},text={
-        Column {
+        Column(Modifier.verticalScroll(rememberScrollState())) {
+            brightness?.let {ReaderBrightnessControls(it,onBrightness);HorizontalDivider()}
             DropdownMenuItem(text={Text(stringResource(R.string.fit_page))},onClick={onDismiss();onFitPage()})
             listOf(PdfLayout.VERTICAL to R.string.layout_vertical,PdfLayout.PAGED to R.string.layout_paged).forEach {(layout,label)->
                 DropdownMenuItem(text={Text(stringResource(label))},leadingIcon={RadioButton(selected=display.layout==layout,onClick=null)},

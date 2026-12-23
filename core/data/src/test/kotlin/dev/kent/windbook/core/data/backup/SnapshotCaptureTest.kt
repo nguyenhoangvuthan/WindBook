@@ -126,6 +126,10 @@ class SnapshotCaptureTest {
             it[stringSetPreferencesKey("scan_extensions")] = setOf("PDF", "EPUB")
             it[stringPreferencesKey("pronunciation_accent")] = "AMERICAN"
             it[booleanPreferencesKey("tap_hint_seen")] = true
+            // The light of this room and this screen says nothing about another phone.
+            it[booleanPreferencesKey("reader_brightness_follow_phone")] = false
+            it[intPreferencesKey("reader_brightness_level")] = 3
+            it[stringSetPreferencesKey("restored_archives")] = setOf("earlier")
             it[stringPreferencesKey("reader_typography")] = """{"size":120,"futureKey":[1]}"""
         }
         val snapshot = SnapshotCapture(db, store).capture("arch", "0.1.18", null, 1L)

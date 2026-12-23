@@ -89,4 +89,13 @@ class LibraryPreferencesTest {
         assertEquals(false, LibraryPreferences(store).showPagesLeft.first())
         assertEquals(dev.kent.windbook.core.model.backup.PreferenceType.BOOLEAN, LibraryPreferences.KEY_TYPES["reader_pages_left"])
     }
+
+    @Test fun brightnessFollowsThePhoneAndKeepsTheLevel() = runTest {
+        val store = PreferenceDataStoreFactory.create(scope = backgroundScope) { java.io.File(tmp.root, "light.preferences_pb") }
+        val prefs = LibraryPreferences(store)
+        assertEquals(dev.kent.windbook.core.model.ReaderBrightness(), prefs.brightness.first())
+        val dark = dev.kent.windbook.core.model.ReaderBrightness(followPhone = false, level = 12)
+        prefs.setBrightness(dark)
+        assertEquals(dark, LibraryPreferences(store).brightness.first())
+    }
 }

@@ -265,7 +265,7 @@ internal class RestoreCoordinator(
     private fun mergePreferences(target: MutablePreferences, snapshot: BackupSnapshot) {
         val present = target.asMap().keys.mapTo(HashSet()) { it.name }
         for (entry in snapshot.preferences) {
-            if (entry.key == LibraryPreferences.RESTORED_ARCHIVES_KEY || entry.key in present) continue
+            if (entry.key in LibraryPreferences.DEVICE_KEYS || entry.key in present) continue
             write(target, entry)
         }
         target[LibraryPreferences.RESTORED_ARCHIVES] = target[LibraryPreferences.RESTORED_ARCHIVES].orEmpty() + snapshot.archiveId

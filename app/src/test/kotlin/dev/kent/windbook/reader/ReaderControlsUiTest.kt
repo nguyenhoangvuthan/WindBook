@@ -203,4 +203,38 @@ class ReaderControlsUiTest {
         compose.waitForIdle()
         assertEquals(1,closed)
     }
+
+    private val auto=dev.kent.windbook.core.model.ReaderBrightness()
+    private fun sheet(value: dev.kent.windbook.core.model.ReaderBrightness?,globalOnly: Boolean=false,onChange: (dev.kent.windbook.core.model.ReaderBrightness,Boolean)->Unit={_,_->}) {
+        val none=dev.kent.windbook.core.model.ReaderTypography()
+        compose.setContent {ReaderTypographySheet(none,none,{},{_,_->},globalOnly=globalOnly,brightness=value,onBrightness=onChange)}
+    }
+
+    @Test fun movingTheBrightnessSliderTakesOverFromThePhone() {
+        val changes=mutableListOf<Pair<dev.kent.windbook.core.model.ReaderBrightness,Boolean>>()
+        sheet(auto) {value,done->changes+=value to done}
+        compose.onNodeWithText("Use phone brightness").performScrollTo().assertIsOn()
+        compose.onNodeWithContentDescription("Brightness").performSemanticsAction(androidx.compose.ui.semantics.SemanticsActions.SetProgress) {it(10f)}
+        val dark=auto.copy(followPhone=false,level=10)
+        assertEquals("shown at once",dark to false,changes.first())
+        assertTrue("and kept when the finger leaves",changes.last().second)
+    }
+    @Test fun thePhoneCanTakeTheBrightnessBack() {
+        val changes=mutableListOf<Pair<dev.kent.windbook.core.model.ReaderBrightness,Boolean>>()
+        sheet(auto.copy(followPhone=false,level=10)) {value,done->changes+=value to done}
+        compose.onNodeWithText("Use phone brightness").performScrollTo().assertIsOff().performClick()
+        assertEquals(listOf(auto.copy(followPhone=true,level=10) to true),changes)
+    }
+    @Test fun settingsHaveNoBrightness() {
+        sheet(auto,globalOnly=true)
+        compose.onNodeWithText("Use phone brightness").assertDoesNotExist()
+    }
+    @Test fun pdfViewOffersBrightnessToo() {
+        compose.setContent {ReaderOverlay(true,"Book",null,.5,false,{}, {},
+            pdfDisplay=dev.kent.windbook.core.model.EffectiveDisplay(dev.kent.windbook.core.model.PdfLayout.PAGED,false),brightness=auto)}
+        compose.onNodeWithContentDescription("More reading options").performClick()
+        compose.onNodeWithContentDescription("View").performClick()
+        compose.onNodeWithText("Use phone brightness").assertIsDisplayed()
+        compose.onNodeWithContentDescription("Brightness").assertIsDisplayed()
+    }
 }

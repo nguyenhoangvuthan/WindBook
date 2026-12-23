@@ -508,4 +508,6 @@
         <item quantity="one">%d page left in this section</item>
         <item quantity="other">%d pages left in this section</item>
     </plurals>
+    <string name="reader_brightness">Brightness</string>
+    <string name="reader_brightness_phone">Use phone brightness</string>
 </resources>

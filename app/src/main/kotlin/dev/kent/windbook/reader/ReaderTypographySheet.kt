@@ -29,7 +29,8 @@ internal const val LINE_HEIGHT_SLIDER_TAG="line-height-slider"
 @Composable
 internal fun ReaderTypographySheet(book: ReaderTypography,global: ReaderTypography,onDismiss: ()->Unit,
     onChange: ((ReaderTypography)->ReaderTypography,Boolean)->Unit,reflowable: Boolean=true,globalOnly: Boolean=false,
-    pagesLeft: Boolean?=null,onPagesLeft: (Boolean)->Unit={}) {
+    pagesLeft: Boolean?=null,onPagesLeft: (Boolean)->Unit={},
+    brightness: ReaderBrightness?=null,onBrightness: (ReaderBrightness,Boolean)->Unit={_,_->}) {
     var editingGlobal by rememberSaveable {mutableStateOf(globalOnly)}
     val value=if(editingGlobal) global else book
     val effective=if(editingGlobal) value else value.resolveOver(global)
@@ -39,6 +40,11 @@ internal fun ReaderTypographySheet(book: ReaderTypography,global: ReaderTypograp
     ModalBottomSheet(onDismissRequest=onDismiss,sheetState=sheet) {
         Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal=20.dp).padding(bottom=32.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {
             Text(stringResource(R.string.reader_appearance),style=MaterialTheme.typography.titleLarge)
+            // The phone's light, not the book's look: above everything the book selector governs.
+            if(!globalOnly && brightness!=null) {
+                ReaderBrightnessControls(brightness,onBrightness)
+                HorizontalDivider()
+            }
             if(!globalOnly) SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
                 listOf(false to R.string.reader_scope_book,true to R.string.reader_scope_global).forEachIndexed {index,(global,label)->
                     SegmentedButton(selected=editingGlobal==global,onClick={editingGlobal=global},shape=SegmentedButtonDefaults.itemShape(index,2)) {Text(stringResource(label))}

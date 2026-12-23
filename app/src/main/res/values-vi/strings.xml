@@ -498,4 +498,6 @@
     <plurals name="reader_pages_left">
         <item quantity="other">Còn %d trang trong phần này</item>
     </plurals>
+    <string name="reader_brightness">Độ sáng</string>
+    <string name="reader_brightness_phone">Theo độ sáng của máy</string>
 </resources>

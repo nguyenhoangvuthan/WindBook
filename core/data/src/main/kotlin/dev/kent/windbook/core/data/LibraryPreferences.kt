@@ -12,6 +12,7 @@ import androidx.datastore.preferences.core.stringSetPreferencesKey
 import dev.kent.windbook.core.model.BookFormat
 import dev.kent.windbook.core.data.folders.availableFormats
 import androidx.datastore.preferences.preferencesDataStore
+import dev.kent.windbook.core.model.ReaderBrightness
 import dev.kent.windbook.core.model.ScanOptions
 import dev.kent.windbook.core.model.backup.PreferenceType
 import dev.kent.windbook.core.model.LibraryLayout
@@ -85,6 +86,18 @@ class LibraryPreferences(private val dataStore: DataStore<Preferences>) {
         dataStore.edit { it[SHOW_PAGES_LEFT] = show }
     }
 
+    /** The reader window's light. It fits this screen and this room: never backed up, never restored. */
+    val brightness: Flow<ReaderBrightness> = dataStore.data.map { prefs ->
+        ReaderBrightness(prefs[BRIGHTNESS_FOLLOWS_PHONE] ?: true, prefs[BRIGHTNESS_LEVEL] ?: ReaderBrightness().level)
+    }
+
+    suspend fun setBrightness(value: ReaderBrightness) {
+        dataStore.edit {
+            it[BRIGHTNESS_FOLLOWS_PHONE] = value.followPhone
+            it[BRIGHTNESS_LEVEL] = value.level
+        }
+    }
+
     /** Ids of backup archives already restored on this device. Device-local: never backed up, never restored. */
     val restoredArchives: Flow<Set<String>> = dataStore.data.map { prefs -> prefs[RESTORED_ARCHIVES].orEmpty() }
 
@@ -100,8 +113,12 @@ class LibraryPreferences(private val dataStore: DataStore<Preferences>) {
     }
 
     companion object {
-        const val RESTORED_ARCHIVES_KEY = "restored_archives"
-        internal val RESTORED_ARCHIVES = stringSetPreferencesKey(RESTORED_ARCHIVES_KEY)
+        internal val RESTORED_ARCHIVES = stringSetPreferencesKey("restored_archives")
+        private val BRIGHTNESS_FOLLOWS_PHONE = booleanPreferencesKey("reader_brightness_follow_phone")
+        private val BRIGHTNESS_LEVEL = intPreferencesKey("reader_brightness_level")
+
+        /** Keys that describe this device only: a backup leaves them out and a restore ignores them. */
+        internal val DEVICE_KEYS: Set<String> = setOf(RESTORED_ARCHIVES.name, BRIGHTNESS_FOLLOWS_PHONE.name, BRIGHTNESS_LEVEL.name)
 
         /** The type each key this class reads is stored with; a restore must never write one of them with another type. */
         internal val KEY_TYPES: Map<String, PreferenceType> by lazy {
@@ -114,6 +131,8 @@ class LibraryPreferences(private val dataStore: DataStore<Preferences>) {
                 LAYOUT.name to PreferenceType.STRING,
                 TAP_HINT_SEEN.name to PreferenceType.BOOLEAN,
                 ACCENT.name to PreferenceType.STRING,
+                BRIGHTNESS_FOLLOWS_PHONE.name to PreferenceType.BOOLEAN,
+                BRIGHTNESS_LEVEL.name to PreferenceType.INT,
                 SHOW_PAGES_LEFT.name to PreferenceType.BOOLEAN,
                 COVER_READER_VERSION.name to PreferenceType.INT,
             )

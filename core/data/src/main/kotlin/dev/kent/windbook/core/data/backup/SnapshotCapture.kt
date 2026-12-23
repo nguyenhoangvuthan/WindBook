@@ -47,9 +47,9 @@ class SnapshotCapture(
     private suspend fun PooledConnection.readUserVersion(): Int =
         usePrepared("PRAGMA user_version") { s -> if (s.step()) s.getInt(0) else 0 }
 
-    /** Every preference except the device-local restore ledger, which must never travel to another device. */
+    /** Every preference except those that describe this device, which must never travel to another one. */
     private suspend fun preferences(): List<PreferenceEntry> =
-        store.data.first().asMap().filterKeys { it.name != LibraryPreferences.RESTORED_ARCHIVES_KEY }.map { (key, value) ->
+        store.data.first().asMap().filterKeys { it.name !in LibraryPreferences.DEVICE_KEYS }.map { (key, value) ->
             val (type, text) = when (value) {
                 is String -> PreferenceType.STRING to value
                 is Int -> PreferenceType.INT to value.toString()

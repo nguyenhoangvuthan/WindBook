@@ -14,6 +14,7 @@ import java.io.File
 import kotlin.coroutines.cancellation.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import dev.kent.windbook.reader.metadata.decodeCoverRaster
 import dev.kent.windbook.reader.metadata.epubCoverBitmap
 import org.readium.r2.shared.publication.services.positions
 import dev.kent.windbook.reader.metadata.MetadataWorkCoordinator
@@ -42,7 +43,7 @@ class ReadiumMetadataExtractor(private val services: ReadiumServices, private va
                         title = publication.metadata.title,
                         author = publication.metadata.authors.firstOrNull()?.name,
                         pdfContents = if (format == BookFormat.PDF) pdfContentsFromLinks(publication.tableOfContents, publication.metadata.numberOfPages ?: publication.positions().size, publication.readingOrder.firstOrNull()?.href.toString().substringBefore('#')) else null,
-                        coverWebp = if (format == BookFormat.PDF) pdfCoverWebp(file) else epubCoverBitmap(publication)?.let { bitmap ->
+                        coverWebp = if (format == BookFormat.PDF) pdfCoverWebp(file) else (epubCoverBitmap(publication) ?: pathCoverBitmap(file))?.let { bitmap ->
                             try { CoverEncoder.encode(bitmap) } finally { bitmap.recycle() }
                         },
                     )
@@ -52,6 +53,9 @@ class ReadiumMetadataExtractor(private val services: ReadiumServices, private va
             }
         } }
 }
+
+private suspend fun pathCoverBitmap(file: File): Bitmap? =
+    EpubMetadataFastPath().coverDeclaredByPath(file)?.let { encoded -> runCatching { decodeCoverRaster(encoded) }.getOrNull() }
 
 /** Page 1 through the framework renderer; optional when no safe cover can be rendered. */
 internal suspend fun pdfCoverWebp(file: File): ByteArray? =

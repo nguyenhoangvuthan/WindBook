@@ -8,6 +8,7 @@ import java.io.IOException
 import java.io.StringReader
 import java.net.URI
 import java.util.zip.ZipFile
+import kotlin.coroutines.CoroutineContext
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.ensureActive
@@ -50,37 +51,9 @@ internal class EpubMetadataFastPath(private val onStage: ((String, Long) -> Unit
                 }
                 // This changes only parser routing: Readium still decides all text-only/no-cover metadata.
                 if (!mayContainRaster) return@use FastEpubMetadata.Unsupported
-                fun bytes(name: String, limit: Int): ByteArray {
-                    owner.ensureActive()
-                    val entry = zip.getEntry(name) ?: throw UnsupportedEpub()
-                    if (entry.isDirectory || entry.size > limit) throw UnsupportedEpub()
-                    return zip.getInputStream(entry).use { input ->
-                        val out = java.io.ByteArrayOutputStream()
-                        val buffer = ByteArray(8192)
-                        var size = 0
-                        while (true) {
-                            owner.ensureActive()
-                            val read = input.read(buffer)
-                            if (read < 0) break
-                            size += read
-                            if (size > limit) throw UnsupportedEpub()
-                            out.write(buffer, 0, read)
-                        }
-                        out.toByteArray()
-                    }
-                }
+                fun bytes(name: String, limit: Int) = zip.bytes(name, limit, owner)
                 if (bytes("mimetype", 128).toString(Charsets.UTF_8) != "application/epub+zip") throw UnsupportedEpub()
-                val roots = ArrayList<String>()
-                parse(bytes("META-INF/container.xml", XML_LIMIT)) { parser, parent ->
-                    if (parser.depth == 1 && (parser.namespace != CONTAINER || parser.name != "container")) throw UnsupportedEpub()
-                    if (parser.namespace == CONTAINER && parser.name == "rootfile") {
-                        if (parser.depth != 3 || parent != (CONTAINER to "rootfiles")) throw UnsupportedEpub()
-                        if (parser.attr("media-type") != "application/oebps-package+xml") throw UnsupportedEpub()
-                        roots.add(parser.attr("full-path") ?: throw UnsupportedEpub())
-                    }
-                }
-                if (roots.size != 1) throw UnsupportedEpub()
-                val opf = path("", roots.single())
+                val opf = packagePath(bytes("META-INF/container.xml", XML_LIMIT))
                 val titles = ArrayList<String>()
                 val authors = ArrayList<String>()
                 val declaredCovers = ArrayList<String>()
@@ -146,7 +119,7 @@ internal class EpubMetadataFastPath(private val onStage: ((String, Long) -> Unit
                 val coverIds = manifest.filterValues { it.cover }.keys + declaredCovers
                 if (coverIds.size != 1) throw UnsupportedEpub()
                 val cover = manifest[coverIds.single()] ?: throw UnsupportedEpub()
-                if (cover.media !in setOf("image/png", "image/jpeg")) throw UnsupportedEpub()
+                if (cover.media !in RASTER_COVERS) throw UnsupportedEpub()
                 val encoded = bytes(path(opf.substringBeforeLast('/', ""), cover.href), COVER_LIMIT)
                 recorded("coverRead")
                 owner.ensureActive()
@@ -163,6 +136,64 @@ internal class EpubMetadataFastPath(private val onStage: ((String, Long) -> Unit
         } catch (cancelled: CancellationException) { throw cancelled }
         catch (unsafe: UnsafePath) { return FastEpubMetadata.Invalid(unsafe) }
         catch (_: Exception) { owner.ensureActive(); return FastEpubMetadata.Unsupported }
+    }
+
+    /**
+     * The image a book names by path in `<meta name="cover">`, where the format asks for a manifest id.
+     * Readium finds no cover in such a book. Null when nothing, or nothing usable, is declared that way.
+     */
+    suspend fun coverDeclaredByPath(file: File): ByteArray? {
+        val owner = currentCoroutineContext()
+        return try {
+            ZipFile(file).use { zip ->
+                val opf = packagePath(zip.bytes("META-INF/container.xml", XML_LIMIT, owner))
+                val declared = ArrayList<String>()
+                val images = ArrayList<String>()
+                parse(zip.bytes(opf, XML_LIMIT, owner)) { parser, parent ->
+                    if (parser.namespace == OPF && parser.name == "meta" && parser.attr("name") == "cover") {
+                        parser.attr("content")?.let(declared::add)
+                    }
+                    if (parser.namespace == OPF && parser.name == "item" && parent == (OPF to "manifest") &&
+                        parser.attr("media-type") in RASTER_COVERS) parser.attr("href")?.let(images::add)
+                }
+                val href = images.singleOrNull { it == declared.singleOrNull() } ?: return null
+                zip.bytes(path(opf.substringBeforeLast('/', ""), href), COVER_LIMIT, owner)
+            }
+        } catch (cancelled: CancellationException) { throw cancelled }
+        catch (_: Exception) { owner.ensureActive(); null }
+    }
+
+    private fun ZipFile.bytes(name: String, limit: Int, owner: CoroutineContext): ByteArray {
+        owner.ensureActive()
+        val entry = getEntry(name) ?: throw UnsupportedEpub()
+        if (entry.isDirectory || entry.size > limit) throw UnsupportedEpub()
+        return getInputStream(entry).use { input ->
+            val out = java.io.ByteArrayOutputStream()
+            val buffer = ByteArray(8192)
+            var size = 0
+            while (true) {
+                owner.ensureActive()
+                val read = input.read(buffer)
+                if (read < 0) break
+                size += read
+                if (size > limit) throw UnsupportedEpub()
+                out.write(buffer, 0, read)
+            }
+            out.toByteArray()
+        }
+    }
+
+    private fun packagePath(container: ByteArray): String {
+        val roots = ArrayList<String>()
+        parse(container) { parser, parent ->
+            if (parser.depth == 1 && (parser.namespace != CONTAINER || parser.name != "container")) throw UnsupportedEpub()
+            if (parser.namespace == CONTAINER && parser.name == "rootfile") {
+                if (parser.depth != 3 || parent != (CONTAINER to "rootfiles")) throw UnsupportedEpub()
+                if (parser.attr("media-type") != "application/oebps-package+xml") throw UnsupportedEpub()
+                roots.add(parser.attr("full-path") ?: throw UnsupportedEpub())
+            }
+        }
+        return path("", roots.singleOrNull() ?: throw UnsupportedEpub())
     }
 
     private data class Item(val href: String, val media: String?, val cover: Boolean)
@@ -218,6 +249,7 @@ internal class EpubMetadataFastPath(private val onStage: ((String, Long) -> Unit
     companion object {
         private const val XML_LIMIT = 1_048_576
         private const val COVER_LIMIT = 16 * 1_048_576
+        private val RASTER_COVERS = setOf("image/png", "image/jpeg")
         private const val OPF = "http://www.idpf.org/2007/opf"
         private const val DC = "http://purl.org/dc/elements/1.1/"
         private const val CONTAINER = "urn:oasis:names:tc:opendocument:xmlns:container"

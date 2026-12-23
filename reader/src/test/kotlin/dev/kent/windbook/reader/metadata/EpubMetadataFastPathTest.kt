@@ -3,6 +3,10 @@ package dev.kent.windbook.reader.metadata
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.Color
+import androidx.test.core.app.ApplicationProvider
+import dev.kent.windbook.core.model.BookFormat
+import dev.kent.windbook.reader.ReadiumMetadataExtractor
+import dev.kent.windbook.reader.ReadiumServices
 import dev.kent.windbook.testing.TestBooks
 import java.io.ByteArrayOutputStream
 import java.io.File
@@ -67,6 +71,24 @@ class EpubMetadataFastPathTest {
 
     @Test fun epub2ResolvesItsCoverIdAndEscapedRelativePath() = runBlocking {
         assertTrue(reader.read(epub(epub2 = true, href = "Images/front%20cover.png", image = "OPS/Images/front cover.png")) is FastEpubMetadata.Success)
+    }
+
+    @Test fun aCoverDeclaredByItsPathIsFoundWhenReadiumReadsTheBook() = runBlocking {
+        // Real books written this way also list several authors, which this fast path leaves to Readium.
+        fun named(content: String): File {
+            val source = epub(epub2 = true, extraMeta = "<dc:creator>Second author</dc:creator>")
+            val entries = java.util.zip.ZipFile(source).use { zip -> zip.entries().asSequence().associate { entry ->
+                entry.name to zip.getInputStream(entry).use { it.readBytes() }
+            } }
+            val opf = entries.getValue("OPS/content.opf").toString(Charsets.UTF_8).replace("content=\"cover\"", "content=\"$content\"")
+            return TestBooks.zip(tmp.root, "by-path.epub", entries + ("OPS/content.opf" to opf.toByteArray()))
+        }
+        val services = ReadiumServices(ApplicationProvider.getApplicationContext(), pdfFactory = null)
+        suspend fun cover(content: String) =
+            ReadiumMetadataExtractor(services).extract(named(content), BookFormat.EPUB).getOrThrow().coverWebp
+        assertNotNull(cover("Images/cover.png"))
+        assertNull(cover("Images/other.png"))
+        assertNull(cover("chapter.xhtml"))
     }
 
     @Test fun relativeParentInsideTheArchiveIsAllowed() = runBlocking {

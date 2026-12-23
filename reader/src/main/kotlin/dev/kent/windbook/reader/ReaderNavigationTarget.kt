@@ -83,11 +83,19 @@ private fun targetScript(target: Locator,scroll: Boolean,rangeOperation:String?=
 internal fun navigationVisibilityScript(target: Locator): String? = targetScript(target,false)
 internal fun navigationScrollScript(target: Locator): String? = targetScript(target,true)
 
-/** Capture only a bounded quote at the visible caret, rather than returning a whole long element. */
+/**
+ * Capture only a bounded quote at the visible caret, rather than returning a whole long element.
+ * Readium may identify an element by the layout marks of [layoutScript]; those can change between
+ * versions and settings, so such a selector is replaced by the element's position in the document.
+ */
 internal val visibleReadingLocatorScript="""
     (function(){try{
       const loc=readium.findFirstVisibleLocator();if(!loc)return null;
       const root=document.querySelector(loc.locations.cssSelector);if(!root)return null;
+      if(loc.locations.cssSelector.includes('data-wb-')){
+        let path='';for(let e=root;e.parentElement;e=e.parentElement)path=' > :nth-child('+(Array.prototype.indexOf.call(e.parentElement.children,e)+1)+')'+path;
+        loc.locations.cssSelector=':root'+path;
+      }
       const rects=Array.from(root.getClientRects());let caret=null;
       for(const r of rects){
         const left=Math.max(1,r.left),right=Math.min(innerWidth-1,r.right),top=Math.max(1,r.top),bottom=Math.min(innerHeight-1,r.bottom);

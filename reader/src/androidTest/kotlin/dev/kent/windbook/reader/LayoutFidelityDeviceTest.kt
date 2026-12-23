@@ -95,4 +95,16 @@ class LayoutFidelityDeviceTest {
         assertTrue(style, style.contains("readium-advanced-on"))
         assertFalse(style, style.contains("wb-measure"))
     }
+
+    /** Readium builds selectors from any attribute; a mark in a saved position would break when the marks change. */
+    @Test fun savedPositionOnAMarkedTitleUsesNoMark() = LayoutPage(
+        css = "body>p:first-child{text-align:center;font-size:1.5em}", body = "<p>Chapter One</p>$PROSE",
+    ).use { page ->
+        assertEquals("1", page.markCount())
+        val locator = page.recordedLocator().toLocatorOrNull()!!
+        val selector = locator.locations.otherLocations["cssSelector"] as String
+        assertFalse(selector, selector.contains("data-wb-"))
+        assertEquals("Chapter One", page.eval("document.querySelectorAll(${org.json.JSONObject.quote(selector)}).length===1&&document.querySelector(${org.json.JSONObject.quote(selector)}).textContent"))
+        assertEquals("true", page.eval(navigationVisibilityScript(locator)!!))
+    }
 }

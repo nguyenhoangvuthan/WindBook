@@ -1,0 +1,179 @@
+{
+ "id": "c1-01-inversion-after-negative-adverbials",
+ "level": "C1",
+ "title": {
+  "en": "Inversion after negative adverbials",
+  "vi": "Đảo ngữ sau trạng ngữ phủ định"
+ },
+ "pattern": "Never / Not only / Not until … + auxiliary + S + V",
+ "rule": [
+  {
+   "en": "When a negative or limiting expression opens the sentence for emphasis, the auxiliary comes before the subject, as in a question: Never have I…, Rarely is it…",
+   "vi": "Khi đưa một cụm mang nghĩa phủ định hoặc giới hạn lên đầu câu để nhấn mạnh, trợ động từ đứng trước chủ ngữ như trong câu hỏi: Never have I…, Rarely is it…"
+  },
+  {
+   "en": "If there is no auxiliary, add do / does / did and use the base verb: Little did she know.",
+   "vi": "Câu không có sẵn trợ động từ thì mượn do / does / did, động từ chính trở về nguyên mẫu: Little did she know."
+  },
+  {
+   "en": "After not until, only when and only after, the part they introduce keeps its normal order. The inversion comes in the main clause.",
+   "vi": "Với not until, only when, only after, vế đi liền sau chúng giữ trật tự bình thường, chỉ đảo ở mệnh đề chính."
+  },
+  {
+   "en": "For two events in quick succession: Hardly had … when …, No sooner had … than …",
+   "vi": "Diễn tả hai việc nối nhau tức thì: Hardly had … when …, No sooner had … than …"
+  }
+ ],
+ "examples": [
+  {
+   "text": "Rarely does a single study settle such a question.",
+   "vi": "Hiếm khi một nghiên cứu đơn lẻ giải quyết được trọn vẹn một câu hỏi như vậy."
+  },
+  {
+   "text": "Not until the rain stopped did they leave the house.",
+   "vi": "Mãi đến khi mưa tạnh họ mới ra khỏi nhà."
+  },
+  {
+   "text": "Hardly had the meeting begun when the lights went out.",
+   "vi": "Cuộc họp vừa bắt đầu thì mất điện."
+  },
+  {
+   "text": "Under no circumstances should this door be left open.",
+   "vi": "Dù trong bất kỳ trường hợp nào cũng không được để cửa này mở."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "Never I have seen such a crowd.",
+   "right": "Never have I seen such a crowd.",
+   "why": {
+    "en": "The auxiliary must come before the subject.",
+    "vi": "Phải đưa trợ động từ lên trước chủ ngữ. Tiếng Việt không đảo (\"chưa bao giờ tôi thấy\") nên hay quên bước này."
+   }
+  },
+  {
+   "wrong": "Not only did he lost the match, but he also hurt his knee.",
+   "right": "Not only did he lose the match, but he also hurt his knee.",
+   "why": {
+    "en": "Did already shows the past, so the verb is in its base form.",
+    "vi": "Did đã mang nghĩa quá khứ rồi, động từ sau nó về nguyên mẫu."
+   }
+  },
+  {
+   "wrong": "Only after did the war end the city was rebuilt.",
+   "right": "Only after the war ended was the city rebuilt.",
+   "why": {
+    "en": "Invert the main clause, not the clause after only after.",
+    "vi": "Đảo ở mệnh đề chính, không đảo ở vế đứng sau only after."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "GAP",
+   "prompt": "Not only ____ the bridge last year, but they also widened the road.",
+   "hint": "they / repair",
+   "answers": [
+    "did they repair"
+   ],
+   "explain": {
+    "en": "Not only opens the sentence, so did comes before they and the verb returns to its base form.",
+    "vi": "Not only đứng đầu câu nên đưa did lên trước they, động từ trở về nguyên mẫu."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "____ when the phone rang.",
+   "options": [
+    "Hardly I had sat down",
+    "Hardly did I sat down",
+    "Hardly had I sat down",
+    "Hardly have I sat down"
+   ],
+   "answers": [
+    "Hardly had I sat down"
+   ],
+   "explain": {
+    "en": "Hardly had + subject + V3 … when … describes two past events in quick succession.",
+    "vi": "Hardly had + chủ ngữ + V3 … when … tả hai việc trong quá khứ xảy ra liền nhau."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "Seldom we find such clear evidence.",
+   "wrong": "we find",
+   "answers": [
+    "do we find"
+   ],
+   "explain": {
+    "en": "Seldom is a limiting word. There is no auxiliary in the sentence, so add do.",
+    "vi": "Seldom mang nghĩa giới hạn. Câu chưa có trợ động từ nên phải thêm do trước chủ ngữ."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "Only when the results were published in 2015 ____ the mistake.",
+   "hint": "we / notice",
+   "answers": [
+    "did we notice"
+   ],
+   "explain": {
+    "en": "The clause after only when keeps its order; the main clause is inverted.",
+    "vi": "Vế sau only when giữ nguyên trật tự; mệnh đề chính mới đảo."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Not until 1920 ____ the right to vote in that country.",
+   "options": [
+    "women gained",
+    "women did gain",
+    "did women gained",
+    "did women gain"
+   ],
+   "answers": [
+    "did women gain"
+   ],
+   "explain": {
+    "en": "After not until + time, the main clause takes did + subject + base verb.",
+    "vi": "Sau not until + mốc thời gian, mệnh đề chính có dạng did + chủ ngữ + động từ nguyên mẫu."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "No sooner had the shop opened when a queue formed outside.",
+   "wrong": "when",
+   "answers": [
+    "than"
+   ],
+   "explain": {
+    "en": "No sooner is a comparative, so it goes with than. Hardly goes with when.",
+    "vi": "No sooner vốn là dạng so sánh hơn nên đi với than. Đi với when là hardly."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "Little did she knew that the letter was false.",
+   "wrong": "knew",
+   "answers": [
+    "know"
+   ],
+   "explain": {
+    "en": "After did the verb is in its base form.",
+    "vi": "Sau did, động từ ở dạng nguyên mẫu."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "The airline insists that at no time ____ in danger during last week's flight.",
+   "hint": "the passengers / be",
+   "answers": [
+    "were the passengers"
+   ],
+   "explain": {
+    "en": "At no time is negative, so be comes before the subject, also inside a that-clause.",
+    "vi": "At no time mang nghĩa phủ định nên were đứng trước chủ ngữ, kể cả trong mệnh đề that."
+   }
+  }
+ ]
+}

@@ -1,0 +1,571 @@
+{
+ "format": 1,
+ "lessons": [
+  {
+   "id": "b1-01-present-perfect-or-past-simple",
+   "level": "B1",
+   "title": {
+    "en": "Present perfect or past simple",
+    "vi": "Hiện tại hoàn thành hay quá khứ đơn"
+   },
+   "pattern": "have / has + V3 · V2",
+   "rule": [
+    {
+     "en": "Use the past simple when the time is finished and known: yesterday, in 2019, when I was a child.",
+     "vi": "Dùng quá khứ đơn khi việc xảy ra vào một thời điểm đã qua và xác định: yesterday, in 2019, when I was a child."
+    },
+    {
+     "en": "Use the present perfect when the past is linked to now: the period is not over (this week, so far), or the experience matters and not its date.",
+     "vi": "Dùng hiện tại hoàn thành khi việc trong quá khứ còn dính với hiện tại: khoảng thời gian chưa hết (this week, so far), hoặc ta chỉ nói đến trải nghiệm chứ không nói lúc nào."
+    },
+    {
+     "en": "For something that began in the past and still goes on, use the present perfect with since + starting point or for + length of time.",
+     "vi": "Việc bắt đầu trong quá khứ mà đến nay vẫn còn thì dùng hiện tại hoàn thành, đi với since + mốc bắt đầu hoặc for + khoảng thời gian."
+    }
+   ],
+   "examples": [
+    {
+     "text": "I have lived in Da Nang since 2018.",
+     "vi": "Tôi sống ở Đà Nẵng từ năm 2018 đến nay."
+    },
+    {
+     "text": "She finished the report last night.",
+     "vi": "Tối qua cô ấy đã viết xong bản báo cáo."
+    },
+    {
+     "text": "Have you ever eaten snails?",
+     "vi": "Bạn đã ăn ốc bao giờ chưa?"
+    },
+    {
+     "text": "The number of cyclists has doubled since 2010, although it fell slightly last year.",
+     "vi": "Số người đi xe đạp đã tăng gấp đôi từ năm 2010, tuy năm ngoái có giảm nhẹ."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I have seen him yesterday.",
+     "right": "I saw him yesterday.",
+     "why": {
+      "en": "Vietnamese \"đã\" covers both tenses, but in English a finished time such as yesterday needs the past simple.",
+      "vi": "Tiếng Việt dùng \"đã\" cho cả hai thì, còn tiếng Anh thì khác: đã có mốc thời gian qua rồi như yesterday thì phải dùng quá khứ đơn."
+     }
+    },
+    {
+     "wrong": "I live here since 2018.",
+     "right": "I have lived here since 2018.",
+     "why": {
+      "en": "Since links the past with now, so the present simple is not enough.",
+      "vi": "Since nối quá khứ với hiện tại nên không dùng hiện tại đơn, dù tiếng Việt chỉ nói \"tôi sống ở đây từ 2018\"."
+     }
+    },
+    {
+     "wrong": "She has worked here since five years.",
+     "right": "She has worked here for five years.",
+     "why": {
+      "en": "Five years is a length of time, not a starting point.",
+      "vi": "Five years là một khoảng thời gian, không phải mốc bắt đầu, nên dùng for."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "b1-01-present-perfect-or-past-simple-1",
+     "kind": "CHOICE",
+     "prompt": "My parents ____ their first computer in 1998.",
+     "options": [
+      "have bought",
+      "bought",
+      "have been buying",
+      "buy"
+     ],
+     "answers": [
+      "bought"
+     ],
+     "explain": {
+      "en": "In 1998 is a finished time, so the past simple is needed.",
+      "vi": "In 1998 là mốc đã qua hẳn nên dùng quá khứ đơn."
+     }
+    },
+    {
+     "id": "b1-01-present-perfect-or-past-simple-2",
+     "kind": "GAP",
+     "prompt": "Nobody ____ this room since the fire three years ago.",
+     "hint": "use",
+     "answers": [
+      "has used"
+     ],
+     "explain": {
+      "en": "Since the fire describes a period that lasts until now. Nobody takes a singular verb.",
+      "vi": "Since the fire là khoảng thời gian kéo dài đến bây giờ nên dùng hiện tại hoàn thành. Nobody đi với động từ số ít."
+     }
+    },
+    {
+     "id": "b1-01-present-perfect-or-past-simple-3",
+     "kind": "CORRECT",
+     "prompt": "Astronomers have discovered this planet in 1846.",
+     "wrong": "have discovered",
+     "answers": [
+      "discovered"
+     ],
+     "explain": {
+      "en": "A date in the past does not go with the present perfect.",
+      "vi": "Đã có năm cụ thể trong quá khứ thì không dùng hiện tại hoàn thành."
+     }
+    },
+    {
+     "id": "b1-01-present-perfect-or-past-simple-4",
+     "kind": "GAP",
+     "prompt": "We ____ to that museum twice last summer.",
+     "hint": "go",
+     "answers": [
+      "went"
+     ],
+     "explain": {
+      "en": "Last summer is over, so the past simple is right, even with twice.",
+      "vi": "Last summer đã qua rồi nên dùng quá khứ đơn, dù trong câu có twice."
+     }
+    },
+    {
+     "id": "b1-01-present-perfect-or-past-simple-5",
+     "kind": "CHOICE",
+     "prompt": "It is only Tuesday, and she ____ three exams so far this week.",
+     "options": [
+      "took",
+      "takes",
+      "has taken",
+      "was taking"
+     ],
+     "answers": [
+      "has taken"
+     ],
+     "explain": {
+      "en": "This week is not over, and so far means until now.",
+      "vi": "Tuần này chưa hết, và so far nghĩa là \"cho đến lúc này\", nên dùng hiện tại hoàn thành."
+     }
+    },
+    {
+     "id": "b1-01-present-perfect-or-past-simple-6",
+     "kind": "CORRECT",
+     "prompt": "How long do you know your best friend?",
+     "wrong": "do you know",
+     "answers": [
+      "have you known"
+     ],
+     "explain": {
+      "en": "The friendship began in the past and still goes on.",
+      "vi": "Hai người quen nhau từ trước và nay vẫn là bạn, nên hỏi bằng hiện tại hoàn thành."
+     }
+    },
+    {
+     "id": "b1-01-present-perfect-or-past-simple-7",
+     "kind": "GAP",
+     "prompt": "Prices ____ sharply between 2008 and 2010, and then stayed level.",
+     "hint": "rise",
+     "answers": [
+      "rose"
+     ],
+     "explain": {
+      "en": "Between 2008 and 2010 is a closed period. The past of rise is rose.",
+      "vi": "Từ 2008 đến 2010 là giai đoạn đã khép lại. Quá khứ của rise là rose."
+     }
+    },
+    {
+     "id": "b1-01-present-perfect-or-past-simple-8",
+     "kind": "CHOICE",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "He works here for ten years and still enjoys it.",
+      "He has worked here for ten years and still enjoys it.",
+      "He has worked here since ten years and still enjoys it.",
+      "He worked here since ten years and still enjoys it."
+     ],
+     "answers": [
+      "He has worked here for ten years and still enjoys it."
+     ],
+     "explain": {
+      "en": "He still works there, so the present perfect is needed; ten years is a length of time and goes with for.",
+      "vi": "Anh ấy vẫn đang làm ở đó nên dùng hiện tại hoàn thành; ten years là khoảng thời gian nên đi với for."
+     }
+    }
+   ]
+  },
+  {
+   "id": "b2-01-third-and-mixed-conditionals",
+   "level": "B2",
+   "title": {
+    "en": "Third and mixed conditionals",
+    "vi": "Câu điều kiện loại 3 và hỗn hợp"
+   },
+   "pattern": "If + had + V3, would have + V3 · If + had + V3, would + V (now)",
+   "rule": [
+    {
+     "en": "Third conditional: a past that did not happen and its past result. If + had + V3, would / could / might have + V3.",
+     "vi": "Loại 3: nói về việc đã không xảy ra trong quá khứ và kết quả cũng ở quá khứ. If + had + V3, would / could / might have + V3."
+    },
+    {
+     "en": "Mixed: a past condition with a result now. If + had + V3, would + base verb. Words such as now and today often show it.",
+     "vi": "Hỗn hợp: điều kiện ở quá khứ, kết quả ở hiện tại. If + had + V3, would + động từ nguyên mẫu. Dấu hiệu hay gặp là now, today."
+    },
+    {
+     "en": "Mixed the other way: something always true with a past result. If + past simple, would have + V3.",
+     "vi": "Hỗn hợp chiều ngược lại: một điều vốn luôn như vậy dẫn đến kết quả trong quá khứ. If + quá khứ đơn, would have + V3."
+    }
+   ],
+   "examples": [
+    {
+     "text": "If we had left earlier, we would have caught the train.",
+     "vi": "Nếu lúc đó đi sớm hơn thì chúng tôi đã kịp chuyến tàu."
+    },
+    {
+     "text": "If she had studied medicine, she would be a doctor now.",
+     "vi": "Nếu ngày trước học y thì giờ cô ấy đã là bác sĩ."
+    },
+    {
+     "text": "If I were more careful, I would not have lost my passport.",
+     "vi": "Nếu tôi là người cẩn thận hơn thì đã không làm mất hộ chiếu."
+    },
+    {
+     "text": "They could have saved the crop if the rain had come a week sooner.",
+     "vi": "Họ đã có thể cứu được vụ mùa nếu mưa đến sớm hơn một tuần."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "If I would have known, I would have told you.",
+     "right": "If I had known, I would have told you.",
+     "why": {
+      "en": "Would belongs in the result, not after if.",
+      "vi": "Would nằm ở vế kết quả, không đứng trong vế if."
+     }
+    },
+    {
+     "wrong": "If I knew about the exam yesterday, I would have studied.",
+     "right": "If I had known about the exam yesterday, I would have studied.",
+     "why": {
+      "en": "The condition is about yesterday, so it needs had + V3.",
+      "vi": "Điều kiện nói về hôm qua nên phải lùi thành had + V3. Tiếng Việt chỉ nói \"nếu tôi biết\" nên rất dễ quên."
+     }
+    },
+    {
+     "wrong": "If he had taken the job, he would have been rich now.",
+     "right": "If he had taken the job, he would be rich now.",
+     "why": {
+      "en": "The result is now, so use would + base verb.",
+      "vi": "Kết quả là ở hiện tại (now) nên chỉ dùng would + động từ nguyên mẫu."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "b2-01-third-and-mixed-conditionals-1",
+     "kind": "GAP",
+     "prompt": "If the pilot ____ the warning, he would have turned back.",
+     "hint": "see",
+     "answers": [
+      "had seen"
+     ],
+     "explain": {
+      "en": "The result would have turned back is past, so the condition needs had + V3.",
+      "vi": "Vế kết quả would have turned back nói về quá khứ, nên vế if dùng had + V3."
+     }
+    },
+    {
+     "id": "b2-01-third-and-mixed-conditionals-2",
+     "kind": "CHOICE",
+     "prompt": "If I had saved more money when I was young, I ____ a house today.",
+     "options": [
+      "would have owned",
+      "owned",
+      "would own",
+      "will own"
+     ],
+     "answers": [
+      "would own"
+     ],
+     "explain": {
+      "en": "Today shows a result in the present: would + base verb.",
+      "vi": "Today cho biết kết quả ở hiện tại, nên dùng would + động từ nguyên mẫu."
+     }
+    },
+    {
+     "id": "b2-01-third-and-mixed-conditionals-3",
+     "kind": "CORRECT",
+     "prompt": "If they would have asked me, I would have helped them.",
+     "wrong": "would have asked",
+     "answers": [
+      "had asked"
+     ],
+     "explain": {
+      "en": "Do not put would after if in this kind of sentence.",
+      "vi": "Trong kiểu câu này, vế if không dùng would."
+     }
+    },
+    {
+     "id": "b2-01-third-and-mixed-conditionals-4",
+     "kind": "GAP",
+     "prompt": "We ____ the flight if the taxi had not broken down.",
+     "hint": "catch",
+     "answers": [
+      "would have caught",
+      "could have caught",
+      "might have caught"
+     ],
+     "explain": {
+      "en": "Both the condition and the result are past, so use would have + V3.",
+      "vi": "Cả điều kiện lẫn kết quả đều ở quá khứ nên dùng would have + V3."
+     }
+    },
+    {
+     "id": "b2-01-third-and-mixed-conditionals-5",
+     "kind": "CHOICE",
+     "prompt": "\"If he had not moved to Canada, he would speak Vietnamese better.\" What do we learn?",
+     "options": [
+      "He did not move to Canada, so he speaks Vietnamese well.",
+      "He moved to Canada, and his Vietnamese is weaker now.",
+      "He may move to Canada and forget his Vietnamese.",
+      "He spoke Vietnamese badly before he moved to Canada."
+     ],
+     "answers": [
+      "He moved to Canada, and his Vietnamese is weaker now."
+     ],
+     "explain": {
+      "en": "The condition is an unreal past (he did move) and the result is about now.",
+      "vi": "Điều kiện trái với quá khứ (thực ra anh ấy đã sang Canada), còn kết quả nói về hiện tại."
+     }
+    },
+    {
+     "id": "b2-01-third-and-mixed-conditionals-6",
+     "kind": "CORRECT",
+     "prompt": "If she had slept well last night, she would not have been so tired now.",
+     "wrong": "would not have been",
+     "answers": [
+      "would not be",
+      "might not be"
+     ],
+     "explain": {
+      "en": "She is tired now, so the result takes would + base verb.",
+      "vi": "Cô ấy mệt ở hiện tại (now) nên vế kết quả dùng would + động từ nguyên mẫu."
+     }
+    },
+    {
+     "id": "b2-01-third-and-mixed-conditionals-7",
+     "kind": "GAP",
+     "prompt": "If you ____ the map at home, we would not be lost now.",
+     "hint": "not / leave",
+     "answers": [
+      "had not left"
+     ],
+     "explain": {
+      "en": "Leaving the map is in the past: had not + V3. Being lost is now.",
+      "vi": "Việc bỏ quên bản đồ ở quá khứ nên dùng had not + V3, còn bị lạc là chuyện lúc này."
+     }
+    },
+    {
+     "id": "b2-01-third-and-mixed-conditionals-8",
+     "kind": "CHOICE",
+     "prompt": "If I ____ so shy, I would have spoken to her at the party.",
+     "options": [
+      "were not",
+      "am not",
+      "would not be",
+      "have not been"
+     ],
+     "answers": [
+      "were not"
+     ],
+     "explain": {
+      "en": "Shy describes what the speaker is always like, so the past simple form is used with a past result.",
+      "vi": "Nhút nhát là tính cách vốn có của người nói, nên vế if dùng dạng quá khứ đơn dù kết quả ở quá khứ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "c1-01-inversion-after-negative-adverbials",
+   "level": "C1",
+   "title": {
+    "en": "Inversion after negative adverbials",
+    "vi": "Đảo ngữ sau trạng ngữ phủ định"
+   },
+   "pattern": "Never / Not only / Not until … + auxiliary + S + V",
+   "rule": [
+    {
+     "en": "When a negative or limiting expression opens the sentence for emphasis, the auxiliary comes before the subject, as in a question: Never have I…, Rarely is it…",
+     "vi": "Khi đưa một cụm mang nghĩa phủ định hoặc giới hạn lên đầu câu để nhấn mạnh, trợ động từ đứng trước chủ ngữ như trong câu hỏi: Never have I…, Rarely is it…"
+    },
+    {
+     "en": "If there is no auxiliary, add do / does / did and use the base verb: Little did she know.",
+     "vi": "Câu không có sẵn trợ động từ thì mượn do / does / did, động từ chính trở về nguyên mẫu: Little did she know."
+    },
+    {
+     "en": "After not until, only when and only after, the part they introduce keeps its normal order. The inversion comes in the main clause.",
+     "vi": "Với not until, only when, only after, vế đi liền sau chúng giữ trật tự bình thường, chỉ đảo ở mệnh đề chính."
+    },
+    {
+     "en": "For two events in quick succession: Hardly had … when …, No sooner had … than …",
+     "vi": "Diễn tả hai việc nối nhau tức thì: Hardly had … when …, No sooner had … than …"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Rarely does a single study settle such a question.",
+     "vi": "Hiếm khi một nghiên cứu đơn lẻ giải quyết được trọn vẹn một câu hỏi như vậy."
+    },
+    {
+     "text": "Not until the rain stopped did they leave the house.",
+     "vi": "Mãi đến khi mưa tạnh họ mới ra khỏi nhà."
+    },
+    {
+     "text": "Hardly had the meeting begun when the lights went out.",
+     "vi": "Cuộc họp vừa bắt đầu thì mất điện."
+    },
+    {
+     "text": "Under no circumstances should this door be left open.",
+     "vi": "Dù trong bất kỳ trường hợp nào cũng không được để cửa này mở."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Never I have seen such a crowd.",
+     "right": "Never have I seen such a crowd.",
+     "why": {
+      "en": "The auxiliary must come before the subject.",
+      "vi": "Phải đưa trợ động từ lên trước chủ ngữ. Tiếng Việt không đảo (\"chưa bao giờ tôi thấy\") nên hay quên bước này."
+     }
+    },
+    {
+     "wrong": "Not only did he lost the match, but he also hurt his knee.",
+     "right": "Not only did he lose the match, but he also hurt his knee.",
+     "why": {
+      "en": "Did already shows the past, so the verb is in its base form.",
+      "vi": "Did đã mang nghĩa quá khứ rồi, động từ sau nó về nguyên mẫu."
+     }
+    },
+    {
+     "wrong": "Only after did the war end the city was rebuilt.",
+     "right": "Only after the war ended was the city rebuilt.",
+     "why": {
+      "en": "Invert the main clause, not the clause after only after.",
+      "vi": "Đảo ở mệnh đề chính, không đảo ở vế đứng sau only after."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-1",
+     "kind": "GAP",
+     "prompt": "Not only ____ the bridge last year, but they also widened the road.",
+     "hint": "they / repair",
+     "answers": [
+      "did they repair"
+     ],
+     "explain": {
+      "en": "Not only opens the sentence, so did comes before they and the verb returns to its base form.",
+      "vi": "Not only đứng đầu câu nên đưa did lên trước they, động từ trở về nguyên mẫu."
+     }
+    },
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-2",
+     "kind": "CHOICE",
+     "prompt": "____ when the phone rang.",
+     "options": [
+      "Hardly I had sat down",
+      "Hardly did I sat down",
+      "Hardly had I sat down",
+      "Hardly have I sat down"
+     ],
+     "answers": [
+      "Hardly had I sat down"
+     ],
+     "explain": {
+      "en": "Hardly had + subject + V3 … when … describes two past events in quick succession.",
+      "vi": "Hardly had + chủ ngữ + V3 … when … tả hai việc trong quá khứ xảy ra liền nhau."
+     }
+    },
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-3",
+     "kind": "CORRECT",
+     "prompt": "Seldom we find such clear evidence.",
+     "wrong": "we find",
+     "answers": [
+      "do we find"
+     ],
+     "explain": {
+      "en": "Seldom is a limiting word. There is no auxiliary in the sentence, so add do.",
+      "vi": "Seldom mang nghĩa giới hạn. Câu chưa có trợ động từ nên phải thêm do trước chủ ngữ."
+     }
+    },
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-4",
+     "kind": "GAP",
+     "prompt": "Only when the results were published in 2015 ____ the mistake.",
+     "hint": "we / notice",
+     "answers": [
+      "did we notice"
+     ],
+     "explain": {
+      "en": "The clause after only when keeps its order; the main clause is inverted.",
+      "vi": "Vế sau only when giữ nguyên trật tự; mệnh đề chính mới đảo."
+     }
+    },
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-5",
+     "kind": "CHOICE",
+     "prompt": "Not until 1920 ____ the right to vote in that country.",
+     "options": [
+      "women gained",
+      "women did gain",
+      "did women gained",
+      "did women gain"
+     ],
+     "answers": [
+      "did women gain"
+     ],
+     "explain": {
+      "en": "After not until + time, the main clause takes did + subject + base verb.",
+      "vi": "Sau not until + mốc thời gian, mệnh đề chính có dạng did + chủ ngữ + động từ nguyên mẫu."
+     }
+    },
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-6",
+     "kind": "CORRECT",
+     "prompt": "No sooner had the shop opened when a queue formed outside.",
+     "wrong": "when",
+     "answers": [
+      "than"
+     ],
+     "explain": {
+      "en": "No sooner is a comparative, so it goes with than. Hardly goes with when.",
+      "vi": "No sooner vốn là dạng so sánh hơn nên đi với than. Đi với when là hardly."
+     }
+    },
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-7",
+     "kind": "CORRECT",
+     "prompt": "Little did she knew that the letter was false.",
+     "wrong": "knew",
+     "answers": [
+      "know"
+     ],
+     "explain": {
+      "en": "After did the verb is in its base form.",
+      "vi": "Sau did, động từ ở dạng nguyên mẫu."
+     }
+    },
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-8",
+     "kind": "GAP",
+     "prompt": "The airline insists that at no time ____ in danger during last week's flight.",
+     "hint": "the passengers / be",
+     "answers": [
+      "were the passengers"
+     ],
+     "explain": {
+      "en": "At no time is negative, so be comes before the subject, also inside a that-clause.",
+      "vi": "At no time mang nghĩa phủ định nên were đứng trước chủ ngữ, kể cả trong mệnh đề that."
+     }
+    }
+   ]
+  }
+ ]
+}

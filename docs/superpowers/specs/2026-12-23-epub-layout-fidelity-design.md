@@ -1,7 +1,7 @@
 # EPUB clean layout that keeps headings, alignment and tables
 
 Date: 2026-12-23
-Status: approach 1 chosen by the owner on 2026-12-23; this document awaits the owner's approval. Nothing is implemented.
+Status: approach 1 chosen and this document approved by the owner on 2026-12-23. Plan: `docs/superpowers/plans/2026-12-23-epub-layout-fidelity.md`.
 Baseline: `main` `454b84e` (0.1.18).
 
 ## 1. Intent

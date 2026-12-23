@@ -23,6 +23,9 @@ internal fun layoutCss(): String {
     val clean = ":root[style*=readium-advanced-on]"
     return "html,body,p,li,td,th,a,span,div,h1,h2,h3,h4,h5,h6{overflow-wrap:anywhere!important}" +
         "$clean a,$clean a:link,$clean a:visited{color:inherit!important;text-decoration:none!important}" +
+        // Set by [pageLinkScript] on links inside a sentence: with the book's blue gone, nothing else tells them apart.
+        "$clean a[data-wb-link]{text-decoration:underline!important;text-decoration-thickness:1px!important;" +
+        "text-underline-offset:.2em!important;text-decoration-color:color-mix(in srgb,currentColor 50%,transparent)!important}" +
         // Converted PDFs often split a picture into many image-only paragraphs; remove the gaps between them.
         "$clean p:has(>img:only-child){margin-block:0!important}" +
         markCss(clean) + tableCss(clean)

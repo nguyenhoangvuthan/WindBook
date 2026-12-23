@@ -15,6 +15,9 @@ data class ReaderNote(val label: String, val text: String, val target: String)
  * Links that stay inside the file: the WebView scrolls to them by itself and never asks Readium, so nothing
  * would remember where the reader came from.
  *
+ * It also marks (`data-wb-link`) the links that stand inside running text, which [layoutCss] underlines. Lists of
+ * contents, titles and note markers show by their place what they are, and links to the web lead nowhere here.
+ *
  * It listens in the bubble phase and is added before Readium's own click listener: a tap on a highlight
  * (captured earlier) keeps its meaning, and a handled link does not reach Readium's tap zones.
  * The text follows the same rules as [layoutScript]: no closing tag, no end of a CDATA section.
@@ -23,12 +26,13 @@ internal fun pageLinkScript(): String = """
 (function(){
 var MARK=/^[\s\[({]*([0-9]{1,4}|[ivxl]{1,6}|[a-z]|[*\u2020\u2021\u00a7\u00b6]{1,4})[\s\])}.:,]*$/i,ARROW=/^[\s\u2190-\u21ff\u23ce\u2b05\ufe0e\ufe0f^]*$/;
 var BLOCK='p,li,dd,dt,td,div,aside,section,blockquote,figure,body',LIMIT=3000,busy=false;
+var SENTENCE=12,LINKS=5000;
 function clean(t){return t.replace(/\s+/g,' ').trim();}
 function bare(t){return MARK.test(t)||ARROW.test(t);}
 function raised(e){var v=getComputedStyle(e).verticalAlign;return e.localName==='sup'||v==='super'||v==='text-top'||parseFloat(v)>0;}
 function label(a){
  var text=clean(a.textContent),e;
- if((a.getAttribute('epub:type')||'').split(/\s+/).indexOf('noteref')>=0||a.getAttribute('role')==='doc-noteref')return text.length<=12&&!/\s/.test(text)?text:null;
+ if(typed(a))return text.length<=12&&!/\s/.test(text)?text:null;
  if(!MARK.test(text))return null;
  var block=a.closest(BLOCK),before=document.createRange();
  before.setStart(block,0);before.setEndBefore(a);
@@ -78,6 +82,23 @@ function load(url){
   return d.getElementsByTagName('parsererror').length?new DOMParser().parseFromString(s,'text/html'):d;
  });
 }
+function letters(t){return (t.match(/\p{L}/gu)||[]).length;}
+function typed(a){return (a.getAttribute('epub:type')||'').split(/\s+/).indexOf('noteref')>=0||a.getAttribute('role')==='doc-noteref';}
+function markLinks(){
+ var links=document.querySelectorAll('a[href]'),around=new Map();
+ if(links.length>LINKS)return;
+ links.forEach(function(a){
+  var text=clean(a.textContent),block=a.closest(BLOCK);
+  if(!text||bare(text)||typed(a)||!block||a.origin!==location.origin||a.closest('h1,h2,h3,h4,h5,h6,nav,[data-wb-head]'))return;
+  if(!around.has(block)){
+   var own=letters(block.textContent);
+   block.querySelectorAll('a[href]').forEach(function(l){own-=letters(l.textContent);});
+   around.set(block,own);
+  }
+  if(around.get(block)>=SENTENCE)a.setAttribute('data-wb-link','');
+ });
+}
+document.addEventListener('DOMContentLoaded',function(){try{markLinks();}catch(e){}});
 document.addEventListener('click',function(event){
  if(event.defaultPrevented||!getSelection().isCollapsed||!window.WindBookNotes)return;
  var a=event.target.closest&&event.target.closest('a[href]');

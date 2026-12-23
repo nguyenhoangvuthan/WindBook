@@ -1,0 +1,1229 @@
+{
+ "id": "updraft-2",
+ "revision": 1,
+ "title": "Reading test 2",
+ "passages": [
+  {
+   "id": "between-the-tides",
+   "title": "The Forest Between the Tides",
+   "source": "nature",
+   "facts": [
+    "https://oceanservice.noaa.gov/facts/mangroves.html",
+    "https://en.wikipedia.org/wiki/Mangrove",
+    "https://en.wikipedia.org/wiki/Mangrove_restoration",
+    "https://library.sprep.org/sites/default/files/reduction-wind-swell-waves-by-mangvoes.pdf",
+    "https://news.mongabay.com/2012/09/mangroves-protect-coastal-areas-against-storm-damage/"
+   ],
+   "paragraphs": [
+    "On many tropical coasts the boundary between land and sea is not a line but a forest. Mangroves are trees and shrubs that live where the tide covers the ground, in most places twice a day. About eighty species are known. Because they cannot stand freezing temperatures, they grow only in the warmer parts of the world, yet within those limits they are widespread. More than a hundred countries have some, and Indonesia alone has a larger area than any other nation.",
+    "Such places would kill most plants. Salt water draws moisture out of ordinary roots, and waterlogged mud contains hardly any oxygen. Mangroves have answers to both problems, although they do not all use the same ones. Some species keep out most of the salt as water enters their roots. Others let it in and get rid of it through their leaves. To obtain air, many send up thin roots that stand above the mud like pencils, while others are supported by curved roots that make the trees look as if they were standing on stilts. In one group of species the breathing roots are no taller than a school ruler; in another they may reach more than a metre.",
+    "The same tangle of roots protects the land behind it. A wave that enters the forest has to push its way around thousands of obstacles, and it loses some of its energy at each of them. A review of the evidence, published in 2012, concluded that a belt of mangroves one hundred metres wide can lower the height of waves by anything from 13 to 66 per cent. The figure varies so much because everything depends on the depth of the water and on the kind, age and density of the trees. The greatest change is found close to the outer edge, where the sea meets the first trees. In shallow water the roots do most of the work. When the sea is higher, waves may pass over the roots, but then the lower branches take their place.",
+    "The authors were careful not to promise too much. Most of the measurements they examined had been made in small waves, less than 70 centimetres high, because few scientists care to stand in a swamp during a cyclone and few instruments survive one. An ordinary wave passes in seconds, while the high water that a cyclone drives ashore may remain for a day or more. Tsunamis and storm surges are different from everyday waves, and trees alone cannot be relied on to stop them. The forest is better seen as one part of a system that also includes warnings, sensible planning and, in some places, walls.",
+    "Roots do more than break waves. They slow the movement of the tide, and slow water drops the fine material it carries, so the muddy floor is gradually built up. Where enough sediment arrives, the ground can rise as fast as the sea does, which is something that no concrete wall can manage. The shelter among the roots attracts young fish, and the fish support families along the shore, who may also take timber, honey and medicinal plants from the forest.",
+    "In spite of all this, mangroves have been cleared for decades, often to make room for shrimp ponds, farms or harbours. Alarmed by the losses, governments and charities have paid for replanting, and photographs of cheerful volunteers pushing young trees into the mud are easy to find. The results are often disappointing. In many projects a single species is planted in straight rows, on ground chosen because it is empty and not because mangroves ever grew there. The site may be under water for too many hours a day, or too salty, and after a few years little is left.",
+    "A different method begins with a question: why is the forest missing? If an old bank or road has cut off the tide, opening it again may be the only work required. Floating seedlings then arrive by themselves, take root at the level that suits them, and in time produce a mixed forest without a single planting ceremony. Planting is kept in reserve for coasts that no seedlings can reach. The lesson may be unwelcome to those who enjoy planting trees. What a damaged coast often needs is a person who understands how water moves, a machine to dig one or two channels, and then a great deal of patience."
+   ],
+   "notes": [
+    {
+     "kind": "WORD",
+     "text": "boundary",
+     "meaning_vi": "ranh giới",
+     "sentence": "On many tropical coasts the boundary between land and sea is not a line but a forest."
+    },
+    {
+     "kind": "WORD",
+     "text": "widespread",
+     "meaning_vi": "phân bố rộng",
+     "sentence": "Because they cannot stand freezing temperatures, they grow only in the warmer parts of the world, yet within those limits they are widespread."
+    },
+    {
+     "kind": "WORD",
+     "text": "waterlogged",
+     "meaning_vi": "ngập úng",
+     "sentence": "Salt water draws moisture out of ordinary roots, and waterlogged mud contains hardly any oxygen."
+    },
+    {
+     "kind": "WORD",
+     "text": "tangle",
+     "meaning_vi": "mớ rối",
+     "sentence": "The same tangle of roots protects the land behind it."
+    },
+    {
+     "kind": "WORD",
+     "text": "obstacle",
+     "meaning_vi": "chướng ngại vật",
+     "sentence": "A wave that enters the forest has to push its way around thousands of obstacles, and it loses some of its energy at each of them."
+    },
+    {
+     "kind": "WORD",
+     "text": "density",
+     "meaning_vi": "mật độ",
+     "sentence": "The figure varies so much because everything depends on the depth of the water and on the kind, age and density of the trees."
+    },
+    {
+     "kind": "WORD",
+     "text": "shallow",
+     "meaning_vi": "nông",
+     "sentence": "In shallow water the roots do most of the work."
+    },
+    {
+     "kind": "WORD",
+     "text": "instrument",
+     "meaning_vi": "dụng cụ đo",
+     "sentence": "Most of the measurements they examined had been made in small waves, less than 70 centimetres high, because few scientists care to stand in a swamp during a cyclone and few instruments survive one."
+    },
+    {
+     "kind": "WORD",
+     "text": "gradually",
+     "meaning_vi": "dần dần",
+     "sentence": "They slow the movement of the tide, and slow water drops the fine material it carries, so the muddy floor is gradually built up."
+    },
+    {
+     "kind": "WORD",
+     "text": "sediment",
+     "meaning_vi": "trầm tích, phù sa",
+     "sentence": "Where enough sediment arrives, the ground can rise as fast as the sea does, which is something that no concrete wall can manage."
+    },
+    {
+     "kind": "WORD",
+     "text": "charity",
+     "meaning_vi": "tổ chức từ thiện",
+     "sentence": "Alarmed by the losses, governments and charities have paid for replanting, and photographs of cheerful volunteers pushing young trees into the mud are easy to find."
+    },
+    {
+     "kind": "WORD",
+     "text": "patience",
+     "meaning_vi": "sự kiên nhẫn",
+     "sentence": "What a damaged coast often needs is a person who understands how water moves, a machine to dig one or two channels, and then a great deal of patience."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "get rid of",
+     "meaning_vi": "loại bỏ",
+     "sentence": "Others let it in and get rid of it through their leaves."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "push its way around",
+     "meaning_vi": "len lách qua",
+     "sentence": "A wave that enters the forest has to push its way around thousands of obstacles, and it loses some of its energy at each of them."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "make room for",
+     "meaning_vi": "dành chỗ cho",
+     "sentence": "In spite of all this, mangroves have been cleared for decades, often to make room for shrimp ponds, farms or harbours."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "in spite of",
+     "meaning_vi": "mặc dù",
+     "sentence": "In spite of all this, mangroves have been cleared for decades, often to make room for shrimp ponds, farms or harbours."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "cut off",
+     "meaning_vi": "chặn, cắt đứt",
+     "sentence": "If an old bank or road has cut off the tide, opening it again may be the only work required."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "keep in reserve",
+     "meaning_vi": "để dành khi cần",
+     "sentence": "Planting is kept in reserve for coasts that no seedlings can reach."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "as if + were",
+     "meaning_vi": "như thể, so sánh không có thật",
+     "sentence": "To obtain air, many send up thin roots that stand above the mud like pencils, while others are supported by curved roots that make the trees look as if they were standing on stilts."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "not because ..., but/and because ...",
+     "meaning_vi": "nêu lý do thật và bác bỏ lý do khác",
+     "sentence": "In many projects a single species is planted in straight rows, on ground chosen because it is empty and not because mangroves ever grew there."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "What + S + V + is ...",
+     "meaning_vi": "mệnh đề \"what\" làm chủ ngữ để nhấn mạnh",
+     "sentence": "What a damaged coast often needs is a person who understands how water moves, a machine to dig one or two channels, and then a great deal of patience."
+    }
+   ],
+   "questions": [
+    {
+     "id": "updraft-2-p1-q01",
+     "type": "TFNG",
+     "prompt": "Low temperatures limit the regions in which mangroves can grow.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "Because they cannot stand freezing temperatures, they grow only in the warmer parts of the world",
+     "explain": {
+      "en": "Mangroves cannot stand freezing, so cold regions are closed to them.",
+      "vi": "Cây ngập mặn không chịu được băng giá nên không mọc được ở vùng lạnh."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p1-q02",
+     "type": "TFNG",
+     "prompt": "All mangroves deal with salt in the same way.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "Mangroves have answers to both problems, although they do not all use the same ones.",
+     "explain": {
+      "en": "Some species keep salt out; others let it in and release it through their leaves.",
+      "vi": "Có loài ngăn muối ở rễ, có loài cho muối vào rồi thải qua lá."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p1-q03",
+     "type": "TFNG",
+     "prompt": "Indonesia spends more on protecting its mangroves than other countries do.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "The passage says Indonesia has the largest area but does not mention spending.",
+      "vi": "Bài nói Indonesia có diện tích lớn nhất, không nói đến tiền bảo vệ."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p1-q04",
+     "type": "TFNG",
+     "prompt": "The review of 2012 was based mainly on measurements made in severe storms.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "Most of the measurements they examined had been made in small waves, less than 70 centimetres high",
+     "explain": {
+      "en": "Most measurements came from small waves, because work in a cyclone is so difficult.",
+      "vi": "Phần lớn số đo lấy từ sóng nhỏ, vì rất khó đo đạc trong bão."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p1-q05",
+     "type": "TFNG",
+     "prompt": "The ground in a mangrove forest is sometimes able to keep up with a rising sea.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "Where enough sediment arrives, the ground can rise as fast as the sea does",
+     "explain": {
+      "en": "With enough sediment the ground rises as fast as the sea.",
+      "vi": "Nếu có đủ phù sa, nền đất dâng nhanh bằng mực nước biển."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p1-q06",
+     "type": "CHOICE",
+     "prompt": "Why does the figure for the reduction in wave height vary so widely?",
+     "options": [
+      "The authors relied on measurements made long ago.",
+      "Waves are higher in some countries.",
+      "Some forests are wider than others.",
+      "It depends on the water and on the trees."
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "everything depends on the depth of the water and on the kind, age and density of the trees",
+     "explain": {
+      "en": "The depth of the water and the kind, age and density of the trees all change the result. The width was the same: one hundred metres.",
+      "vi": "Độ sâu của nước và loại, tuổi, mật độ cây đều làm thay đổi kết quả. Bề rộng thì như nhau: một trăm mét."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p1-q07",
+     "type": "CHOICE",
+     "prompt": "What is wrong with many replanting projects?",
+     "options": [
+      "The young trees are put in unsuitable places.",
+      "Too many species are planted together.",
+      "The volunteers leave before the work has been completed.",
+      "The young trees are sold to local people."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "on ground chosen because it is empty and not because mangroves ever grew there",
+     "explain": {
+      "en": "The ground is chosen because it is empty; it may be too wet or too salty for the trees.",
+      "vi": "Người ta chọn đất chỉ vì nó trống; chỗ đó có thể ngập quá lâu hoặc quá mặn."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p1-q08",
+     "type": "CHOICE",
+     "prompt": "What does the writer suggest in the final paragraph?",
+     "options": [
+      "Planting ceremonies attract useful attention.",
+      "Restoring the flow of water may be enough.",
+      "Mixed forests need more care than others.",
+      "New roads should be built closer to the coast."
+     ],
+     "answers": [
+      "B"
+     ],
+     "evidence": "If an old bank or road has cut off the tide, opening it again may be the only work required.",
+     "explain": {
+      "en": "Once the tide returns, seedlings may come back without planting.",
+      "vi": "Khi thủy triều vào lại được, cây con có thể tự trở lại mà không cần trồng."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p1-q09",
+     "type": "COMPLETION",
+     "prompt": "Plants find it hard to live in the mud of these forests because there is so little ____ in it.",
+     "options": [],
+     "answers": [
+      "oxygen"
+     ],
+     "evidence": "waterlogged mud contains hardly any oxygen",
+     "explain": {
+      "en": "\"Hardly any\" means \"very little\".",
+      "vi": "\"Hardly any\" nghĩa là hầu như không có."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p1-q10",
+     "type": "COMPLETION",
+     "prompt": "When the water is deep, waves are weakened by the ____ of the trees rather than by the roots.",
+     "options": [],
+     "answers": [
+      "lower branches",
+      "branches"
+     ],
+     "evidence": "waves may pass over the roots, but then the lower branches take their place",
+     "explain": {
+      "en": "The lower branches \"take the place\" of the roots, which means they do the same job.",
+      "vi": "Cành thấp \"thế chỗ\" cho rễ, tức là làm cùng nhiệm vụ."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p1-q11",
+     "type": "COMPLETION",
+     "prompt": "The writer warns that a forest by itself will not stop tsunamis or ____.",
+     "options": [],
+     "answers": [
+      "storm surges"
+     ],
+     "evidence": "Tsunamis and storm surges are different from everyday waves, and trees alone cannot be relied on to stop them.",
+     "explain": {
+      "en": "\"Trees alone\" matches \"a forest by itself\".",
+      "vi": "\"Trees alone\" ứng với \"a forest by itself\"."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p1-q12",
+     "type": "COMPLETION",
+     "prompt": "One reason for cutting down mangroves has been the construction of ____.",
+     "options": [],
+     "answers": [
+      "shrimp ponds",
+      "harbours",
+      "farms"
+     ],
+     "evidence": "often to make room for shrimp ponds, farms or harbours",
+     "explain": {
+      "en": "The passage names shrimp ponds, farms and harbours as things that took the place of the forest.",
+      "vi": "Bài nêu đầm nuôi tôm, trang trại và bến cảng là những thứ thay chỗ cho rừng."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p1-q13",
+     "type": "COMPLETION",
+     "prompt": "If the tide can enter again, ____ may be carried in and start to grow without human help.",
+     "options": [],
+     "answers": [
+      "floating seedlings",
+      "seedlings"
+     ],
+     "evidence": "Floating seedlings then arrive by themselves, take root at the level that suits them",
+     "explain": {
+      "en": "\"By themselves\" means \"without human help\".",
+      "vi": "\"By themselves\" nghĩa là tự chúng, không cần người giúp."
+     },
+     "review": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "box-docks",
+   "title": "The Box That Emptied the Docks",
+   "source": "work",
+   "facts": [
+    "https://en.wikipedia.org/wiki/Malcom_McLean",
+    "https://en.wikipedia.org/wiki/SS_Ideal_X",
+    "https://en.wikipedia.org/wiki/Containerization",
+    "https://portfolio.panynj.gov/2016/04/27/port-newarkmalcom-mcleans-box-changes-the-world/",
+    "https://porthouston.com/ideal-x/",
+    "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956/",
+    "https://en.wikipedia.org/wiki/London_Docklands",
+    "https://api.parliament.uk/historic-hansard/written-answers/1982/feb/23/ports-redundancies"
+   ],
+   "paragraphs": [
+    "Until the 1950s a cargo ship was loaded much as it had been for centuries. Sacks of coffee, barrels of oil and bales of cotton arrived on the quay, were lifted aboard a few at a time and were packed into the hold by gangs of dockers. Filling a ship could take several days, and emptying it as long again. Goods were dropped, soaked or stolen on the way, and everyone who sent them by sea paid for the delay and the damage.",
+    "The man who put an end to this was not a sailor. Malcom McLean drove a lorry for his own small transport company in North Carolina. In 1937, according to the story he often told, he spent hours on the waterfront near New York, unable to leave until his load of cotton had been taken aboard bale by bale. It struck him that it would be far simpler to lift the whole body of the lorry on to the deck. He had no means of doing so. The thought stayed with him for almost twenty years, while his company grew into one of the largest of its kind.",
+    "By the middle of the 1950s he was ready to act on it. He sold the successful transport company for 25 million dollars, borrowed another 22 million and went into shipping, a trade he hardly knew. With the money he bought, among other things, two oil tankers left over from the Second World War, and had them rebuilt so that metal boxes could be carried above the tanks. If the experiment had failed, he would have lost everything he had built up since his youth.",
+    "On 26 April 1956 one of the tankers, renamed the Ideal X, left Newark for Houston with 58 boxes on board. A crane had put one in place every seven minutes, and the entire job had been finished in less than eight hours. A hundred guests had been invited to admire the sight. Not all those present did so. An official of the dockers' union, asked for his opinion of the new ship, replied that he would like to sink it. He had understood at once what such speed would mean for his members.",
+    "A box that fits only the ships of its owner is of limited use. McLean's were 35 feet long, because that was the usual length of an American lorry at the time. Rival companies chose other sizes and other ways of fastening the corners, so one firm's cranes could not handle another firm's boxes. Shipping lines, railways and governments argued about the matter for years. In 1963 McLean's company gave up its rights to the design of its corner fittings so that others could use it, and by the end of the decade international standards had been agreed. His own 35-foot box, as it happened, was not among the approved sizes.",
+    "War then did what persuasion had not. In 1967 the government of the United States asked McLean's company to run a container service to South Vietnam, where an enormous army had to be supplied across the Pacific. Within two years this work was bringing in about 40 per cent of the company's income, and the military had seen for itself what the system could do. By then the ships were calling at other ports in Asia, too, and factories there had gained a cheap and regular route to American customers.",
+    "Along the waterfront the effects were severe. Containers required deep water, giant cranes and, above all, wide open spaces in which thousands of boxes could be stacked. The old docks in the middle of cities had narrow quays and warehouses instead. Trade left Manhattan for New Jersey, San Francisco for Oakland, and London for Felixstowe and Tilbury. A few crane drivers now did the work of a crowd, and the number of dockers fell sharply. In the port of London alone more than 15,000 had accepted payment to leave their jobs by the end of 1981.",
+    "Everybody else hardly noticed. Things that had been expensive to move became cheap to move, and it began to make sense to sew a shirt on one continent and sell it on another. Yet nobody looks at a steel box with admiration. It has no engine, and nothing about it moves except its doors. Its power lies entirely in an agreement: wherever it goes, a ship, a train or a lorry will be waiting that was built to take it."
+   ],
+   "notes": [
+    {
+     "kind": "WORD",
+     "text": "cargo",
+     "meaning_vi": "hàng hóa chở trên tàu",
+     "sentence": "Until the 1950s a cargo ship was loaded much as it had been for centuries."
+    },
+    {
+     "kind": "WORD",
+     "text": "quay",
+     "meaning_vi": "bến tàu",
+     "sentence": "Sacks of coffee, barrels of oil and bales of cotton arrived on the quay, were lifted aboard a few at a time and were packed into the hold by gangs of dockers."
+    },
+    {
+     "kind": "WORD",
+     "text": "delay",
+     "meaning_vi": "sự chậm trễ",
+     "sentence": "Goods were dropped, soaked or stolen on the way, and everyone who sent them by sea paid for the delay and the damage."
+    },
+    {
+     "kind": "WORD",
+     "text": "waterfront",
+     "meaning_vi": "khu bến cảng",
+     "sentence": "In 1937, according to the story he often told, he spent hours on the waterfront near New York, unable to leave until his load of cotton had been taken aboard bale by bale."
+    },
+    {
+     "kind": "WORD",
+     "text": "borrow",
+     "meaning_vi": "vay",
+     "sentence": "He sold the successful transport company for 25 million dollars, borrowed another 22 million and went into shipping, a trade he hardly knew."
+    },
+    {
+     "kind": "WORD",
+     "text": "entire",
+     "meaning_vi": "toàn bộ",
+     "sentence": "A crane had put one in place every seven minutes, and the entire job had been finished in less than eight hours."
+    },
+    {
+     "kind": "WORD",
+     "text": "admire",
+     "meaning_vi": "ngắm nhìn thán phục",
+     "sentence": "A hundred guests had been invited to admire the sight."
+    },
+    {
+     "kind": "WORD",
+     "text": "fasten",
+     "meaning_vi": "cài, buộc chặt",
+     "sentence": "Rival companies chose other sizes and other ways of fastening the corners, so one firm's cranes could not handle another firm's boxes."
+    },
+    {
+     "kind": "WORD",
+     "text": "persuasion",
+     "meaning_vi": "sự thuyết phục",
+     "sentence": "War then did what persuasion had not."
+    },
+    {
+     "kind": "WORD",
+     "text": "income",
+     "meaning_vi": "thu nhập",
+     "sentence": "Within two years this work was bringing in about 40 per cent of the company's income, and the military had seen for itself what the system could do."
+    },
+    {
+     "kind": "WORD",
+     "text": "severe",
+     "meaning_vi": "nặng nề",
+     "sentence": "Along the waterfront the effects were severe."
+    },
+    {
+     "kind": "WORD",
+     "text": "stack",
+     "meaning_vi": "xếp chồng",
+     "sentence": "Containers required deep water, giant cranes and, above all, wide open spaces in which thousands of boxes could be stacked."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "put an end to",
+     "meaning_vi": "chấm dứt",
+     "sentence": "The man who put an end to this was not a sailor."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "it struck him that",
+     "meaning_vi": "ông chợt nhận ra rằng",
+     "sentence": "It struck him that it would be far simpler to lift the whole body of the lorry on to the deck."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "act on (an idea)",
+     "meaning_vi": "làm theo (một ý tưởng)",
+     "sentence": "By the middle of the 1950s he was ready to act on it."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "be of limited use",
+     "meaning_vi": "ít hữu ích",
+     "sentence": "A box that fits only the ships of its owner is of limited use."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "above all",
+     "meaning_vi": "trên hết",
+     "sentence": "Containers required deep water, giant cranes and, above all, wide open spaces in which thousands of boxes could be stacked."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "make sense",
+     "meaning_vi": "hợp lý",
+     "sentence": "Things that had been expensive to move became cheap to move, and it began to make sense to sew a shirt on one continent and sell it on another."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "If + had + past participle, ... would have + past participle",
+     "meaning_vi": "giả định trái với quá khứ",
+     "sentence": "If the experiment had failed, he would have lost everything he had built up since his youth."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "have + object + past participle",
+     "meaning_vi": "nhờ hoặc thuê người khác làm việc gì",
+     "sentence": "With the money he bought, among other things, two oil tankers left over from the Second World War, and had them rebuilt so that metal boxes could be carried above the tanks."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "far + comparative",
+     "meaning_vi": "nhấn mạnh so sánh hơn",
+     "sentence": "It struck him that it would be far simpler to lift the whole body of the lorry on to the deck."
+    }
+   ],
+   "questions": [
+    {
+     "id": "updraft-2-p2-q01",
+     "type": "HEADING",
+     "prompt": "Paragraph A",
+     "options": [
+      "An idea that came from waiting",
+      "An attempt to keep foreign goods out",
+      "Old harbours decline and new ones grow",
+      "Why sailors preferred longer voyages",
+      "A quick start and an angry witness",
+      "A simple object with great influence",
+      "Leaving a safe business for a risky one",
+      "Slow work and frequent losses",
+      "How a military contract helped",
+      "The long search for a common design",
+      "The invention of a stronger metal"
+     ],
+     "answers": [
+      "H"
+     ],
+     "evidence": "Goods were dropped, soaked or stolen on the way",
+     "explain": {
+      "en": "The paragraph describes slow loading by hand and goods damaged or stolen.",
+      "vi": "Đoạn này tả việc bốc hàng bằng tay chậm chạp và hàng hóa hư hỏng, mất cắp."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p2-q02",
+     "type": "HEADING",
+     "prompt": "Paragraph B",
+     "options": [
+      "An idea that came from waiting",
+      "An attempt to keep foreign goods out",
+      "Old harbours decline and new ones grow",
+      "Why sailors preferred longer voyages",
+      "A quick start and an angry witness",
+      "A simple object with great influence",
+      "Leaving a safe business for a risky one",
+      "Slow work and frequent losses",
+      "How a military contract helped",
+      "The long search for a common design",
+      "The invention of a stronger metal"
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "It struck him that it would be far simpler to lift the whole body of the lorry on to the deck.",
+     "explain": {
+      "en": "McLean thought of the idea while he waited for hours on the waterfront.",
+      "vi": "McLean nảy ra ý tưởng khi phải chờ nhiều giờ ở bến cảng."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p2-q03",
+     "type": "HEADING",
+     "prompt": "Paragraph C",
+     "options": [
+      "An idea that came from waiting",
+      "An attempt to keep foreign goods out",
+      "Old harbours decline and new ones grow",
+      "Why sailors preferred longer voyages",
+      "A quick start and an angry witness",
+      "A simple object with great influence",
+      "Leaving a safe business for a risky one",
+      "Slow work and frequent losses",
+      "How a military contract helped",
+      "The long search for a common design",
+      "The invention of a stronger metal"
+     ],
+     "answers": [
+      "G"
+     ],
+     "evidence": "If the experiment had failed, he would have lost everything he had built up since his youth.",
+     "explain": {
+      "en": "He sold a successful company and borrowed money to enter a trade he hardly knew.",
+      "vi": "Ông bán công ty đang thành công và vay tiền để bước vào nghề ông hầu như không biết."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p2-q04",
+     "type": "HEADING",
+     "prompt": "Paragraph D",
+     "options": [
+      "An idea that came from waiting",
+      "An attempt to keep foreign goods out",
+      "Old harbours decline and new ones grow",
+      "Why sailors preferred longer voyages",
+      "A quick start and an angry witness",
+      "A simple object with great influence",
+      "Leaving a safe business for a risky one",
+      "Slow work and frequent losses",
+      "How a military contract helped",
+      "The long search for a common design",
+      "The invention of a stronger metal"
+     ],
+     "answers": [
+      "E"
+     ],
+     "evidence": "An official of the dockers' union, asked for his opinion of the new ship, replied that he would like to sink it.",
+     "explain": {
+      "en": "The ship was loaded in under eight hours, and a union official wanted to sink it.",
+      "vi": "Tàu được xếp hàng trong chưa đầy tám giờ, còn một cán bộ công đoàn muốn đánh chìm nó."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p2-q05",
+     "type": "HEADING",
+     "prompt": "Paragraph E",
+     "options": [
+      "An idea that came from waiting",
+      "An attempt to keep foreign goods out",
+      "Old harbours decline and new ones grow",
+      "Why sailors preferred longer voyages",
+      "A quick start and an angry witness",
+      "A simple object with great influence",
+      "Leaving a safe business for a risky one",
+      "Slow work and frequent losses",
+      "How a military contract helped",
+      "The long search for a common design",
+      "The invention of a stronger metal"
+     ],
+     "answers": [
+      "J"
+     ],
+     "evidence": "Shipping lines, railways and governments argued about the matter for years.",
+     "explain": {
+      "en": "Different sizes caused years of argument before standards were agreed.",
+      "vi": "Kích thước khác nhau gây tranh cãi nhiều năm rồi mới có tiêu chuẩn chung."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p2-q06",
+     "type": "HEADING",
+     "prompt": "Paragraph F",
+     "options": [
+      "An idea that came from waiting",
+      "An attempt to keep foreign goods out",
+      "Old harbours decline and new ones grow",
+      "Why sailors preferred longer voyages",
+      "A quick start and an angry witness",
+      "A simple object with great influence",
+      "Leaving a safe business for a risky one",
+      "Slow work and frequent losses",
+      "How a military contract helped",
+      "The long search for a common design",
+      "The invention of a stronger metal"
+     ],
+     "answers": [
+      "I"
+     ],
+     "evidence": "War then did what persuasion had not.",
+     "explain": {
+      "en": "Work for the army in Vietnam proved the system and opened routes from Asia.",
+      "vi": "Việc chở hàng cho quân đội ở Việt Nam chứng minh hệ thống và mở tuyến từ châu Á."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p2-q07",
+     "type": "HEADING",
+     "prompt": "Paragraph G",
+     "options": [
+      "An idea that came from waiting",
+      "An attempt to keep foreign goods out",
+      "Old harbours decline and new ones grow",
+      "Why sailors preferred longer voyages",
+      "A quick start and an angry witness",
+      "A simple object with great influence",
+      "Leaving a safe business for a risky one",
+      "Slow work and frequent losses",
+      "How a military contract helped",
+      "The long search for a common design",
+      "The invention of a stronger metal"
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "The old docks in the middle of cities had narrow quays and warehouses instead.",
+     "explain": {
+      "en": "Trade moved from old city docks to ports with more space, and dockers lost their jobs.",
+      "vi": "Hàng hóa rời các bến cũ trong thành phố sang cảng rộng hơn, thợ bốc vác mất việc."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p2-q08",
+     "type": "HEADING",
+     "prompt": "Paragraph H",
+     "options": [
+      "An idea that came from waiting",
+      "An attempt to keep foreign goods out",
+      "Old harbours decline and new ones grow",
+      "Why sailors preferred longer voyages",
+      "A quick start and an angry witness",
+      "A simple object with great influence",
+      "Leaving a safe business for a risky one",
+      "Slow work and frequent losses",
+      "How a military contract helped",
+      "The long search for a common design",
+      "The invention of a stronger metal"
+     ],
+     "answers": [
+      "F"
+     ],
+     "evidence": "Its power lies entirely in an agreement",
+     "explain": {
+      "en": "The box itself is plain, but it changed where things are made and sold.",
+      "vi": "Bản thân chiếc hộp rất đơn giản nhưng nó thay đổi nơi sản xuất và nơi bán hàng."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p2-q09",
+     "type": "CHOICE",
+     "prompt": "What did McLean realise on the waterfront in 1937?",
+     "options": [
+      "Dockers were paid too little for difficult work.",
+      "His company needed larger lorries than it had.",
+      "Cotton should be sent by rail instead of by sea.",
+      "Goods could be moved without being unloaded one by one."
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "It struck him that it would be far simpler to lift the whole body of the lorry on to the deck.",
+     "explain": {
+      "en": "Lifting the whole body of the lorry would make handling each bale unnecessary.",
+      "vi": "Nhấc cả thùng xe lên tàu thì không phải bốc từng kiện hàng nữa."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p2-q10",
+     "type": "CHOICE",
+     "prompt": "What do we learn about the ships McLean bought?",
+     "options": [
+      "They had originally been built for another purpose.",
+      "They had been damaged during the war.",
+      "They were the largest ships available at the time.",
+      "They could no longer carry any oil."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "two oil tankers left over from the Second World War",
+     "explain": {
+      "en": "They were oil tankers from the war, later rebuilt to carry boxes.",
+      "vi": "Đó là tàu chở dầu từ thời chiến, sau được sửa lại để chở thùng."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p2-q11",
+     "type": "CHOICE",
+     "prompt": "What does the writer find surprising about the international standards?",
+     "options": [
+      "They made containers more expensive.",
+      "They were agreed without any discussion between the companies.",
+      "They did not include the size McLean had used.",
+      "They were proposed by the railways alone."
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "His own 35-foot box, as it happened, was not among the approved sizes.",
+     "explain": {
+      "en": "The pioneer's own 35-foot box was not among the approved sizes.",
+      "vi": "Chính thùng 35 foot của người tiên phong lại không nằm trong các cỡ được duyệt."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p2-q12",
+     "type": "CHOICE",
+     "prompt": "What was the main reason why old city docks lost their trade?",
+     "options": [
+      "They did not have the space that containers need.",
+      "They were too far away from the main roads and railways.",
+      "Their cranes were damaged by heavy boxes.",
+      "Their workers asked for higher wages."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "Containers required deep water, giant cranes and, above all, wide open spaces",
+     "explain": {
+      "en": "\"Above all\" shows that the lack of open space was the main reason.",
+      "vi": "\"Above all\" (trên hết) cho thấy thiếu không gian rộng là lý do chính."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p2-q13",
+     "type": "CHOICE",
+     "prompt": "According to the writer, why is the container so important?",
+     "options": [
+      "It is made from an unusual material.",
+      "It can be produced at very low cost.",
+      "It protects goods better than wooden boxes.",
+      "It is accepted by every form of transport."
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "wherever it goes, a ship, a train or a lorry will be waiting that was built to take it",
+     "explain": {
+      "en": "Its power lies in an agreement: ships, trains and lorries are all built to take it.",
+      "vi": "Sức mạnh của nó nằm ở sự thỏa thuận: tàu thủy, tàu hỏa, xe tải đều được làm để chở nó."
+     },
+     "review": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "machines-handwriting",
+   "title": "Teaching Machines to Read Handwriting",
+   "source": "technology",
+   "facts": [
+    "https://proceedings.neurips.cc/paper/1989/file/53c3bce66e43be4f209556518c2fcb54-Paper.pdf",
+    "https://en.wikipedia.org/wiki/LeNet",
+    "https://en.wikipedia.org/wiki/Handwriting_recognition",
+    "https://en.wikipedia.org/wiki/MNIST_database",
+    "https://www.nist.gov/itl/products-and-services/emnist-dataset",
+    "https://axon.cs.byu.edu/~martinez/classes/678/Papers/Convolution_nets.pdf",
+    "https://www.buffalo.edu/news/releases/1997/01/4328.html"
+   ],
+   "paragraphs": [
+    "Write the figure 4 five times and no two will be exactly alike. One is open at the top, another closed; one leans, another has lost part of its stem. A child learns within weeks to see past such differences, although neither the child nor the teacher can say how it is done. This is precisely what made handwriting so difficult for computers. A printed character could be compared with a stored pattern. A written one could not, because there is no pattern to which every writer keeps.",
+    "The first answer was to supply rules. Engineers described each character by its features, such as a loop, two strokes that cross or a line that ends on the left, and the program went through the list. This worked for tidy writing and failed for the rest. Every exception called for another rule, and every new rule was liable to upset the older ones. Nor could anyone say in advance how many would be needed. Writing in which the letters are joined raised a further difficulty, known as Sayre's paradox: a word cannot be read until it has been divided into letters, but it cannot be divided correctly until it has been read.",
+    "Much of the pressure for progress came from the post. In the United States envelopes carry a number, the zip code, that shows where they are to be delivered, and machines of the 1980s could make little of it when it was written by hand. In 1989 Yann LeCun and his colleagues at Bell Laboratories described a different approach. They took 9,298 digits from real envelopes that had passed through the post office in Buffalo. Instead of telling the program what to look for, they showed it most of these examples together with the right answers, and let it adjust its own settings a little after each mistake. Each digit was first reduced to a picture of just sixteen points by sixteen, so that all of them had the same size. What remained of the collection was used to test it.",
+    "The design of the program mattered as much as the examples. If every point of the picture had been connected freely to every part of the system, there would have been far more settings to adjust than a few thousand digits could fix. The team therefore built small detectors, each of which examined only a tiny patch, and moved the same detector across the whole picture. A stroke that it had learned to notice in one corner would then be noticed in any other. The arrangement was loosely inspired by what was known about sight in animals.",
+    "The way in which the results were reported is instructive. The program was permitted to decline digits about which it was unsure, and it declined roughly nine in every hundred. Among those it accepted, it made only one mistake in a hundred. For a post office this is a sensible bargain. An envelope that the machine declines can be handed to a clerk, whereas one that it misreads sets off for the wrong city. An honest \"I do not know\" is worth more than a confident error.",
+    "From the laboratory the method moved into daily use. By the late 1990s descendants of the program were reading several million cheques a day for American banks. The post advanced as well. In 1997 a system developed at the University at Buffalo, which attempted to read the entire handwritten address and not merely the code, was being installed in sorting offices across the country.",
+    "Success was accompanied by a warning. Around 1990 the American bureau of standards had gathered two collections of handwritten digits. One came from employees of the census, the other from high-school students. Programs that had been trained on the first collection made errors in fewer than one case in a hundred when they were tested on similar writing, but in about ten in a hundred when they met the work of the students. They had learned how careful adults write, and nothing more. LeCun and others later mixed the two groups to form a fairer collection, called MNIST, on which countless students of computing have since tried out their first programs. The moral reaches far beyond handwriting. A machine that learns from examples knows only the world that its examples have shown it."
+   ],
+   "notes": [
+    {
+     "kind": "WORD",
+     "text": "precisely",
+     "meaning_vi": "chính xác là",
+     "sentence": "This is precisely what made handwriting so difficult for computers."
+    },
+    {
+     "kind": "WORD",
+     "text": "supply",
+     "meaning_vi": "cung cấp",
+     "sentence": "The first answer was to supply rules."
+    },
+    {
+     "kind": "WORD",
+     "text": "feature",
+     "meaning_vi": "đặc điểm",
+     "sentence": "Engineers described each character by its features, such as a loop, two strokes that cross or a line that ends on the left, and the program went through the list."
+    },
+    {
+     "kind": "WORD",
+     "text": "tidy",
+     "meaning_vi": "gọn gàng",
+     "sentence": "This worked for tidy writing and failed for the rest."
+    },
+    {
+     "kind": "WORD",
+     "text": "joined",
+     "meaning_vi": "nối liền nhau",
+     "sentence": "Writing in which the letters are joined raised a further difficulty, known as Sayre's paradox: a word cannot be read until it has been divided into letters, but it cannot be divided correctly until it has been read."
+    },
+    {
+     "kind": "WORD",
+     "text": "approach",
+     "meaning_vi": "cách tiếp cận",
+     "sentence": "In 1989 Yann LeCun and his colleagues at Bell Laboratories described a different approach."
+    },
+    {
+     "kind": "WORD",
+     "text": "adjust",
+     "meaning_vi": "điều chỉnh",
+     "sentence": "Instead of telling the program what to look for, they showed it most of these examples together with the right answers, and let it adjust its own settings a little after each mistake."
+    },
+    {
+     "kind": "WORD",
+     "text": "instructive",
+     "meaning_vi": "đáng để học hỏi",
+     "sentence": "The way in which the results were reported is instructive."
+    },
+    {
+     "kind": "WORD",
+     "text": "decline",
+     "meaning_vi": "từ chối",
+     "sentence": "The program was permitted to decline digits about which it was unsure, and it declined roughly nine in every hundred."
+    },
+    {
+     "kind": "WORD",
+     "text": "descendant",
+     "meaning_vi": "hậu duệ, thế hệ sau",
+     "sentence": "By the late 1990s descendants of the program were reading several million cheques a day for American banks."
+    },
+    {
+     "kind": "WORD",
+     "text": "merely",
+     "meaning_vi": "chỉ đơn thuần",
+     "sentence": "In 1997 a system developed at the University at Buffalo, which attempted to read the entire handwritten address and not merely the code, was being installed in sorting offices across the country."
+    },
+    {
+     "kind": "WORD",
+     "text": "countless",
+     "meaning_vi": "vô số",
+     "sentence": "LeCun and others later mixed the two groups to form a fairer collection, called MNIST, on which countless students of computing have since tried out their first programs."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "see past",
+     "meaning_vi": "không bị ... đánh lừa",
+     "sentence": "A child learns within weeks to see past such differences, although neither the child nor the teacher can say how it is done."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "be liable to",
+     "meaning_vi": "dễ bị, có khả năng",
+     "sentence": "Every exception called for another rule, and every new rule was liable to upset the older ones."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "make little of",
+     "meaning_vi": "hầu như không hiểu được",
+     "sentence": "In the United States envelopes carry a number, the zip code, that shows where they are to be delivered, and machines of the 1980s could make little of it when it was written by hand."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "be worth more than",
+     "meaning_vi": "đáng giá hơn",
+     "sentence": "An honest \"I do not know\" is worth more than a confident error."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "come into daily use",
+     "meaning_vi": "được dùng hằng ngày",
+     "sentence": "From the laboratory the method moved into daily use."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "try out",
+     "meaning_vi": "thử dùng",
+     "sentence": "LeCun and others later mixed the two groups to form a fairer collection, called MNIST, on which countless students of computing have since tried out their first programs."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "not ... until ...",
+     "meaning_vi": "mãi đến khi ... mới ...",
+     "sentence": "Writing in which the letters are joined raised a further difficulty, known as Sayre's paradox: a word cannot be read until it has been divided into letters, but it cannot be divided correctly until it has been read."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "Instead of + V-ing",
+     "meaning_vi": "thay vì làm gì",
+     "sentence": "Instead of telling the program what to look for, they showed it most of these examples together with the right answers, and let it adjust its own settings a little after each mistake."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "to which / on which + clause",
+     "meaning_vi": "giới từ đứng trước đại từ quan hệ, văn trang trọng",
+     "sentence": "A written one could not, because there is no pattern to which every writer keeps."
+    }
+   ],
+   "questions": [
+    {
+     "id": "updraft-2-p3-q01",
+     "type": "TFNG",
+     "prompt": "People find it hard to explain how they recognise different forms of the same figure.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "neither the child nor the teacher can say how it is done",
+     "explain": {
+      "en": "Neither the child nor the teacher can say how it is done.",
+      "vi": "Cả đứa trẻ lẫn giáo viên đều không nói được mình làm thế nào."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p3-q02",
+     "type": "TFNG",
+     "prompt": "The early programs became steadily more reliable as rules were added to them.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "every new rule was liable to upset the older ones",
+     "explain": {
+      "en": "New rules tended to upset the older ones, so progress was not steady.",
+      "vi": "Luật mới dễ làm hỏng luật cũ nên chương trình không tốt lên đều đặn."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p3-q03",
+     "type": "TFNG",
+     "prompt": "The digits used in 1989 were written by volunteers in the laboratory.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "They took 9,298 digits from real envelopes that had passed through the post office in Buffalo.",
+     "explain": {
+      "en": "They came from real envelopes in the post, not from volunteers.",
+      "vi": "Các chữ số lấy từ phong bì thật gửi qua bưu điện, không phải do người tình nguyện viết."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p3-q04",
+     "type": "TFNG",
+     "prompt": "The Bell Laboratories team received money from the postal service.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "The passage says where the digits came from but not who paid for the work.",
+      "vi": "Bài nói các chữ số lấy từ đâu chứ không nói ai trả tiền cho nghiên cứu."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p3-q05",
+     "type": "TFNG",
+     "prompt": "Some banks closed branches after machines began to read cheques.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "The passage says how many cheques were read; it does not mention bank branches.",
+      "vi": "Bài nói máy đọc bao nhiêu séc, không nhắc đến chi nhánh ngân hàng."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p3-q06",
+     "type": "TFNG",
+     "prompt": "The MNIST collection contains the writing of more than one group of people.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "LeCun and others later mixed the two groups to form a fairer collection",
+     "explain": {
+      "en": "MNIST mixes digits from census employees and from students.",
+      "vi": "MNIST trộn chữ số của nhân viên điều tra dân số và của học sinh."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p3-q07",
+     "type": "CHOICE",
+     "prompt": "What is the problem described as Sayre's paradox?",
+     "options": [
+      "Two steps each depend on the other being done first.",
+      "Rules that are correct may contradict each other.",
+      "Letters look different when they stand alone.",
+      "Tidy writing is harder to read than untidy writing."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "a word cannot be read until it has been divided into letters, but it cannot be divided correctly until it has been read",
+     "explain": {
+      "en": "Reading needs the letters divided, and dividing them needs the word read.",
+      "vi": "Muốn đọc phải tách chữ cái, mà muốn tách đúng lại phải đọc được từ."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p3-q08",
+     "type": "CHOICE",
+     "prompt": "Why was the same detector moved across the whole picture?",
+     "options": [
+      "So that mistakes could be corrected by a person",
+      "So that the whole picture could be stored in much less space",
+      "So that a feature could be found wherever it appeared",
+      "So that digits of different sizes could be compared"
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "A stroke that it had learned to notice in one corner would then be noticed in any other.",
+     "explain": {
+      "en": "A stroke learned in one corner is then noticed in any other corner.",
+      "vi": "Nét đã học nhận ra ở một góc thì cũng nhận ra được ở mọi góc khác."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p3-q09",
+     "type": "CHOICE",
+     "prompt": "Why does the writer consider it sensible to let the program decline some digits?",
+     "options": [
+      "A wrong reading causes more trouble than no reading.",
+      "Unclear digits are very rare on the envelopes people really send.",
+      "The program works faster when it can refuse.",
+      "Clerks are better than machines at most tasks."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "An envelope that the machine declines can be handed to a clerk, whereas one that it misreads sets off for the wrong city.",
+     "explain": {
+      "en": "A declined envelope goes to a clerk, but a misread one goes to the wrong city.",
+      "vi": "Phong bì bị từ chối thì đưa cho nhân viên, còn đọc sai thì thư đi nhầm thành phố."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p3-q10",
+     "type": "CHOICE",
+     "prompt": "What lesson does the writer draw from the two collections of digits?",
+     "options": [
+      "Programs should be tested by their own authors.",
+      "Adults as well as students should be taught to write more clearly.",
+      "Collections must be renewed every few years.",
+      "A system is limited by the examples it has been given."
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "A machine that learns from examples knows only the world that its examples have shown it.",
+     "explain": {
+      "en": "Programs trained on careful adults failed on students, because they knew only what they had been shown.",
+      "vi": "Chương trình học từ chữ người lớn cẩn thận thì sai với chữ học sinh, vì nó chỉ biết những gì được cho xem."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p3-q11",
+     "type": "COMPLETION",
+     "prompt": "A machine could read print by comparing each character with a ____.",
+     "options": [],
+     "answers": [
+      "stored pattern",
+      "pattern"
+     ],
+     "evidence": "A printed character could be compared with a stored pattern.",
+     "explain": {
+      "en": "For printed characters a stored pattern was enough.",
+      "vi": "Với chữ in thì chỉ cần một mẫu lưu sẵn để so sánh."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p3-q12",
+     "type": "COMPLETION",
+     "prompt": "The program of 1989 learned by changing its settings slightly after every ____.",
+     "options": [],
+     "answers": [
+      "mistake"
+     ],
+     "evidence": "let it adjust its own settings a little after each mistake",
+     "explain": {
+      "en": "\"Adjust a little\" means \"change slightly\".",
+      "vi": "\"Adjust a little\" nghĩa là thay đổi chút ít."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p3-q13",
+     "type": "COMPLETION",
+     "prompt": "In 1997 a new postal system tried to read the whole ____, not only the number.",
+     "options": [],
+     "answers": [
+      "handwritten address",
+      "address"
+     ],
+     "evidence": "which attempted to read the entire handwritten address and not merely the code",
+     "explain": {
+      "en": "\"Entire\" means \"whole\", and \"attempted\" means \"tried\".",
+      "vi": "\"Entire\" là toàn bộ, \"attempted\" là cố gắng."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-2-p3-q14",
+     "type": "COMPLETION",
+     "prompt": "Programs trained on the first collection did badly on digits written by ____.",
+     "options": [],
+     "answers": [
+      "high-school students",
+      "students"
+     ],
+     "evidence": "One came from employees of the census, the other from high-school students.",
+     "explain": {
+      "en": "The second collection, on which errors rose to ten in a hundred, came from high-school students.",
+      "vi": "Bộ thứ hai, nơi tỉ lệ sai lên tới mười phần trăm, là của học sinh trung học."
+     },
+     "review": "accepted"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1229 @@
+{
+ "id": "updraft-1",
+ "revision": 1,
+ "title": "Reading test 1",
+ "passages": [
+  {
+   "id": "cooler-streets",
+   "title": "Cooler Streets",
+   "source": "cities",
+   "facts": [
+    "https://www.epa.gov/heatislands/learn-about-heat-islands",
+    "https://www.epa.gov/heatislands/benefits-trees-and-vegetation",
+    "https://www.epa.gov/heatislands/using-cool-roofs-reduce-heat-islands",
+    "https://www.epa.gov/sites/default/files/2016-09/documents/heat_island_4-page_brochure_508_120413.pdf",
+    "https://en.wikipedia.org/wiki/Urban_heat_island",
+    "https://en.wikipedia.org/wiki/Reflective_surfaces_(climate_engineering)",
+    "https://royalsociety.org/blog/2019/08/capital-climate",
+    "https://en.wikipedia.org/wiki/Cheonggyecheon",
+    "https://sisul.or.kr/grobal/cheonggye/eng/WebContent/sub_history.jsp?page=ceu050203_1"
+   ],
+   "paragraphs": [
+    "In the early nineteenth century Luke Howard, a London chemist who is better known for giving clouds their names, compared temperature records from inside the city with others from the countryside around it. The city was generally warmer, and the gap was most noticeable after dark. Howard had described what is now called an urban heat island. Two centuries later the effect has been found in towns of every size and in every kind of climate. In the United States, for example, built-up areas are typically between half a degree and four degrees Celsius warmer than their surroundings by day, and one to three degrees warmer by night.",
+    "Several causes work together. Dark roofs and asphalt take in most of the sunlight that reaches them, whereas fields and woods use much of that energy to evaporate water. Brick, stone and concrete then store the heat and give it back slowly through the evening, so that a street may still feel warm long after sunset. Tall buildings along narrow streets make matters worse, because they slow the wind that would otherwise carry the warm air away. Finally, cities make heat of their own. Cars, factories and air conditioners all release it, and an air conditioner cools a room only by pushing warmth out into the street.",
+    "Warm nights are more than a discomfort. The human body relies on cooler hours to recover from a hot day, and elderly people who live alone without air conditioning are at particular risk. Demand for electricity climbs as well. The more cooling machines are switched on, the more heat is added to the air outside, which persuades still more people to switch on theirs.",
+    "The oldest remedy is also the most popular. A tree cools in two ways. Its crown keeps sunlight off walls and pavements, and its leaves release moisture drawn up by the roots, a process that uses up heat from the air. A review of more than three hundred studies found that urban woods were on average 1.6 degrees cooler than the treeless parts of the same cities. The difficulty is time. A young tree needs many years before it casts useful shade, so a city that wants cool pavements a generation from now has to start digging today.",
+    "Roofs offer a quicker result. A roof covered with white paint or pale tiles sends most of the sunlight back, and on a summer afternoon its surface can stay almost thirty degrees cooler than an ordinary dark roof beside it. Because the work takes days rather than decades, and because no land is needed, such roofs suit crowded districts. They have one drawback. In winter the same roof turns away sunshine that would have helped to warm the building. In most places the loss is small, since winter days are short and the sun is low, and the summer savings are usually greater. Planted roofs are a second option. A layer of soil and low plants shields the building and holds rainwater, but it is heavier than paint and costs more to install and look after.",
+    "The most ambitious schemes bring back water. For decades a stream in the centre of Seoul, the Cheonggyecheon, lay buried under concrete, and by the 1970s a raised motorway ran above it. In 2003 the city began to pull the road down, and two years later the stream was flowing in the open again through the business district. The plan had met with strong criticism, yet the number of vehicles entering the centre fell slightly and more people took buses and the underground. On hot summer days the air beside the water has been measured at three degrees or more below that on a parallel road a few blocks away.",
+    "None of these measures is enough alone. Shade helps the person walking home, a pale roof helps the family on the top floor, and a stream helps only those who live or work near it. Planners therefore begin with maps of surface temperature, often made from satellite images, and look for the streets where heat, old age and poverty meet. Those are frequently the streets with the fewest trees, and the ones where a little shade would change the most."
+   ],
+   "notes": [
+    {
+     "kind": "WORD",
+     "text": "noticeable",
+     "meaning_vi": "dễ nhận thấy, rõ rệt",
+     "sentence": "The city was generally warmer, and the gap was most noticeable after dark."
+    },
+    {
+     "kind": "WORD",
+     "text": "surroundings",
+     "meaning_vi": "vùng xung quanh",
+     "sentence": "In the United States, for example, built-up areas are typically between half a degree and four degrees Celsius warmer than their surroundings by day, and one to three degrees warmer by night."
+    },
+    {
+     "kind": "WORD",
+     "text": "store",
+     "meaning_vi": "tích trữ",
+     "sentence": "Brick, stone and concrete then store the heat and give it back slowly through the evening, so that a street may still feel warm long after sunset."
+    },
+    {
+     "kind": "WORD",
+     "text": "discomfort",
+     "meaning_vi": "sự khó chịu",
+     "sentence": "Warm nights are more than a discomfort."
+    },
+    {
+     "kind": "WORD",
+     "text": "remedy",
+     "meaning_vi": "cách khắc phục",
+     "sentence": "The oldest remedy is also the most popular."
+    },
+    {
+     "kind": "WORD",
+     "text": "shade",
+     "meaning_vi": "bóng râm",
+     "sentence": "A young tree needs many years before it casts useful shade, so a city that wants cool pavements a generation from now has to start digging today."
+    },
+    {
+     "kind": "WORD",
+     "text": "pale",
+     "meaning_vi": "nhạt, sáng màu",
+     "sentence": "A roof covered with white paint or pale tiles sends most of the sunlight back, and on a summer afternoon its surface can stay almost thirty degrees cooler than an ordinary dark roof beside it."
+    },
+    {
+     "kind": "WORD",
+     "text": "drawback",
+     "meaning_vi": "mặt hạn chế",
+     "sentence": "They have one drawback."
+    },
+    {
+     "kind": "WORD",
+     "text": "ambitious",
+     "meaning_vi": "đầy tham vọng",
+     "sentence": "The most ambitious schemes bring back water."
+    },
+    {
+     "kind": "WORD",
+     "text": "bury",
+     "meaning_vi": "chôn, lấp",
+     "sentence": "For decades a stream in the centre of Seoul, the Cheonggyecheon, lay buried under concrete, and by the 1970s a raised motorway ran above it."
+    },
+    {
+     "kind": "WORD",
+     "text": "vehicle",
+     "meaning_vi": "xe cộ",
+     "sentence": "The plan had met with strong criticism, yet the number of vehicles entering the centre fell slightly and more people took buses and the underground."
+    },
+    {
+     "kind": "WORD",
+     "text": "poverty",
+     "meaning_vi": "cảnh nghèo",
+     "sentence": "Planners therefore begin with maps of surface temperature, often made from satellite images, and look for the streets where heat, old age and poverty meet."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "be better known for",
+     "meaning_vi": "được biết đến nhiều hơn nhờ",
+     "sentence": "In the early nineteenth century Luke Howard, a London chemist who is better known for giving clouds their names, compared temperature records from inside the city with others from the countryside around it."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "make matters worse",
+     "meaning_vi": "làm tình hình tệ hơn",
+     "sentence": "Tall buildings along narrow streets make matters worse, because they slow the wind that would otherwise carry the warm air away."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "be at risk",
+     "meaning_vi": "gặp nguy cơ",
+     "sentence": "The human body relies on cooler hours to recover from a hot day, and elderly people who live alone without air conditioning are at particular risk."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "on average",
+     "meaning_vi": "tính trung bình",
+     "sentence": "A review of more than three hundred studies found that urban woods were on average 1.6 degrees cooler than the treeless parts of the same cities."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "look after",
+     "meaning_vi": "chăm sóc, bảo dưỡng",
+     "sentence": "A layer of soil and low plants shields the building and holds rainwater, but it is heavier than paint and costs more to install and look after."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "meet with criticism",
+     "meaning_vi": "bị chỉ trích",
+     "sentence": "The plan had met with strong criticism, yet the number of vehicles entering the centre fell slightly and more people took buses and the underground."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "The more ..., the more ...",
+     "meaning_vi": "càng ... thì càng ... (so sánh kép)",
+     "sentence": "The more cooling machines are switched on, the more heat is added to the air outside, which persuades still more people to switch on theirs."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "whereas + clause",
+     "meaning_vi": "trong khi đó, nối hai ý trái ngược",
+     "sentence": "Dark roofs and asphalt take in most of the sunlight that reaches them, whereas fields and woods use much of that energy to evaporate water."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "would have + past participle",
+     "meaning_vi": "đã có thể xảy ra nhưng không xảy ra",
+     "sentence": "In winter the same roof turns away sunshine that would have helped to warm the building."
+    }
+   ],
+   "questions": [
+    {
+     "id": "updraft-1-p1-q01",
+     "type": "TFNG",
+     "prompt": "Howard found that the difference between London and the countryside was clearest at night.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "the gap was most noticeable after dark",
+     "explain": {
+      "en": "The passage says the gap was most noticeable after dark, which means at night.",
+      "vi": "Bài nói khoảng chênh rõ nhất sau khi trời tối, tức là vào ban đêm."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p1-q02",
+     "type": "TFNG",
+     "prompt": "Heat islands are found only in very large cities.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "the effect has been found in towns of every size and in every kind of climate",
+     "explain": {
+      "en": "Towns of every size have the effect, not only very large cities.",
+      "vi": "Hiện tượng này có ở thị trấn mọi cỡ, không chỉ ở thành phố rất lớn."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p1-q03",
+     "type": "TFNG",
+     "prompt": "Air conditioners add more heat to cities than cars do.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "Both are named as sources of heat, but the passage never compares them.",
+      "vi": "Bài nêu cả hai là nguồn nhiệt nhưng không hề so sánh nguồn nào nhiều hơn."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p1-q04",
+     "type": "TFNG",
+     "prompt": "The heat that white roofs lose in winter usually outweighs what they save in summer.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "In most places the loss is small, since winter days are short and the sun is low, and the summer savings are usually greater.",
+     "explain": {
+      "en": "It is the other way round: the summer savings are usually greater than the winter loss.",
+      "vi": "Ngược lại: phần tiết kiệm vào mùa hè thường lớn hơn phần mất vào mùa đông."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p1-q05",
+     "type": "TFNG",
+     "prompt": "The project in Seoul cost more than the city had expected.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "The passage mentions criticism of the plan but says nothing about its cost.",
+      "vi": "Bài có nhắc việc kế hoạch bị chỉ trích nhưng không nói gì đến chi phí."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p1-q06",
+     "type": "CHOICE",
+     "prompt": "Why do narrow streets with tall buildings stay warm?",
+     "options": [
+      "Their walls are painted in dark colours.",
+      "They get more sunlight than open squares.",
+      "More air conditioners are used in them.",
+      "Air moves through them less freely."
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "they slow the wind that would otherwise carry the warm air away",
+     "explain": {
+      "en": "Tall buildings slow the wind, so warm air is not carried away.",
+      "vi": "Nhà cao làm gió chậm lại nên khí nóng không được đưa đi."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p1-q07",
+     "type": "CHOICE",
+     "prompt": "What disadvantage of trees does the writer point out?",
+     "options": [
+      "They stop the wind from reaching the street.",
+      "They take a long time to become effective.",
+      "They need more water than cities can spare.",
+      "They have to be replaced every generation."
+     ],
+     "answers": [
+      "B"
+     ],
+     "evidence": "A young tree needs many years before it casts useful shade",
+     "explain": {
+      "en": "The difficulty is time: a young tree gives useful shade only after many years.",
+      "vi": "Khó khăn là thời gian: cây non phải nhiều năm mới cho bóng mát đáng kể."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p1-q08",
+     "type": "CHOICE",
+     "prompt": "What point does the writer make in the final paragraph?",
+     "options": [
+      "Poor streets have received most new trees.",
+      "Different measures help different people.",
+      "Water is the best way to cool a city.",
+      "Satellite images are too rough for planners."
+     ],
+     "answers": [
+      "B"
+     ],
+     "evidence": "None of these measures is enough alone.",
+     "explain": {
+      "en": "Shade, pale roofs and streams each help a different group, so no single measure is enough.",
+      "vi": "Bóng cây, mái sáng màu và dòng suối giúp những nhóm người khác nhau nên không cách nào đủ một mình."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p1-q09",
+     "type": "COMPLETION",
+     "prompt": "Fields and woods stay cooler because the energy of the sun is used to ____ water.",
+     "options": [],
+     "answers": [
+      "evaporate"
+     ],
+     "evidence": "fields and woods use much of that energy to evaporate water",
+     "explain": {
+      "en": "The verb in the passage is \"evaporate\": the energy turns water into vapour.",
+      "vi": "Động từ trong bài là \"evaporate\": năng lượng làm nước bay hơi."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p1-q10",
+     "type": "COMPLETION",
+     "prompt": "The moisture that leaves give off has been collected from the ground by the ____ of the tree.",
+     "options": [],
+     "answers": [
+      "roots"
+     ],
+     "evidence": "its leaves release moisture drawn up by the roots",
+     "explain": {
+      "en": "Moisture is \"drawn up by the roots\", that is, taken from the ground.",
+      "vi": "Hơi ẩm được rễ hút lên (\"drawn up by the roots\"), tức là lấy từ đất."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p1-q11",
+     "type": "COMPLETION",
+     "prompt": "White roofs are a good choice for ____, where there is no spare land.",
+     "options": [],
+     "answers": [
+      "crowded districts"
+     ],
+     "evidence": "because no land is needed, such roofs suit crowded districts",
+     "explain": {
+      "en": "\"Suit\" means \"be a good choice for\"; the places named are crowded districts.",
+      "vi": "\"Suit\" nghĩa là hợp với; nơi được nêu là những khu đông đúc."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p1-q12",
+     "type": "COMPLETION",
+     "prompt": "A planted roof is able to store ____, but it weighs more than paint.",
+     "options": [],
+     "answers": [
+      "rainwater"
+     ],
+     "evidence": "A layer of soil and low plants shields the building and holds rainwater",
+     "explain": {
+      "en": "\"Holds\" in the passage has the same meaning as \"store\" in the question.",
+      "vi": "\"Holds\" trong bài cùng nghĩa với \"store\" (giữ lại) trong câu hỏi."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p1-q13",
+     "type": "COMPLETION",
+     "prompt": "Before 2003, traffic in central Seoul used a ____ that had been built over the hidden stream.",
+     "options": [],
+     "answers": [
+      "raised motorway",
+      "motorway"
+     ],
+     "evidence": "by the 1970s a raised motorway ran above it",
+     "explain": {
+      "en": "The road above the buried stream was a raised motorway.",
+      "vi": "Con đường chạy phía trên dòng suối bị lấp là một đường cao tốc trên cao."
+     },
+     "review": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "clocks-agreed",
+   "title": "The Day the Clocks Agreed",
+   "source": "history",
+   "facts": [
+    "https://en.wikipedia.org/wiki/Railway_time",
+    "https://www.networkrail.co.uk/stories/180-years-of-railway-time/",
+    "https://www.rmg.co.uk/stories/topics/greenwich-mean-time-gmt",
+    "https://en.wikipedia.org/wiki/Standard_time",
+    "https://en.wikipedia.org/wiki/Time_zone",
+    "https://en.wikipedia.org/wiki/International_Meridian_Conference",
+    "https://www.gutenberg.org/files/17759/17759.txt"
+   ],
+   "paragraphs": [
+    "For most of history, noon was a local event. Each town set its clocks by the sun, which reaches its highest point later the further west one goes. Within Britain the differences were modest: Oxford was five minutes behind London, Leeds six and Bristol about ten. Somebody who had spent a whole day in a coach could move the hands of a watch by a few minutes on arrival and think no more about it. Nobody was troubled, because nothing travelled fast enough for the difference to matter.",
+    "Trains changed that within a few years. A printed timetable was of little use if every station along the line kept an hour of its own, and passengers missed their connections. There was a darker side as well. Where two trains shared a single track, their crews relied on the clock to keep them apart, so a disagreement of a few minutes could kill. In August 1853 two trains met head-on in New England because the watches of the men in charge did not show the same time. Fourteen passengers died.",
+    "The first cure was introduced by a railway company, not by a government. In November 1840 the Great Western Railway told all its stations to keep London time. An early timetable explained the matter to a puzzled public by listing how many minutes London was ahead of Reading, Bath and other places on the route. Rival lines followed one after another, and in 1847 the organisation that divided income between them recommended Greenwich time for every station. The companies had no power over the towns they served, and claimed none. They simply kept their own clocks and left everyone else to decide.",
+    "Keeping hundreds of distant clocks correct was a problem in itself. At first, station staff used printed tables to work out London time from local time, with predictable mistakes. The answer was the electric telegraph. From 1852 a master clock at the Royal Observatory in Greenwich sent out electrical signals, and by 1855 they could travel through the wires beside the tracks to stations all over the country. The correct hour had become something that could be delivered, like the mail.",
+    "Not everyone was grateful for the delivery. In Exeter the cathedral clock was the one by which the city lived, and the Dean refused to alter it until 1852. Other places looked for a way to please both sides. The public clock at the Exchange in Bristol was given a second minute hand, as was the great clock at Christ Church in Oxford, so that a single dial showed the hour of the sun and the hour of the railway. Such double clocks were a curiosity even then. By the middle of the 1850s, almost all public clocks in Britain showed Greenwich time and nothing else.",
+    "Oddly, Parliament was the last to notice. For a whole generation people had caught trains, opened shops and posted letters by Greenwich time although no law told them to do so, and disputes about which hour was the legal one had reached the courts. Only in 1880 did Greenwich time become the official time of Great Britain. The new act did not so much change the behaviour of the public as describe it.",
+    "In North America the problem was larger, for the sun needs more than three hours to cross the continent, and until 1883 each railroad chose its own standard. By then the companies had begun to fear that Washington would impose a scheme less convenient than one they could design themselves. In October their managers agreed on a set of zones, each one hour apart from the next, and on Sunday 18 November the station clocks were reset by telegraph. In many towns the hands were moved back, so noon struck twice. Congress did not write the zones into law until 1918.",
+    "A year after that Sunday, delegates from more than twenty countries met in Washington and recommended the meridian of Greenwich as the line from which longitude should be counted. They could advise but not command. Nations adopted hourly zones one by one over the following decades, and not always neatly. India keeps a time that is half an hour out of step with the usual pattern, and Nepal has chosen a difference of forty-five minutes. China, which is wide enough for several zones, uses one. The map of world time is therefore neither natural nor entirely logical. It is a bargain, and it was begun by companies that wanted their trains to meet."
+   ],
+   "notes": [
+    {
+     "kind": "WORD",
+     "text": "modest",
+     "meaning_vi": "nhỏ, khiêm tốn",
+     "sentence": "Within Britain the differences were modest: Oxford was five minutes behind London, Leeds six and Bristol about ten."
+    },
+    {
+     "kind": "WORD",
+     "text": "timetable",
+     "meaning_vi": "lịch chạy tàu",
+     "sentence": "A printed timetable was of little use if every station along the line kept an hour of its own, and passengers missed their connections."
+    },
+    {
+     "kind": "WORD",
+     "text": "rival",
+     "meaning_vi": "đối thủ",
+     "sentence": "Rival lines followed one after another, and in 1847 the organisation that divided income between them recommended Greenwich time for every station."
+    },
+    {
+     "kind": "WORD",
+     "text": "recommend",
+     "meaning_vi": "khuyến nghị",
+     "sentence": "Rival lines followed one after another, and in 1847 the organisation that divided income between them recommended Greenwich time for every station."
+    },
+    {
+     "kind": "WORD",
+     "text": "predictable",
+     "meaning_vi": "dễ đoán trước",
+     "sentence": "At first, station staff used printed tables to work out London time from local time, with predictable mistakes."
+    },
+    {
+     "kind": "WORD",
+     "text": "grateful",
+     "meaning_vi": "biết ơn",
+     "sentence": "Not everyone was grateful for the delivery."
+    },
+    {
+     "kind": "WORD",
+     "text": "refuse",
+     "meaning_vi": "từ chối",
+     "sentence": "In Exeter the cathedral clock was the one by which the city lived, and the Dean refused to alter it until 1852."
+    },
+    {
+     "kind": "WORD",
+     "text": "dispute",
+     "meaning_vi": "tranh chấp",
+     "sentence": "For a whole generation people had caught trains, opened shops and posted letters by Greenwich time although no law told them to do so, and disputes about which hour was the legal one had reached the courts."
+    },
+    {
+     "kind": "WORD",
+     "text": "impose",
+     "meaning_vi": "áp đặt",
+     "sentence": "By then the companies had begun to fear that Washington would impose a scheme less convenient than one they could design themselves."
+    },
+    {
+     "kind": "WORD",
+     "text": "delegate",
+     "meaning_vi": "đại biểu",
+     "sentence": "A year after that Sunday, delegates from more than twenty countries met in Washington and recommended the meridian of Greenwich as the line from which longitude should be counted."
+    },
+    {
+     "kind": "WORD",
+     "text": "adopt",
+     "meaning_vi": "áp dụng, chấp nhận",
+     "sentence": "Nations adopted hourly zones one by one over the following decades, and not always neatly."
+    },
+    {
+     "kind": "WORD",
+     "text": "bargain",
+     "meaning_vi": "sự thỏa thuận",
+     "sentence": "It is a bargain, and it was begun by companies that wanted their trains to meet."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "think no more about it",
+     "meaning_vi": "không bận tâm nữa",
+     "sentence": "Somebody who had spent a whole day in a coach could move the hands of a watch by a few minutes on arrival and think no more about it."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "be of little use",
+     "meaning_vi": "chẳng mấy hữu ích",
+     "sentence": "A printed timetable was of little use if every station along the line kept an hour of its own, and passengers missed their connections."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "rely on",
+     "meaning_vi": "dựa vào",
+     "sentence": "Where two trains shared a single track, their crews relied on the clock to keep them apart, so a disagreement of a few minutes could kill."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "work out",
+     "meaning_vi": "tính ra",
+     "sentence": "At first, station staff used printed tables to work out London time from local time, with predictable mistakes."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "one by one",
+     "meaning_vi": "lần lượt từng cái một",
+     "sentence": "Nations adopted hourly zones one by one over the following decades, and not always neatly."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "out of step with",
+     "meaning_vi": "không khớp với",
+     "sentence": "India keeps a time that is half an hour out of step with the usual pattern, and Nepal has chosen a difference of forty-five minutes."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "not so much A as B",
+     "meaning_vi": "không hẳn là A mà đúng hơn là B",
+     "sentence": "The new act did not so much change the behaviour of the public as describe it."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "Only in + time + did + S + V",
+     "meaning_vi": "đảo ngữ để nhấn mạnh mãi đến lúc đó",
+     "sentence": "Only in 1880 did Greenwich time become the official time of Great Britain."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "neither A nor B",
+     "meaning_vi": "không A cũng không B",
+     "sentence": "The map of world time is therefore neither natural nor entirely logical."
+    }
+   ],
+   "questions": [
+    {
+     "id": "updraft-1-p2-q01",
+     "type": "HEADING",
+     "prompt": "Paragraph A",
+     "options": [
+      "Why passengers preferred the coach",
+      "Sending the hour along a wire",
+      "A law that confirmed existing practice",
+      "A worldwide system with exceptions",
+      "Acting before the state could",
+      "A better method of finding longitude",
+      "A danger as well as a nuisance",
+      "When small differences did no harm",
+      "Businesses take the first step",
+      "The high price of accurate watches",
+      "Places that were slow to give in"
+     ],
+     "answers": [
+      "H"
+     ],
+     "evidence": "Nobody was troubled, because nothing travelled fast enough for the difference to matter.",
+     "explain": {
+      "en": "Local times differed by a few minutes, but nobody was troubled by it.",
+      "vi": "Giờ các nơi lệch nhau vài phút nhưng không ai thấy phiền."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p2-q02",
+     "type": "HEADING",
+     "prompt": "Paragraph B",
+     "options": [
+      "Why passengers preferred the coach",
+      "Sending the hour along a wire",
+      "A law that confirmed existing practice",
+      "A worldwide system with exceptions",
+      "Acting before the state could",
+      "A better method of finding longitude",
+      "A danger as well as a nuisance",
+      "When small differences did no harm",
+      "Businesses take the first step",
+      "The high price of accurate watches",
+      "Places that were slow to give in"
+     ],
+     "answers": [
+      "G"
+     ],
+     "evidence": "There was a darker side as well.",
+     "explain": {
+      "en": "Different times made passengers miss trains and also caused a fatal crash.",
+      "vi": "Giờ lệch nhau khiến khách lỡ tàu và còn gây ra tai nạn chết người."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p2-q03",
+     "type": "HEADING",
+     "prompt": "Paragraph C",
+     "options": [
+      "Why passengers preferred the coach",
+      "Sending the hour along a wire",
+      "A law that confirmed existing practice",
+      "A worldwide system with exceptions",
+      "Acting before the state could",
+      "A better method of finding longitude",
+      "A danger as well as a nuisance",
+      "When small differences did no harm",
+      "Businesses take the first step",
+      "The high price of accurate watches",
+      "Places that were slow to give in"
+     ],
+     "answers": [
+      "I"
+     ],
+     "evidence": "The first cure was introduced by a railway company, not by a government.",
+     "explain": {
+      "en": "The paragraph tells how one railway company, then its rivals, adopted London time.",
+      "vi": "Đoạn này kể một công ty đường sắt rồi các đối thủ của nó dùng giờ London."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p2-q04",
+     "type": "HEADING",
+     "prompt": "Paragraph D",
+     "options": [
+      "Why passengers preferred the coach",
+      "Sending the hour along a wire",
+      "A law that confirmed existing practice",
+      "A worldwide system with exceptions",
+      "Acting before the state could",
+      "A better method of finding longitude",
+      "A danger as well as a nuisance",
+      "When small differences did no harm",
+      "Businesses take the first step",
+      "The high price of accurate watches",
+      "Places that were slow to give in"
+     ],
+     "answers": [
+      "B"
+     ],
+     "evidence": "by 1855 they could travel through the wires beside the tracks to stations all over the country",
+     "explain": {
+      "en": "The telegraph carried the correct time from Greenwich to the stations.",
+      "vi": "Điện báo đưa giờ đúng từ Greenwich đến các ga."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p2-q05",
+     "type": "HEADING",
+     "prompt": "Paragraph E",
+     "options": [
+      "Why passengers preferred the coach",
+      "Sending the hour along a wire",
+      "A law that confirmed existing practice",
+      "A worldwide system with exceptions",
+      "Acting before the state could",
+      "A better method of finding longitude",
+      "A danger as well as a nuisance",
+      "When small differences did no harm",
+      "Businesses take the first step",
+      "The high price of accurate watches",
+      "Places that were slow to give in"
+     ],
+     "answers": [
+      "K"
+     ],
+     "evidence": "Not everyone was grateful for the delivery.",
+     "explain": {
+      "en": "Exeter refused the new time for years, and others showed both times.",
+      "vi": "Exeter từ chối giờ mới nhiều năm, nơi khác thì để cả hai giờ."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p2-q06",
+     "type": "HEADING",
+     "prompt": "Paragraph F",
+     "options": [
+      "Why passengers preferred the coach",
+      "Sending the hour along a wire",
+      "A law that confirmed existing practice",
+      "A worldwide system with exceptions",
+      "Acting before the state could",
+      "A better method of finding longitude",
+      "A danger as well as a nuisance",
+      "When small differences did no harm",
+      "Businesses take the first step",
+      "The high price of accurate watches",
+      "Places that were slow to give in"
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "The new act did not so much change the behaviour of the public as describe it.",
+     "explain": {
+      "en": "The law of 1880 only made official what people were already doing.",
+      "vi": "Luật năm 1880 chỉ công nhận điều người dân vốn đã làm."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p2-q07",
+     "type": "HEADING",
+     "prompt": "Paragraph G",
+     "options": [
+      "Why passengers preferred the coach",
+      "Sending the hour along a wire",
+      "A law that confirmed existing practice",
+      "A worldwide system with exceptions",
+      "Acting before the state could",
+      "A better method of finding longitude",
+      "A danger as well as a nuisance",
+      "When small differences did no harm",
+      "Businesses take the first step",
+      "The high price of accurate watches",
+      "Places that were slow to give in"
+     ],
+     "answers": [
+      "E"
+     ],
+     "evidence": "the companies had begun to fear that Washington would impose a scheme less convenient than one they could design themselves",
+     "explain": {
+      "en": "American companies designed zones themselves so that the government would not do it for them.",
+      "vi": "Các công ty Mỹ tự đặt múi giờ để chính phủ không áp đặt thay họ."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p2-q08",
+     "type": "HEADING",
+     "prompt": "Paragraph H",
+     "options": [
+      "Why passengers preferred the coach",
+      "Sending the hour along a wire",
+      "A law that confirmed existing practice",
+      "A worldwide system with exceptions",
+      "Acting before the state could",
+      "A better method of finding longitude",
+      "A danger as well as a nuisance",
+      "When small differences did no harm",
+      "Businesses take the first step",
+      "The high price of accurate watches",
+      "Places that were slow to give in"
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "The map of world time is therefore neither natural nor entirely logical.",
+     "explain": {
+      "en": "Most nations adopted hourly zones, but India, Nepal and China show the irregularities.",
+      "vi": "Phần lớn các nước theo múi giờ chẵn, nhưng Ấn Độ, Nepal, Trung Quốc là ngoại lệ."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p2-q09",
+     "type": "CHOICE",
+     "prompt": "Why did travellers by coach pay little attention to differences in local time?",
+     "options": [
+      "Their journeys were too slow for it to matter.",
+      "Most towns already used London time.",
+      "The driver set their watches right at every single stop.",
+      "Their watches were not accurate enough."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "nothing travelled fast enough for the difference to matter",
+     "explain": {
+      "en": "At that speed a change of a few minutes on arrival was unimportant.",
+      "vi": "Đi chậm như vậy nên lệch vài phút khi đến nơi không quan trọng."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p2-q10",
+     "type": "CHOICE",
+     "prompt": "What did the British railway companies do about towns that kept local time?",
+     "options": [
+      "They refused to stop their trains there.",
+      "They asked the courts for help.",
+      "They allowed them to make their own choice.",
+      "They paid each town to put up a new public clock."
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "They simply kept their own clocks and left everyone else to decide.",
+     "explain": {
+      "en": "The companies claimed no power over the towns and left them to decide.",
+      "vi": "Các công ty không đòi quyền gì với các thị trấn mà để họ tự quyết."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p2-q11",
+     "type": "CHOICE",
+     "prompt": "Why does the writer mention clocks with two minute hands?",
+     "options": [
+      "To prove that older clocks were often unreliable",
+      "To suggest that Oxford was the first to change",
+      "To explain how signals arrived from Greenwich",
+      "To show how some places tried to satisfy both sides"
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "Other places looked for a way to please both sides.",
+     "explain": {
+      "en": "The double clocks are an example of a way \"to please both sides\".",
+      "vi": "Đồng hồ hai kim phút là ví dụ về cách làm vừa lòng cả hai bên."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p2-q12",
+     "type": "CHOICE",
+     "prompt": "What happened in many North American towns on 18 November 1883?",
+     "options": [
+      "Telegraph lines failed.",
+      "Midday came twice.",
+      "A new law took effect.",
+      "Trains stopped for an hour."
+     ],
+     "answers": [
+      "B"
+     ],
+     "evidence": "In many towns the hands were moved back, so noon struck twice.",
+     "explain": {
+      "en": "The clocks were moved back, so they reached noon a second time. The law came only in 1918.",
+      "vi": "Kim đồng hồ được vặn lùi nên đến giữa trưa lần thứ hai. Luật mãi 1918 mới có."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p2-q13",
+     "type": "CHOICE",
+     "prompt": "How does the writer describe the present system of time zones?",
+     "options": [
+      "As a natural result of the movement of the sun",
+      "As a practical agreement and not a perfect design",
+      "As a plan that was forced on the smaller countries of the world",
+      "As a mistake that should have been corrected"
+     ],
+     "answers": [
+      "B"
+     ],
+     "evidence": "It is a bargain, and it was begun by companies that wanted their trains to meet.",
+     "explain": {
+      "en": "A bargain is an agreement; the writer also says it is neither natural nor entirely logical.",
+      "vi": "\"Bargain\" là sự thỏa thuận; tác giả còn nói nó không tự nhiên cũng không hoàn toàn hợp lý."
+     },
+     "review": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "why-we-forget",
+   "title": "Why We Forget",
+   "source": "mind",
+   "facts": [
+    "https://en.wikipedia.org/wiki/Hermann_Ebbinghaus",
+    "https://en.wikipedia.org/wiki/Forgetting_curve",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4492928/",
+    "https://en.wikipedia.org/wiki/Interference_theory",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10807868",
+    "https://en.wikipedia.org/wiki/Tip_of_the_tongue",
+    "https://en.wikipedia.org/wiki/Forgetting",
+    "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+    "https://source.washu.edu/2006/03/repeated-testtaking-better-for-retention-than-repeated-studying/"
+   ],
+   "paragraphs": [
+    "In the early 1880s the German psychologist Hermann Ebbinghaus carried out a task for which few people would volunteer. He assembled about 2,300 meaningless syllables, each made of a vowel between two consonants, arranged them in rows and learned the rows by heart, speaking in time with a metronome. After a pause of anything from twenty minutes to a month he learned the same rows again and noted how much less time the second attempt required. The time saved was his measure of what had survived. The method was ingenious, because it could detect a trace of learning even when he was no longer able to recite a single line.",
+    "The results formed a curve that is now printed in almost every textbook of psychology. The fall was steep at first: after one hour, relearning saved less than half of the original time. Then the curve flattened. About a third of the saving remained after a day, and about a fifth after a month. There was a fair objection to all this, since his only subject was himself. In 2015, however, two researchers in Amsterdam published a repetition of the experiment, in which one volunteer spent seventy hours learning and relearning lists, and the curve came out much the same.",
+    "What the curve does not explain is why the loss occurs. The simplest idea is that memories fade with time, like a photograph left in sunlight. Yet time alone cannot be the whole story. In 1924 two American psychologists, John Jenkins and Karl Dallenbach, compared what people remembered after equal periods of sleep and of ordinary waking life. Far more survived the hours of sleep. If the passing of time were enough to destroy memories, the two periods ought to have done equal damage. The authors took the view that old material is driven out by the new experiences of the day.",
+    "Psychologists call this interference, and it operates in both directions. A new telephone number makes the previous one harder to recall, but an old password can also slip out when the new one is wanted. The more closely two memories resemble each other, the more they compete. Laboratory studies show that when the kind of material changes, for instance from one category of words to another, performance promptly recovers. It may follow that a student who has two similar subjects to revise would be wise to separate them with something quite different.",
+    "A third explanation is that much of what seems lost has only been mislaid. Nearly everyone knows the sensation of having a word on the tip of the tongue. When psychologists produced this state in the laboratory in the 1960s, people who could not supply the word were often able to give its first letter or its number of syllables. The memory was evidently still there. What they lacked was a cue that would lead them to it. The same thing happens outside the laboratory when a smell, a tune or a return to a childhood street brings back scenes that had not come to mind for years.",
+    "Perhaps the most useful discovery concerns practice. In a study published in 2006, Henry Roediger and Jeffrey Karpicke asked some students to read a passage again and again, and others to read it and then write down, several times, whatever they could remember. When both groups were examined after five minutes, those who had reread the text were slightly ahead, with 81 per cent against 75. A week later the order had been reversed, and by a wide margin: those who had tested themselves recalled 61 per cent, the others only 40. Rereading produces a comfortable feeling of mastery that does not last. The effort of recall is less pleasant, but it is the effort that strengthens the memory.",
+    "It would be a mistake, then, to regard forgetting simply as a defect. A mind that kept every shopping list and every parking place with equal clarity would have trouble finding the one that matters today. By letting go of what is never used, memory stays up to date. The line that Ebbinghaus drew so patiently may show not the failure of a machine, but the price of keeping it fit for use."
+   ],
+   "notes": [
+    {
+     "kind": "WORD",
+     "text": "assemble",
+     "meaning_vi": "tập hợp",
+     "sentence": "He assembled about 2,300 meaningless syllables, each made of a vowel between two consonants, arranged them in rows and learned the rows by heart, speaking in time with a metronome."
+    },
+    {
+     "kind": "WORD",
+     "text": "ingenious",
+     "meaning_vi": "khéo léo, tài tình",
+     "sentence": "The method was ingenious, because it could detect a trace of learning even when he was no longer able to recite a single line."
+    },
+    {
+     "kind": "WORD",
+     "text": "detect",
+     "meaning_vi": "phát hiện",
+     "sentence": "The method was ingenious, because it could detect a trace of learning even when he was no longer able to recite a single line."
+    },
+    {
+     "kind": "WORD",
+     "text": "steep",
+     "meaning_vi": "dốc",
+     "sentence": "The fall was steep at first: after one hour, relearning saved less than half of the original time."
+    },
+    {
+     "kind": "WORD",
+     "text": "objection",
+     "meaning_vi": "ý phản đối",
+     "sentence": "There was a fair objection to all this, since his only subject was himself."
+    },
+    {
+     "kind": "WORD",
+     "text": "fade",
+     "meaning_vi": "phai dần",
+     "sentence": "The simplest idea is that memories fade with time, like a photograph left in sunlight."
+    },
+    {
+     "kind": "WORD",
+     "text": "resemble",
+     "meaning_vi": "giống",
+     "sentence": "The more closely two memories resemble each other, the more they compete."
+    },
+    {
+     "kind": "WORD",
+     "text": "compete",
+     "meaning_vi": "cạnh tranh",
+     "sentence": "The more closely two memories resemble each other, the more they compete."
+    },
+    {
+     "kind": "WORD",
+     "text": "promptly",
+     "meaning_vi": "ngay lập tức",
+     "sentence": "Laboratory studies show that when the kind of material changes, for instance from one category of words to another, performance promptly recovers."
+    },
+    {
+     "kind": "WORD",
+     "text": "mislay",
+     "meaning_vi": "để thất lạc",
+     "sentence": "A third explanation is that much of what seems lost has only been mislaid."
+    },
+    {
+     "kind": "WORD",
+     "text": "evidently",
+     "meaning_vi": "rõ ràng là",
+     "sentence": "The memory was evidently still there."
+    },
+    {
+     "kind": "WORD",
+     "text": "mastery",
+     "meaning_vi": "sự thành thạo",
+     "sentence": "Rereading produces a comfortable feeling of mastery that does not last."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "learn by heart",
+     "meaning_vi": "học thuộc lòng",
+     "sentence": "He assembled about 2,300 meaningless syllables, each made of a vowel between two consonants, arranged them in rows and learned the rows by heart, speaking in time with a metronome."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "come out much the same",
+     "meaning_vi": "cho kết quả gần như nhau",
+     "sentence": "In 2015, however, two researchers in Amsterdam published a repetition of the experiment, in which one volunteer spent seventy hours learning and relearning lists, and the curve came out much the same."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "the whole story",
+     "meaning_vi": "toàn bộ sự việc",
+     "sentence": "Yet time alone cannot be the whole story."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "on the tip of the tongue",
+     "meaning_vi": "sắp nhớ ra mà chưa nói được",
+     "sentence": "Nearly everyone knows the sensation of having a word on the tip of the tongue."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "come to mind",
+     "meaning_vi": "hiện ra trong đầu",
+     "sentence": "The same thing happens outside the laboratory when a smell, a tune or a return to a childhood street brings back scenes that had not come to mind for years."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "let go of",
+     "meaning_vi": "buông bỏ",
+     "sentence": "By letting go of what is never used, memory stays up to date."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "If + past, ... ought to have + past participle",
+     "meaning_vi": "giả định trái thực tế để bác bỏ một ý",
+     "sentence": "If the passing of time were enough to destroy memories, the two periods ought to have done equal damage."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "no longer + adjective",
+     "meaning_vi": "không còn ... nữa",
+     "sentence": "The method was ingenious, because it could detect a trace of learning even when he was no longer able to recite a single line."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "less + adjective, but it is ... that ...",
+     "meaning_vi": "câu chẻ để nhấn mạnh chủ ngữ",
+     "sentence": "The effort of recall is less pleasant, but it is the effort that strengthens the memory."
+    }
+   ],
+   "questions": [
+    {
+     "id": "updraft-1-p3-q01",
+     "type": "TFNG",
+     "prompt": "The method Ebbinghaus used could reveal learning that he was unable to demonstrate by reciting.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "it could detect a trace of learning even when he was no longer able to recite a single line",
+     "explain": {
+      "en": "The method detected a trace of learning even when he could recite nothing.",
+      "vi": "Phương pháp phát hiện được dấu vết của việc học ngay cả khi ông không đọc lại được dòng nào."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p3-q02",
+     "type": "TFNG",
+     "prompt": "Ebbinghaus tested his ideas on a large group of volunteers.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "his only subject was himself",
+     "explain": {
+      "en": "He was the only subject of his own experiment.",
+      "vi": "Ông là người duy nhất được thử nghiệm."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p3-q03",
+     "type": "TFNG",
+     "prompt": "The volunteer in Amsterdam had taken part in similar studies before.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "We learn how many hours the volunteer worked, but nothing about earlier studies.",
+      "vi": "Bài cho biết người tình nguyện học bao nhiêu giờ, không nói gì về các nghiên cứu trước đó."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p3-q04",
+     "type": "TFNG",
+     "prompt": "Jenkins and Dallenbach found that sleeping and waking had the same effect on memory.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "Far more survived the hours of sleep.",
+     "explain": {
+      "en": "People remembered far more after sleep than after the same time awake.",
+      "vi": "Người ta nhớ được nhiều hơn hẳn sau khi ngủ so với khi thức cùng thời gian."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p3-q05",
+     "type": "TFNG",
+     "prompt": "Memories that are alike interfere with each other more than memories that are different.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "The more closely two memories resemble each other, the more they compete.",
+     "explain": {
+      "en": "\"Resemble\" means \"be alike\", and \"compete\" describes the interference.",
+      "vi": "\"Resemble\" là giống nhau, còn \"compete\" chỉ sự cản trở lẫn nhau."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p3-q06",
+     "type": "TFNG",
+     "prompt": "This temporary failure to produce a word is more common among older people.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "The passage says that nearly everyone knows the sensation and does not compare age groups.",
+      "vi": "Bài chỉ nói gần như ai cũng từng bị như vậy, không so sánh các lứa tuổi."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p3-q07",
+     "type": "CHOICE",
+     "prompt": "What did the curve drawn by Ebbinghaus show?",
+     "options": [
+      "The loss began only after the first day.",
+      "Nothing at all was left after a month.",
+      "Most of the loss took place soon after learning.",
+      "About the same amount was lost on each day that followed."
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "The fall was steep at first",
+     "explain": {
+      "en": "A steep fall at first means that most was lost early; later the curve flattened.",
+      "vi": "Đường cong dốc lúc đầu nghĩa là phần lớn bị mất sớm, về sau mới thoải dần."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p3-q08",
+     "type": "CHOICE",
+     "prompt": "The laboratory study of the 1960s is mentioned to show that",
+     "options": [
+      "a memory may exist although it cannot be reached.",
+      "people like to guess when they have forgotten.",
+      "long words are harder to remember than short ones.",
+      "words are stored in the order of the alphabet."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "The memory was evidently still there.",
+     "explain": {
+      "en": "People knew the first letter or the number of syllables, so the memory was still there.",
+      "vi": "Người ta biết chữ cái đầu hoặc số âm tiết, vậy ký ức vẫn còn đó."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p3-q09",
+     "type": "CHOICE",
+     "prompt": "What does the writer say about reading a text again and again?",
+     "options": [
+      "It works better than testing after one week.",
+      "It is useful only for passages that are short.",
+      "It requires more effort than recalling the text.",
+      "It gives a false impression of lasting knowledge."
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "Rereading produces a comfortable feeling of mastery that does not last.",
+     "explain": {
+      "en": "The feeling of mastery is comfortable but does not last.",
+      "vi": "Cảm giác nắm vững bài thì dễ chịu nhưng không kéo dài."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p3-q10",
+     "type": "CHOICE",
+     "prompt": "What is the main idea of the final paragraph?",
+     "options": [
+      "Good methods can prevent all forgetting.",
+      "Modern life makes people forget too much.",
+      "Forgetting helps to keep memory useful.",
+      "The mind works in the same way as a machine."
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "By letting go of what is never used, memory stays up to date.",
+     "explain": {
+      "en": "Losing what is never used keeps memory up to date, so forgetting is not simply a defect.",
+      "vi": "Bỏ đi thứ không dùng đến giúp trí nhớ luôn cập nhật, nên quên không chỉ là khiếm khuyết."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p3-q11",
+     "type": "COMPLETION",
+     "prompt": "Ebbinghaus used a ____ to keep a regular pace while he was learning.",
+     "options": [],
+     "answers": [
+      "metronome"
+     ],
+     "evidence": "speaking in time with a metronome",
+     "explain": {
+      "en": "He spoke \"in time with a metronome\", which means at its regular pace.",
+      "vi": "Ông đọc theo nhịp đều của máy đánh nhịp (\"in time with a metronome\")."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p3-q12",
+     "type": "COMPLETION",
+     "prompt": "According to the study of 1924, earlier learning is pushed out by the ____ that people have while they are awake.",
+     "options": [],
+     "answers": [
+      "new experiences",
+      "experiences"
+     ],
+     "evidence": "old material is driven out by the new experiences of the day",
+     "explain": {
+      "en": "\"Driven out\" has the same meaning as \"pushed out\"; the cause is new experiences.",
+      "vi": "\"Driven out\" cùng nghĩa với \"pushed out\"; nguyên nhân là những trải nghiệm mới."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p3-q13",
+     "type": "COMPLETION",
+     "prompt": "People who cannot find a word may need a ____ to guide them to it.",
+     "options": [],
+     "answers": [
+      "cue"
+     ],
+     "evidence": "What they lacked was a cue that would lead them to it.",
+     "explain": {
+      "en": "\"Lead them to it\" matches \"guide them to it\"; what they need is a cue.",
+      "vi": "\"Lead them to it\" ứng với \"guide them to it\"; thứ họ cần là một gợi ý."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-1-p3-q14",
+     "type": "COMPLETION",
+     "prompt": "In the 2006 study, rereading gave better results only when students were examined after ____.",
+     "options": [],
+     "answers": [
+      "five minutes"
+     ],
+     "evidence": "When both groups were examined after five minutes, those who had reread the text were slightly ahead",
+     "explain": {
+      "en": "The readers were ahead after five minutes; a week later the order was reversed.",
+      "vi": "Nhóm đọc lại hơn điểm sau năm phút; một tuần sau thì thứ tự đảo ngược."
+     },
+     "review": "accepted"
+    }
+   ]
+  }
+ ]
+}

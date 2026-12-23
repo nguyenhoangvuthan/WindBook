@@ -1,1 +1,3483 @@
-{"format": 1, "tests": []}
+{
+ "format": 1,
+ "tests": [
+  {
+   "id": "updraft-1",
+   "revision": 1,
+   "title": "Reading test 1",
+   "passages": [
+    {
+     "id": "cooler-streets",
+     "title": "Cooler Streets",
+     "source": "cities",
+     "paragraphs": [
+      "In the early nineteenth century Luke Howard, a London chemist who is better known for giving clouds their names, compared temperature records from inside the city with others from the countryside around it. The city was generally warmer, and the gap was most noticeable after dark. Howard had described what is now called an urban heat island. Two centuries later the effect has been found in towns of every size and in every kind of climate. In the United States, for example, built-up areas are typically between half a degree and four degrees Celsius warmer than their surroundings by day, and one to three degrees warmer by night.",
+      "Several causes work together. Dark roofs and asphalt take in most of the sunlight that reaches them, whereas fields and woods use much of that energy to evaporate water. Brick, stone and concrete then store the heat and give it back slowly through the evening, so that a street may still feel warm long after sunset. Tall buildings along narrow streets make matters worse, because they slow the wind that would otherwise carry the warm air away. Finally, cities make heat of their own. Cars, factories and air conditioners all release it, and an air conditioner cools a room only by pushing warmth out into the street.",
+      "Warm nights are more than a discomfort. The human body relies on cooler hours to recover from a hot day, and elderly people who live alone without air conditioning are at particular risk. Demand for electricity climbs as well. The more cooling machines are switched on, the more heat is added to the air outside, which persuades still more people to switch on theirs.",
+      "The oldest remedy is also the most popular. A tree cools in two ways. Its crown keeps sunlight off walls and pavements, and its leaves release moisture drawn up by the roots, a process that uses up heat from the air. A review of more than three hundred studies found that urban woods were on average 1.6 degrees cooler than the treeless parts of the same cities. The difficulty is time. A young tree needs many years before it casts useful shade, so a city that wants cool pavements a generation from now has to start digging today.",
+      "Roofs offer a quicker result. A roof covered with white paint or pale tiles sends most of the sunlight back, and on a summer afternoon its surface can stay almost thirty degrees cooler than an ordinary dark roof beside it. Because the work takes days rather than decades, and because no land is needed, such roofs suit crowded districts. They have one drawback. In winter the same roof turns away sunshine that would have helped to warm the building. In most places the loss is small, since winter days are short and the sun is low, and the summer savings are usually greater. Planted roofs are a second option. A layer of soil and low plants shields the building and holds rainwater, but it is heavier than paint and costs more to install and look after.",
+      "The most ambitious schemes bring back water. For decades a stream in the centre of Seoul, the Cheonggyecheon, lay buried under concrete, and by the 1970s a raised motorway ran above it. In 2003 the city began to pull the road down, and two years later the stream was flowing in the open again through the business district. The plan had met with strong criticism, yet the number of vehicles entering the centre fell slightly and more people took buses and the underground. On hot summer days the air beside the water has been measured at three degrees or more below that on a parallel road a few blocks away.",
+      "None of these measures is enough alone. Shade helps the person walking home, a pale roof helps the family on the top floor, and a stream helps only those who live or work near it. Planners therefore begin with maps of surface temperature, often made from satellite images, and look for the streets where heat, old age and poverty meet. Those are frequently the streets with the fewest trees, and the ones where a little shade would change the most."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "noticeable",
+       "meaning_vi": "dễ nhận thấy, rõ rệt",
+       "sentence": "The city was generally warmer, and the gap was most noticeable after dark."
+      },
+      {
+       "kind": "WORD",
+       "text": "surroundings",
+       "meaning_vi": "vùng xung quanh",
+       "sentence": "In the United States, for example, built-up areas are typically between half a degree and four degrees Celsius warmer than their surroundings by day, and one to three degrees warmer by night."
+      },
+      {
+       "kind": "WORD",
+       "text": "store",
+       "meaning_vi": "tích trữ",
+       "sentence": "Brick, stone and concrete then store the heat and give it back slowly through the evening, so that a street may still feel warm long after sunset."
+      },
+      {
+       "kind": "WORD",
+       "text": "discomfort",
+       "meaning_vi": "sự khó chịu",
+       "sentence": "Warm nights are more than a discomfort."
+      },
+      {
+       "kind": "WORD",
+       "text": "remedy",
+       "meaning_vi": "cách khắc phục",
+       "sentence": "The oldest remedy is also the most popular."
+      },
+      {
+       "kind": "WORD",
+       "text": "shade",
+       "meaning_vi": "bóng râm",
+       "sentence": "A young tree needs many years before it casts useful shade, so a city that wants cool pavements a generation from now has to start digging today."
+      },
+      {
+       "kind": "WORD",
+       "text": "pale",
+       "meaning_vi": "nhạt, sáng màu",
+       "sentence": "A roof covered with white paint or pale tiles sends most of the sunlight back, and on a summer afternoon its surface can stay almost thirty degrees cooler than an ordinary dark roof beside it."
+      },
+      {
+       "kind": "WORD",
+       "text": "drawback",
+       "meaning_vi": "mặt hạn chế",
+       "sentence": "They have one drawback."
+      },
+      {
+       "kind": "WORD",
+       "text": "ambitious",
+       "meaning_vi": "đầy tham vọng",
+       "sentence": "The most ambitious schemes bring back water."
+      },
+      {
+       "kind": "WORD",
+       "text": "bury",
+       "meaning_vi": "chôn, lấp",
+       "sentence": "For decades a stream in the centre of Seoul, the Cheonggyecheon, lay buried under concrete, and by the 1970s a raised motorway ran above it."
+      },
+      {
+       "kind": "WORD",
+       "text": "vehicle",
+       "meaning_vi": "xe cộ",
+       "sentence": "The plan had met with strong criticism, yet the number of vehicles entering the centre fell slightly and more people took buses and the underground."
+      },
+      {
+       "kind": "WORD",
+       "text": "poverty",
+       "meaning_vi": "cảnh nghèo",
+       "sentence": "Planners therefore begin with maps of surface temperature, often made from satellite images, and look for the streets where heat, old age and poverty meet."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "be better known for",
+       "meaning_vi": "được biết đến nhiều hơn nhờ",
+       "sentence": "In the early nineteenth century Luke Howard, a London chemist who is better known for giving clouds their names, compared temperature records from inside the city with others from the countryside around it."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "make matters worse",
+       "meaning_vi": "làm tình hình tệ hơn",
+       "sentence": "Tall buildings along narrow streets make matters worse, because they slow the wind that would otherwise carry the warm air away."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "be at risk",
+       "meaning_vi": "gặp nguy cơ",
+       "sentence": "The human body relies on cooler hours to recover from a hot day, and elderly people who live alone without air conditioning are at particular risk."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "on average",
+       "meaning_vi": "tính trung bình",
+       "sentence": "A review of more than three hundred studies found that urban woods were on average 1.6 degrees cooler than the treeless parts of the same cities."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "look after",
+       "meaning_vi": "chăm sóc, bảo dưỡng",
+       "sentence": "A layer of soil and low plants shields the building and holds rainwater, but it is heavier than paint and costs more to install and look after."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "meet with criticism",
+       "meaning_vi": "bị chỉ trích",
+       "sentence": "The plan had met with strong criticism, yet the number of vehicles entering the centre fell slightly and more people took buses and the underground."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "The more ..., the more ...",
+       "meaning_vi": "càng ... thì càng ... (so sánh kép)",
+       "sentence": "The more cooling machines are switched on, the more heat is added to the air outside, which persuades still more people to switch on theirs."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "whereas + clause",
+       "meaning_vi": "trong khi đó, nối hai ý trái ngược",
+       "sentence": "Dark roofs and asphalt take in most of the sunlight that reaches them, whereas fields and woods use much of that energy to evaporate water."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "would have + past participle",
+       "meaning_vi": "đã có thể xảy ra nhưng không xảy ra",
+       "sentence": "In winter the same roof turns away sunshine that would have helped to warm the building."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-1-p1-q01",
+       "type": "TFNG",
+       "prompt": "Howard found that the difference between London and the countryside was clearest at night.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "the gap was most noticeable after dark",
+       "explain": {
+        "en": "The passage says the gap was most noticeable after dark, which means at night.",
+        "vi": "Bài nói khoảng chênh rõ nhất sau khi trời tối, tức là vào ban đêm."
+       }
+      },
+      {
+       "id": "updraft-1-p1-q02",
+       "type": "TFNG",
+       "prompt": "Heat islands are found only in very large cities.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "the effect has been found in towns of every size and in every kind of climate",
+       "explain": {
+        "en": "Towns of every size have the effect, not only very large cities.",
+        "vi": "Hiện tượng này có ở thị trấn mọi cỡ, không chỉ ở thành phố rất lớn."
+       }
+      },
+      {
+       "id": "updraft-1-p1-q03",
+       "type": "TFNG",
+       "prompt": "Air conditioners add more heat to cities than cars do.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "Both are named as sources of heat, but the passage never compares them.",
+        "vi": "Bài nêu cả hai là nguồn nhiệt nhưng không hề so sánh nguồn nào nhiều hơn."
+       }
+      },
+      {
+       "id": "updraft-1-p1-q04",
+       "type": "TFNG",
+       "prompt": "The heat that white roofs lose in winter usually outweighs what they save in summer.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "In most places the loss is small, since winter days are short and the sun is low, and the summer savings are usually greater.",
+       "explain": {
+        "en": "It is the other way round: the summer savings are usually greater than the winter loss.",
+        "vi": "Ngược lại: phần tiết kiệm vào mùa hè thường lớn hơn phần mất vào mùa đông."
+       }
+      },
+      {
+       "id": "updraft-1-p1-q05",
+       "type": "TFNG",
+       "prompt": "The project in Seoul cost more than the city had expected.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The passage mentions criticism of the plan but says nothing about its cost.",
+        "vi": "Bài có nhắc việc kế hoạch bị chỉ trích nhưng không nói gì đến chi phí."
+       }
+      },
+      {
+       "id": "updraft-1-p1-q06",
+       "type": "CHOICE",
+       "prompt": "Why do narrow streets with tall buildings stay warm?",
+       "options": [
+        "Their walls are painted in dark colours.",
+        "They get more sunlight than open squares.",
+        "More air conditioners are used in them.",
+        "Air moves through them less freely."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "they slow the wind that would otherwise carry the warm air away",
+       "explain": {
+        "en": "Tall buildings slow the wind, so warm air is not carried away.",
+        "vi": "Nhà cao làm gió chậm lại nên khí nóng không được đưa đi."
+       }
+      },
+      {
+       "id": "updraft-1-p1-q07",
+       "type": "CHOICE",
+       "prompt": "What disadvantage of trees does the writer point out?",
+       "options": [
+        "They stop the wind from reaching the street.",
+        "They take a long time to become effective.",
+        "They need more water than cities can spare.",
+        "They have to be replaced every generation."
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "A young tree needs many years before it casts useful shade",
+       "explain": {
+        "en": "The difficulty is time: a young tree gives useful shade only after many years.",
+        "vi": "Khó khăn là thời gian: cây non phải nhiều năm mới cho bóng mát đáng kể."
+       }
+      },
+      {
+       "id": "updraft-1-p1-q08",
+       "type": "CHOICE",
+       "prompt": "What point does the writer make in the final paragraph?",
+       "options": [
+        "Poor streets have received most new trees.",
+        "Different measures help different people.",
+        "Water is the best way to cool a city.",
+        "Satellite images are too rough for planners."
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "None of these measures is enough alone.",
+       "explain": {
+        "en": "Shade, pale roofs and streams each help a different group, so no single measure is enough.",
+        "vi": "Bóng cây, mái sáng màu và dòng suối giúp những nhóm người khác nhau nên không cách nào đủ một mình."
+       }
+      },
+      {
+       "id": "updraft-1-p1-q09",
+       "type": "COMPLETION",
+       "prompt": "Fields and woods stay cooler because the energy of the sun is used to ____ water.",
+       "options": [],
+       "answers": [
+        "evaporate"
+       ],
+       "evidence": "fields and woods use much of that energy to evaporate water",
+       "explain": {
+        "en": "The verb in the passage is \"evaporate\": the energy turns water into vapour.",
+        "vi": "Động từ trong bài là \"evaporate\": năng lượng làm nước bay hơi."
+       }
+      },
+      {
+       "id": "updraft-1-p1-q10",
+       "type": "COMPLETION",
+       "prompt": "The moisture that leaves give off has been collected from the ground by the ____ of the tree.",
+       "options": [],
+       "answers": [
+        "roots"
+       ],
+       "evidence": "its leaves release moisture drawn up by the roots",
+       "explain": {
+        "en": "Moisture is \"drawn up by the roots\", that is, taken from the ground.",
+        "vi": "Hơi ẩm được rễ hút lên (\"drawn up by the roots\"), tức là lấy từ đất."
+       }
+      },
+      {
+       "id": "updraft-1-p1-q11",
+       "type": "COMPLETION",
+       "prompt": "White roofs are a good choice for ____, where there is no spare land.",
+       "options": [],
+       "answers": [
+        "crowded districts"
+       ],
+       "evidence": "because no land is needed, such roofs suit crowded districts",
+       "explain": {
+        "en": "\"Suit\" means \"be a good choice for\"; the places named are crowded districts.",
+        "vi": "\"Suit\" nghĩa là hợp với; nơi được nêu là những khu đông đúc."
+       }
+      },
+      {
+       "id": "updraft-1-p1-q12",
+       "type": "COMPLETION",
+       "prompt": "A planted roof is able to store ____, but it weighs more than paint.",
+       "options": [],
+       "answers": [
+        "rainwater"
+       ],
+       "evidence": "A layer of soil and low plants shields the building and holds rainwater",
+       "explain": {
+        "en": "\"Holds\" in the passage has the same meaning as \"store\" in the question.",
+        "vi": "\"Holds\" trong bài cùng nghĩa với \"store\" (giữ lại) trong câu hỏi."
+       }
+      },
+      {
+       "id": "updraft-1-p1-q13",
+       "type": "COMPLETION",
+       "prompt": "Before 2003, traffic in central Seoul used a ____ that had been built over the hidden stream.",
+       "options": [],
+       "answers": [
+        "raised motorway",
+        "motorway"
+       ],
+       "evidence": "by the 1970s a raised motorway ran above it",
+       "explain": {
+        "en": "The road above the buried stream was a raised motorway.",
+        "vi": "Con đường chạy phía trên dòng suối bị lấp là một đường cao tốc trên cao."
+       }
+      }
+     ]
+    },
+    {
+     "id": "clocks-agreed",
+     "title": "The Day the Clocks Agreed",
+     "source": "history",
+     "paragraphs": [
+      "For most of history, noon was a local event. Each town set its clocks by the sun, which reaches its highest point later the further west one goes. Within Britain the differences were modest: Oxford was five minutes behind London, Leeds six and Bristol about ten. Somebody who had spent a whole day in a coach could move the hands of a watch by a few minutes on arrival and think no more about it. Nobody was troubled, because nothing travelled fast enough for the difference to matter.",
+      "Trains changed that within a few years. A printed timetable was of little use if every station along the line kept an hour of its own, and passengers missed their connections. There was a darker side as well. Where two trains shared a single track, their crews relied on the clock to keep them apart, so a disagreement of a few minutes could kill. In August 1853 two trains met head-on in New England because the watches of the men in charge did not show the same time. Fourteen passengers died.",
+      "The first cure was introduced by a railway company, not by a government. In November 1840 the Great Western Railway told all its stations to keep London time. An early timetable explained the matter to a puzzled public by listing how many minutes London was ahead of Reading, Bath and other places on the route. Rival lines followed one after another, and in 1847 the organisation that divided income between them recommended Greenwich time for every station. The companies had no power over the towns they served, and claimed none. They simply kept their own clocks and left everyone else to decide.",
+      "Keeping hundreds of distant clocks correct was a problem in itself. At first, station staff used printed tables to work out London time from local time, with predictable mistakes. The answer was the electric telegraph. From 1852 a master clock at the Royal Observatory in Greenwich sent out electrical signals, and by 1855 they could travel through the wires beside the tracks to stations all over the country. The correct hour had become something that could be delivered, like the mail.",
+      "Not everyone was grateful for the delivery. In Exeter the cathedral clock was the one by which the city lived, and the Dean refused to alter it until 1852. Other places looked for a way to please both sides. The public clock at the Exchange in Bristol was given a second minute hand, as was the great clock at Christ Church in Oxford, so that a single dial showed the hour of the sun and the hour of the railway. Such double clocks were a curiosity even then. By the middle of the 1850s, almost all public clocks in Britain showed Greenwich time and nothing else.",
+      "Oddly, Parliament was the last to notice. For a whole generation people had caught trains, opened shops and posted letters by Greenwich time although no law told them to do so, and disputes about which hour was the legal one had reached the courts. Only in 1880 did Greenwich time become the official time of Great Britain. The new act did not so much change the behaviour of the public as describe it.",
+      "In North America the problem was larger, for the sun needs more than three hours to cross the continent, and until 1883 each railroad chose its own standard. By then the companies had begun to fear that Washington would impose a scheme less convenient than one they could design themselves. In October their managers agreed on a set of zones, each one hour apart from the next, and on Sunday 18 November the station clocks were reset by telegraph. In many towns the hands were moved back, so noon struck twice. Congress did not write the zones into law until 1918.",
+      "A year after that Sunday, delegates from more than twenty countries met in Washington and recommended the meridian of Greenwich as the line from which longitude should be counted. They could advise but not command. Nations adopted hourly zones one by one over the following decades, and not always neatly. India keeps a time that is half an hour out of step with the usual pattern, and Nepal has chosen a difference of forty-five minutes. China, which is wide enough for several zones, uses one. The map of world time is therefore neither natural nor entirely logical. It is a bargain, and it was begun by companies that wanted their trains to meet."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "modest",
+       "meaning_vi": "nhỏ, khiêm tốn",
+       "sentence": "Within Britain the differences were modest: Oxford was five minutes behind London, Leeds six and Bristol about ten."
+      },
+      {
+       "kind": "WORD",
+       "text": "timetable",
+       "meaning_vi": "lịch chạy tàu",
+       "sentence": "A printed timetable was of little use if every station along the line kept an hour of its own, and passengers missed their connections."
+      },
+      {
+       "kind": "WORD",
+       "text": "rival",
+       "meaning_vi": "đối thủ",
+       "sentence": "Rival lines followed one after another, and in 1847 the organisation that divided income between them recommended Greenwich time for every station."
+      },
+      {
+       "kind": "WORD",
+       "text": "recommend",
+       "meaning_vi": "khuyến nghị",
+       "sentence": "Rival lines followed one after another, and in 1847 the organisation that divided income between them recommended Greenwich time for every station."
+      },
+      {
+       "kind": "WORD",
+       "text": "predictable",
+       "meaning_vi": "dễ đoán trước",
+       "sentence": "At first, station staff used printed tables to work out London time from local time, with predictable mistakes."
+      },
+      {
+       "kind": "WORD",
+       "text": "grateful",
+       "meaning_vi": "biết ơn",
+       "sentence": "Not everyone was grateful for the delivery."
+      },
+      {
+       "kind": "WORD",
+       "text": "refuse",
+       "meaning_vi": "từ chối",
+       "sentence": "In Exeter the cathedral clock was the one by which the city lived, and the Dean refused to alter it until 1852."
+      },
+      {
+       "kind": "WORD",
+       "text": "dispute",
+       "meaning_vi": "tranh chấp",
+       "sentence": "For a whole generation people had caught trains, opened shops and posted letters by Greenwich time although no law told them to do so, and disputes about which hour was the legal one had reached the courts."
+      },
+      {
+       "kind": "WORD",
+       "text": "impose",
+       "meaning_vi": "áp đặt",
+       "sentence": "By then the companies had begun to fear that Washington would impose a scheme less convenient than one they could design themselves."
+      },
+      {
+       "kind": "WORD",
+       "text": "delegate",
+       "meaning_vi": "đại biểu",
+       "sentence": "A year after that Sunday, delegates from more than twenty countries met in Washington and recommended the meridian of Greenwich as the line from which longitude should be counted."
+      },
+      {
+       "kind": "WORD",
+       "text": "adopt",
+       "meaning_vi": "áp dụng, chấp nhận",
+       "sentence": "Nations adopted hourly zones one by one over the following decades, and not always neatly."
+      },
+      {
+       "kind": "WORD",
+       "text": "bargain",
+       "meaning_vi": "sự thỏa thuận",
+       "sentence": "It is a bargain, and it was begun by companies that wanted their trains to meet."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "think no more about it",
+       "meaning_vi": "không bận tâm nữa",
+       "sentence": "Somebody who had spent a whole day in a coach could move the hands of a watch by a few minutes on arrival and think no more about it."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "be of little use",
+       "meaning_vi": "chẳng mấy hữu ích",
+       "sentence": "A printed timetable was of little use if every station along the line kept an hour of its own, and passengers missed their connections."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "rely on",
+       "meaning_vi": "dựa vào",
+       "sentence": "Where two trains shared a single track, their crews relied on the clock to keep them apart, so a disagreement of a few minutes could kill."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "work out",
+       "meaning_vi": "tính ra",
+       "sentence": "At first, station staff used printed tables to work out London time from local time, with predictable mistakes."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "one by one",
+       "meaning_vi": "lần lượt từng cái một",
+       "sentence": "Nations adopted hourly zones one by one over the following decades, and not always neatly."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "out of step with",
+       "meaning_vi": "không khớp với",
+       "sentence": "India keeps a time that is half an hour out of step with the usual pattern, and Nepal has chosen a difference of forty-five minutes."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "not so much A as B",
+       "meaning_vi": "không hẳn là A mà đúng hơn là B",
+       "sentence": "The new act did not so much change the behaviour of the public as describe it."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "Only in + time + did + S + V",
+       "meaning_vi": "đảo ngữ để nhấn mạnh mãi đến lúc đó",
+       "sentence": "Only in 1880 did Greenwich time become the official time of Great Britain."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "neither A nor B",
+       "meaning_vi": "không A cũng không B",
+       "sentence": "The map of world time is therefore neither natural nor entirely logical."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-1-p2-q01",
+       "type": "HEADING",
+       "prompt": "Paragraph A",
+       "options": [
+        "Why passengers preferred the coach",
+        "Sending the hour along a wire",
+        "A law that confirmed existing practice",
+        "A worldwide system with exceptions",
+        "Acting before the state could",
+        "A better method of finding longitude",
+        "A danger as well as a nuisance",
+        "When small differences did no harm",
+        "Businesses take the first step",
+        "The high price of accurate watches",
+        "Places that were slow to give in"
+       ],
+       "answers": [
+        "H"
+       ],
+       "evidence": "Nobody was troubled, because nothing travelled fast enough for the difference to matter.",
+       "explain": {
+        "en": "Local times differed by a few minutes, but nobody was troubled by it.",
+        "vi": "Giờ các nơi lệch nhau vài phút nhưng không ai thấy phiền."
+       }
+      },
+      {
+       "id": "updraft-1-p2-q02",
+       "type": "HEADING",
+       "prompt": "Paragraph B",
+       "options": [
+        "Why passengers preferred the coach",
+        "Sending the hour along a wire",
+        "A law that confirmed existing practice",
+        "A worldwide system with exceptions",
+        "Acting before the state could",
+        "A better method of finding longitude",
+        "A danger as well as a nuisance",
+        "When small differences did no harm",
+        "Businesses take the first step",
+        "The high price of accurate watches",
+        "Places that were slow to give in"
+       ],
+       "answers": [
+        "G"
+       ],
+       "evidence": "There was a darker side as well.",
+       "explain": {
+        "en": "Different times made passengers miss trains and also caused a fatal crash.",
+        "vi": "Giờ lệch nhau khiến khách lỡ tàu và còn gây ra tai nạn chết người."
+       }
+      },
+      {
+       "id": "updraft-1-p2-q03",
+       "type": "HEADING",
+       "prompt": "Paragraph C",
+       "options": [
+        "Why passengers preferred the coach",
+        "Sending the hour along a wire",
+        "A law that confirmed existing practice",
+        "A worldwide system with exceptions",
+        "Acting before the state could",
+        "A better method of finding longitude",
+        "A danger as well as a nuisance",
+        "When small differences did no harm",
+        "Businesses take the first step",
+        "The high price of accurate watches",
+        "Places that were slow to give in"
+       ],
+       "answers": [
+        "I"
+       ],
+       "evidence": "The first cure was introduced by a railway company, not by a government.",
+       "explain": {
+        "en": "The paragraph tells how one railway company, then its rivals, adopted London time.",
+        "vi": "Đoạn này kể một công ty đường sắt rồi các đối thủ của nó dùng giờ London."
+       }
+      },
+      {
+       "id": "updraft-1-p2-q04",
+       "type": "HEADING",
+       "prompt": "Paragraph D",
+       "options": [
+        "Why passengers preferred the coach",
+        "Sending the hour along a wire",
+        "A law that confirmed existing practice",
+        "A worldwide system with exceptions",
+        "Acting before the state could",
+        "A better method of finding longitude",
+        "A danger as well as a nuisance",
+        "When small differences did no harm",
+        "Businesses take the first step",
+        "The high price of accurate watches",
+        "Places that were slow to give in"
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "by 1855 they could travel through the wires beside the tracks to stations all over the country",
+       "explain": {
+        "en": "The telegraph carried the correct time from Greenwich to the stations.",
+        "vi": "Điện báo đưa giờ đúng từ Greenwich đến các ga."
+       }
+      },
+      {
+       "id": "updraft-1-p2-q05",
+       "type": "HEADING",
+       "prompt": "Paragraph E",
+       "options": [
+        "Why passengers preferred the coach",
+        "Sending the hour along a wire",
+        "A law that confirmed existing practice",
+        "A worldwide system with exceptions",
+        "Acting before the state could",
+        "A better method of finding longitude",
+        "A danger as well as a nuisance",
+        "When small differences did no harm",
+        "Businesses take the first step",
+        "The high price of accurate watches",
+        "Places that were slow to give in"
+       ],
+       "answers": [
+        "K"
+       ],
+       "evidence": "Not everyone was grateful for the delivery.",
+       "explain": {
+        "en": "Exeter refused the new time for years, and others showed both times.",
+        "vi": "Exeter từ chối giờ mới nhiều năm, nơi khác thì để cả hai giờ."
+       }
+      },
+      {
+       "id": "updraft-1-p2-q06",
+       "type": "HEADING",
+       "prompt": "Paragraph F",
+       "options": [
+        "Why passengers preferred the coach",
+        "Sending the hour along a wire",
+        "A law that confirmed existing practice",
+        "A worldwide system with exceptions",
+        "Acting before the state could",
+        "A better method of finding longitude",
+        "A danger as well as a nuisance",
+        "When small differences did no harm",
+        "Businesses take the first step",
+        "The high price of accurate watches",
+        "Places that were slow to give in"
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "The new act did not so much change the behaviour of the public as describe it.",
+       "explain": {
+        "en": "The law of 1880 only made official what people were already doing.",
+        "vi": "Luật năm 1880 chỉ công nhận điều người dân vốn đã làm."
+       }
+      },
+      {
+       "id": "updraft-1-p2-q07",
+       "type": "HEADING",
+       "prompt": "Paragraph G",
+       "options": [
+        "Why passengers preferred the coach",
+        "Sending the hour along a wire",
+        "A law that confirmed existing practice",
+        "A worldwide system with exceptions",
+        "Acting before the state could",
+        "A better method of finding longitude",
+        "A danger as well as a nuisance",
+        "When small differences did no harm",
+        "Businesses take the first step",
+        "The high price of accurate watches",
+        "Places that were slow to give in"
+       ],
+       "answers": [
+        "E"
+       ],
+       "evidence": "the companies had begun to fear that Washington would impose a scheme less convenient than one they could design themselves",
+       "explain": {
+        "en": "American companies designed zones themselves so that the government would not do it for them.",
+        "vi": "Các công ty Mỹ tự đặt múi giờ để chính phủ không áp đặt thay họ."
+       }
+      },
+      {
+       "id": "updraft-1-p2-q08",
+       "type": "HEADING",
+       "prompt": "Paragraph H",
+       "options": [
+        "Why passengers preferred the coach",
+        "Sending the hour along a wire",
+        "A law that confirmed existing practice",
+        "A worldwide system with exceptions",
+        "Acting before the state could",
+        "A better method of finding longitude",
+        "A danger as well as a nuisance",
+        "When small differences did no harm",
+        "Businesses take the first step",
+        "The high price of accurate watches",
+        "Places that were slow to give in"
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "The map of world time is therefore neither natural nor entirely logical.",
+       "explain": {
+        "en": "Most nations adopted hourly zones, but India, Nepal and China show the irregularities.",
+        "vi": "Phần lớn các nước theo múi giờ chẵn, nhưng Ấn Độ, Nepal, Trung Quốc là ngoại lệ."
+       }
+      },
+      {
+       "id": "updraft-1-p2-q09",
+       "type": "CHOICE",
+       "prompt": "Why did travellers by coach pay little attention to differences in local time?",
+       "options": [
+        "Their journeys were too slow for it to matter.",
+        "Most towns already used London time.",
+        "The driver set their watches right at every single stop.",
+        "Their watches were not accurate enough."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "nothing travelled fast enough for the difference to matter",
+       "explain": {
+        "en": "At that speed a change of a few minutes on arrival was unimportant.",
+        "vi": "Đi chậm như vậy nên lệch vài phút khi đến nơi không quan trọng."
+       }
+      },
+      {
+       "id": "updraft-1-p2-q10",
+       "type": "CHOICE",
+       "prompt": "What did the British railway companies do about towns that kept local time?",
+       "options": [
+        "They refused to stop their trains there.",
+        "They asked the courts for help.",
+        "They allowed them to make their own choice.",
+        "They paid each town to put up a new public clock."
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "They simply kept their own clocks and left everyone else to decide.",
+       "explain": {
+        "en": "The companies claimed no power over the towns and left them to decide.",
+        "vi": "Các công ty không đòi quyền gì với các thị trấn mà để họ tự quyết."
+       }
+      },
+      {
+       "id": "updraft-1-p2-q11",
+       "type": "CHOICE",
+       "prompt": "Why does the writer mention clocks with two minute hands?",
+       "options": [
+        "To prove that older clocks were often unreliable",
+        "To suggest that Oxford was the first to change",
+        "To explain how signals arrived from Greenwich",
+        "To show how some places tried to satisfy both sides"
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "Other places looked for a way to please both sides.",
+       "explain": {
+        "en": "The double clocks are an example of a way \"to please both sides\".",
+        "vi": "Đồng hồ hai kim phút là ví dụ về cách làm vừa lòng cả hai bên."
+       }
+      },
+      {
+       "id": "updraft-1-p2-q12",
+       "type": "CHOICE",
+       "prompt": "What happened in many North American towns on 18 November 1883?",
+       "options": [
+        "Telegraph lines failed.",
+        "Midday came twice.",
+        "A new law took effect.",
+        "Trains stopped for an hour."
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "In many towns the hands were moved back, so noon struck twice.",
+       "explain": {
+        "en": "The clocks were moved back, so they reached noon a second time. The law came only in 1918.",
+        "vi": "Kim đồng hồ được vặn lùi nên đến giữa trưa lần thứ hai. Luật mãi 1918 mới có."
+       }
+      },
+      {
+       "id": "updraft-1-p2-q13",
+       "type": "CHOICE",
+       "prompt": "How does the writer describe the present system of time zones?",
+       "options": [
+        "As a natural result of the movement of the sun",
+        "As a practical agreement and not a perfect design",
+        "As a plan that was forced on the smaller countries of the world",
+        "As a mistake that should have been corrected"
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "It is a bargain, and it was begun by companies that wanted their trains to meet.",
+       "explain": {
+        "en": "A bargain is an agreement; the writer also says it is neither natural nor entirely logical.",
+        "vi": "\"Bargain\" là sự thỏa thuận; tác giả còn nói nó không tự nhiên cũng không hoàn toàn hợp lý."
+       }
+      }
+     ]
+    },
+    {
+     "id": "why-we-forget",
+     "title": "Why We Forget",
+     "source": "mind",
+     "paragraphs": [
+      "In the early 1880s the German psychologist Hermann Ebbinghaus carried out a task for which few people would volunteer. He assembled about 2,300 meaningless syllables, each made of a vowel between two consonants, arranged them in rows and learned the rows by heart, speaking in time with a metronome. After a pause of anything from twenty minutes to a month he learned the same rows again and noted how much less time the second attempt required. The time saved was his measure of what had survived. The method was ingenious, because it could detect a trace of learning even when he was no longer able to recite a single line.",
+      "The results formed a curve that is now printed in almost every textbook of psychology. The fall was steep at first: after one hour, relearning saved less than half of the original time. Then the curve flattened. About a third of the saving remained after a day, and about a fifth after a month. There was a fair objection to all this, since his only subject was himself. In 2015, however, two researchers in Amsterdam published a repetition of the experiment, in which one volunteer spent seventy hours learning and relearning lists, and the curve came out much the same.",
+      "What the curve does not explain is why the loss occurs. The simplest idea is that memories fade with time, like a photograph left in sunlight. Yet time alone cannot be the whole story. In 1924 two American psychologists, John Jenkins and Karl Dallenbach, compared what people remembered after equal periods of sleep and of ordinary waking life. Far more survived the hours of sleep. If the passing of time were enough to destroy memories, the two periods ought to have done equal damage. The authors took the view that old material is driven out by the new experiences of the day.",
+      "Psychologists call this interference, and it operates in both directions. A new telephone number makes the previous one harder to recall, but an old password can also slip out when the new one is wanted. The more closely two memories resemble each other, the more they compete. Laboratory studies show that when the kind of material changes, for instance from one category of words to another, performance promptly recovers. It may follow that a student who has two similar subjects to revise would be wise to separate them with something quite different.",
+      "A third explanation is that much of what seems lost has only been mislaid. Nearly everyone knows the sensation of having a word on the tip of the tongue. When psychologists produced this state in the laboratory in the 1960s, people who could not supply the word were often able to give its first letter or its number of syllables. The memory was evidently still there. What they lacked was a cue that would lead them to it. The same thing happens outside the laboratory when a smell, a tune or a return to a childhood street brings back scenes that had not come to mind for years.",
+      "Perhaps the most useful discovery concerns practice. In a study published in 2006, Henry Roediger and Jeffrey Karpicke asked some students to read a passage again and again, and others to read it and then write down, several times, whatever they could remember. When both groups were examined after five minutes, those who had reread the text were slightly ahead, with 81 per cent against 75. A week later the order had been reversed, and by a wide margin: those who had tested themselves recalled 61 per cent, the others only 40. Rereading produces a comfortable feeling of mastery that does not last. The effort of recall is less pleasant, but it is the effort that strengthens the memory.",
+      "It would be a mistake, then, to regard forgetting simply as a defect. A mind that kept every shopping list and every parking place with equal clarity would have trouble finding the one that matters today. By letting go of what is never used, memory stays up to date. The line that Ebbinghaus drew so patiently may show not the failure of a machine, but the price of keeping it fit for use."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "assemble",
+       "meaning_vi": "tập hợp",
+       "sentence": "He assembled about 2,300 meaningless syllables, each made of a vowel between two consonants, arranged them in rows and learned the rows by heart, speaking in time with a metronome."
+      },
+      {
+       "kind": "WORD",
+       "text": "ingenious",
+       "meaning_vi": "khéo léo, tài tình",
+       "sentence": "The method was ingenious, because it could detect a trace of learning even when he was no longer able to recite a single line."
+      },
+      {
+       "kind": "WORD",
+       "text": "detect",
+       "meaning_vi": "phát hiện",
+       "sentence": "The method was ingenious, because it could detect a trace of learning even when he was no longer able to recite a single line."
+      },
+      {
+       "kind": "WORD",
+       "text": "steep",
+       "meaning_vi": "dốc",
+       "sentence": "The fall was steep at first: after one hour, relearning saved less than half of the original time."
+      },
+      {
+       "kind": "WORD",
+       "text": "objection",
+       "meaning_vi": "ý phản đối",
+       "sentence": "There was a fair objection to all this, since his only subject was himself."
+      },
+      {
+       "kind": "WORD",
+       "text": "fade",
+       "meaning_vi": "phai dần",
+       "sentence": "The simplest idea is that memories fade with time, like a photograph left in sunlight."
+      },
+      {
+       "kind": "WORD",
+       "text": "resemble",
+       "meaning_vi": "giống",
+       "sentence": "The more closely two memories resemble each other, the more they compete."
+      },
+      {
+       "kind": "WORD",
+       "text": "compete",
+       "meaning_vi": "cạnh tranh",
+       "sentence": "The more closely two memories resemble each other, the more they compete."
+      },
+      {
+       "kind": "WORD",
+       "text": "promptly",
+       "meaning_vi": "ngay lập tức",
+       "sentence": "Laboratory studies show that when the kind of material changes, for instance from one category of words to another, performance promptly recovers."
+      },
+      {
+       "kind": "WORD",
+       "text": "mislay",
+       "meaning_vi": "để thất lạc",
+       "sentence": "A third explanation is that much of what seems lost has only been mislaid."
+      },
+      {
+       "kind": "WORD",
+       "text": "evidently",
+       "meaning_vi": "rõ ràng là",
+       "sentence": "The memory was evidently still there."
+      },
+      {
+       "kind": "WORD",
+       "text": "mastery",
+       "meaning_vi": "sự thành thạo",
+       "sentence": "Rereading produces a comfortable feeling of mastery that does not last."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "learn by heart",
+       "meaning_vi": "học thuộc lòng",
+       "sentence": "He assembled about 2,300 meaningless syllables, each made of a vowel between two consonants, arranged them in rows and learned the rows by heart, speaking in time with a metronome."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "come out much the same",
+       "meaning_vi": "cho kết quả gần như nhau",
+       "sentence": "In 2015, however, two researchers in Amsterdam published a repetition of the experiment, in which one volunteer spent seventy hours learning and relearning lists, and the curve came out much the same."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "the whole story",
+       "meaning_vi": "toàn bộ sự việc",
+       "sentence": "Yet time alone cannot be the whole story."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "on the tip of the tongue",
+       "meaning_vi": "sắp nhớ ra mà chưa nói được",
+       "sentence": "Nearly everyone knows the sensation of having a word on the tip of the tongue."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "come to mind",
+       "meaning_vi": "hiện ra trong đầu",
+       "sentence": "The same thing happens outside the laboratory when a smell, a tune or a return to a childhood street brings back scenes that had not come to mind for years."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "let go of",
+       "meaning_vi": "buông bỏ",
+       "sentence": "By letting go of what is never used, memory stays up to date."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "If + past, ... ought to have + past participle",
+       "meaning_vi": "giả định trái thực tế để bác bỏ một ý",
+       "sentence": "If the passing of time were enough to destroy memories, the two periods ought to have done equal damage."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "no longer + adjective",
+       "meaning_vi": "không còn ... nữa",
+       "sentence": "The method was ingenious, because it could detect a trace of learning even when he was no longer able to recite a single line."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "less + adjective, but it is ... that ...",
+       "meaning_vi": "câu chẻ để nhấn mạnh chủ ngữ",
+       "sentence": "The effort of recall is less pleasant, but it is the effort that strengthens the memory."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-1-p3-q01",
+       "type": "TFNG",
+       "prompt": "The method Ebbinghaus used could reveal learning that he was unable to demonstrate by reciting.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "it could detect a trace of learning even when he was no longer able to recite a single line",
+       "explain": {
+        "en": "The method detected a trace of learning even when he could recite nothing.",
+        "vi": "Phương pháp phát hiện được dấu vết của việc học ngay cả khi ông không đọc lại được dòng nào."
+       }
+      },
+      {
+       "id": "updraft-1-p3-q02",
+       "type": "TFNG",
+       "prompt": "Ebbinghaus tested his ideas on a large group of volunteers.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "his only subject was himself",
+       "explain": {
+        "en": "He was the only subject of his own experiment.",
+        "vi": "Ông là người duy nhất được thử nghiệm."
+       }
+      },
+      {
+       "id": "updraft-1-p3-q03",
+       "type": "TFNG",
+       "prompt": "The volunteer in Amsterdam had taken part in similar studies before.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "We learn how many hours the volunteer worked, but nothing about earlier studies.",
+        "vi": "Bài cho biết người tình nguyện học bao nhiêu giờ, không nói gì về các nghiên cứu trước đó."
+       }
+      },
+      {
+       "id": "updraft-1-p3-q04",
+       "type": "TFNG",
+       "prompt": "Jenkins and Dallenbach found that sleeping and waking had the same effect on memory.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "Far more survived the hours of sleep.",
+       "explain": {
+        "en": "People remembered far more after sleep than after the same time awake.",
+        "vi": "Người ta nhớ được nhiều hơn hẳn sau khi ngủ so với khi thức cùng thời gian."
+       }
+      },
+      {
+       "id": "updraft-1-p3-q05",
+       "type": "TFNG",
+       "prompt": "Memories that are alike interfere with each other more than memories that are different.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "The more closely two memories resemble each other, the more they compete.",
+       "explain": {
+        "en": "\"Resemble\" means \"be alike\", and \"compete\" describes the interference.",
+        "vi": "\"Resemble\" là giống nhau, còn \"compete\" chỉ sự cản trở lẫn nhau."
+       }
+      },
+      {
+       "id": "updraft-1-p3-q06",
+       "type": "TFNG",
+       "prompt": "This temporary failure to produce a word is more common among older people.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The passage says that nearly everyone knows the sensation and does not compare age groups.",
+        "vi": "Bài chỉ nói gần như ai cũng từng bị như vậy, không so sánh các lứa tuổi."
+       }
+      },
+      {
+       "id": "updraft-1-p3-q07",
+       "type": "CHOICE",
+       "prompt": "What did the curve drawn by Ebbinghaus show?",
+       "options": [
+        "The loss began only after the first day.",
+        "Nothing at all was left after a month.",
+        "Most of the loss took place soon after learning.",
+        "About the same amount was lost on each day that followed."
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "The fall was steep at first",
+       "explain": {
+        "en": "A steep fall at first means that most was lost early; later the curve flattened.",
+        "vi": "Đường cong dốc lúc đầu nghĩa là phần lớn bị mất sớm, về sau mới thoải dần."
+       }
+      },
+      {
+       "id": "updraft-1-p3-q08",
+       "type": "CHOICE",
+       "prompt": "The laboratory study of the 1960s is mentioned to show that",
+       "options": [
+        "a memory may exist although it cannot be reached.",
+        "people like to guess when they have forgotten.",
+        "long words are harder to remember than short ones.",
+        "words are stored in the order of the alphabet."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "The memory was evidently still there.",
+       "explain": {
+        "en": "People knew the first letter or the number of syllables, so the memory was still there.",
+        "vi": "Người ta biết chữ cái đầu hoặc số âm tiết, vậy ký ức vẫn còn đó."
+       }
+      },
+      {
+       "id": "updraft-1-p3-q09",
+       "type": "CHOICE",
+       "prompt": "What does the writer say about reading a text again and again?",
+       "options": [
+        "It works better than testing after one week.",
+        "It is useful only for passages that are short.",
+        "It requires more effort than recalling the text.",
+        "It gives a false impression of lasting knowledge."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "Rereading produces a comfortable feeling of mastery that does not last.",
+       "explain": {
+        "en": "The feeling of mastery is comfortable but does not last.",
+        "vi": "Cảm giác nắm vững bài thì dễ chịu nhưng không kéo dài."
+       }
+      },
+      {
+       "id": "updraft-1-p3-q10",
+       "type": "CHOICE",
+       "prompt": "What is the main idea of the final paragraph?",
+       "options": [
+        "Good methods can prevent all forgetting.",
+        "Modern life makes people forget too much.",
+        "Forgetting helps to keep memory useful.",
+        "The mind works in the same way as a machine."
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "By letting go of what is never used, memory stays up to date.",
+       "explain": {
+        "en": "Losing what is never used keeps memory up to date, so forgetting is not simply a defect.",
+        "vi": "Bỏ đi thứ không dùng đến giúp trí nhớ luôn cập nhật, nên quên không chỉ là khiếm khuyết."
+       }
+      },
+      {
+       "id": "updraft-1-p3-q11",
+       "type": "COMPLETION",
+       "prompt": "Ebbinghaus used a ____ to keep a regular pace while he was learning.",
+       "options": [],
+       "answers": [
+        "metronome"
+       ],
+       "evidence": "speaking in time with a metronome",
+       "explain": {
+        "en": "He spoke \"in time with a metronome\", which means at its regular pace.",
+        "vi": "Ông đọc theo nhịp đều của máy đánh nhịp (\"in time with a metronome\")."
+       }
+      },
+      {
+       "id": "updraft-1-p3-q12",
+       "type": "COMPLETION",
+       "prompt": "According to the study of 1924, earlier learning is pushed out by the ____ that people have while they are awake.",
+       "options": [],
+       "answers": [
+        "new experiences",
+        "experiences"
+       ],
+       "evidence": "old material is driven out by the new experiences of the day",
+       "explain": {
+        "en": "\"Driven out\" has the same meaning as \"pushed out\"; the cause is new experiences.",
+        "vi": "\"Driven out\" cùng nghĩa với \"pushed out\"; nguyên nhân là những trải nghiệm mới."
+       }
+      },
+      {
+       "id": "updraft-1-p3-q13",
+       "type": "COMPLETION",
+       "prompt": "People who cannot find a word may need a ____ to guide them to it.",
+       "options": [],
+       "answers": [
+        "cue"
+       ],
+       "evidence": "What they lacked was a cue that would lead them to it.",
+       "explain": {
+        "en": "\"Lead them to it\" matches \"guide them to it\"; what they need is a cue.",
+        "vi": "\"Lead them to it\" ứng với \"guide them to it\"; thứ họ cần là một gợi ý."
+       }
+      },
+      {
+       "id": "updraft-1-p3-q14",
+       "type": "COMPLETION",
+       "prompt": "In the 2006 study, rereading gave better results only when students were examined after ____.",
+       "options": [],
+       "answers": [
+        "five minutes"
+       ],
+       "evidence": "When both groups were examined after five minutes, those who had reread the text were slightly ahead",
+       "explain": {
+        "en": "The readers were ahead after five minutes; a week later the order was reversed.",
+        "vi": "Nhóm đọc lại hơn điểm sau năm phút; một tuần sau thì thứ tự đảo ngược."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "updraft-2",
+   "revision": 1,
+   "title": "Reading test 2",
+   "passages": [
+    {
+     "id": "between-the-tides",
+     "title": "The Forest Between the Tides",
+     "source": "nature",
+     "paragraphs": [
+      "On many tropical coasts the boundary between land and sea is not a line but a forest. Mangroves are trees and shrubs that live where the tide covers the ground, in most places twice a day. About eighty species are known. Because they cannot stand freezing temperatures, they grow only in the warmer parts of the world, yet within those limits they are widespread. More than a hundred countries have some, and Indonesia alone has a larger area than any other nation.",
+      "Such places would kill most plants. Salt water draws moisture out of ordinary roots, and waterlogged mud contains hardly any oxygen. Mangroves have answers to both problems, although they do not all use the same ones. Some species keep out most of the salt as water enters their roots. Others let it in and get rid of it through their leaves. To obtain air, many send up thin roots that stand above the mud like pencils, while others are supported by curved roots that make the trees look as if they were standing on stilts. In one group of species the breathing roots are no taller than a school ruler; in another they may reach more than a metre.",
+      "The same tangle of roots protects the land behind it. A wave that enters the forest has to push its way around thousands of obstacles, and it loses some of its energy at each of them. A review of the evidence, published in 2012, concluded that a belt of mangroves one hundred metres wide can lower the height of waves by anything from 13 to 66 per cent. The figure varies so much because everything depends on the depth of the water and on the kind, age and density of the trees. The greatest change is found close to the outer edge, where the sea meets the first trees. In shallow water the roots do most of the work. When the sea is higher, waves may pass over the roots, but then the lower branches take their place.",
+      "The authors were careful not to promise too much. Most of the measurements they examined had been made in small waves, less than 70 centimetres high, because few scientists care to stand in a swamp during a cyclone and few instruments survive one. An ordinary wave passes in seconds, while the high water that a cyclone drives ashore may remain for a day or more. Tsunamis and storm surges are different from everyday waves, and trees alone cannot be relied on to stop them. The forest is better seen as one part of a system that also includes warnings, sensible planning and, in some places, walls.",
+      "Roots do more than break waves. They slow the movement of the tide, and slow water drops the fine material it carries, so the muddy floor is gradually built up. Where enough sediment arrives, the ground can rise as fast as the sea does, which is something that no concrete wall can manage. The shelter among the roots attracts young fish, and the fish support families along the shore, who may also take timber, honey and medicinal plants from the forest.",
+      "In spite of all this, mangroves have been cleared for decades, often to make room for shrimp ponds, farms or harbours. Alarmed by the losses, governments and charities have paid for replanting, and photographs of cheerful volunteers pushing young trees into the mud are easy to find. The results are often disappointing. In many projects a single species is planted in straight rows, on ground chosen because it is empty and not because mangroves ever grew there. The site may be under water for too many hours a day, or too salty, and after a few years little is left.",
+      "A different method begins with a question: why is the forest missing? If an old bank or road has cut off the tide, opening it again may be the only work required. Floating seedlings then arrive by themselves, take root at the level that suits them, and in time produce a mixed forest without a single planting ceremony. Planting is kept in reserve for coasts that no seedlings can reach. The lesson may be unwelcome to those who enjoy planting trees. What a damaged coast often needs is a person who understands how water moves, a machine to dig one or two channels, and then a great deal of patience."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "boundary",
+       "meaning_vi": "ranh giới",
+       "sentence": "On many tropical coasts the boundary between land and sea is not a line but a forest."
+      },
+      {
+       "kind": "WORD",
+       "text": "widespread",
+       "meaning_vi": "phân bố rộng",
+       "sentence": "Because they cannot stand freezing temperatures, they grow only in the warmer parts of the world, yet within those limits they are widespread."
+      },
+      {
+       "kind": "WORD",
+       "text": "waterlogged",
+       "meaning_vi": "ngập úng",
+       "sentence": "Salt water draws moisture out of ordinary roots, and waterlogged mud contains hardly any oxygen."
+      },
+      {
+       "kind": "WORD",
+       "text": "tangle",
+       "meaning_vi": "mớ rối",
+       "sentence": "The same tangle of roots protects the land behind it."
+      },
+      {
+       "kind": "WORD",
+       "text": "obstacle",
+       "meaning_vi": "chướng ngại vật",
+       "sentence": "A wave that enters the forest has to push its way around thousands of obstacles, and it loses some of its energy at each of them."
+      },
+      {
+       "kind": "WORD",
+       "text": "density",
+       "meaning_vi": "mật độ",
+       "sentence": "The figure varies so much because everything depends on the depth of the water and on the kind, age and density of the trees."
+      },
+      {
+       "kind": "WORD",
+       "text": "shallow",
+       "meaning_vi": "nông",
+       "sentence": "In shallow water the roots do most of the work."
+      },
+      {
+       "kind": "WORD",
+       "text": "instrument",
+       "meaning_vi": "dụng cụ đo",
+       "sentence": "Most of the measurements they examined had been made in small waves, less than 70 centimetres high, because few scientists care to stand in a swamp during a cyclone and few instruments survive one."
+      },
+      {
+       "kind": "WORD",
+       "text": "gradually",
+       "meaning_vi": "dần dần",
+       "sentence": "They slow the movement of the tide, and slow water drops the fine material it carries, so the muddy floor is gradually built up."
+      },
+      {
+       "kind": "WORD",
+       "text": "sediment",
+       "meaning_vi": "trầm tích, phù sa",
+       "sentence": "Where enough sediment arrives, the ground can rise as fast as the sea does, which is something that no concrete wall can manage."
+      },
+      {
+       "kind": "WORD",
+       "text": "charity",
+       "meaning_vi": "tổ chức từ thiện",
+       "sentence": "Alarmed by the losses, governments and charities have paid for replanting, and photographs of cheerful volunteers pushing young trees into the mud are easy to find."
+      },
+      {
+       "kind": "WORD",
+       "text": "patience",
+       "meaning_vi": "sự kiên nhẫn",
+       "sentence": "What a damaged coast often needs is a person who understands how water moves, a machine to dig one or two channels, and then a great deal of patience."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "get rid of",
+       "meaning_vi": "loại bỏ",
+       "sentence": "Others let it in and get rid of it through their leaves."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "push its way around",
+       "meaning_vi": "len lách qua",
+       "sentence": "A wave that enters the forest has to push its way around thousands of obstacles, and it loses some of its energy at each of them."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "make room for",
+       "meaning_vi": "dành chỗ cho",
+       "sentence": "In spite of all this, mangroves have been cleared for decades, often to make room for shrimp ponds, farms or harbours."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "in spite of",
+       "meaning_vi": "mặc dù",
+       "sentence": "In spite of all this, mangroves have been cleared for decades, often to make room for shrimp ponds, farms or harbours."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "cut off",
+       "meaning_vi": "chặn, cắt đứt",
+       "sentence": "If an old bank or road has cut off the tide, opening it again may be the only work required."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "keep in reserve",
+       "meaning_vi": "để dành khi cần",
+       "sentence": "Planting is kept in reserve for coasts that no seedlings can reach."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "as if + were",
+       "meaning_vi": "như thể, so sánh không có thật",
+       "sentence": "To obtain air, many send up thin roots that stand above the mud like pencils, while others are supported by curved roots that make the trees look as if they were standing on stilts."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "not because ..., but/and because ...",
+       "meaning_vi": "nêu lý do thật và bác bỏ lý do khác",
+       "sentence": "In many projects a single species is planted in straight rows, on ground chosen because it is empty and not because mangroves ever grew there."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "What + S + V + is ...",
+       "meaning_vi": "mệnh đề \"what\" làm chủ ngữ để nhấn mạnh",
+       "sentence": "What a damaged coast often needs is a person who understands how water moves, a machine to dig one or two channels, and then a great deal of patience."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-2-p1-q01",
+       "type": "TFNG",
+       "prompt": "Low temperatures limit the regions in which mangroves can grow.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "Because they cannot stand freezing temperatures, they grow only in the warmer parts of the world",
+       "explain": {
+        "en": "Mangroves cannot stand freezing, so cold regions are closed to them.",
+        "vi": "Cây ngập mặn không chịu được băng giá nên không mọc được ở vùng lạnh."
+       }
+      },
+      {
+       "id": "updraft-2-p1-q02",
+       "type": "TFNG",
+       "prompt": "All mangroves deal with salt in the same way.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "Mangroves have answers to both problems, although they do not all use the same ones.",
+       "explain": {
+        "en": "Some species keep salt out; others let it in and release it through their leaves.",
+        "vi": "Có loài ngăn muối ở rễ, có loài cho muối vào rồi thải qua lá."
+       }
+      },
+      {
+       "id": "updraft-2-p1-q03",
+       "type": "TFNG",
+       "prompt": "Indonesia spends more on protecting its mangroves than other countries do.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The passage says Indonesia has the largest area but does not mention spending.",
+        "vi": "Bài nói Indonesia có diện tích lớn nhất, không nói đến tiền bảo vệ."
+       }
+      },
+      {
+       "id": "updraft-2-p1-q04",
+       "type": "TFNG",
+       "prompt": "The review of 2012 was based mainly on measurements made in severe storms.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "Most of the measurements they examined had been made in small waves, less than 70 centimetres high",
+       "explain": {
+        "en": "Most measurements came from small waves, because work in a cyclone is so difficult.",
+        "vi": "Phần lớn số đo lấy từ sóng nhỏ, vì rất khó đo đạc trong bão."
+       }
+      },
+      {
+       "id": "updraft-2-p1-q05",
+       "type": "TFNG",
+       "prompt": "The ground in a mangrove forest is sometimes able to keep up with a rising sea.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "Where enough sediment arrives, the ground can rise as fast as the sea does",
+       "explain": {
+        "en": "With enough sediment the ground rises as fast as the sea.",
+        "vi": "Nếu có đủ phù sa, nền đất dâng nhanh bằng mực nước biển."
+       }
+      },
+      {
+       "id": "updraft-2-p1-q06",
+       "type": "CHOICE",
+       "prompt": "Why does the figure for the reduction in wave height vary so widely?",
+       "options": [
+        "The authors relied on measurements made long ago.",
+        "Waves are higher in some countries.",
+        "Some forests are wider than others.",
+        "It depends on the water and on the trees."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "everything depends on the depth of the water and on the kind, age and density of the trees",
+       "explain": {
+        "en": "The depth of the water and the kind, age and density of the trees all change the result. The width was the same: one hundred metres.",
+        "vi": "Độ sâu của nước và loại, tuổi, mật độ cây đều làm thay đổi kết quả. Bề rộng thì như nhau: một trăm mét."
+       }
+      },
+      {
+       "id": "updraft-2-p1-q07",
+       "type": "CHOICE",
+       "prompt": "What is wrong with many replanting projects?",
+       "options": [
+        "The young trees are put in unsuitable places.",
+        "Too many species are planted together.",
+        "The volunteers leave before the work has been completed.",
+        "The young trees are sold to local people."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "on ground chosen because it is empty and not because mangroves ever grew there",
+       "explain": {
+        "en": "The ground is chosen because it is empty; it may be too wet or too salty for the trees.",
+        "vi": "Người ta chọn đất chỉ vì nó trống; chỗ đó có thể ngập quá lâu hoặc quá mặn."
+       }
+      },
+      {
+       "id": "updraft-2-p1-q08",
+       "type": "CHOICE",
+       "prompt": "What does the writer suggest in the final paragraph?",
+       "options": [
+        "Planting ceremonies attract useful attention.",
+        "Restoring the flow of water may be enough.",
+        "Mixed forests need more care than others.",
+        "New roads should be built closer to the coast."
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "If an old bank or road has cut off the tide, opening it again may be the only work required.",
+       "explain": {
+        "en": "Once the tide returns, seedlings may come back without planting.",
+        "vi": "Khi thủy triều vào lại được, cây con có thể tự trở lại mà không cần trồng."
+       }
+      },
+      {
+       "id": "updraft-2-p1-q09",
+       "type": "COMPLETION",
+       "prompt": "Plants find it hard to live in the mud of these forests because there is so little ____ in it.",
+       "options": [],
+       "answers": [
+        "oxygen"
+       ],
+       "evidence": "waterlogged mud contains hardly any oxygen",
+       "explain": {
+        "en": "\"Hardly any\" means \"very little\".",
+        "vi": "\"Hardly any\" nghĩa là hầu như không có."
+       }
+      },
+      {
+       "id": "updraft-2-p1-q10",
+       "type": "COMPLETION",
+       "prompt": "When the water is deep, waves are weakened by the ____ of the trees rather than by the roots.",
+       "options": [],
+       "answers": [
+        "lower branches",
+        "branches"
+       ],
+       "evidence": "waves may pass over the roots, but then the lower branches take their place",
+       "explain": {
+        "en": "The lower branches \"take the place\" of the roots, which means they do the same job.",
+        "vi": "Cành thấp \"thế chỗ\" cho rễ, tức là làm cùng nhiệm vụ."
+       }
+      },
+      {
+       "id": "updraft-2-p1-q11",
+       "type": "COMPLETION",
+       "prompt": "The writer warns that a forest by itself will not stop tsunamis or ____.",
+       "options": [],
+       "answers": [
+        "storm surges"
+       ],
+       "evidence": "Tsunamis and storm surges are different from everyday waves, and trees alone cannot be relied on to stop them.",
+       "explain": {
+        "en": "\"Trees alone\" matches \"a forest by itself\".",
+        "vi": "\"Trees alone\" ứng với \"a forest by itself\"."
+       }
+      },
+      {
+       "id": "updraft-2-p1-q12",
+       "type": "COMPLETION",
+       "prompt": "One reason for cutting down mangroves has been the construction of ____.",
+       "options": [],
+       "answers": [
+        "shrimp ponds",
+        "harbours",
+        "farms"
+       ],
+       "evidence": "often to make room for shrimp ponds, farms or harbours",
+       "explain": {
+        "en": "The passage names shrimp ponds, farms and harbours as things that took the place of the forest.",
+        "vi": "Bài nêu đầm nuôi tôm, trang trại và bến cảng là những thứ thay chỗ cho rừng."
+       }
+      },
+      {
+       "id": "updraft-2-p1-q13",
+       "type": "COMPLETION",
+       "prompt": "If the tide can enter again, ____ may be carried in and start to grow without human help.",
+       "options": [],
+       "answers": [
+        "floating seedlings",
+        "seedlings"
+       ],
+       "evidence": "Floating seedlings then arrive by themselves, take root at the level that suits them",
+       "explain": {
+        "en": "\"By themselves\" means \"without human help\".",
+        "vi": "\"By themselves\" nghĩa là tự chúng, không cần người giúp."
+       }
+      }
+     ]
+    },
+    {
+     "id": "box-docks",
+     "title": "The Box That Emptied the Docks",
+     "source": "work",
+     "paragraphs": [
+      "Until the 1950s a cargo ship was loaded much as it had been for centuries. Sacks of coffee, barrels of oil and bales of cotton arrived on the quay, were lifted aboard a few at a time and were packed into the hold by gangs of dockers. Filling a ship could take several days, and emptying it as long again. Goods were dropped, soaked or stolen on the way, and everyone who sent them by sea paid for the delay and the damage.",
+      "The man who put an end to this was not a sailor. Malcom McLean drove a lorry for his own small transport company in North Carolina. In 1937, according to the story he often told, he spent hours on the waterfront near New York, unable to leave until his load of cotton had been taken aboard bale by bale. It struck him that it would be far simpler to lift the whole body of the lorry on to the deck. He had no means of doing so. The thought stayed with him for almost twenty years, while his company grew into one of the largest of its kind.",
+      "By the middle of the 1950s he was ready to act on it. He sold the successful transport company for 25 million dollars, borrowed another 22 million and went into shipping, a trade he hardly knew. With the money he bought, among other things, two oil tankers left over from the Second World War, and had them rebuilt so that metal boxes could be carried above the tanks. If the experiment had failed, he would have lost everything he had built up since his youth.",
+      "On 26 April 1956 one of the tankers, renamed the Ideal X, left Newark for Houston with 58 boxes on board. A crane had put one in place every seven minutes, and the entire job had been finished in less than eight hours. A hundred guests had been invited to admire the sight. Not all those present did so. An official of the dockers' union, asked for his opinion of the new ship, replied that he would like to sink it. He had understood at once what such speed would mean for his members.",
+      "A box that fits only the ships of its owner is of limited use. McLean's were 35 feet long, because that was the usual length of an American lorry at the time. Rival companies chose other sizes and other ways of fastening the corners, so one firm's cranes could not handle another firm's boxes. Shipping lines, railways and governments argued about the matter for years. In 1963 McLean's company gave up its rights to the design of its corner fittings so that others could use it, and by the end of the decade international standards had been agreed. His own 35-foot box, as it happened, was not among the approved sizes.",
+      "War then did what persuasion had not. In 1967 the government of the United States asked McLean's company to run a container service to South Vietnam, where an enormous army had to be supplied across the Pacific. Within two years this work was bringing in about 40 per cent of the company's income, and the military had seen for itself what the system could do. By then the ships were calling at other ports in Asia, too, and factories there had gained a cheap and regular route to American customers.",
+      "Along the waterfront the effects were severe. Containers required deep water, giant cranes and, above all, wide open spaces in which thousands of boxes could be stacked. The old docks in the middle of cities had narrow quays and warehouses instead. Trade left Manhattan for New Jersey, San Francisco for Oakland, and London for Felixstowe and Tilbury. A few crane drivers now did the work of a crowd, and the number of dockers fell sharply. In the port of London alone more than 15,000 had accepted payment to leave their jobs by the end of 1981.",
+      "Everybody else hardly noticed. Things that had been expensive to move became cheap to move, and it began to make sense to sew a shirt on one continent and sell it on another. Yet nobody looks at a steel box with admiration. It has no engine, and nothing about it moves except its doors. Its power lies entirely in an agreement: wherever it goes, a ship, a train or a lorry will be waiting that was built to take it."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "cargo",
+       "meaning_vi": "hàng hóa chở trên tàu",
+       "sentence": "Until the 1950s a cargo ship was loaded much as it had been for centuries."
+      },
+      {
+       "kind": "WORD",
+       "text": "quay",
+       "meaning_vi": "bến tàu",
+       "sentence": "Sacks of coffee, barrels of oil and bales of cotton arrived on the quay, were lifted aboard a few at a time and were packed into the hold by gangs of dockers."
+      },
+      {
+       "kind": "WORD",
+       "text": "delay",
+       "meaning_vi": "sự chậm trễ",
+       "sentence": "Goods were dropped, soaked or stolen on the way, and everyone who sent them by sea paid for the delay and the damage."
+      },
+      {
+       "kind": "WORD",
+       "text": "waterfront",
+       "meaning_vi": "khu bến cảng",
+       "sentence": "In 1937, according to the story he often told, he spent hours on the waterfront near New York, unable to leave until his load of cotton had been taken aboard bale by bale."
+      },
+      {
+       "kind": "WORD",
+       "text": "borrow",
+       "meaning_vi": "vay",
+       "sentence": "He sold the successful transport company for 25 million dollars, borrowed another 22 million and went into shipping, a trade he hardly knew."
+      },
+      {
+       "kind": "WORD",
+       "text": "entire",
+       "meaning_vi": "toàn bộ",
+       "sentence": "A crane had put one in place every seven minutes, and the entire job had been finished in less than eight hours."
+      },
+      {
+       "kind": "WORD",
+       "text": "admire",
+       "meaning_vi": "ngắm nhìn thán phục",
+       "sentence": "A hundred guests had been invited to admire the sight."
+      },
+      {
+       "kind": "WORD",
+       "text": "fasten",
+       "meaning_vi": "cài, buộc chặt",
+       "sentence": "Rival companies chose other sizes and other ways of fastening the corners, so one firm's cranes could not handle another firm's boxes."
+      },
+      {
+       "kind": "WORD",
+       "text": "persuasion",
+       "meaning_vi": "sự thuyết phục",
+       "sentence": "War then did what persuasion had not."
+      },
+      {
+       "kind": "WORD",
+       "text": "income",
+       "meaning_vi": "thu nhập",
+       "sentence": "Within two years this work was bringing in about 40 per cent of the company's income, and the military had seen for itself what the system could do."
+      },
+      {
+       "kind": "WORD",
+       "text": "severe",
+       "meaning_vi": "nặng nề",
+       "sentence": "Along the waterfront the effects were severe."
+      },
+      {
+       "kind": "WORD",
+       "text": "stack",
+       "meaning_vi": "xếp chồng",
+       "sentence": "Containers required deep water, giant cranes and, above all, wide open spaces in which thousands of boxes could be stacked."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "put an end to",
+       "meaning_vi": "chấm dứt",
+       "sentence": "The man who put an end to this was not a sailor."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "it struck him that",
+       "meaning_vi": "ông chợt nhận ra rằng",
+       "sentence": "It struck him that it would be far simpler to lift the whole body of the lorry on to the deck."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "act on (an idea)",
+       "meaning_vi": "làm theo (một ý tưởng)",
+       "sentence": "By the middle of the 1950s he was ready to act on it."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "be of limited use",
+       "meaning_vi": "ít hữu ích",
+       "sentence": "A box that fits only the ships of its owner is of limited use."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "above all",
+       "meaning_vi": "trên hết",
+       "sentence": "Containers required deep water, giant cranes and, above all, wide open spaces in which thousands of boxes could be stacked."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "make sense",
+       "meaning_vi": "hợp lý",
+       "sentence": "Things that had been expensive to move became cheap to move, and it began to make sense to sew a shirt on one continent and sell it on another."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "If + had + past participle, ... would have + past participle",
+       "meaning_vi": "giả định trái với quá khứ",
+       "sentence": "If the experiment had failed, he would have lost everything he had built up since his youth."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "have + object + past participle",
+       "meaning_vi": "nhờ hoặc thuê người khác làm việc gì",
+       "sentence": "With the money he bought, among other things, two oil tankers left over from the Second World War, and had them rebuilt so that metal boxes could be carried above the tanks."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "far + comparative",
+       "meaning_vi": "nhấn mạnh so sánh hơn",
+       "sentence": "It struck him that it would be far simpler to lift the whole body of the lorry on to the deck."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-2-p2-q01",
+       "type": "HEADING",
+       "prompt": "Paragraph A",
+       "options": [
+        "An idea that came from waiting",
+        "An attempt to keep foreign goods out",
+        "Old harbours decline and new ones grow",
+        "Why sailors preferred longer voyages",
+        "A quick start and an angry witness",
+        "A simple object with great influence",
+        "Leaving a safe business for a risky one",
+        "Slow work and frequent losses",
+        "How a military contract helped",
+        "The long search for a common design",
+        "The invention of a stronger metal"
+       ],
+       "answers": [
+        "H"
+       ],
+       "evidence": "Goods were dropped, soaked or stolen on the way",
+       "explain": {
+        "en": "The paragraph describes slow loading by hand and goods damaged or stolen.",
+        "vi": "Đoạn này tả việc bốc hàng bằng tay chậm chạp và hàng hóa hư hỏng, mất cắp."
+       }
+      },
+      {
+       "id": "updraft-2-p2-q02",
+       "type": "HEADING",
+       "prompt": "Paragraph B",
+       "options": [
+        "An idea that came from waiting",
+        "An attempt to keep foreign goods out",
+        "Old harbours decline and new ones grow",
+        "Why sailors preferred longer voyages",
+        "A quick start and an angry witness",
+        "A simple object with great influence",
+        "Leaving a safe business for a risky one",
+        "Slow work and frequent losses",
+        "How a military contract helped",
+        "The long search for a common design",
+        "The invention of a stronger metal"
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "It struck him that it would be far simpler to lift the whole body of the lorry on to the deck.",
+       "explain": {
+        "en": "McLean thought of the idea while he waited for hours on the waterfront.",
+        "vi": "McLean nảy ra ý tưởng khi phải chờ nhiều giờ ở bến cảng."
+       }
+      },
+      {
+       "id": "updraft-2-p2-q03",
+       "type": "HEADING",
+       "prompt": "Paragraph C",
+       "options": [
+        "An idea that came from waiting",
+        "An attempt to keep foreign goods out",
+        "Old harbours decline and new ones grow",
+        "Why sailors preferred longer voyages",
+        "A quick start and an angry witness",
+        "A simple object with great influence",
+        "Leaving a safe business for a risky one",
+        "Slow work and frequent losses",
+        "How a military contract helped",
+        "The long search for a common design",
+        "The invention of a stronger metal"
+       ],
+       "answers": [
+        "G"
+       ],
+       "evidence": "If the experiment had failed, he would have lost everything he had built up since his youth.",
+       "explain": {
+        "en": "He sold a successful company and borrowed money to enter a trade he hardly knew.",
+        "vi": "Ông bán công ty đang thành công và vay tiền để bước vào nghề ông hầu như không biết."
+       }
+      },
+      {
+       "id": "updraft-2-p2-q04",
+       "type": "HEADING",
+       "prompt": "Paragraph D",
+       "options": [
+        "An idea that came from waiting",
+        "An attempt to keep foreign goods out",
+        "Old harbours decline and new ones grow",
+        "Why sailors preferred longer voyages",
+        "A quick start and an angry witness",
+        "A simple object with great influence",
+        "Leaving a safe business for a risky one",
+        "Slow work and frequent losses",
+        "How a military contract helped",
+        "The long search for a common design",
+        "The invention of a stronger metal"
+       ],
+       "answers": [
+        "E"
+       ],
+       "evidence": "An official of the dockers' union, asked for his opinion of the new ship, replied that he would like to sink it.",
+       "explain": {
+        "en": "The ship was loaded in under eight hours, and a union official wanted to sink it.",
+        "vi": "Tàu được xếp hàng trong chưa đầy tám giờ, còn một cán bộ công đoàn muốn đánh chìm nó."
+       }
+      },
+      {
+       "id": "updraft-2-p2-q05",
+       "type": "HEADING",
+       "prompt": "Paragraph E",
+       "options": [
+        "An idea that came from waiting",
+        "An attempt to keep foreign goods out",
+        "Old harbours decline and new ones grow",
+        "Why sailors preferred longer voyages",
+        "A quick start and an angry witness",
+        "A simple object with great influence",
+        "Leaving a safe business for a risky one",
+        "Slow work and frequent losses",
+        "How a military contract helped",
+        "The long search for a common design",
+        "The invention of a stronger metal"
+       ],
+       "answers": [
+        "J"
+       ],
+       "evidence": "Shipping lines, railways and governments argued about the matter for years.",
+       "explain": {
+        "en": "Different sizes caused years of argument before standards were agreed.",
+        "vi": "Kích thước khác nhau gây tranh cãi nhiều năm rồi mới có tiêu chuẩn chung."
+       }
+      },
+      {
+       "id": "updraft-2-p2-q06",
+       "type": "HEADING",
+       "prompt": "Paragraph F",
+       "options": [
+        "An idea that came from waiting",
+        "An attempt to keep foreign goods out",
+        "Old harbours decline and new ones grow",
+        "Why sailors preferred longer voyages",
+        "A quick start and an angry witness",
+        "A simple object with great influence",
+        "Leaving a safe business for a risky one",
+        "Slow work and frequent losses",
+        "How a military contract helped",
+        "The long search for a common design",
+        "The invention of a stronger metal"
+       ],
+       "answers": [
+        "I"
+       ],
+       "evidence": "War then did what persuasion had not.",
+       "explain": {
+        "en": "Work for the army in Vietnam proved the system and opened routes from Asia.",
+        "vi": "Việc chở hàng cho quân đội ở Việt Nam chứng minh hệ thống và mở tuyến từ châu Á."
+       }
+      },
+      {
+       "id": "updraft-2-p2-q07",
+       "type": "HEADING",
+       "prompt": "Paragraph G",
+       "options": [
+        "An idea that came from waiting",
+        "An attempt to keep foreign goods out",
+        "Old harbours decline and new ones grow",
+        "Why sailors preferred longer voyages",
+        "A quick start and an angry witness",
+        "A simple object with great influence",
+        "Leaving a safe business for a risky one",
+        "Slow work and frequent losses",
+        "How a military contract helped",
+        "The long search for a common design",
+        "The invention of a stronger metal"
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "The old docks in the middle of cities had narrow quays and warehouses instead.",
+       "explain": {
+        "en": "Trade moved from old city docks to ports with more space, and dockers lost their jobs.",
+        "vi": "Hàng hóa rời các bến cũ trong thành phố sang cảng rộng hơn, thợ bốc vác mất việc."
+       }
+      },
+      {
+       "id": "updraft-2-p2-q08",
+       "type": "HEADING",
+       "prompt": "Paragraph H",
+       "options": [
+        "An idea that came from waiting",
+        "An attempt to keep foreign goods out",
+        "Old harbours decline and new ones grow",
+        "Why sailors preferred longer voyages",
+        "A quick start and an angry witness",
+        "A simple object with great influence",
+        "Leaving a safe business for a risky one",
+        "Slow work and frequent losses",
+        "How a military contract helped",
+        "The long search for a common design",
+        "The invention of a stronger metal"
+       ],
+       "answers": [
+        "F"
+       ],
+       "evidence": "Its power lies entirely in an agreement",
+       "explain": {
+        "en": "The box itself is plain, but it changed where things are made and sold.",
+        "vi": "Bản thân chiếc hộp rất đơn giản nhưng nó thay đổi nơi sản xuất và nơi bán hàng."
+       }
+      },
+      {
+       "id": "updraft-2-p2-q09",
+       "type": "CHOICE",
+       "prompt": "What did McLean realise on the waterfront in 1937?",
+       "options": [
+        "Dockers were paid too little for difficult work.",
+        "His company needed larger lorries than it had.",
+        "Cotton should be sent by rail instead of by sea.",
+        "Goods could be moved without being unloaded one by one."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "It struck him that it would be far simpler to lift the whole body of the lorry on to the deck.",
+       "explain": {
+        "en": "Lifting the whole body of the lorry would make handling each bale unnecessary.",
+        "vi": "Nhấc cả thùng xe lên tàu thì không phải bốc từng kiện hàng nữa."
+       }
+      },
+      {
+       "id": "updraft-2-p2-q10",
+       "type": "CHOICE",
+       "prompt": "What do we learn about the ships McLean bought?",
+       "options": [
+        "They had originally been built for another purpose.",
+        "They had been damaged during the war.",
+        "They were the largest ships available at the time.",
+        "They could no longer carry any oil."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "two oil tankers left over from the Second World War",
+       "explain": {
+        "en": "They were oil tankers from the war, later rebuilt to carry boxes.",
+        "vi": "Đó là tàu chở dầu từ thời chiến, sau được sửa lại để chở thùng."
+       }
+      },
+      {
+       "id": "updraft-2-p2-q11",
+       "type": "CHOICE",
+       "prompt": "What does the writer find surprising about the international standards?",
+       "options": [
+        "They made containers more expensive.",
+        "They were agreed without any discussion between the companies.",
+        "They did not include the size McLean had used.",
+        "They were proposed by the railways alone."
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "His own 35-foot box, as it happened, was not among the approved sizes.",
+       "explain": {
+        "en": "The pioneer's own 35-foot box was not among the approved sizes.",
+        "vi": "Chính thùng 35 foot của người tiên phong lại không nằm trong các cỡ được duyệt."
+       }
+      },
+      {
+       "id": "updraft-2-p2-q12",
+       "type": "CHOICE",
+       "prompt": "What was the main reason why old city docks lost their trade?",
+       "options": [
+        "They did not have the space that containers need.",
+        "They were too far away from the main roads and railways.",
+        "Their cranes were damaged by heavy boxes.",
+        "Their workers asked for higher wages."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "Containers required deep water, giant cranes and, above all, wide open spaces",
+       "explain": {
+        "en": "\"Above all\" shows that the lack of open space was the main reason.",
+        "vi": "\"Above all\" (trên hết) cho thấy thiếu không gian rộng là lý do chính."
+       }
+      },
+      {
+       "id": "updraft-2-p2-q13",
+       "type": "CHOICE",
+       "prompt": "According to the writer, why is the container so important?",
+       "options": [
+        "It is made from an unusual material.",
+        "It can be produced at very low cost.",
+        "It protects goods better than wooden boxes.",
+        "It is accepted by every form of transport."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "wherever it goes, a ship, a train or a lorry will be waiting that was built to take it",
+       "explain": {
+        "en": "Its power lies in an agreement: ships, trains and lorries are all built to take it.",
+        "vi": "Sức mạnh của nó nằm ở sự thỏa thuận: tàu thủy, tàu hỏa, xe tải đều được làm để chở nó."
+       }
+      }
+     ]
+    },
+    {
+     "id": "machines-handwriting",
+     "title": "Teaching Machines to Read Handwriting",
+     "source": "technology",
+     "paragraphs": [
+      "Write the figure 4 five times and no two will be exactly alike. One is open at the top, another closed; one leans, another has lost part of its stem. A child learns within weeks to see past such differences, although neither the child nor the teacher can say how it is done. This is precisely what made handwriting so difficult for computers. A printed character could be compared with a stored pattern. A written one could not, because there is no pattern to which every writer keeps.",
+      "The first answer was to supply rules. Engineers described each character by its features, such as a loop, two strokes that cross or a line that ends on the left, and the program went through the list. This worked for tidy writing and failed for the rest. Every exception called for another rule, and every new rule was liable to upset the older ones. Nor could anyone say in advance how many would be needed. Writing in which the letters are joined raised a further difficulty, known as Sayre's paradox: a word cannot be read until it has been divided into letters, but it cannot be divided correctly until it has been read.",
+      "Much of the pressure for progress came from the post. In the United States envelopes carry a number, the zip code, that shows where they are to be delivered, and machines of the 1980s could make little of it when it was written by hand. In 1989 Yann LeCun and his colleagues at Bell Laboratories described a different approach. They took 9,298 digits from real envelopes that had passed through the post office in Buffalo. Instead of telling the program what to look for, they showed it most of these examples together with the right answers, and let it adjust its own settings a little after each mistake. Each digit was first reduced to a picture of just sixteen points by sixteen, so that all of them had the same size. What remained of the collection was used to test it.",
+      "The design of the program mattered as much as the examples. If every point of the picture had been connected freely to every part of the system, there would have been far more settings to adjust than a few thousand digits could fix. The team therefore built small detectors, each of which examined only a tiny patch, and moved the same detector across the whole picture. A stroke that it had learned to notice in one corner would then be noticed in any other. The arrangement was loosely inspired by what was known about sight in animals.",
+      "The way in which the results were reported is instructive. The program was permitted to decline digits about which it was unsure, and it declined roughly nine in every hundred. Among those it accepted, it made only one mistake in a hundred. For a post office this is a sensible bargain. An envelope that the machine declines can be handed to a clerk, whereas one that it misreads sets off for the wrong city. An honest \"I do not know\" is worth more than a confident error.",
+      "From the laboratory the method moved into daily use. By the late 1990s descendants of the program were reading several million cheques a day for American banks. The post advanced as well. In 1997 a system developed at the University at Buffalo, which attempted to read the entire handwritten address and not merely the code, was being installed in sorting offices across the country.",
+      "Success was accompanied by a warning. Around 1990 the American bureau of standards had gathered two collections of handwritten digits. One came from employees of the census, the other from high-school students. Programs that had been trained on the first collection made errors in fewer than one case in a hundred when they were tested on similar writing, but in about ten in a hundred when they met the work of the students. They had learned how careful adults write, and nothing more. LeCun and others later mixed the two groups to form a fairer collection, called MNIST, on which countless students of computing have since tried out their first programs. The moral reaches far beyond handwriting. A machine that learns from examples knows only the world that its examples have shown it."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "precisely",
+       "meaning_vi": "chính xác là",
+       "sentence": "This is precisely what made handwriting so difficult for computers."
+      },
+      {
+       "kind": "WORD",
+       "text": "supply",
+       "meaning_vi": "cung cấp",
+       "sentence": "The first answer was to supply rules."
+      },
+      {
+       "kind": "WORD",
+       "text": "feature",
+       "meaning_vi": "đặc điểm",
+       "sentence": "Engineers described each character by its features, such as a loop, two strokes that cross or a line that ends on the left, and the program went through the list."
+      },
+      {
+       "kind": "WORD",
+       "text": "tidy",
+       "meaning_vi": "gọn gàng",
+       "sentence": "This worked for tidy writing and failed for the rest."
+      },
+      {
+       "kind": "WORD",
+       "text": "joined",
+       "meaning_vi": "nối liền nhau",
+       "sentence": "Writing in which the letters are joined raised a further difficulty, known as Sayre's paradox: a word cannot be read until it has been divided into letters, but it cannot be divided correctly until it has been read."
+      },
+      {
+       "kind": "WORD",
+       "text": "approach",
+       "meaning_vi": "cách tiếp cận",
+       "sentence": "In 1989 Yann LeCun and his colleagues at Bell Laboratories described a different approach."
+      },
+      {
+       "kind": "WORD",
+       "text": "adjust",
+       "meaning_vi": "điều chỉnh",
+       "sentence": "Instead of telling the program what to look for, they showed it most of these examples together with the right answers, and let it adjust its own settings a little after each mistake."
+      },
+      {
+       "kind": "WORD",
+       "text": "instructive",
+       "meaning_vi": "đáng để học hỏi",
+       "sentence": "The way in which the results were reported is instructive."
+      },
+      {
+       "kind": "WORD",
+       "text": "decline",
+       "meaning_vi": "từ chối",
+       "sentence": "The program was permitted to decline digits about which it was unsure, and it declined roughly nine in every hundred."
+      },
+      {
+       "kind": "WORD",
+       "text": "descendant",
+       "meaning_vi": "hậu duệ, thế hệ sau",
+       "sentence": "By the late 1990s descendants of the program were reading several million cheques a day for American banks."
+      },
+      {
+       "kind": "WORD",
+       "text": "merely",
+       "meaning_vi": "chỉ đơn thuần",
+       "sentence": "In 1997 a system developed at the University at Buffalo, which attempted to read the entire handwritten address and not merely the code, was being installed in sorting offices across the country."
+      },
+      {
+       "kind": "WORD",
+       "text": "countless",
+       "meaning_vi": "vô số",
+       "sentence": "LeCun and others later mixed the two groups to form a fairer collection, called MNIST, on which countless students of computing have since tried out their first programs."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "see past",
+       "meaning_vi": "không bị ... đánh lừa",
+       "sentence": "A child learns within weeks to see past such differences, although neither the child nor the teacher can say how it is done."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "be liable to",
+       "meaning_vi": "dễ bị, có khả năng",
+       "sentence": "Every exception called for another rule, and every new rule was liable to upset the older ones."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "make little of",
+       "meaning_vi": "hầu như không hiểu được",
+       "sentence": "In the United States envelopes carry a number, the zip code, that shows where they are to be delivered, and machines of the 1980s could make little of it when it was written by hand."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "be worth more than",
+       "meaning_vi": "đáng giá hơn",
+       "sentence": "An honest \"I do not know\" is worth more than a confident error."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "come into daily use",
+       "meaning_vi": "được dùng hằng ngày",
+       "sentence": "From the laboratory the method moved into daily use."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "try out",
+       "meaning_vi": "thử dùng",
+       "sentence": "LeCun and others later mixed the two groups to form a fairer collection, called MNIST, on which countless students of computing have since tried out their first programs."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "not ... until ...",
+       "meaning_vi": "mãi đến khi ... mới ...",
+       "sentence": "Writing in which the letters are joined raised a further difficulty, known as Sayre's paradox: a word cannot be read until it has been divided into letters, but it cannot be divided correctly until it has been read."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "Instead of + V-ing",
+       "meaning_vi": "thay vì làm gì",
+       "sentence": "Instead of telling the program what to look for, they showed it most of these examples together with the right answers, and let it adjust its own settings a little after each mistake."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "to which / on which + clause",
+       "meaning_vi": "giới từ đứng trước đại từ quan hệ, văn trang trọng",
+       "sentence": "A written one could not, because there is no pattern to which every writer keeps."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-2-p3-q01",
+       "type": "TFNG",
+       "prompt": "People find it hard to explain how they recognise different forms of the same figure.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "neither the child nor the teacher can say how it is done",
+       "explain": {
+        "en": "Neither the child nor the teacher can say how it is done.",
+        "vi": "Cả đứa trẻ lẫn giáo viên đều không nói được mình làm thế nào."
+       }
+      },
+      {
+       "id": "updraft-2-p3-q02",
+       "type": "TFNG",
+       "prompt": "The early programs became steadily more reliable as rules were added to them.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "every new rule was liable to upset the older ones",
+       "explain": {
+        "en": "New rules tended to upset the older ones, so progress was not steady.",
+        "vi": "Luật mới dễ làm hỏng luật cũ nên chương trình không tốt lên đều đặn."
+       }
+      },
+      {
+       "id": "updraft-2-p3-q03",
+       "type": "TFNG",
+       "prompt": "The digits used in 1989 were written by volunteers in the laboratory.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "They took 9,298 digits from real envelopes that had passed through the post office in Buffalo.",
+       "explain": {
+        "en": "They came from real envelopes in the post, not from volunteers.",
+        "vi": "Các chữ số lấy từ phong bì thật gửi qua bưu điện, không phải do người tình nguyện viết."
+       }
+      },
+      {
+       "id": "updraft-2-p3-q04",
+       "type": "TFNG",
+       "prompt": "The Bell Laboratories team received money from the postal service.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The passage says where the digits came from but not who paid for the work.",
+        "vi": "Bài nói các chữ số lấy từ đâu chứ không nói ai trả tiền cho nghiên cứu."
+       }
+      },
+      {
+       "id": "updraft-2-p3-q05",
+       "type": "TFNG",
+       "prompt": "Some banks closed branches after machines began to read cheques.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The passage says how many cheques were read; it does not mention bank branches.",
+        "vi": "Bài nói máy đọc bao nhiêu séc, không nhắc đến chi nhánh ngân hàng."
+       }
+      },
+      {
+       "id": "updraft-2-p3-q06",
+       "type": "TFNG",
+       "prompt": "The MNIST collection contains the writing of more than one group of people.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "LeCun and others later mixed the two groups to form a fairer collection",
+       "explain": {
+        "en": "MNIST mixes digits from census employees and from students.",
+        "vi": "MNIST trộn chữ số của nhân viên điều tra dân số và của học sinh."
+       }
+      },
+      {
+       "id": "updraft-2-p3-q07",
+       "type": "CHOICE",
+       "prompt": "What is the problem described as Sayre's paradox?",
+       "options": [
+        "Two steps each depend on the other being done first.",
+        "Rules that are correct may contradict each other.",
+        "Letters look different when they stand alone.",
+        "Tidy writing is harder to read than untidy writing."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "a word cannot be read until it has been divided into letters, but it cannot be divided correctly until it has been read",
+       "explain": {
+        "en": "Reading needs the letters divided, and dividing them needs the word read.",
+        "vi": "Muốn đọc phải tách chữ cái, mà muốn tách đúng lại phải đọc được từ."
+       }
+      },
+      {
+       "id": "updraft-2-p3-q08",
+       "type": "CHOICE",
+       "prompt": "Why was the same detector moved across the whole picture?",
+       "options": [
+        "So that mistakes could be corrected by a person",
+        "So that the whole picture could be stored in much less space",
+        "So that a feature could be found wherever it appeared",
+        "So that digits of different sizes could be compared"
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "A stroke that it had learned to notice in one corner would then be noticed in any other.",
+       "explain": {
+        "en": "A stroke learned in one corner is then noticed in any other corner.",
+        "vi": "Nét đã học nhận ra ở một góc thì cũng nhận ra được ở mọi góc khác."
+       }
+      },
+      {
+       "id": "updraft-2-p3-q09",
+       "type": "CHOICE",
+       "prompt": "Why does the writer consider it sensible to let the program decline some digits?",
+       "options": [
+        "A wrong reading causes more trouble than no reading.",
+        "Unclear digits are very rare on the envelopes people really send.",
+        "The program works faster when it can refuse.",
+        "Clerks are better than machines at most tasks."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "An envelope that the machine declines can be handed to a clerk, whereas one that it misreads sets off for the wrong city.",
+       "explain": {
+        "en": "A declined envelope goes to a clerk, but a misread one goes to the wrong city.",
+        "vi": "Phong bì bị từ chối thì đưa cho nhân viên, còn đọc sai thì thư đi nhầm thành phố."
+       }
+      },
+      {
+       "id": "updraft-2-p3-q10",
+       "type": "CHOICE",
+       "prompt": "What lesson does the writer draw from the two collections of digits?",
+       "options": [
+        "Programs should be tested by their own authors.",
+        "Adults as well as students should be taught to write more clearly.",
+        "Collections must be renewed every few years.",
+        "A system is limited by the examples it has been given."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "A machine that learns from examples knows only the world that its examples have shown it.",
+       "explain": {
+        "en": "Programs trained on careful adults failed on students, because they knew only what they had been shown.",
+        "vi": "Chương trình học từ chữ người lớn cẩn thận thì sai với chữ học sinh, vì nó chỉ biết những gì được cho xem."
+       }
+      },
+      {
+       "id": "updraft-2-p3-q11",
+       "type": "COMPLETION",
+       "prompt": "A machine could read print by comparing each character with a ____.",
+       "options": [],
+       "answers": [
+        "stored pattern",
+        "pattern"
+       ],
+       "evidence": "A printed character could be compared with a stored pattern.",
+       "explain": {
+        "en": "For printed characters a stored pattern was enough.",
+        "vi": "Với chữ in thì chỉ cần một mẫu lưu sẵn để so sánh."
+       }
+      },
+      {
+       "id": "updraft-2-p3-q12",
+       "type": "COMPLETION",
+       "prompt": "The program of 1989 learned by changing its settings slightly after every ____.",
+       "options": [],
+       "answers": [
+        "mistake"
+       ],
+       "evidence": "let it adjust its own settings a little after each mistake",
+       "explain": {
+        "en": "\"Adjust a little\" means \"change slightly\".",
+        "vi": "\"Adjust a little\" nghĩa là thay đổi chút ít."
+       }
+      },
+      {
+       "id": "updraft-2-p3-q13",
+       "type": "COMPLETION",
+       "prompt": "In 1997 a new postal system tried to read the whole ____, not only the number.",
+       "options": [],
+       "answers": [
+        "handwritten address",
+        "address"
+       ],
+       "evidence": "which attempted to read the entire handwritten address and not merely the code",
+       "explain": {
+        "en": "\"Entire\" means \"whole\", and \"attempted\" means \"tried\".",
+        "vi": "\"Entire\" là toàn bộ, \"attempted\" là cố gắng."
+       }
+      },
+      {
+       "id": "updraft-2-p3-q14",
+       "type": "COMPLETION",
+       "prompt": "Programs trained on the first collection did badly on digits written by ____.",
+       "options": [],
+       "answers": [
+        "high-school students",
+        "students"
+       ],
+       "evidence": "One came from employees of the census, the other from high-school students.",
+       "explain": {
+        "en": "The second collection, on which errors rose to ten in a hundred, came from high-school students.",
+        "vi": "Bộ thứ hai, nơi tỉ lệ sai lên tới mười phần trăm, là của học sinh trung học."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "updraft-3",
+   "revision": 1,
+   "title": "Reading test 3",
+   "passages": [
+    {
+     "id": "against-the-clock",
+     "title": "Working Against the Clock",
+     "source": "health",
+     "paragraphs": [
+      "While most of a city sleeps, a part of it is at work. Nurses check their patients, bakers light their ovens, and drivers bring food to shops that will open at seven. Modern life could hardly continue without them. Ask these people what is hardest about the job, however, and many will not mention the work at all. They will talk about the day that follows, when they go to bed at eight in the morning and find themselves awake again before noon, still tired and unable to sleep any longer.",
+      "The first clue to their difficulty came from a plant. In 1729 the French scientist Jean-Jacques d'Ortous de Mairan was curious about the mimosa, whose leaves open during the day and close at dusk. He put one in a place that no light could enter. The leaves went on opening and closing at their usual hours. The rhythm, it seemed, came from inside the plant. Clocks of this kind have since been found in animals, in human beings and even in microbes. In 2017 three American scientists received the Nobel Prize for discovering, in fruit flies, how such a clock is able to run: a protein collects inside the cell during the night, is broken down again during the day, and controls its own production.",
+      "In people the master clock is a small group of nerve cells in the brain. In the evening it calls for the hormone melatonin, which prepares the body for sleep; towards the end of the night, alertness and body temperature are at their lowest. Left to itself, the human clock takes slightly more than twenty-four hours to complete a circle. It is corrected every day, above all by light. Meals, exercise and the company of other people affect it too, though much less strongly.",
+      "A night worker asks this clock to run upside down, and it is slow to obey. Consider the difference between such a worker and a traveller who has flown across several time zones. The traveller feels unwell for some days but then adapts, because the sun, the restaurants and the neighbours all keep the new time. The night worker has no such allies. On the way home the morning light tells the brain that the day has begun, and on days off the family expects company at breakfast. As a result, most night workers never adapt completely. Their sleep during the day is shorter than normal sleep and is easily broken by noise, light and the telephone.",
+      "Lack of sleep shows itself first in a person's attention. Reactions slow down, small errors multiply, and accidents become more likely, not least on the drive home. Over many years shift work has also been linked with heart disease and diabetes. How far the night itself is to blame is difficult to say, since people who work at night may differ from others in their income, their meals and their smoking as well as in their hours of sleep.",
+      "There is no trick that makes the problem disappear, but some arrangements reduce it. Specialists advise employers to leave plenty of time between one shift and the next, and to keep night shifts short. If shifts have to change from week to week, it is better to move them forward, from morning to evening and from evening to night, since the body finds it easier to stay up late than to get up early. Bright light during the first part of a night shift, sunglasses on the way home, and a cool, dark, quiet bedroom all push the clock in the desired direction.",
+      "Many workers also take a nap before the shift or during a break. Ten to twenty minutes is often recommended, because those who sleep much longer may be woken from deep sleep and feel worse than before for a while. A nap cannot replace a proper sleep, but it can carry a tired person safely through the last hours of the night. These are modest remedies. The deeper lesson is the one taught by the plant in the dark. A daily rhythm is not a habit that can be broken by an effort of will. It is part of the living body, and a timetable that ignores it will be paid for sooner or later."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "clue",
+       "meaning_vi": "manh mối",
+       "sentence": "The first clue to their difficulty came from a plant."
+      },
+      {
+       "kind": "WORD",
+       "text": "curious",
+       "meaning_vi": "tò mò",
+       "sentence": "In 1729 the French scientist Jean-Jacques d'Ortous de Mairan was curious about the mimosa, whose leaves open during the day and close at dusk."
+      },
+      {
+       "kind": "WORD",
+       "text": "dusk",
+       "meaning_vi": "lúc chạng vạng",
+       "sentence": "In 1729 the French scientist Jean-Jacques d'Ortous de Mairan was curious about the mimosa, whose leaves open during the day and close at dusk."
+      },
+      {
+       "kind": "WORD",
+       "text": "protein",
+       "meaning_vi": "chất đạm, protein",
+       "sentence": "In 2017 three American scientists received the Nobel Prize for discovering, in fruit flies, how such a clock is able to run: a protein collects inside the cell during the night, is broken down again during the day, and controls its own production."
+      },
+      {
+       "kind": "WORD",
+       "text": "hormone",
+       "meaning_vi": "hoóc-môn, nội tiết tố",
+       "sentence": "In the evening it calls for the hormone melatonin, which prepares the body for sleep; towards the end of the night, alertness and body temperature are at their lowest."
+      },
+      {
+       "kind": "WORD",
+       "text": "obey",
+       "meaning_vi": "tuân theo",
+       "sentence": "A night worker asks this clock to run upside down, and it is slow to obey."
+      },
+      {
+       "kind": "WORD",
+       "text": "ally",
+       "meaning_vi": "đồng minh",
+       "sentence": "The night worker has no such allies."
+      },
+      {
+       "kind": "WORD",
+       "text": "expect",
+       "meaning_vi": "trông đợi",
+       "sentence": "On the way home the morning light tells the brain that the day has begun, and on days off the family expects company at breakfast."
+      },
+      {
+       "kind": "WORD",
+       "text": "multiply",
+       "meaning_vi": "tăng nhanh",
+       "sentence": "Reactions slow down, small errors multiply, and accidents become more likely, not least on the drive home."
+      },
+      {
+       "kind": "WORD",
+       "text": "income",
+       "meaning_vi": "thu nhập",
+       "sentence": "How far the night itself is to blame is difficult to say, since people who work at night may differ from others in their income, their meals and their smoking as well as in their hours of sleep."
+      },
+      {
+       "kind": "WORD",
+       "text": "employer",
+       "meaning_vi": "chủ lao động",
+       "sentence": "Specialists advise employers to leave plenty of time between one shift and the next, and to keep night shifts short."
+      },
+      {
+       "kind": "WORD",
+       "text": "ignore",
+       "meaning_vi": "phớt lờ",
+       "sentence": "It is part of the living body, and a timetable that ignores it will be paid for sooner or later."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "go on doing",
+       "meaning_vi": "tiếp tục làm",
+       "sentence": "The leaves went on opening and closing at their usual hours."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "break down",
+       "meaning_vi": "phân hủy",
+       "sentence": "In 2017 three American scientists received the Nobel Prize for discovering, in fruit flies, how such a clock is able to run: a protein collects inside the cell during the night, is broken down again during the day, and controls its own production."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "left to itself",
+       "meaning_vi": "nếu cứ để tự nhiên",
+       "sentence": "Left to itself, the human clock takes slightly more than twenty-four hours to complete a circle."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "be to blame",
+       "meaning_vi": "là nguyên nhân, có lỗi",
+       "sentence": "How far the night itself is to blame is difficult to say, since people who work at night may differ from others in their income, their meals and their smoking as well as in their hours of sleep."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "plenty of",
+       "meaning_vi": "nhiều",
+       "sentence": "Specialists advise employers to leave plenty of time between one shift and the next, and to keep night shifts short."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "sooner or later",
+       "meaning_vi": "sớm hay muộn",
+       "sentence": "It is part of the living body, and a timetable that ignores it will be paid for sooner or later."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "find + it + easier + to-V",
+       "meaning_vi": "thấy việc gì đó dễ hơn",
+       "sentence": "If shifts have to change from week to week, it is better to move them forward, from morning to evening and from evening to night, since the body finds it easier to stay up late than to get up early."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "imperative + and + S + will ...",
+       "meaning_vi": "câu mệnh lệnh mang nghĩa điều kiện: nếu ... thì ...",
+       "sentence": "Ask these people what is hardest about the job, however, and many will not mention the work at all."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "not least + phrase",
+       "meaning_vi": "nhất là, đặc biệt là",
+       "sentence": "Reactions slow down, small errors multiply, and accidents become more likely, not least on the drive home."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-3-p1-q01",
+       "type": "TFNG",
+       "prompt": "The mimosa stopped moving its leaves when it was kept in the dark.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "The leaves went on opening and closing at their usual hours.",
+       "explain": {
+        "en": "The leaves \"went on\" moving, which means that they did not stop.",
+        "vi": "Lá cây \"went on\" (vẫn tiếp tục) mở và khép, tức là không ngừng."
+       }
+      },
+      {
+       "id": "updraft-3-p1-q02",
+       "type": "TFNG",
+       "prompt": "The winners of the Nobel Prize in 2017 also carried out research on night workers.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The passage mentions only their work on fruit flies.",
+        "vi": "Bài chỉ nhắc nghiên cứu của họ trên ruồi giấm."
+       }
+      },
+      {
+       "id": "updraft-3-p1-q03",
+       "type": "TFNG",
+       "prompt": "Food has less influence on the human clock than light has.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "Meals, exercise and the company of other people affect it too, though much less strongly.",
+       "explain": {
+        "en": "Light corrects the clock \"above all\"; meals act \"much less strongly\".",
+        "vi": "Ánh sáng chỉnh đồng hồ mạnh nhất (\"above all\"), bữa ăn thì yếu hơn nhiều."
+       }
+      },
+      {
+       "id": "updraft-3-p1-q04",
+       "type": "TFNG",
+       "prompt": "Most night workers become fully used to their hours in the end.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "most night workers never adapt completely",
+       "explain": {
+        "en": "The passage says that most of them never adapt completely.",
+        "vi": "Bài nói phần lớn họ không bao giờ thích nghi hoàn toàn."
+       }
+      },
+      {
+       "id": "updraft-3-p1-q05",
+       "type": "TFNG",
+       "prompt": "It is not certain how much of the heart disease among shift workers is caused by working at night.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "How far the night itself is to blame is difficult to say",
+       "explain": {
+        "en": "Night workers may also differ in income, meals and smoking, so the cause is hard to separate.",
+        "vi": "Người làm đêm còn có thể khác về thu nhập, ăn uống, hút thuốc nên khó tách riêng nguyên nhân."
+       }
+      },
+      {
+       "id": "updraft-3-p1-q06",
+       "type": "CHOICE",
+       "prompt": "Why does a traveller adapt more easily than a night worker?",
+       "options": [
+        "The night worker has a less regular clock.",
+        "A traveller comes home before the change can have any effect.",
+        "Everything around the traveller follows the new time.",
+        "A traveller usually sleeps for longer at night."
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "the sun, the restaurants and the neighbours all keep the new time",
+       "explain": {
+        "en": "The sun and the people around the traveller all keep the new time; the night worker has no such help.",
+        "vi": "Mặt trời và mọi người quanh người đi xa đều theo giờ mới; người làm đêm thì không có sự hỗ trợ đó."
+       }
+      },
+      {
+       "id": "updraft-3-p1-q07",
+       "type": "CHOICE",
+       "prompt": "Why should shifts move from morning to evening and then to night?",
+       "options": [
+        "It is easier to go to bed later than to wake earlier.",
+        "Workers prefer to have their mornings free.",
+        "Night shifts can then be made longer.",
+        "Fewer people are needed late in the week."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "the body finds it easier to stay up late than to get up early",
+       "explain": {
+        "en": "Moving forward means staying up later, which the body finds easier.",
+        "vi": "Đổi ca theo chiều tiến nghĩa là thức muộn hơn, điều cơ thể thấy dễ hơn."
+       }
+      },
+      {
+       "id": "updraft-3-p1-q08",
+       "type": "CHOICE",
+       "prompt": "What does the writer say about naps that are much longer than twenty minutes?",
+       "options": [
+        "They are the best preparation for a night shift.",
+        "They reduce the need for sleep during the day.",
+        "They should be taken only during a break.",
+        "They can make a person feel worse for a time."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "those who sleep much longer may be woken from deep sleep and feel worse than before for a while",
+       "explain": {
+        "en": "People may be woken from deep sleep and feel worse for a while.",
+        "vi": "Người ta có thể bị đánh thức giữa giấc ngủ sâu và thấy mệt hơn một lúc."
+       }
+      },
+      {
+       "id": "updraft-3-p1-q09",
+       "type": "COMPLETION",
+       "prompt": "Scientists learned how a body clock works by studying ____.",
+       "options": [],
+       "answers": [
+        "fruit flies"
+       ],
+       "evidence": "for discovering, in fruit flies, how such a clock is able to run",
+       "explain": {
+        "en": "The prize was given for a discovery made in fruit flies.",
+        "vi": "Giải thưởng trao cho khám phá thực hiện trên ruồi giấm."
+       }
+      },
+      {
+       "id": "updraft-3-p1-q10",
+       "type": "COMPLETION",
+       "prompt": "A substance called ____ makes the body ready for sleep in the evening.",
+       "options": [],
+       "answers": [
+        "melatonin"
+       ],
+       "evidence": "In the evening it calls for the hormone melatonin, which prepares the body for sleep",
+       "explain": {
+        "en": "Melatonin is the hormone that prepares the body for sleep.",
+        "vi": "Melatonin là hoóc-môn chuẩn bị cho cơ thể đi ngủ."
+       }
+      },
+      {
+       "id": "updraft-3-p1-q11",
+       "type": "COMPLETION",
+       "prompt": "The first thing to suffer when a person sleeps too little is ____.",
+       "options": [],
+       "answers": [
+        "attention"
+       ],
+       "evidence": "Lack of sleep shows itself first in a person's attention.",
+       "explain": {
+        "en": "\"Shows itself first\" matches \"the first thing to suffer\".",
+        "vi": "\"Shows itself first\" ứng với \"the first thing to suffer\"."
+       }
+      },
+      {
+       "id": "updraft-3-p1-q12",
+       "type": "COMPLETION",
+       "prompt": "On the journey home after a night shift, it helps to wear ____.",
+       "options": [],
+       "answers": [
+        "sunglasses"
+       ],
+       "evidence": "sunglasses on the way home",
+       "explain": {
+        "en": "Sunglasses keep out the morning light, which would tell the brain that day has begun.",
+        "vi": "Kính râm chặn ánh sáng buổi sáng, thứ báo cho não rằng ngày đã bắt đầu."
+       }
+      },
+      {
+       "id": "updraft-3-p1-q13",
+       "type": "COMPLETION",
+       "prompt": "The writer insists that a daily rhythm is not simply a ____ that determination can change.",
+       "options": [],
+       "answers": [
+        "habit"
+       ],
+       "evidence": "A daily rhythm is not a habit that can be broken by an effort of will.",
+       "explain": {
+        "en": "\"An effort of will\" has the same meaning as \"determination\".",
+        "vi": "\"An effort of will\" cùng nghĩa với \"determination\" (quyết tâm)."
+       }
+      }
+     ]
+    },
+    {
+     "id": "breaking-the-code",
+     "title": "Breaking the Code",
+     "source": "education",
+     "paragraphs": [
+      "Children learn to talk without lessons. Surrounded by conversation, nearly all of them master the sounds and most of the grammar of their language within a few years. Reading is another matter. Writing was invented only some five thousand years ago, far too recently for the human brain to have developed a special organ for it. Every child therefore has to be shown, by somebody who already knows, how marks on paper are connected with the language that he or she can speak.",
+      "Most begin by treating words as pictures. A three-year-old who \"reads\" the name of a favourite shop is recognising the colours and the shape of the sign, and may not object if one of its letters is changed. The psychologist Uta Frith, who divided the process of learning to read into three stages, placed this one first. It gives a child the pleasant feeling of being a reader, but it does not lead far. Each word has to be memorised separately, there are thousands of them, and a great many look alike.",
+      "The next advance takes place in the ear and not in the eye. Children have to discover that a spoken word such as \"cat\" consists of three sounds. This is by no means obvious, because in ordinary speech the sounds flow into one another without a break. Games prepare the ground: what is left of \"cat\" if the first sound is taken away? An American panel of experts, which reported in 2000, found that training of this kind improved later reading. It was most effective in small groups, and when children were shown the letters at the same time as they heard the sounds.",
+      "Once sounds can be heard, they can be tied to letters. Some teachers mention these links only when a suitable word happens to turn up in a story. Others teach them according to a plan, beginning with a few common letters and adding more week by week, and this is known as systematic phonics. The same panel concluded that the planned approach produced better readers. The reason is not hard to see. A child who has mastered only six or seven letters can already work out dozens of words that nobody has ever explained. This is the great economy of an alphabet.",
+      "How long the work takes depends on the language. In Finnish, each letter stands for a single sound with almost no exceptions. English has more than forty sounds, only twenty-six letters, and a spelling full of old habits: consider \"though\", \"through\" and \"tough\". In 2003 a comparison of thirteen European languages was published. Before the end of their first year at school, children who were learning the more regular systems read familiar words with hardly a mistake. A group in Scotland, learning in English, managed about one word in three. The authors estimated that the foundations take more than twice as long to lay in English as in most other languages.",
+      "At first, sounding out words uses up all the attention a child has. A six-year-old may arrive at the end of a sentence with every word correct and no idea of what it said. This stage is uncomfortable to listen to, and parents sometimes worry about it, but it passes. With practice, words that have been met several times begin to be recognised at a glance. Letters no longer have to be put together one by one, the voice grows smoother, and the mind is set free to follow the story.",
+      "Even then, recognising a word is not the same as understanding it. Children can take in from print only what they would understand if somebody said it to them, so that vocabulary and general knowledge matter more with every year that passes. This is one reason for reading aloud to children long after they are able to read for themselves. Books contain a richer supply of unusual words than everyday talk does. Listening to stories does not by itself teach a child to decode, but it fills the store on which all later reading draws.",
+      "For much of the last century, teachers argued about whether to begin with letters or with whole words and stories. Research has largely settled the matter, though perhaps not as the strictest supporters of either side had hoped. Beginners need to be taught the code, clearly and early. They also need good stories, conversation and time, or they will have no reason to use it. Neither can take the place of the other, and a classroom that offers only one of them is teaching half of reading."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "master",
+       "meaning_vi": "nắm vững",
+       "sentence": "Surrounded by conversation, nearly all of them master the sounds and most of the grammar of their language within a few years."
+      },
+      {
+       "kind": "WORD",
+       "text": "surrounded",
+       "meaning_vi": "được bao quanh",
+       "sentence": "Surrounded by conversation, nearly all of them master the sounds and most of the grammar of their language within a few years."
+      },
+      {
+       "kind": "WORD",
+       "text": "object",
+       "meaning_vi": "phản đối",
+       "sentence": "A three-year-old who \"reads\" the name of a favourite shop is recognising the colours and the shape of the sign, and may not object if one of its letters is changed."
+      },
+      {
+       "kind": "WORD",
+       "text": "separately",
+       "meaning_vi": "riêng từng cái",
+       "sentence": "Each word has to be memorised separately, there are thousands of them, and a great many look alike."
+      },
+      {
+       "kind": "WORD",
+       "text": "obvious",
+       "meaning_vi": "hiển nhiên",
+       "sentence": "This is by no means obvious, because in ordinary speech the sounds flow into one another without a break."
+      },
+      {
+       "kind": "WORD",
+       "text": "advance",
+       "meaning_vi": "bước tiến",
+       "sentence": "The next advance takes place in the ear and not in the eye."
+      },
+      {
+       "kind": "WORD",
+       "text": "suitable",
+       "meaning_vi": "phù hợp",
+       "sentence": "Some teachers mention these links only when a suitable word happens to turn up in a story."
+      },
+      {
+       "kind": "WORD",
+       "text": "conclude",
+       "meaning_vi": "kết luận",
+       "sentence": "The same panel concluded that the planned approach produced better readers."
+      },
+      {
+       "kind": "WORD",
+       "text": "exception",
+       "meaning_vi": "ngoại lệ",
+       "sentence": "In Finnish, each letter stands for a single sound with almost no exceptions."
+      },
+      {
+       "kind": "WORD",
+       "text": "estimate",
+       "meaning_vi": "ước tính",
+       "sentence": "The authors estimated that the foundations take more than twice as long to lay in English as in most other languages."
+      },
+      {
+       "kind": "WORD",
+       "text": "foundation",
+       "meaning_vi": "nền tảng",
+       "sentence": "The authors estimated that the foundations take more than twice as long to lay in English as in most other languages."
+      },
+      {
+       "kind": "WORD",
+       "text": "supply",
+       "meaning_vi": "nguồn cung cấp",
+       "sentence": "Books contain a richer supply of unusual words than everyday talk does."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "be another matter",
+       "meaning_vi": "lại là chuyện khác",
+       "sentence": "Reading is another matter."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "by no means",
+       "meaning_vi": "hoàn toàn không",
+       "sentence": "This is by no means obvious, because in ordinary speech the sounds flow into one another without a break."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "prepare the ground",
+       "meaning_vi": "chuẩn bị nền tảng",
+       "sentence": "Games prepare the ground: what is left of \"cat\" if the first sound is taken away?"
+      },
+      {
+       "kind": "PHRASE",
+       "text": "turn up",
+       "meaning_vi": "xuất hiện",
+       "sentence": "Some teachers mention these links only when a suitable word happens to turn up in a story."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "at a glance",
+       "meaning_vi": "chỉ liếc qua",
+       "sentence": "With practice, words that have been met several times begin to be recognised at a glance."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "take the place of",
+       "meaning_vi": "thay thế",
+       "sentence": "Neither can take the place of the other, and a classroom that offers only one of them is teaching half of reading."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "too + adverb + for + O + to have + past participle",
+       "meaning_vi": "quá ... đến mức chưa thể",
+       "sentence": "Writing was invented only some five thousand years ago, far too recently for the human brain to have developed a special organ for it."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "twice as + adj/adv + as",
+       "meaning_vi": "gấp đôi",
+       "sentence": "The authors estimated that the foundations take more than twice as long to lay in English as in most other languages."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": ", or + S + will ...",
+       "meaning_vi": "nếu không thì ...",
+       "sentence": "They also need good stories, conversation and time, or they will have no reason to use it."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-3-p2-q01",
+       "type": "HEADING",
+       "prompt": "Paragraph A",
+       "options": [
+        "Learning to listen inside words",
+        "How the first alphabet spread",
+        "Why some children prefer digital books",
+        "Recognising words as if they were pictures",
+        "From hard effort to ease",
+        "An old argument and a balanced answer",
+        "Why some languages take longer than others",
+        "A skill that does not come naturally",
+        "The effect of handwriting on memory",
+        "Joining sounds to letters step by step",
+        "The part played by words already known"
+       ],
+       "answers": [
+        "H"
+       ],
+       "evidence": "Every child therefore has to be shown, by somebody who already knows",
+       "explain": {
+        "en": "Speech is learned without lessons, but reading has to be taught.",
+        "vi": "Nói thì tự học được, còn đọc thì phải có người dạy."
+       }
+      },
+      {
+       "id": "updraft-3-p2-q02",
+       "type": "HEADING",
+       "prompt": "Paragraph B",
+       "options": [
+        "Learning to listen inside words",
+        "How the first alphabet spread",
+        "Why some children prefer digital books",
+        "Recognising words as if they were pictures",
+        "From hard effort to ease",
+        "An old argument and a balanced answer",
+        "Why some languages take longer than others",
+        "A skill that does not come naturally",
+        "The effect of handwriting on memory",
+        "Joining sounds to letters step by step",
+        "The part played by words already known"
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "Most begin by treating words as pictures.",
+       "explain": {
+        "en": "At the first stage children recognise the look of a whole word.",
+        "vi": "Ở giai đoạn đầu, trẻ nhận ra hình dáng của cả từ."
+       }
+      },
+      {
+       "id": "updraft-3-p2-q03",
+       "type": "HEADING",
+       "prompt": "Paragraph C",
+       "options": [
+        "Learning to listen inside words",
+        "How the first alphabet spread",
+        "Why some children prefer digital books",
+        "Recognising words as if they were pictures",
+        "From hard effort to ease",
+        "An old argument and a balanced answer",
+        "Why some languages take longer than others",
+        "A skill that does not come naturally",
+        "The effect of handwriting on memory",
+        "Joining sounds to letters step by step",
+        "The part played by words already known"
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "Children have to discover that a spoken word such as \"cat\" consists of three sounds.",
+       "explain": {
+        "en": "The paragraph is about hearing the separate sounds in a spoken word.",
+        "vi": "Đoạn này nói về việc nghe ra từng âm riêng trong một từ."
+       }
+      },
+      {
+       "id": "updraft-3-p2-q04",
+       "type": "HEADING",
+       "prompt": "Paragraph D",
+       "options": [
+        "Learning to listen inside words",
+        "How the first alphabet spread",
+        "Why some children prefer digital books",
+        "Recognising words as if they were pictures",
+        "From hard effort to ease",
+        "An old argument and a balanced answer",
+        "Why some languages take longer than others",
+        "A skill that does not come naturally",
+        "The effect of handwriting on memory",
+        "Joining sounds to letters step by step",
+        "The part played by words already known"
+       ],
+       "answers": [
+        "J"
+       ],
+       "evidence": "Others teach them according to a plan",
+       "explain": {
+        "en": "It explains phonics taught in a planned order, a few letters at a time.",
+        "vi": "Đoạn giải thích cách dạy âm và chữ theo kế hoạch, mỗi lần vài chữ cái."
+       }
+      },
+      {
+       "id": "updraft-3-p2-q05",
+       "type": "HEADING",
+       "prompt": "Paragraph E",
+       "options": [
+        "Learning to listen inside words",
+        "How the first alphabet spread",
+        "Why some children prefer digital books",
+        "Recognising words as if they were pictures",
+        "From hard effort to ease",
+        "An old argument and a balanced answer",
+        "Why some languages take longer than others",
+        "A skill that does not come naturally",
+        "The effect of handwriting on memory",
+        "Joining sounds to letters step by step",
+        "The part played by words already known"
+       ],
+       "answers": [
+        "G"
+       ],
+       "evidence": "How long the work takes depends on the language.",
+       "explain": {
+        "en": "Regular spelling is learned quickly; English takes more than twice as long.",
+        "vi": "Chính tả có quy tắc thì học nhanh, tiếng Anh mất hơn gấp đôi thời gian."
+       }
+      },
+      {
+       "id": "updraft-3-p2-q06",
+       "type": "HEADING",
+       "prompt": "Paragraph F",
+       "options": [
+        "Learning to listen inside words",
+        "How the first alphabet spread",
+        "Why some children prefer digital books",
+        "Recognising words as if they were pictures",
+        "From hard effort to ease",
+        "An old argument and a balanced answer",
+        "Why some languages take longer than others",
+        "A skill that does not come naturally",
+        "The effect of handwriting on memory",
+        "Joining sounds to letters step by step",
+        "The part played by words already known"
+       ],
+       "answers": [
+        "E"
+       ],
+       "evidence": "With practice, words that have been met several times begin to be recognised at a glance.",
+       "explain": {
+        "en": "Slow sounding out gives way to quick, smooth reading.",
+        "vi": "Việc đánh vần chậm dần nhường chỗ cho cách đọc nhanh và trôi chảy."
+       }
+      },
+      {
+       "id": "updraft-3-p2-q07",
+       "type": "HEADING",
+       "prompt": "Paragraph G",
+       "options": [
+        "Learning to listen inside words",
+        "How the first alphabet spread",
+        "Why some children prefer digital books",
+        "Recognising words as if they were pictures",
+        "From hard effort to ease",
+        "An old argument and a balanced answer",
+        "Why some languages take longer than others",
+        "A skill that does not come naturally",
+        "The effect of handwriting on memory",
+        "Joining sounds to letters step by step",
+        "The part played by words already known"
+       ],
+       "answers": [
+        "K"
+       ],
+       "evidence": "vocabulary and general knowledge matter more with every year that passes",
+       "explain": {
+        "en": "Children understand in print only what they would understand in speech.",
+        "vi": "Trẻ chỉ hiểu chữ in khi các em hiểu điều đó lúc nghe nói."
+       }
+      },
+      {
+       "id": "updraft-3-p2-q08",
+       "type": "HEADING",
+       "prompt": "Paragraph H",
+       "options": [
+        "Learning to listen inside words",
+        "How the first alphabet spread",
+        "Why some children prefer digital books",
+        "Recognising words as if they were pictures",
+        "From hard effort to ease",
+        "An old argument and a balanced answer",
+        "Why some languages take longer than others",
+        "A skill that does not come naturally",
+        "The effect of handwriting on memory",
+        "Joining sounds to letters step by step",
+        "The part played by words already known"
+       ],
+       "answers": [
+        "F"
+       ],
+       "evidence": "Neither can take the place of the other",
+       "explain": {
+        "en": "Teachers argued for letters or for stories; the writer says that both are needed.",
+        "vi": "Giáo viên từng tranh cãi nên bắt đầu bằng chữ cái hay truyện; tác giả nói cần cả hai."
+       }
+      },
+      {
+       "id": "updraft-3-p2-q09",
+       "type": "CHOICE",
+       "prompt": "Why, according to the writer, does the brain have no special organ for reading?",
+       "options": [
+        "Reading uses the same organ as speech.",
+        "Only a few people needed to read in the past.",
+        "Writing has not existed for long enough.",
+        "Children are taught to read too late."
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "far too recently for the human brain to have developed a special organ for it",
+       "explain": {
+        "en": "Five thousand years is far too short a time for such an organ to develop.",
+        "vi": "Năm nghìn năm là quá ngắn để một cơ quan như vậy hình thành."
+       }
+      },
+      {
+       "id": "updraft-3-p2-q10",
+       "type": "CHOICE",
+       "prompt": "What is the weakness of the first stage of reading?",
+       "options": [
+        "Children soon lose interest in the signs.",
+        "It teaches letters in the wrong order.",
+        "It is possible only with a teacher.",
+        "Every word has to be learned on its own."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "Each word has to be memorised separately",
+       "explain": {
+        "en": "Nothing learned about one word helps with the next, and there are thousands of words.",
+        "vi": "Học từ này không giúp gì cho từ khác, mà có tới hàng nghìn từ."
+       }
+      },
+      {
+       "id": "updraft-3-p2-q11",
+       "type": "CHOICE",
+       "prompt": "What did the American panel find about training in the sounds of words?",
+       "options": [
+        "It worked better when letters were shown as well.",
+        "It worked better in large classes than in groups.",
+        "It had no effect on how well children read later.",
+        "It was useful only for children over six."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "when children were shown the letters at the same time as they heard the sounds",
+       "explain": {
+        "en": "The training was most effective in small groups and with letters shown at the same time.",
+        "vi": "Cách luyện này hiệu quả nhất khi học theo nhóm nhỏ và được xem chữ cái cùng lúc."
+       }
+      },
+      {
+       "id": "updraft-3-p2-q12",
+       "type": "CHOICE",
+       "prompt": "What did the comparison published in 2003 show about the children in Scotland?",
+       "options": [
+        "They read far fewer familiar words than most others.",
+        "They had been taught without the use of letters.",
+        "They started school later than the other children.",
+        "They made fewer mistakes than the Finnish children."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "A group in Scotland, learning in English, managed about one word in three.",
+       "explain": {
+        "en": "They read about one word in three, while others made hardly a mistake.",
+        "vi": "Các em đọc được khoảng một phần ba số từ, trong khi nhóm khác hầu như không sai."
+       }
+      },
+      {
+       "id": "updraft-3-p2-q13",
+       "type": "CHOICE",
+       "prompt": "Why does the writer recommend reading aloud to children who can already read?",
+       "options": [
+        "They become more confident when they have to speak in class.",
+        "They learn to decode words more accurately.",
+        "They meet words that are rare in conversation.",
+        "They spend more time with their parents."
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "Books contain a richer supply of unusual words than everyday talk does.",
+       "explain": {
+        "en": "Books contain more unusual words than talk; the writer adds that listening does not itself teach decoding.",
+        "vi": "Sách có nhiều từ ít gặp hơn lời nói; tác giả cũng nói rằng nghe truyện không tự dạy trẻ giải mã chữ."
+       }
+      }
+     ]
+    },
+    {
+     "id": "length-of-the-world",
+     "title": "A Ruler for the Whole World",
+     "source": "science",
+     "paragraphs": [
+      "In the France of the 1780s a measure could keep its name and change its size from one town to the next. The confusion suited dishonest merchants and annoyed everybody else. The Revolution of 1789 offered the chance of a fresh start, and the scholars who were asked for advice aimed high. They did not want to replace the foot of one king with the foot of another. They wanted a unit taken from nature itself, which would belong to no country and could therefore be accepted by all.",
+      "There were two serious candidates. One was the pendulum, since a weight on a cord slightly less than a metre long needs one second for each swing. Unfortunately, it had been known since the 1670s that the length required is not the same everywhere: a clock that kept good time in Paris ran slow near the Equator. The other candidate was the Earth. In 1791 the Academy of Sciences decided in its favour, and defined the metre as one ten-millionth of the distance from the North Pole to the Equator.",
+      "Nobody could cover that distance with a ruler. Instead, two astronomers, Jean-Baptiste Delambre and Pierre Méchain, were sent to measure about a tenth of it, the stretch between Dunkirk and Barcelona, from which the rest could be calculated. They worked with triangles. If one side of a triangle and its angles are known, the other sides can be worked out, and in this way a chain of church towers and hilltops carried the measurement across the country. The survey took more than six years. France was at war for much of that time, and men who climbed towers with telescopes looked very much like spies. Both astronomers were arrested more than once.",
+      "Méchain, who was responsible for the southern section, was never content with his figures. In 1804 he died of yellow fever in Spain, where he had returned in the hope of improving them. We now know that the metre is indeed too short, by about a fifth of a millimetre, but the main cause was not carelessness. The Earth is less regular in shape than the calculation had assumed.",
+      "By then it hardly mattered. In 1799 a platinum bar of the calculated length had been placed in the archives in Paris, and from that day the metre was in practice the length of the bar. When the error came to light, nobody proposed to make the metre longer, because too many rulers, maps and machines already depended on it. Seventeen nations signed a treaty on measurement in 1875, and in 1889 a new bar, made of platinum mixed with iridium, became the standard for the world. Copies of it were distributed to the member states.",
+      "A bar has obvious weaknesses. It can be damaged or lost. It expands when it is warmed, so its temperature must be known exactly, and under a microscope the fine lines that mark its ends turn out to have a width of their own. Above all, every other country had to trust one object locked in a vault near Paris. In 1960 the bar was retired. The metre was now a certain number of wavelengths of the orange light given off by krypton, a gas that any well-equipped laboratory could use for itself.",
+      "The new definition lasted only twenty-three years. The laser, invented in the same year, soon allowed the speed of light to be measured so finely that uncertainty about the metre itself had become the chief obstacle to further progress. In 1983 the problem was turned upside down. Instead of measuring the speed of light in metres, an international conference declared that the speed was exactly 299,792,458 metres per second, and that a metre was the distance light covers in the corresponding fraction of a second.",
+      "There is some irony in this. One objection to the pendulum had been that it would make length depend on time, and today length depends on nothing else. In another respect, however, the scholars of the Revolution have been given what they asked for. Their ruler is kept in no vault and belongs to no nation, and it is the same for everybody who has the means to measure it."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "merchant",
+       "meaning_vi": "thương nhân",
+       "sentence": "The confusion suited dishonest merchants and annoyed everybody else."
+      },
+      {
+       "kind": "WORD",
+       "text": "candidate",
+       "meaning_vi": "ứng viên, phương án",
+       "sentence": "There were two serious candidates."
+      },
+      {
+       "kind": "WORD",
+       "text": "swing",
+       "meaning_vi": "lần đung đưa",
+       "sentence": "One was the pendulum, since a weight on a cord slightly less than a metre long needs one second for each swing."
+      },
+      {
+       "kind": "WORD",
+       "text": "stretch",
+       "meaning_vi": "đoạn, dải",
+       "sentence": "Instead, two astronomers, Jean-Baptiste Delambre and Pierre Méchain, were sent to measure about a tenth of it, the stretch between Dunkirk and Barcelona, from which the rest could be calculated."
+      },
+      {
+       "kind": "WORD",
+       "text": "spy",
+       "meaning_vi": "gián điệp",
+       "sentence": "France was at war for much of that time, and men who climbed towers with telescopes looked very much like spies."
+      },
+      {
+       "kind": "WORD",
+       "text": "content",
+       "meaning_vi": "hài lòng",
+       "sentence": "Méchain, who was responsible for the southern section, was never content with his figures."
+      },
+      {
+       "kind": "WORD",
+       "text": "carelessness",
+       "meaning_vi": "sự cẩu thả",
+       "sentence": "We now know that the metre is indeed too short, by about a fifth of a millimetre, but the main cause was not carelessness."
+      },
+      {
+       "kind": "WORD",
+       "text": "assume",
+       "meaning_vi": "giả định",
+       "sentence": "The Earth is less regular in shape than the calculation had assumed."
+      },
+      {
+       "kind": "WORD",
+       "text": "treaty",
+       "meaning_vi": "hiệp ước",
+       "sentence": "Seventeen nations signed a treaty on measurement in 1875, and in 1889 a new bar, made of platinum mixed with iridium, became the standard for the world."
+      },
+      {
+       "kind": "WORD",
+       "text": "expand",
+       "meaning_vi": "giãn nở",
+       "sentence": "It expands when it is warmed, so its temperature must be known exactly, and under a microscope the fine lines that mark its ends turn out to have a width of their own."
+      },
+      {
+       "kind": "WORD",
+       "text": "vault",
+       "meaning_vi": "hầm chứa kiên cố",
+       "sentence": "Above all, every other country had to trust one object locked in a vault near Paris."
+      },
+      {
+       "kind": "WORD",
+       "text": "irony",
+       "meaning_vi": "sự trớ trêu",
+       "sentence": "There is some irony in this."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "a fresh start",
+       "meaning_vi": "một khởi đầu mới",
+       "sentence": "The Revolution of 1789 offered the chance of a fresh start, and the scholars who were asked for advice aimed high."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "aim high",
+       "meaning_vi": "đặt mục tiêu cao",
+       "sentence": "The Revolution of 1789 offered the chance of a fresh start, and the scholars who were asked for advice aimed high."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "in its favour",
+       "meaning_vi": "ủng hộ nó",
+       "sentence": "In 1791 the Academy of Sciences decided in its favour, and defined the metre as one ten-millionth of the distance from the North Pole to the Equator."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "come to light",
+       "meaning_vi": "bị phát hiện",
+       "sentence": "When the error came to light, nobody proposed to make the metre longer, because too many rulers, maps and machines already depended on it."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "give off",
+       "meaning_vi": "phát ra",
+       "sentence": "The metre was now a certain number of wavelengths of the orange light given off by krypton, a gas that any well-equipped laboratory could use for itself."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "turn upside down",
+       "meaning_vi": "đảo ngược hoàn toàn",
+       "sentence": "In 1983 the problem was turned upside down."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "In + the + name + of + the + time",
+       "meaning_vi": "dùng \"the\" trước tên riêng khi nói về một thời kỳ của nơi đó",
+       "sentence": "In the France of the 1780s a measure could keep its name and change its size from one town to the next."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "had been + past participle",
+       "meaning_vi": "quá khứ hoàn thành bị động: việc xảy ra trước một mốc quá khứ",
+       "sentence": "In 1799 a platinum bar of the calculated length had been placed in the archives in Paris, and from that day the metre was in practice the length of the bar."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "turn out + to-V",
+       "meaning_vi": "hóa ra là",
+       "sentence": "It expands when it is warmed, so its temperature must be known exactly, and under a microscope the fine lines that mark its ends turn out to have a width of their own."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-3-p3-q01",
+       "type": "TFNG",
+       "prompt": "Before 1791 it was already known that a pendulum does not behave in the same way in all places.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "it had been known since the 1670s that the length required is not the same everywhere",
+       "explain": {
+        "en": "This had been known since the 1670s, more than a century before 1791.",
+        "vi": "Điều này đã được biết từ những năm 1670, hơn một thế kỷ trước 1791."
+       }
+      },
+      {
+       "id": "updraft-3-p3-q02",
+       "type": "TFNG",
+       "prompt": "The two astronomers surveyed the whole of the line between the Pole and the Equator.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "were sent to measure about a tenth of it",
+       "explain": {
+        "en": "They measured about a tenth of it; the rest was calculated.",
+        "vi": "Họ chỉ đo khoảng một phần mười, phần còn lại là tính ra."
+       }
+      },
+      {
+       "id": "updraft-3-p3-q03",
+       "type": "TFNG",
+       "prompt": "Delambre criticised the quality of the work done by Méchain.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "Méchain himself was not content, but we are not told what Delambre thought.",
+        "vi": "Chính Méchain không hài lòng, còn Delambre nghĩ gì thì bài không nói."
+       }
+      },
+      {
+       "id": "updraft-3-p3-q04",
+       "type": "TFNG",
+       "prompt": "The length of the metre was corrected after the error had been discovered.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "When the error came to light, nobody proposed to make the metre longer",
+       "explain": {
+        "en": "Nobody proposed a change, because so much already depended on the metre.",
+        "vi": "Không ai đề nghị sửa vì đã có quá nhiều thứ phụ thuộc vào mét."
+       }
+      },
+      {
+       "id": "updraft-3-p3-q05",
+       "type": "TFNG",
+       "prompt": "Under the definition of 1960, laboratories could produce the standard without going to Paris.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "a gas that any well-equipped laboratory could use for itself",
+       "explain": {
+        "en": "Any well-equipped laboratory could use krypton for itself.",
+        "vi": "Phòng thí nghiệm nào đủ thiết bị cũng tự dùng khí krypton được."
+       }
+      },
+      {
+       "id": "updraft-3-p3-q06",
+       "type": "TFNG",
+       "prompt": "Some nations voted against the definition of 1983.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The passage reports the decision of the conference but not how anyone voted.",
+        "vi": "Bài chỉ nêu quyết định của hội nghị, không nói ai bỏ phiếu thế nào."
+       }
+      },
+      {
+       "id": "updraft-3-p3-q07",
+       "type": "CHOICE",
+       "prompt": "Why were the two astronomers arrested?",
+       "options": [
+        "They had entered churches without permission.",
+        "Their work made people suspicious.",
+        "They refused to serve in the army.",
+        "They were carrying foreign money."
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "men who climbed towers with telescopes looked very much like spies",
+       "explain": {
+        "en": "In wartime, men on towers with telescopes looked like spies.",
+        "vi": "Trong thời chiến, người leo tháp với kính viễn vọng trông rất giống gián điệp."
+       }
+      },
+      {
+       "id": "updraft-3-p3-q08",
+       "type": "CHOICE",
+       "prompt": "What does the writer say about the metre after 1799?",
+       "options": [
+        "An object rather than the Earth decided its length.",
+        "It was used only by scientists in Paris.",
+        "Other countries refused to accept the bar.",
+        "It was measured again whenever a better telescope was built."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "from that day the metre was in practice the length of the bar",
+       "explain": {
+        "en": "In practice the metre was the length of the bar, not a fraction of the Earth.",
+        "vi": "Trên thực tế, mét là độ dài của thanh kim loại chứ không còn là một phần của Trái Đất."
+       }
+      },
+      {
+       "id": "updraft-3-p3-q09",
+       "type": "CHOICE",
+       "prompt": "Why was the definition of 1960 given up?",
+       "options": [
+        "Krypton had become too expensive to produce.",
+        "The bar in Paris had proved to be more reliable.",
+        "Laboratories could not agree on the colour of the light.",
+        "A new invention had shown the limits of its precision."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "uncertainty about the metre itself had become the chief obstacle to further progress",
+       "explain": {
+        "en": "With lasers, light could be measured so finely that the metre itself was the weak point.",
+        "vi": "Nhờ laser, ánh sáng được đo tinh vi đến mức chính định nghĩa mét trở thành điểm yếu."
+       }
+      },
+      {
+       "id": "updraft-3-p3-q10",
+       "type": "CHOICE",
+       "prompt": "What irony does the writer describe in the final paragraph?",
+       "options": [
+        "The first definition has been adopted once more.",
+        "Length now depends on something the founders wished to avoid.",
+        "The French system is no longer used in France.",
+        "The most modern standard is the least exact one."
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "One objection to the pendulum had been that it would make length depend on time, and today length depends on nothing else.",
+       "explain": {
+        "en": "The founders did not want length to depend on time, and now it does.",
+        "vi": "Những người sáng lập không muốn độ dài phụ thuộc vào thời gian, còn bây giờ thì đúng là như vậy."
+       }
+      },
+      {
+       "id": "updraft-3-p3-q11",
+       "type": "COMPLETION",
+       "prompt": "The two men calculated distances that they could not measure directly by means of ____.",
+       "options": [],
+       "answers": [
+        "triangles"
+       ],
+       "evidence": "They worked with triangles.",
+       "explain": {
+        "en": "Each new triangle was calculated from the one before, forming a chain across the country.",
+        "vi": "Mỗi tam giác mới được tính từ tam giác trước, nối thành chuỗi qua khắp nước Pháp."
+       }
+      },
+      {
+       "id": "updraft-3-p3-q12",
+       "type": "COMPLETION",
+       "prompt": "Méchain hoped to improve his results, but he died of ____.",
+       "options": [],
+       "answers": [
+        "yellow fever"
+       ],
+       "evidence": "In 1804 he died of yellow fever in Spain, where he had returned in the hope of improving them.",
+       "explain": {
+        "en": "The cause of his death in Spain in 1804 was yellow fever.",
+        "vi": "Ông mất ở Tây Ban Nha năm 1804 vì bệnh sốt vàng da."
+       }
+      },
+      {
+       "id": "updraft-3-p3-q13",
+       "type": "COMPLETION",
+       "prompt": "The bar of 1889 contained platinum and ____.",
+       "options": [],
+       "answers": [
+        "iridium"
+       ],
+       "evidence": "a new bar, made of platinum mixed with iridium, became the standard for the world",
+       "explain": {
+        "en": "\"Mixed with\" tells us the second metal: iridium.",
+        "vi": "\"Mixed with\" cho biết kim loại thứ hai là iridi."
+       }
+      },
+      {
+       "id": "updraft-3-p3-q14",
+       "type": "COMPLETION",
+       "prompt": "It was possible to see with a ____ that the marks on the bar were not perfectly thin.",
+       "options": [],
+       "answers": [
+        "microscope"
+       ],
+       "evidence": "under a microscope the fine lines that mark its ends turn out to have a width of their own",
+       "explain": {
+        "en": "Seen under a microscope, the lines have a width of their own.",
+        "vi": "Nhìn qua kính hiển vi, các vạch có bề rộng riêng."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

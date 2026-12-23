@@ -1,0 +1,1224 @@
+{
+ "id": "updraft-3",
+ "revision": 1,
+ "title": "Reading test 3",
+ "passages": [
+  {
+   "id": "against-the-clock",
+   "title": "Working Against the Clock",
+   "source": "health",
+   "facts": [
+    "https://www.nobelprize.org/prizes/medicine/2017/press-release/",
+    "https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms.aspx",
+    "https://en.wikipedia.org/wiki/Circadian_rhythm",
+    "https://en.wikipedia.org/wiki/Shift_work",
+    "https://news.harvard.edu/gazette/story/1999/07/human-biological-clock-set-back-an-hour",
+    "https://pubmed.ncbi.nlm.nih.gov/10381883/",
+    "https://cdc.gov/niosh/bulletin/2016/shift-work.html",
+    "https://cdc.gov/niosh/bulletin/2012/sleep-and-work.html",
+    "https://www.sleepfoundation.org/shift-work-disorder/tips"
+   ],
+   "paragraphs": [
+    "While most of a city sleeps, a part of it is at work. Nurses check their patients, bakers light their ovens, and drivers bring food to shops that will open at seven. Modern life could hardly continue without them. Ask these people what is hardest about the job, however, and many will not mention the work at all. They will talk about the day that follows, when they go to bed at eight in the morning and find themselves awake again before noon, still tired and unable to sleep any longer.",
+    "The first clue to their difficulty came from a plant. In 1729 the French scientist Jean-Jacques d'Ortous de Mairan was curious about the mimosa, whose leaves open during the day and close at dusk. He put one in a place that no light could enter. The leaves went on opening and closing at their usual hours. The rhythm, it seemed, came from inside the plant. Clocks of this kind have since been found in animals, in human beings and even in microbes. In 2017 three American scientists received the Nobel Prize for discovering, in fruit flies, how such a clock is able to run: a protein collects inside the cell during the night, is broken down again during the day, and controls its own production.",
+    "In people the master clock is a small group of nerve cells in the brain. In the evening it calls for the hormone melatonin, which prepares the body for sleep; towards the end of the night, alertness and body temperature are at their lowest. Left to itself, the human clock takes slightly more than twenty-four hours to complete a circle. It is corrected every day, above all by light. Meals, exercise and the company of other people affect it too, though much less strongly.",
+    "A night worker asks this clock to run upside down, and it is slow to obey. Consider the difference between such a worker and a traveller who has flown across several time zones. The traveller feels unwell for some days but then adapts, because the sun, the restaurants and the neighbours all keep the new time. The night worker has no such allies. On the way home the morning light tells the brain that the day has begun, and on days off the family expects company at breakfast. As a result, most night workers never adapt completely. Their sleep during the day is shorter than normal sleep and is easily broken by noise, light and the telephone.",
+    "Lack of sleep shows itself first in a person's attention. Reactions slow down, small errors multiply, and accidents become more likely, not least on the drive home. Over many years shift work has also been linked with heart disease and diabetes. How far the night itself is to blame is difficult to say, since people who work at night may differ from others in their income, their meals and their smoking as well as in their hours of sleep.",
+    "There is no trick that makes the problem disappear, but some arrangements reduce it. Specialists advise employers to leave plenty of time between one shift and the next, and to keep night shifts short. If shifts have to change from week to week, it is better to move them forward, from morning to evening and from evening to night, since the body finds it easier to stay up late than to get up early. Bright light during the first part of a night shift, sunglasses on the way home, and a cool, dark, quiet bedroom all push the clock in the desired direction.",
+    "Many workers also take a nap before the shift or during a break. Ten to twenty minutes is often recommended, because those who sleep much longer may be woken from deep sleep and feel worse than before for a while. A nap cannot replace a proper sleep, but it can carry a tired person safely through the last hours of the night. These are modest remedies. The deeper lesson is the one taught by the plant in the dark. A daily rhythm is not a habit that can be broken by an effort of will. It is part of the living body, and a timetable that ignores it will be paid for sooner or later."
+   ],
+   "notes": [
+    {
+     "kind": "WORD",
+     "text": "clue",
+     "meaning_vi": "manh mối",
+     "sentence": "The first clue to their difficulty came from a plant."
+    },
+    {
+     "kind": "WORD",
+     "text": "curious",
+     "meaning_vi": "tò mò",
+     "sentence": "In 1729 the French scientist Jean-Jacques d'Ortous de Mairan was curious about the mimosa, whose leaves open during the day and close at dusk."
+    },
+    {
+     "kind": "WORD",
+     "text": "dusk",
+     "meaning_vi": "lúc chạng vạng",
+     "sentence": "In 1729 the French scientist Jean-Jacques d'Ortous de Mairan was curious about the mimosa, whose leaves open during the day and close at dusk."
+    },
+    {
+     "kind": "WORD",
+     "text": "protein",
+     "meaning_vi": "chất đạm, protein",
+     "sentence": "In 2017 three American scientists received the Nobel Prize for discovering, in fruit flies, how such a clock is able to run: a protein collects inside the cell during the night, is broken down again during the day, and controls its own production."
+    },
+    {
+     "kind": "WORD",
+     "text": "hormone",
+     "meaning_vi": "hoóc-môn, nội tiết tố",
+     "sentence": "In the evening it calls for the hormone melatonin, which prepares the body for sleep; towards the end of the night, alertness and body temperature are at their lowest."
+    },
+    {
+     "kind": "WORD",
+     "text": "obey",
+     "meaning_vi": "tuân theo",
+     "sentence": "A night worker asks this clock to run upside down, and it is slow to obey."
+    },
+    {
+     "kind": "WORD",
+     "text": "ally",
+     "meaning_vi": "đồng minh",
+     "sentence": "The night worker has no such allies."
+    },
+    {
+     "kind": "WORD",
+     "text": "expect",
+     "meaning_vi": "trông đợi",
+     "sentence": "On the way home the morning light tells the brain that the day has begun, and on days off the family expects company at breakfast."
+    },
+    {
+     "kind": "WORD",
+     "text": "multiply",
+     "meaning_vi": "tăng nhanh",
+     "sentence": "Reactions slow down, small errors multiply, and accidents become more likely, not least on the drive home."
+    },
+    {
+     "kind": "WORD",
+     "text": "income",
+     "meaning_vi": "thu nhập",
+     "sentence": "How far the night itself is to blame is difficult to say, since people who work at night may differ from others in their income, their meals and their smoking as well as in their hours of sleep."
+    },
+    {
+     "kind": "WORD",
+     "text": "employer",
+     "meaning_vi": "chủ lao động",
+     "sentence": "Specialists advise employers to leave plenty of time between one shift and the next, and to keep night shifts short."
+    },
+    {
+     "kind": "WORD",
+     "text": "ignore",
+     "meaning_vi": "phớt lờ",
+     "sentence": "It is part of the living body, and a timetable that ignores it will be paid for sooner or later."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "go on doing",
+     "meaning_vi": "tiếp tục làm",
+     "sentence": "The leaves went on opening and closing at their usual hours."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "break down",
+     "meaning_vi": "phân hủy",
+     "sentence": "In 2017 three American scientists received the Nobel Prize for discovering, in fruit flies, how such a clock is able to run: a protein collects inside the cell during the night, is broken down again during the day, and controls its own production."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "left to itself",
+     "meaning_vi": "nếu cứ để tự nhiên",
+     "sentence": "Left to itself, the human clock takes slightly more than twenty-four hours to complete a circle."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "be to blame",
+     "meaning_vi": "là nguyên nhân, có lỗi",
+     "sentence": "How far the night itself is to blame is difficult to say, since people who work at night may differ from others in their income, their meals and their smoking as well as in their hours of sleep."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "plenty of",
+     "meaning_vi": "nhiều",
+     "sentence": "Specialists advise employers to leave plenty of time between one shift and the next, and to keep night shifts short."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "sooner or later",
+     "meaning_vi": "sớm hay muộn",
+     "sentence": "It is part of the living body, and a timetable that ignores it will be paid for sooner or later."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "find + it + easier + to-V",
+     "meaning_vi": "thấy việc gì đó dễ hơn",
+     "sentence": "If shifts have to change from week to week, it is better to move them forward, from morning to evening and from evening to night, since the body finds it easier to stay up late than to get up early."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "imperative + and + S + will ...",
+     "meaning_vi": "câu mệnh lệnh mang nghĩa điều kiện: nếu ... thì ...",
+     "sentence": "Ask these people what is hardest about the job, however, and many will not mention the work at all."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "not least + phrase",
+     "meaning_vi": "nhất là, đặc biệt là",
+     "sentence": "Reactions slow down, small errors multiply, and accidents become more likely, not least on the drive home."
+    }
+   ],
+   "questions": [
+    {
+     "id": "updraft-3-p1-q01",
+     "type": "TFNG",
+     "prompt": "The mimosa stopped moving its leaves when it was kept in the dark.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "The leaves went on opening and closing at their usual hours.",
+     "explain": {
+      "en": "The leaves \"went on\" moving, which means that they did not stop.",
+      "vi": "Lá cây \"went on\" (vẫn tiếp tục) mở và khép, tức là không ngừng."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p1-q02",
+     "type": "TFNG",
+     "prompt": "The winners of the Nobel Prize in 2017 also carried out research on night workers.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "The passage mentions only their work on fruit flies.",
+      "vi": "Bài chỉ nhắc nghiên cứu của họ trên ruồi giấm."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p1-q03",
+     "type": "TFNG",
+     "prompt": "Food has less influence on the human clock than light has.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "Meals, exercise and the company of other people affect it too, though much less strongly.",
+     "explain": {
+      "en": "Light corrects the clock \"above all\"; meals act \"much less strongly\".",
+      "vi": "Ánh sáng chỉnh đồng hồ mạnh nhất (\"above all\"), bữa ăn thì yếu hơn nhiều."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p1-q04",
+     "type": "TFNG",
+     "prompt": "Most night workers become fully used to their hours in the end.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "most night workers never adapt completely",
+     "explain": {
+      "en": "The passage says that most of them never adapt completely.",
+      "vi": "Bài nói phần lớn họ không bao giờ thích nghi hoàn toàn."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p1-q05",
+     "type": "TFNG",
+     "prompt": "It is not certain how much of the heart disease among shift workers is caused by working at night.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "How far the night itself is to blame is difficult to say",
+     "explain": {
+      "en": "Night workers may also differ in income, meals and smoking, so the cause is hard to separate.",
+      "vi": "Người làm đêm còn có thể khác về thu nhập, ăn uống, hút thuốc nên khó tách riêng nguyên nhân."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p1-q06",
+     "type": "CHOICE",
+     "prompt": "Why does a traveller adapt more easily than a night worker?",
+     "options": [
+      "The night worker has a less regular clock.",
+      "A traveller comes home before the change can have any effect.",
+      "Everything around the traveller follows the new time.",
+      "A traveller usually sleeps for longer at night."
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "the sun, the restaurants and the neighbours all keep the new time",
+     "explain": {
+      "en": "The sun and the people around the traveller all keep the new time; the night worker has no such help.",
+      "vi": "Mặt trời và mọi người quanh người đi xa đều theo giờ mới; người làm đêm thì không có sự hỗ trợ đó."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p1-q07",
+     "type": "CHOICE",
+     "prompt": "Why should shifts move from morning to evening and then to night?",
+     "options": [
+      "It is easier to go to bed later than to wake earlier.",
+      "Workers prefer to have their mornings free.",
+      "Night shifts can then be made longer.",
+      "Fewer people are needed late in the week."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "the body finds it easier to stay up late than to get up early",
+     "explain": {
+      "en": "Moving forward means staying up later, which the body finds easier.",
+      "vi": "Đổi ca theo chiều tiến nghĩa là thức muộn hơn, điều cơ thể thấy dễ hơn."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p1-q08",
+     "type": "CHOICE",
+     "prompt": "What does the writer say about naps that are much longer than twenty minutes?",
+     "options": [
+      "They are the best preparation for a night shift.",
+      "They reduce the need for sleep during the day.",
+      "They should be taken only during a break.",
+      "They can make a person feel worse for a time."
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "those who sleep much longer may be woken from deep sleep and feel worse than before for a while",
+     "explain": {
+      "en": "People may be woken from deep sleep and feel worse for a while.",
+      "vi": "Người ta có thể bị đánh thức giữa giấc ngủ sâu và thấy mệt hơn một lúc."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p1-q09",
+     "type": "COMPLETION",
+     "prompt": "Scientists learned how a body clock works by studying ____.",
+     "options": [],
+     "answers": [
+      "fruit flies"
+     ],
+     "evidence": "for discovering, in fruit flies, how such a clock is able to run",
+     "explain": {
+      "en": "The prize was given for a discovery made in fruit flies.",
+      "vi": "Giải thưởng trao cho khám phá thực hiện trên ruồi giấm."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p1-q10",
+     "type": "COMPLETION",
+     "prompt": "A substance called ____ makes the body ready for sleep in the evening.",
+     "options": [],
+     "answers": [
+      "melatonin"
+     ],
+     "evidence": "In the evening it calls for the hormone melatonin, which prepares the body for sleep",
+     "explain": {
+      "en": "Melatonin is the hormone that prepares the body for sleep.",
+      "vi": "Melatonin là hoóc-môn chuẩn bị cho cơ thể đi ngủ."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p1-q11",
+     "type": "COMPLETION",
+     "prompt": "The first thing to suffer when a person sleeps too little is ____.",
+     "options": [],
+     "answers": [
+      "attention"
+     ],
+     "evidence": "Lack of sleep shows itself first in a person's attention.",
+     "explain": {
+      "en": "\"Shows itself first\" matches \"the first thing to suffer\".",
+      "vi": "\"Shows itself first\" ứng với \"the first thing to suffer\"."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p1-q12",
+     "type": "COMPLETION",
+     "prompt": "On the journey home after a night shift, it helps to wear ____.",
+     "options": [],
+     "answers": [
+      "sunglasses"
+     ],
+     "evidence": "sunglasses on the way home",
+     "explain": {
+      "en": "Sunglasses keep out the morning light, which would tell the brain that day has begun.",
+      "vi": "Kính râm chặn ánh sáng buổi sáng, thứ báo cho não rằng ngày đã bắt đầu."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p1-q13",
+     "type": "COMPLETION",
+     "prompt": "The writer insists that a daily rhythm is not simply a ____ that determination can change.",
+     "options": [],
+     "answers": [
+      "habit"
+     ],
+     "evidence": "A daily rhythm is not a habit that can be broken by an effort of will.",
+     "explain": {
+      "en": "\"An effort of will\" has the same meaning as \"determination\".",
+      "vi": "\"An effort of will\" cùng nghĩa với \"determination\" (quyết tâm)."
+     },
+     "review": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "breaking-the-code",
+   "title": "Breaking the Code",
+   "source": "education",
+   "facts": [
+    "https://en.wikipedia.org/wiki/Learning_to_read",
+    "https://en.wikipedia.org/wiki/Phonics",
+    "https://www.nichd.nih.gov/publications/pubs/nrp/findings",
+    "https://www.readingrockets.org/article/findings-national-reading-panel",
+    "https://sites.pitt.edu/~perfetti/PDF/Seymour.pdf",
+    "https://discovery.dundee.ac.uk/en/publications/foundation-literacy-acquisition-in-european-orthographies/"
+   ],
+   "paragraphs": [
+    "Children learn to talk without lessons. Surrounded by conversation, nearly all of them master the sounds and most of the grammar of their language within a few years. Reading is another matter. Writing was invented only some five thousand years ago, far too recently for the human brain to have developed a special organ for it. Every child therefore has to be shown, by somebody who already knows, how marks on paper are connected with the language that he or she can speak.",
+    "Most begin by treating words as pictures. A three-year-old who \"reads\" the name of a favourite shop is recognising the colours and the shape of the sign, and may not object if one of its letters is changed. The psychologist Uta Frith, who divided the process of learning to read into three stages, placed this one first. It gives a child the pleasant feeling of being a reader, but it does not lead far. Each word has to be memorised separately, there are thousands of them, and a great many look alike.",
+    "The next advance takes place in the ear and not in the eye. Children have to discover that a spoken word such as \"cat\" consists of three sounds. This is by no means obvious, because in ordinary speech the sounds flow into one another without a break. Games prepare the ground: what is left of \"cat\" if the first sound is taken away? An American panel of experts, which reported in 2000, found that training of this kind improved later reading. It was most effective in small groups, and when children were shown the letters at the same time as they heard the sounds.",
+    "Once sounds can be heard, they can be tied to letters. Some teachers mention these links only when a suitable word happens to turn up in a story. Others teach them according to a plan, beginning with a few common letters and adding more week by week, and this is known as systematic phonics. The same panel concluded that the planned approach produced better readers. The reason is not hard to see. A child who has mastered only six or seven letters can already work out dozens of words that nobody has ever explained. This is the great economy of an alphabet.",
+    "How long the work takes depends on the language. In Finnish, each letter stands for a single sound with almost no exceptions. English has more than forty sounds, only twenty-six letters, and a spelling full of old habits: consider \"though\", \"through\" and \"tough\". In 2003 a comparison of thirteen European languages was published. Before the end of their first year at school, children who were learning the more regular systems read familiar words with hardly a mistake. A group in Scotland, learning in English, managed about one word in three. The authors estimated that the foundations take more than twice as long to lay in English as in most other languages.",
+    "At first, sounding out words uses up all the attention a child has. A six-year-old may arrive at the end of a sentence with every word correct and no idea of what it said. This stage is uncomfortable to listen to, and parents sometimes worry about it, but it passes. With practice, words that have been met several times begin to be recognised at a glance. Letters no longer have to be put together one by one, the voice grows smoother, and the mind is set free to follow the story.",
+    "Even then, recognising a word is not the same as understanding it. Children can take in from print only what they would understand if somebody said it to them, so that vocabulary and general knowledge matter more with every year that passes. This is one reason for reading aloud to children long after they are able to read for themselves. Books contain a richer supply of unusual words than everyday talk does. Listening to stories does not by itself teach a child to decode, but it fills the store on which all later reading draws.",
+    "For much of the last century, teachers argued about whether to begin with letters or with whole words and stories. Research has largely settled the matter, though perhaps not as the strictest supporters of either side had hoped. Beginners need to be taught the code, clearly and early. They also need good stories, conversation and time, or they will have no reason to use it. Neither can take the place of the other, and a classroom that offers only one of them is teaching half of reading."
+   ],
+   "notes": [
+    {
+     "kind": "WORD",
+     "text": "master",
+     "meaning_vi": "nắm vững",
+     "sentence": "Surrounded by conversation, nearly all of them master the sounds and most of the grammar of their language within a few years."
+    },
+    {
+     "kind": "WORD",
+     "text": "surrounded",
+     "meaning_vi": "được bao quanh",
+     "sentence": "Surrounded by conversation, nearly all of them master the sounds and most of the grammar of their language within a few years."
+    },
+    {
+     "kind": "WORD",
+     "text": "object",
+     "meaning_vi": "phản đối",
+     "sentence": "A three-year-old who \"reads\" the name of a favourite shop is recognising the colours and the shape of the sign, and may not object if one of its letters is changed."
+    },
+    {
+     "kind": "WORD",
+     "text": "separately",
+     "meaning_vi": "riêng từng cái",
+     "sentence": "Each word has to be memorised separately, there are thousands of them, and a great many look alike."
+    },
+    {
+     "kind": "WORD",
+     "text": "obvious",
+     "meaning_vi": "hiển nhiên",
+     "sentence": "This is by no means obvious, because in ordinary speech the sounds flow into one another without a break."
+    },
+    {
+     "kind": "WORD",
+     "text": "advance",
+     "meaning_vi": "bước tiến",
+     "sentence": "The next advance takes place in the ear and not in the eye."
+    },
+    {
+     "kind": "WORD",
+     "text": "suitable",
+     "meaning_vi": "phù hợp",
+     "sentence": "Some teachers mention these links only when a suitable word happens to turn up in a story."
+    },
+    {
+     "kind": "WORD",
+     "text": "conclude",
+     "meaning_vi": "kết luận",
+     "sentence": "The same panel concluded that the planned approach produced better readers."
+    },
+    {
+     "kind": "WORD",
+     "text": "exception",
+     "meaning_vi": "ngoại lệ",
+     "sentence": "In Finnish, each letter stands for a single sound with almost no exceptions."
+    },
+    {
+     "kind": "WORD",
+     "text": "estimate",
+     "meaning_vi": "ước tính",
+     "sentence": "The authors estimated that the foundations take more than twice as long to lay in English as in most other languages."
+    },
+    {
+     "kind": "WORD",
+     "text": "foundation",
+     "meaning_vi": "nền tảng",
+     "sentence": "The authors estimated that the foundations take more than twice as long to lay in English as in most other languages."
+    },
+    {
+     "kind": "WORD",
+     "text": "supply",
+     "meaning_vi": "nguồn cung cấp",
+     "sentence": "Books contain a richer supply of unusual words than everyday talk does."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "be another matter",
+     "meaning_vi": "lại là chuyện khác",
+     "sentence": "Reading is another matter."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "by no means",
+     "meaning_vi": "hoàn toàn không",
+     "sentence": "This is by no means obvious, because in ordinary speech the sounds flow into one another without a break."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "prepare the ground",
+     "meaning_vi": "chuẩn bị nền tảng",
+     "sentence": "Games prepare the ground: what is left of \"cat\" if the first sound is taken away?"
+    },
+    {
+     "kind": "PHRASE",
+     "text": "turn up",
+     "meaning_vi": "xuất hiện",
+     "sentence": "Some teachers mention these links only when a suitable word happens to turn up in a story."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "at a glance",
+     "meaning_vi": "chỉ liếc qua",
+     "sentence": "With practice, words that have been met several times begin to be recognised at a glance."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "take the place of",
+     "meaning_vi": "thay thế",
+     "sentence": "Neither can take the place of the other, and a classroom that offers only one of them is teaching half of reading."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "too + adverb + for + O + to have + past participle",
+     "meaning_vi": "quá ... đến mức chưa thể",
+     "sentence": "Writing was invented only some five thousand years ago, far too recently for the human brain to have developed a special organ for it."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "twice as + adj/adv + as",
+     "meaning_vi": "gấp đôi",
+     "sentence": "The authors estimated that the foundations take more than twice as long to lay in English as in most other languages."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": ", or + S + will ...",
+     "meaning_vi": "nếu không thì ...",
+     "sentence": "They also need good stories, conversation and time, or they will have no reason to use it."
+    }
+   ],
+   "questions": [
+    {
+     "id": "updraft-3-p2-q01",
+     "type": "HEADING",
+     "prompt": "Paragraph A",
+     "options": [
+      "Learning to listen inside words",
+      "How the first alphabet spread",
+      "Why some children prefer digital books",
+      "Recognising words as if they were pictures",
+      "From hard effort to ease",
+      "An old argument and a balanced answer",
+      "Why some languages take longer than others",
+      "A skill that does not come naturally",
+      "The effect of handwriting on memory",
+      "Joining sounds to letters step by step",
+      "The part played by words already known"
+     ],
+     "answers": [
+      "H"
+     ],
+     "evidence": "Every child therefore has to be shown, by somebody who already knows",
+     "explain": {
+      "en": "Speech is learned without lessons, but reading has to be taught.",
+      "vi": "Nói thì tự học được, còn đọc thì phải có người dạy."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p2-q02",
+     "type": "HEADING",
+     "prompt": "Paragraph B",
+     "options": [
+      "Learning to listen inside words",
+      "How the first alphabet spread",
+      "Why some children prefer digital books",
+      "Recognising words as if they were pictures",
+      "From hard effort to ease",
+      "An old argument and a balanced answer",
+      "Why some languages take longer than others",
+      "A skill that does not come naturally",
+      "The effect of handwriting on memory",
+      "Joining sounds to letters step by step",
+      "The part played by words already known"
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "Most begin by treating words as pictures.",
+     "explain": {
+      "en": "At the first stage children recognise the look of a whole word.",
+      "vi": "Ở giai đoạn đầu, trẻ nhận ra hình dáng của cả từ."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p2-q03",
+     "type": "HEADING",
+     "prompt": "Paragraph C",
+     "options": [
+      "Learning to listen inside words",
+      "How the first alphabet spread",
+      "Why some children prefer digital books",
+      "Recognising words as if they were pictures",
+      "From hard effort to ease",
+      "An old argument and a balanced answer",
+      "Why some languages take longer than others",
+      "A skill that does not come naturally",
+      "The effect of handwriting on memory",
+      "Joining sounds to letters step by step",
+      "The part played by words already known"
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "Children have to discover that a spoken word such as \"cat\" consists of three sounds.",
+     "explain": {
+      "en": "The paragraph is about hearing the separate sounds in a spoken word.",
+      "vi": "Đoạn này nói về việc nghe ra từng âm riêng trong một từ."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p2-q04",
+     "type": "HEADING",
+     "prompt": "Paragraph D",
+     "options": [
+      "Learning to listen inside words",
+      "How the first alphabet spread",
+      "Why some children prefer digital books",
+      "Recognising words as if they were pictures",
+      "From hard effort to ease",
+      "An old argument and a balanced answer",
+      "Why some languages take longer than others",
+      "A skill that does not come naturally",
+      "The effect of handwriting on memory",
+      "Joining sounds to letters step by step",
+      "The part played by words already known"
+     ],
+     "answers": [
+      "J"
+     ],
+     "evidence": "Others teach them according to a plan",
+     "explain": {
+      "en": "It explains phonics taught in a planned order, a few letters at a time.",
+      "vi": "Đoạn giải thích cách dạy âm và chữ theo kế hoạch, mỗi lần vài chữ cái."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p2-q05",
+     "type": "HEADING",
+     "prompt": "Paragraph E",
+     "options": [
+      "Learning to listen inside words",
+      "How the first alphabet spread",
+      "Why some children prefer digital books",
+      "Recognising words as if they were pictures",
+      "From hard effort to ease",
+      "An old argument and a balanced answer",
+      "Why some languages take longer than others",
+      "A skill that does not come naturally",
+      "The effect of handwriting on memory",
+      "Joining sounds to letters step by step",
+      "The part played by words already known"
+     ],
+     "answers": [
+      "G"
+     ],
+     "evidence": "How long the work takes depends on the language.",
+     "explain": {
+      "en": "Regular spelling is learned quickly; English takes more than twice as long.",
+      "vi": "Chính tả có quy tắc thì học nhanh, tiếng Anh mất hơn gấp đôi thời gian."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p2-q06",
+     "type": "HEADING",
+     "prompt": "Paragraph F",
+     "options": [
+      "Learning to listen inside words",
+      "How the first alphabet spread",
+      "Why some children prefer digital books",
+      "Recognising words as if they were pictures",
+      "From hard effort to ease",
+      "An old argument and a balanced answer",
+      "Why some languages take longer than others",
+      "A skill that does not come naturally",
+      "The effect of handwriting on memory",
+      "Joining sounds to letters step by step",
+      "The part played by words already known"
+     ],
+     "answers": [
+      "E"
+     ],
+     "evidence": "With practice, words that have been met several times begin to be recognised at a glance.",
+     "explain": {
+      "en": "Slow sounding out gives way to quick, smooth reading.",
+      "vi": "Việc đánh vần chậm dần nhường chỗ cho cách đọc nhanh và trôi chảy."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p2-q07",
+     "type": "HEADING",
+     "prompt": "Paragraph G",
+     "options": [
+      "Learning to listen inside words",
+      "How the first alphabet spread",
+      "Why some children prefer digital books",
+      "Recognising words as if they were pictures",
+      "From hard effort to ease",
+      "An old argument and a balanced answer",
+      "Why some languages take longer than others",
+      "A skill that does not come naturally",
+      "The effect of handwriting on memory",
+      "Joining sounds to letters step by step",
+      "The part played by words already known"
+     ],
+     "answers": [
+      "K"
+     ],
+     "evidence": "vocabulary and general knowledge matter more with every year that passes",
+     "explain": {
+      "en": "Children understand in print only what they would understand in speech.",
+      "vi": "Trẻ chỉ hiểu chữ in khi các em hiểu điều đó lúc nghe nói."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p2-q08",
+     "type": "HEADING",
+     "prompt": "Paragraph H",
+     "options": [
+      "Learning to listen inside words",
+      "How the first alphabet spread",
+      "Why some children prefer digital books",
+      "Recognising words as if they were pictures",
+      "From hard effort to ease",
+      "An old argument and a balanced answer",
+      "Why some languages take longer than others",
+      "A skill that does not come naturally",
+      "The effect of handwriting on memory",
+      "Joining sounds to letters step by step",
+      "The part played by words already known"
+     ],
+     "answers": [
+      "F"
+     ],
+     "evidence": "Neither can take the place of the other",
+     "explain": {
+      "en": "Teachers argued for letters or for stories; the writer says that both are needed.",
+      "vi": "Giáo viên từng tranh cãi nên bắt đầu bằng chữ cái hay truyện; tác giả nói cần cả hai."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p2-q09",
+     "type": "CHOICE",
+     "prompt": "Why, according to the writer, does the brain have no special organ for reading?",
+     "options": [
+      "Reading uses the same organ as speech.",
+      "Only a few people needed to read in the past.",
+      "Writing has not existed for long enough.",
+      "Children are taught to read too late."
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "far too recently for the human brain to have developed a special organ for it",
+     "explain": {
+      "en": "Five thousand years is far too short a time for such an organ to develop.",
+      "vi": "Năm nghìn năm là quá ngắn để một cơ quan như vậy hình thành."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p2-q10",
+     "type": "CHOICE",
+     "prompt": "What is the weakness of the first stage of reading?",
+     "options": [
+      "Children soon lose interest in the signs.",
+      "It teaches letters in the wrong order.",
+      "It is possible only with a teacher.",
+      "Every word has to be learned on its own."
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "Each word has to be memorised separately",
+     "explain": {
+      "en": "Nothing learned about one word helps with the next, and there are thousands of words.",
+      "vi": "Học từ này không giúp gì cho từ khác, mà có tới hàng nghìn từ."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p2-q11",
+     "type": "CHOICE",
+     "prompt": "What did the American panel find about training in the sounds of words?",
+     "options": [
+      "It worked better when letters were shown as well.",
+      "It worked better in large classes than in groups.",
+      "It had no effect on how well children read later.",
+      "It was useful only for children over six."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "when children were shown the letters at the same time as they heard the sounds",
+     "explain": {
+      "en": "The training was most effective in small groups and with letters shown at the same time.",
+      "vi": "Cách luyện này hiệu quả nhất khi học theo nhóm nhỏ và được xem chữ cái cùng lúc."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p2-q12",
+     "type": "CHOICE",
+     "prompt": "What did the comparison published in 2003 show about the children in Scotland?",
+     "options": [
+      "They read far fewer familiar words than most others.",
+      "They had been taught without the use of letters.",
+      "They started school later than the other children.",
+      "They made fewer mistakes than the Finnish children."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "A group in Scotland, learning in English, managed about one word in three.",
+     "explain": {
+      "en": "They read about one word in three, while others made hardly a mistake.",
+      "vi": "Các em đọc được khoảng một phần ba số từ, trong khi nhóm khác hầu như không sai."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p2-q13",
+     "type": "CHOICE",
+     "prompt": "Why does the writer recommend reading aloud to children who can already read?",
+     "options": [
+      "They become more confident when they have to speak in class.",
+      "They learn to decode words more accurately.",
+      "They meet words that are rare in conversation.",
+      "They spend more time with their parents."
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "Books contain a richer supply of unusual words than everyday talk does.",
+     "explain": {
+      "en": "Books contain more unusual words than talk; the writer adds that listening does not itself teach decoding.",
+      "vi": "Sách có nhiều từ ít gặp hơn lời nói; tác giả cũng nói rằng nghe truyện không tự dạy trẻ giải mã chữ."
+     },
+     "review": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "length-of-the-world",
+   "title": "A Ruler for the Whole World",
+   "source": "science",
+   "facts": [
+    "https://www.nist.gov/si-redefinition/meter",
+    "https://www.bipm.org/en/history-si/metre",
+    "https://en.wikipedia.org/wiki/History_of_the_metre",
+    "https://en.wikipedia.org/wiki/Arc_measurement_of_Delambre_and_M%C3%A9chain",
+    "https://en.wikipedia.org/wiki/Metre",
+    "https://en.wikipedia.org/wiki/Seconds_pendulum"
+   ],
+   "paragraphs": [
+    "In the France of the 1780s a measure could keep its name and change its size from one town to the next. The confusion suited dishonest merchants and annoyed everybody else. The Revolution of 1789 offered the chance of a fresh start, and the scholars who were asked for advice aimed high. They did not want to replace the foot of one king with the foot of another. They wanted a unit taken from nature itself, which would belong to no country and could therefore be accepted by all.",
+    "There were two serious candidates. One was the pendulum, since a weight on a cord slightly less than a metre long needs one second for each swing. Unfortunately, it had been known since the 1670s that the length required is not the same everywhere: a clock that kept good time in Paris ran slow near the Equator. The other candidate was the Earth. In 1791 the Academy of Sciences decided in its favour, and defined the metre as one ten-millionth of the distance from the North Pole to the Equator.",
+    "Nobody could cover that distance with a ruler. Instead, two astronomers, Jean-Baptiste Delambre and Pierre Méchain, were sent to measure about a tenth of it, the stretch between Dunkirk and Barcelona, from which the rest could be calculated. They worked with triangles. If one side of a triangle and its angles are known, the other sides can be worked out, and in this way a chain of church towers and hilltops carried the measurement across the country. The survey took more than six years. France was at war for much of that time, and men who climbed towers with telescopes looked very much like spies. Both astronomers were arrested more than once.",
+    "Méchain, who was responsible for the southern section, was never content with his figures. In 1804 he died of yellow fever in Spain, where he had returned in the hope of improving them. We now know that the metre is indeed too short, by about a fifth of a millimetre, but the main cause was not carelessness. The Earth is less regular in shape than the calculation had assumed.",
+    "By then it hardly mattered. In 1799 a platinum bar of the calculated length had been placed in the archives in Paris, and from that day the metre was in practice the length of the bar. When the error came to light, nobody proposed to make the metre longer, because too many rulers, maps and machines already depended on it. Seventeen nations signed a treaty on measurement in 1875, and in 1889 a new bar, made of platinum mixed with iridium, became the standard for the world. Copies of it were distributed to the member states.",
+    "A bar has obvious weaknesses. It can be damaged or lost. It expands when it is warmed, so its temperature must be known exactly, and under a microscope the fine lines that mark its ends turn out to have a width of their own. Above all, every other country had to trust one object locked in a vault near Paris. In 1960 the bar was retired. The metre was now a certain number of wavelengths of the orange light given off by krypton, a gas that any well-equipped laboratory could use for itself.",
+    "The new definition lasted only twenty-three years. The laser, invented in the same year, soon allowed the speed of light to be measured so finely that uncertainty about the metre itself had become the chief obstacle to further progress. In 1983 the problem was turned upside down. Instead of measuring the speed of light in metres, an international conference declared that the speed was exactly 299,792,458 metres per second, and that a metre was the distance light covers in the corresponding fraction of a second.",
+    "There is some irony in this. One objection to the pendulum had been that it would make length depend on time, and today length depends on nothing else. In another respect, however, the scholars of the Revolution have been given what they asked for. Their ruler is kept in no vault and belongs to no nation, and it is the same for everybody who has the means to measure it."
+   ],
+   "notes": [
+    {
+     "kind": "WORD",
+     "text": "merchant",
+     "meaning_vi": "thương nhân",
+     "sentence": "The confusion suited dishonest merchants and annoyed everybody else."
+    },
+    {
+     "kind": "WORD",
+     "text": "candidate",
+     "meaning_vi": "ứng viên, phương án",
+     "sentence": "There were two serious candidates."
+    },
+    {
+     "kind": "WORD",
+     "text": "swing",
+     "meaning_vi": "lần đung đưa",
+     "sentence": "One was the pendulum, since a weight on a cord slightly less than a metre long needs one second for each swing."
+    },
+    {
+     "kind": "WORD",
+     "text": "stretch",
+     "meaning_vi": "đoạn, dải",
+     "sentence": "Instead, two astronomers, Jean-Baptiste Delambre and Pierre Méchain, were sent to measure about a tenth of it, the stretch between Dunkirk and Barcelona, from which the rest could be calculated."
+    },
+    {
+     "kind": "WORD",
+     "text": "spy",
+     "meaning_vi": "gián điệp",
+     "sentence": "France was at war for much of that time, and men who climbed towers with telescopes looked very much like spies."
+    },
+    {
+     "kind": "WORD",
+     "text": "content",
+     "meaning_vi": "hài lòng",
+     "sentence": "Méchain, who was responsible for the southern section, was never content with his figures."
+    },
+    {
+     "kind": "WORD",
+     "text": "carelessness",
+     "meaning_vi": "sự cẩu thả",
+     "sentence": "We now know that the metre is indeed too short, by about a fifth of a millimetre, but the main cause was not carelessness."
+    },
+    {
+     "kind": "WORD",
+     "text": "assume",
+     "meaning_vi": "giả định",
+     "sentence": "The Earth is less regular in shape than the calculation had assumed."
+    },
+    {
+     "kind": "WORD",
+     "text": "treaty",
+     "meaning_vi": "hiệp ước",
+     "sentence": "Seventeen nations signed a treaty on measurement in 1875, and in 1889 a new bar, made of platinum mixed with iridium, became the standard for the world."
+    },
+    {
+     "kind": "WORD",
+     "text": "expand",
+     "meaning_vi": "giãn nở",
+     "sentence": "It expands when it is warmed, so its temperature must be known exactly, and under a microscope the fine lines that mark its ends turn out to have a width of their own."
+    },
+    {
+     "kind": "WORD",
+     "text": "vault",
+     "meaning_vi": "hầm chứa kiên cố",
+     "sentence": "Above all, every other country had to trust one object locked in a vault near Paris."
+    },
+    {
+     "kind": "WORD",
+     "text": "irony",
+     "meaning_vi": "sự trớ trêu",
+     "sentence": "There is some irony in this."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "a fresh start",
+     "meaning_vi": "một khởi đầu mới",
+     "sentence": "The Revolution of 1789 offered the chance of a fresh start, and the scholars who were asked for advice aimed high."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "aim high",
+     "meaning_vi": "đặt mục tiêu cao",
+     "sentence": "The Revolution of 1789 offered the chance of a fresh start, and the scholars who were asked for advice aimed high."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "in its favour",
+     "meaning_vi": "ủng hộ nó",
+     "sentence": "In 1791 the Academy of Sciences decided in its favour, and defined the metre as one ten-millionth of the distance from the North Pole to the Equator."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "come to light",
+     "meaning_vi": "bị phát hiện",
+     "sentence": "When the error came to light, nobody proposed to make the metre longer, because too many rulers, maps and machines already depended on it."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "give off",
+     "meaning_vi": "phát ra",
+     "sentence": "The metre was now a certain number of wavelengths of the orange light given off by krypton, a gas that any well-equipped laboratory could use for itself."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "turn upside down",
+     "meaning_vi": "đảo ngược hoàn toàn",
+     "sentence": "In 1983 the problem was turned upside down."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "In + the + name + of + the + time",
+     "meaning_vi": "dùng \"the\" trước tên riêng khi nói về một thời kỳ của nơi đó",
+     "sentence": "In the France of the 1780s a measure could keep its name and change its size from one town to the next."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "had been + past participle",
+     "meaning_vi": "quá khứ hoàn thành bị động: việc xảy ra trước một mốc quá khứ",
+     "sentence": "In 1799 a platinum bar of the calculated length had been placed in the archives in Paris, and from that day the metre was in practice the length of the bar."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "turn out + to-V",
+     "meaning_vi": "hóa ra là",
+     "sentence": "It expands when it is warmed, so its temperature must be known exactly, and under a microscope the fine lines that mark its ends turn out to have a width of their own."
+    }
+   ],
+   "questions": [
+    {
+     "id": "updraft-3-p3-q01",
+     "type": "TFNG",
+     "prompt": "Before 1791 it was already known that a pendulum does not behave in the same way in all places.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "it had been known since the 1670s that the length required is not the same everywhere",
+     "explain": {
+      "en": "This had been known since the 1670s, more than a century before 1791.",
+      "vi": "Điều này đã được biết từ những năm 1670, hơn một thế kỷ trước 1791."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p3-q02",
+     "type": "TFNG",
+     "prompt": "The two astronomers surveyed the whole of the line between the Pole and the Equator.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "were sent to measure about a tenth of it",
+     "explain": {
+      "en": "They measured about a tenth of it; the rest was calculated.",
+      "vi": "Họ chỉ đo khoảng một phần mười, phần còn lại là tính ra."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p3-q03",
+     "type": "TFNG",
+     "prompt": "Delambre criticised the quality of the work done by Méchain.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "Méchain himself was not content, but we are not told what Delambre thought.",
+      "vi": "Chính Méchain không hài lòng, còn Delambre nghĩ gì thì bài không nói."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p3-q04",
+     "type": "TFNG",
+     "prompt": "The length of the metre was corrected after the error had been discovered.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "When the error came to light, nobody proposed to make the metre longer",
+     "explain": {
+      "en": "Nobody proposed a change, because so much already depended on the metre.",
+      "vi": "Không ai đề nghị sửa vì đã có quá nhiều thứ phụ thuộc vào mét."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p3-q05",
+     "type": "TFNG",
+     "prompt": "Under the definition of 1960, laboratories could produce the standard without going to Paris.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "a gas that any well-equipped laboratory could use for itself",
+     "explain": {
+      "en": "Any well-equipped laboratory could use krypton for itself.",
+      "vi": "Phòng thí nghiệm nào đủ thiết bị cũng tự dùng khí krypton được."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p3-q06",
+     "type": "TFNG",
+     "prompt": "Some nations voted against the definition of 1983.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "The passage reports the decision of the conference but not how anyone voted.",
+      "vi": "Bài chỉ nêu quyết định của hội nghị, không nói ai bỏ phiếu thế nào."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p3-q07",
+     "type": "CHOICE",
+     "prompt": "Why were the two astronomers arrested?",
+     "options": [
+      "They had entered churches without permission.",
+      "Their work made people suspicious.",
+      "They refused to serve in the army.",
+      "They were carrying foreign money."
+     ],
+     "answers": [
+      "B"
+     ],
+     "evidence": "men who climbed towers with telescopes looked very much like spies",
+     "explain": {
+      "en": "In wartime, men on towers with telescopes looked like spies.",
+      "vi": "Trong thời chiến, người leo tháp với kính viễn vọng trông rất giống gián điệp."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p3-q08",
+     "type": "CHOICE",
+     "prompt": "What does the writer say about the metre after 1799?",
+     "options": [
+      "An object rather than the Earth decided its length.",
+      "It was used only by scientists in Paris.",
+      "Other countries refused to accept the bar.",
+      "It was measured again whenever a better telescope was built."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "from that day the metre was in practice the length of the bar",
+     "explain": {
+      "en": "In practice the metre was the length of the bar, not a fraction of the Earth.",
+      "vi": "Trên thực tế, mét là độ dài của thanh kim loại chứ không còn là một phần của Trái Đất."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p3-q09",
+     "type": "CHOICE",
+     "prompt": "Why was the definition of 1960 given up?",
+     "options": [
+      "Krypton had become too expensive to produce.",
+      "The bar in Paris had proved to be more reliable.",
+      "Laboratories could not agree on the colour of the light.",
+      "A new invention had shown the limits of its precision."
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "uncertainty about the metre itself had become the chief obstacle to further progress",
+     "explain": {
+      "en": "With lasers, light could be measured so finely that the metre itself was the weak point.",
+      "vi": "Nhờ laser, ánh sáng được đo tinh vi đến mức chính định nghĩa mét trở thành điểm yếu."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p3-q10",
+     "type": "CHOICE",
+     "prompt": "What irony does the writer describe in the final paragraph?",
+     "options": [
+      "The first definition has been adopted once more.",
+      "Length now depends on something the founders wished to avoid.",
+      "The French system is no longer used in France.",
+      "The most modern standard is the least exact one."
+     ],
+     "answers": [
+      "B"
+     ],
+     "evidence": "One objection to the pendulum had been that it would make length depend on time, and today length depends on nothing else.",
+     "explain": {
+      "en": "The founders did not want length to depend on time, and now it does.",
+      "vi": "Những người sáng lập không muốn độ dài phụ thuộc vào thời gian, còn bây giờ thì đúng là như vậy."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p3-q11",
+     "type": "COMPLETION",
+     "prompt": "The two men calculated distances that they could not measure directly by means of ____.",
+     "options": [],
+     "answers": [
+      "triangles"
+     ],
+     "evidence": "They worked with triangles.",
+     "explain": {
+      "en": "Each new triangle was calculated from the one before, forming a chain across the country.",
+      "vi": "Mỗi tam giác mới được tính từ tam giác trước, nối thành chuỗi qua khắp nước Pháp."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p3-q12",
+     "type": "COMPLETION",
+     "prompt": "Méchain hoped to improve his results, but he died of ____.",
+     "options": [],
+     "answers": [
+      "yellow fever"
+     ],
+     "evidence": "In 1804 he died of yellow fever in Spain, where he had returned in the hope of improving them.",
+     "explain": {
+      "en": "The cause of his death in Spain in 1804 was yellow fever.",
+      "vi": "Ông mất ở Tây Ban Nha năm 1804 vì bệnh sốt vàng da."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p3-q13",
+     "type": "COMPLETION",
+     "prompt": "The bar of 1889 contained platinum and ____.",
+     "options": [],
+     "answers": [
+      "iridium"
+     ],
+     "evidence": "a new bar, made of platinum mixed with iridium, became the standard for the world",
+     "explain": {
+      "en": "\"Mixed with\" tells us the second metal: iridium.",
+      "vi": "\"Mixed with\" cho biết kim loại thứ hai là iridi."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-3-p3-q14",
+     "type": "COMPLETION",
+     "prompt": "It was possible to see with a ____ that the marks on the bar were not perfectly thin.",
+     "options": [],
+     "answers": [
+      "microscope"
+     ],
+     "evidence": "under a microscope the fine lines that mark its ends turn out to have a width of their own",
+     "explain": {
+      "en": "Seen under a microscope, the lines have a width of their own.",
+      "vi": "Nhìn qua kính hiển vi, các vạch có bề rộng riêng."
+     },
+     "review": "accepted"
+    }
+   ]
+  }
+ ]
+}

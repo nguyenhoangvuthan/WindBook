@@ -54,6 +54,16 @@ class LayoutFidelityDeviceTest {
         assertEquals("center", page.align("s"))
     }
 
+    /** Readium only stops alignment set on a paragraph or the body, not one inherited from a wrapper. */
+    @Test fun textCentredByAWrapperIsStillJustified() = LayoutPage(
+        css = ".w{text-align:center}",
+        body = "<div class=\"w\"><p id=\"s\">A short line.</p>$PROSE<table><tr><td><p id=\"cell\">${"A long centred cell. ".repeat(20)}</p></td></tr></table></div>",
+    ).use { page ->
+        assertEquals("justify", page.align("b1"))
+        assertEquals("center", page.align("s"))
+        assertEquals("tables keep the book's alignment", "center", page.align("cell"))
+    }
+
     @Test fun keepsCentredImageParagraphs() = LayoutPage(
         css = ".c{text-align:center}", body = "<p id=\"i\" class=\"c\"><img src=\"a.png\" alt=\"\"/></p>$PROSE",
         images = mapOf("a.png" to LayoutPage.png()),

@@ -3,7 +3,8 @@ package dev.kent.windbook.reader
 /**
  * Runs in every EPUB chapter and marks what the book sets apart on purpose, so clean layout can keep it:
  * short centred or right-aligned paragraphs, titles written as larger paragraphs, tight letter spacing,
- * and tables too wide for the column. It measures the book's own styles by hiding Readium's clean-layout
+ * and tables too wide for the column. Long text that inherits centring from a wrapper is marked as body text,
+ * which Readium's own rule does not reach. It measures the book's own styles by hiding Readium's clean-layout
  * flag for the duration of one synchronous read.
  *
  * It only adds or removes `data-wb-*` attributes: nodes and text stay as they are, so locators and
@@ -43,8 +44,12 @@ function mark(){
  }finally{root.setAttribute('style',saved);}
  var bodyAlign=most(aligns),bodySize=parseFloat(most(sizes))||16;
  rows.forEach(function(r){
-  if((r.a==='center'||r.a==='right')&&(r.image||r.n&&r.n<=(r.a===bodyAlign?80:300)))r.e.setAttribute('data-wb-align',r.a);
-  if(!r.n||r.n>160||r.size/bodySize<1.15||r.e.closest('table'))return;
+  var cell=!!r.e.closest('table');
+  if(r.a==='center'||r.a==='right'){
+   if(r.image||r.n&&r.n<=(r.a===bodyAlign?80:300))r.e.setAttribute('data-wb-align',r.a);
+   else if(r.n&&!cell)r.e.setAttribute('data-wb-align','body');
+  }
+  if(!r.n||r.n>160||r.size/bodySize<1.15||cell)return;
   var ratio=r.own/bodySize,step=0;
   if(ratio>=1.15)STEPS.forEach(function(v,i){if(!step||Math.abs(v-ratio)<Math.abs(STEPS[step-1]-ratio))step=i+1;});
   r.e.setAttribute('data-wb-head',step);

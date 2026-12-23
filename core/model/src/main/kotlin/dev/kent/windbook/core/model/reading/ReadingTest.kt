@@ -35,6 +35,9 @@ data class ReadingTest(val id: String, val revision: Int, val title: String, val
     val questions: List<Question> get() = passages.flatMap { it.questions }
 }
 
+/** 7 for `updraft-7`, a test that comes with the app, or null for one the reader imported. */
+val ReadingTest.builtInNumber: Int? get() = Regex("updraft-(\\d+)").matchEntire(id)?.let { it.groupValues[1].toIntOrNull() }
+
 const val GAP = "____"
 val STATEMENT_ANSWERS = listOf("TRUE", "FALSE", "NOT GIVEN")
 

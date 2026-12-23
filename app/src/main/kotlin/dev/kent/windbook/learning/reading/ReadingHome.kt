@@ -1,7 +1,5 @@
 package dev.kent.windbook.learning.reading
 
-import androidx.activity.compose.rememberLauncherForActivityResult
-import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
@@ -9,7 +7,6 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -30,8 +27,6 @@ import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import dev.kent.windbook.R
-import dev.kent.windbook.core.data.reading.ImportOutcome
-import dev.kent.windbook.core.data.reading.Reason
 import dev.kent.windbook.core.model.reading.Attempt
 import dev.kent.windbook.core.model.reading.FULL_TEST_MILLIS
 import dev.kent.windbook.core.model.reading.QuestionType
@@ -45,7 +40,6 @@ import java.util.Date
 internal const val READING_HOME_TAG = "reading-home"
 
 data class ReadingHomeActions(
-    val onAdd: () -> Unit,
     val onLesson: (QuestionType) -> Unit,
     val onNotes: (testId: String, passageId: String) -> Unit,
     val onStart: (testId: String, scope: Scope) -> Unit,
@@ -64,19 +58,15 @@ fun ReadingHomeRoute(
     viewModel: ReadingViewModel = hiltViewModel(),
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
-    val outcome by viewModel.outcome.collectAsStateWithLifecycle()
-    // Many file managers report a copied JSON file as plain text or binary data, so every file can be chosen.
-    val picker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri -> uri?.let(viewModel::import) }
     LifecycleResumeEffect(viewModel) {
         viewModel.refresh()
         onPauseOrDispose {}
     }
     LaunchedEffect(viewModel) { viewModel.opened.collect(onAttempt) }
     ReadingHome(state, ReadingHomeActions(
-        onAdd = { picker.launch(arrayOf("*/*")) }, onLesson = onLesson, onNotes = onNotes, onStart = viewModel::start,
+        onLesson = onLesson, onNotes = onNotes, onStart = viewModel::start,
         onResume = onAttempt, onDiscard = viewModel::discard, onResult = onResult, onDeleteTest = viewModel::deleteTest,
     ))
-    outcome?.let { ImportOutcomeDialog(it, viewModel::dismissOutcome) }
 }
 
 @Composable
@@ -107,11 +97,10 @@ internal fun ReadingHome(state: ReadingHomeState, actions: ReadingHomeActions) {
             item { Text(stringResource(R.string.reading_unfinished), style = MaterialTheme.typography.titleMedium) }
             items(state.unfinished, key = { "unfinished-${it.id}" }) { UnfinishedCard(it, actions.onResume) { discarding = it.id } }
         }
-        if (state.tests?.isEmpty() == true) item {
-            Text(stringResource(R.string.reading_empty), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        if (state.unavailable) item {
+            Text(stringResource(R.string.reading_unavailable), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
         items(state.tests.orEmpty(), key = { "test-${it.id}" }) { TestCard(it, actions.onStart) { deleting = it.id } }
-        if (state.tests != null) item { Button(onClick = actions.onAdd) { Text(stringResource(R.string.reading_add)) } }
         if (state.finished.isNotEmpty()) {
             item { SectionHeading(stringResource(R.string.reading_results)) }
             items(state.finished, key = { "result-${it.first.id}" }) { (attempt, score) -> FinishedAttempt(attempt, score, actions.onResult) }
@@ -187,22 +176,4 @@ internal fun FinishedAttempt(attempt: Attempt, score: Score, onResult: (String) 
     val day = DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT).format(Date(attempt.startedAt))
     Text(attempt.label(), style = MaterialTheme.typography.titleMedium)
     Link("${score.label()} · $day") { onResult(attempt.id) }
-}
-
-@Composable
-internal fun ImportOutcomeDialog(outcome: ImportOutcome, onDismiss: () -> Unit) {
-    val message = when (outcome) {
-        is ImportOutcome.Added -> stringResource(R.string.reading_added, outcome.tests, outcome.updated, outcome.unchanged)
-        is ImportOutcome.Rejected -> stringResource(when (outcome.reason) {
-            Reason.NOT_A_TEST_FILE -> R.string.reading_not_a_file
-            Reason.NEWER_FORMAT -> R.string.reading_newer_file
-            Reason.DAMAGED -> R.string.reading_damaged_file
-            Reason.TOO_LARGE -> R.string.reading_too_large_file
-        })
-    }
-    AlertDialog(
-        onDismissRequest = onDismiss,
-        text = { Text(message) },
-        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) } },
-    )
 }

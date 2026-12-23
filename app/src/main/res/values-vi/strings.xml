@@ -415,8 +415,7 @@
     <string name="reading_type_choice">Trắc nghiệm</string>
     <string name="reading_type_completion">Điền từ vào câu</string>
     <string name="reading_type_heading">Nối tiêu đề với đoạn</string>
-    <string name="reading_empty">Chưa có đề nào. Đề được soạn trên máy tính từ chính sách của bạn và nằm trong một tệp tên Updraft-reading. Chép tệp đó vào điện thoại rồi thêm ở đây.</string>
-    <string name="reading_add">Thêm đề</string>
+    <string name="reading_unavailable">Chưa tải được đề. Hãy giải phóng bộ nhớ máy rồi mở lại ứng dụng.</string>
     <plurals name="reading_passages">
         <item quantity="other">%d bài đọc</item>
     </plurals>
@@ -439,11 +438,6 @@
     <string name="reading_none_counted">Không tính câu nào</string>
     <string name="reading_delete_test">Xóa đề</string>
     <string name="reading_delete_confirm">Xóa đề này khỏi điện thoại? Kết quả đã làm vẫn được giữ.</string>
-    <string name="reading_added">Đề mới: %1$d\nĐã cập nhật: %2$d\nĐã có sẵn: %3$d</string>
-    <string name="reading_not_a_file">Đây không phải tệp đề đọc. Chưa thêm gì.</string>
-    <string name="reading_newer_file">Tệp này dành cho bản Updraft mới hơn. Hãy cập nhật app rồi thêm lại.</string>
-    <string name="reading_damaged_file">Tệp này bị hỏng hoặc không đọc được. Chưa thêm gì.</string>
-    <string name="reading_too_large_file">Tệp này quá lớn so với một tệp đề đọc. Chưa thêm gì.</string>
     <string name="reading_passage_number">Bài đọc %1$d/%2$d</string>
     <string name="reading_tab_passage">Bài đọc</string>
     <string name="reading_tab_questions">Câu hỏi %1$d/%2$d</string>

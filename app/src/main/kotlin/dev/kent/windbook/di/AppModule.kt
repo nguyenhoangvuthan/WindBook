@@ -127,10 +127,8 @@ object AppModule {
         dev.kent.windbook.core.data.reading.ReadingTestsRepository(dev.kent.windbook.core.data.reading.ReadingTestsDatabase.create(context))
 
     @Provides @Singleton
-    fun testFiles(@ApplicationContext context: Context): dev.kent.windbook.learning.reading.TestFileOpener =
-        dev.kent.windbook.learning.reading.TestFileOpener { uri ->
-            context.contentResolver.openInputStream(uri) ?: throw java.io.FileNotFoundException("No content")
-        }
+    fun builtInTests(@ApplicationContext context: Context): dev.kent.windbook.learning.reading.BuiltInTests =
+        dev.kent.windbook.learning.reading.BuiltInTests { context.assets.open("learn/reading-tests.json") }
 
     @Provides
     fun readingClock(): dev.kent.windbook.learning.reading.ReadingClock = object : dev.kent.windbook.learning.reading.ReadingClock {

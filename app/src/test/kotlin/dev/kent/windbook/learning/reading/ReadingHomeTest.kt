@@ -1,5 +1,6 @@
 package dev.kent.windbook.learning.reading
 
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.getUnclippedBoundsInRoot
@@ -10,8 +11,6 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
-import dev.kent.windbook.core.data.reading.ImportOutcome
-import dev.kent.windbook.core.data.reading.Reason
 import dev.kent.windbook.core.model.reading.Attempt
 import dev.kent.windbook.core.model.reading.QuestionType
 import dev.kent.windbook.core.model.reading.Scope
@@ -32,7 +31,7 @@ class ReadingHomeTest {
     private val calls = mutableListOf<Any>()
     private val test = TestReading.test
     private val actions = ReadingHomeActions(
-        onAdd = { calls += "add" }, onLesson = { calls += it }, onNotes = { t, p -> calls += t to p }, onStart = { id, scope -> calls += id to scope },
+        onLesson = { calls += it }, onNotes = { t, p -> calls += t to p }, onStart = { id, scope -> calls += id to scope },
         onResume = { calls += "resume $it" }, onDiscard = { calls += "discard $it" }, onResult = { calls += "result $it" },
         onDeleteTest = { calls += "delete $it" },
     )
@@ -44,17 +43,14 @@ class ReadingHomeTest {
         compose.onNodeWithText(text).performClick()
     }
 
-    @Test fun withoutTestsItSaysWhereTheyComeFrom() {
-        show(ReadingHomeState(tests = emptyList()))
-        compose.onNodeWithTag(READING_HOME_TAG).performScrollToNode(hasText("No tests yet.", substring = true))
-        compose.onNodeWithText("No tests yet.", substring = true).assertIsDisplayed()
-        tap("Add tests")
-        assertEquals(listOf<Any>("add"), calls)
-    }
-
-    @Test fun nothingIsCalledEmptyWhileLoading() {
-        show(ReadingHomeState())
-        compose.onAllNodesWithText("No tests yet.", substring = true).assertCountEquals(0)
+    @Test fun theMessageAppearsOnlyWhenNothingCouldBeLoaded() {
+        val message = "The tests could not be loaded. Free up storage on this phone, then open the app again."
+        val state = mutableStateOf(ReadingHomeState())
+        compose.setContent { ReadingHome(state.value, actions) }
+        compose.onAllNodesWithText(message).assertCountEquals(0)
+        state.value = ReadingHomeState(tests = emptyList(), unavailable = true)
+        compose.onNodeWithTag(READING_HOME_TAG).performScrollToNode(hasText(message))
+        compose.onNodeWithText(message).assertIsDisplayed()
     }
 
     @Test fun learningComesBeforeTheExam() {
@@ -111,21 +107,5 @@ class ReadingHomeTest {
         compose.onNodeWithText("Delete this test from this phone? Your results stay.").assertIsDisplayed()
         compose.onAllNodesWithText("Delete test")[1].performClick()
         assertEquals(listOf<Any>("delete reading-a"), calls)
-    }
-
-    @Test fun everyImportOutcomeHasItsMessage() {
-        val expected = mapOf(
-            ImportOutcome.Added(3, 1, 2) to "New tests: 3\nUpdated: 1\nAlready here: 2",
-            ImportOutcome.Rejected(Reason.NOT_A_TEST_FILE) to "This is not a reading test file. Nothing was added.",
-            ImportOutcome.Rejected(Reason.NEWER_FORMAT) to "This file was made for a newer version of Updraft. Update the app, then add it again.",
-            ImportOutcome.Rejected(Reason.DAMAGED) to "This file is damaged or could not be read. Nothing was added.",
-            ImportOutcome.Rejected(Reason.TOO_LARGE) to "This file is too large to be a reading test file. Nothing was added.",
-        )
-        val shown = androidx.compose.runtime.mutableStateOf<ImportOutcome>(expected.keys.first())
-        compose.setContent { ImportOutcomeDialog(shown.value) {} }
-        for ((outcome, message) in expected) {
-            shown.value = outcome
-            compose.onNodeWithText(message).assertIsDisplayed()
-        }
     }
 }

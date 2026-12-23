@@ -29,6 +29,11 @@ class ReadingRulesTest {
 
     private fun with(question: Question) = test.copy(passages = listOf(harbour.copy(questions = listOf(question)), lamp))
 
+    @Test fun onlyBuiltInTestsHaveANumber() {
+        assertEquals(7, test.copy(id = "updraft-7").builtInNumber)
+        for (id in listOf("reading-1", "updraft-", "updraft-x", "my-updraft-2")) assertNull(id, test.copy(id = id).builtInNumber)
+    }
+
     @Test fun lettersAndStatementsNeedTheExactKey() {
         assertTrue(isCorrect(statement, "TRUE"))
         assertFalse(isCorrect(statement, "NOT GIVEN"))

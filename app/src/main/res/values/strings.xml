@@ -421,8 +421,7 @@
     <string name="reading_type_choice">Multiple choice</string>
     <string name="reading_type_completion">Sentence completion</string>
     <string name="reading_type_heading">Matching headings</string>
-    <string name="reading_empty">No tests yet. They are written on your computer from your own books and come as one file named Updraft-reading. Copy the file to this phone, then add it here.</string>
-    <string name="reading_add">Add tests</string>
+    <string name="reading_unavailable">The tests could not be loaded. Free up storage on this phone, then open the app again.</string>
     <plurals name="reading_passages">
         <item quantity="one">%d passage</item>
         <item quantity="other">%d passages</item>
@@ -447,11 +446,6 @@
     <string name="reading_none_counted">No questions counted</string>
     <string name="reading_delete_test">Delete test</string>
     <string name="reading_delete_confirm">Delete this test from this phone? Your results stay.</string>
-    <string name="reading_added">New tests: %1$d\nUpdated: %2$d\nAlready here: %3$d</string>
-    <string name="reading_not_a_file">This is not a reading test file. Nothing was added.</string>
-    <string name="reading_newer_file">This file was made for a newer version of Updraft. Update the app, then add it again.</string>
-    <string name="reading_damaged_file">This file is damaged or could not be read. Nothing was added.</string>
-    <string name="reading_too_large_file">This file is too large to be a reading test file. Nothing was added.</string>
     <string name="reading_passage_number">Passage %1$d/%2$d</string>
     <string name="reading_tab_passage">Passage</string>
     <string name="reading_tab_questions">Questions %1$d/%2$d</string>

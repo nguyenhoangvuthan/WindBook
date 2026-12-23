@@ -64,7 +64,7 @@ class ReadiumServices(
             val publication = publicationOpener.open(
                 asset,
                 allowUserInteraction = false,
-                onCreatePublication = { container = TransformingContainer(container, ::wrapHtmlWithLayoutCss) },
+                onCreatePublication = { container = TransformingContainer(CaseInsensitiveImages(container), ::wrapHtmlWithLayoutCss) },
             )
                 .getOrElse {
                     asset.close()

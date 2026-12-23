@@ -60,6 +60,20 @@ class ReadiumEngineTest {
         session.close()
     }
 
+    @Test fun openedEpubServesAnImageWhoseNameDiffersInCase() = runTest {
+        val source = TestBooks.epub(tmp.root)
+        val entries = java.util.zip.ZipFile(source).use { zip ->
+            zip.entries().asSequence().associateTo(LinkedHashMap()) { it.name to zip.getInputStream(it).readBytes() }
+        }
+        entries["OEBPS/Images/Pic.PNG"] = "picture".toByteArray()
+        val epub = TestBooks.zip(tmp.root, "case.epub", entries)
+
+        val session = ReaderEngine(services).open(epub, BookFormat.EPUB).getOrThrow() as ReadiumReaderSession
+        val image = session.publication.get(org.readium.r2.shared.util.Url("OEBPS/images/pic.png")!!)
+        assertEquals("picture", image?.read()?.getOrNull()?.let { String(it) })
+        session.close()
+    }
+
     @Test fun engineFailsForMissingFile() = runTest {
         assertTrue(ReaderEngine(services).open(tmp.root.resolve("missing.epub"), BookFormat.EPUB).isFailure)
     }

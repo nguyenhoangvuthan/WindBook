@@ -25,6 +25,22 @@ Found in the code: `ReaderHostFragment.bind` passes no navigator listener, so a 
 
 AGENTS.md sections 2 and 3 apply. In short: strings in EN and VI; no new Gradle dependency or permission; `windbook.db` v11 and `reading_tests.db` v1 unchanged; no AI attribution in commits; no push; no text or title from the owner's books in git or the app; `/home/kent/Library` is read-only; TDD; no new lint warnings (baseline 0 errors, 26 warnings; 891 JVM tests). Run Gradle only through `flock /tmp/windbook-gradle.lock ./gradlew ...` because two agents share one 15 GB machine.
 
+## Changes after the critique (these win over the text below)
+
+Two agents challenged the first version against the code and the content. Accepted:
+
+- **A0, new and first.** Contents entries that point at an empty anchor (`<a id="x"></a>`) are never seen as reached: controls lock for 5 s, an error shows and no way back is recorded. By a count over the raw HTML, about 242 of 668 books with contents have such targets. Zero-width targets are accepted for fragment-only locators, after a device test shows the failure.
+- **A1** reserves nothing: Readium already leaves 40 dp blank at the bottom of a page (20 dp in landscape) and the app adds 16 dp; the footer is drawn there. The count has its own flow, sampled until two layouts agree. Hidden for fixed layout.
+- **A2** uses the page's own click handler for notes, because only 17 of 673 books have a target Readium accepts as a footnote while about 80 more use superscript markers. It falls back to following the link. Link origins are recorded in `shouldFollowInternalLink`, which also ends a pending restore. The pill shows only after the location changed. Note sheet and pill survive rotation; the jump history does not survive process death.
+- **A3** brightness is left out of backups explicitly, in capture and in merge. The black layer covers the whole window and is capped near 60 %. Phone-wide controls stand outside the "This book / All books" selector and are absent from Settings.
+- **A4** also needs `LayoutCss.kt`, which forces justified text on body paragraphs.
+- **A5** as planned: 0.1.22 reads the unknown colour as "inherit"; a later typography edit there drops it.
+- **A6** matches by file, then by the last anchor at or before the current screen, not by title. PDFs mark the last entry at or before the page.
+- **B** passage 3 has 850 to 950 words with denser argument; `pack.py` refuses repeated answer patterns and too many longest right options; the blind pass starts without the passages. Tests 7 to 10 are not in this release.
+- **C** stores no `study.db`. Two write-once DataStore keys per lesson (learned, reviewed) are already covered by backup format 2, so 0.1.22 can still restore a newer archive. This replaces the `study.db` of spec section 9 for grammar. After 3 days a learned lesson shows "Review due".
+- **C** marking ignores punctuation; commas are tested only by choice. `CORRECT` highlights one wrong segment. After a miss all accepted answers are shown, with "My answer also fits". A test over the real file proves that every key passes and every original error fails.
+- **C** topics: B1 articles and countable nouns replaces past continuous; B2 agreement and sentence boundaries replaces modals of deduction; C1 articles with abstract nouns replaces ellipsis.
+
 ## Part A: Reading (agent "reader")
 
 **A1 Page footer (EPUB and TXT).** One small line at the bottom of the page: "N pages left in this section" on the left, whole-book percent on the right. Hidden while the overlay is shown, but its space is always reserved so the page never re-flows on a tap. N comes from the live page layout in the web view, not from Readium positions. It says "section" because one file may hold several chapters. A switch in the Aa sheet, on by default. Unknown N shows only the percent. PDFs are not changed.

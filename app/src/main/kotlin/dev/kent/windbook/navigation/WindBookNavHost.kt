@@ -12,9 +12,12 @@ import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
+import dev.kent.windbook.core.model.reading.QuestionType
 import dev.kent.windbook.learning.LearnRoute
 import dev.kent.windbook.learning.reading.ReadingAttemptRoute
 import dev.kent.windbook.learning.reading.ReadingHomeRoute
+import dev.kent.windbook.learning.reading.ReadingLessonRoute
+import dev.kent.windbook.learning.reading.ReadingNotesRoute
 import dev.kent.windbook.learning.reading.ReadingResultRoute
 import dev.kent.windbook.library.LibraryRoute
 import dev.kent.windbook.notes.NotesRoute
@@ -61,6 +64,10 @@ fun WindBookNavHost() {
                 }
                 entry<LearnKey> { LearnEntry(backStack, startWithWords = false) }
                 entry<LearnWordsKey> { LearnEntry(backStack, startWithWords = true) }
+                entry<ReadingLessonKey> { key -> ReadingLessonRoute(QuestionType.valueOf(key.type), onBack = { backStack.removeLastOrNull() }) }
+                entry<ReadingNotesKey> { key ->
+                    ReadingNotesRoute(key.testId, key.passageId, onBack = { backStack.removeLastOrNull() })
+                }
                 entry<ReadingAttemptKey> { key ->
                     ReadingAttemptRoute(key.attemptId, onBack = { backStack.removeAll { it == key } }, onFinished = { backStack.showResult(key.attemptId) })
                 }

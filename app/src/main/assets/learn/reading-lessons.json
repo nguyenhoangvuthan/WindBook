@@ -1,0 +1,96 @@
+{
+  "TFNG": {
+    "asked": {
+      "en": "You read a statement and decide whether the passage says it (TRUE), says the opposite (FALSE) or does not tell you (NOT GIVEN). What you know about the world does not count.",
+      "vi": "Bạn đọc một câu rồi quyết định bài đọc nói đúng như vậy (TRUE), nói ngược lại (FALSE) hay không nói đến (NOT GIVEN). Kiến thức riêng của bạn không được tính."
+    },
+    "method": [
+      {"en": "Statements follow the order of the passage. Find the place for one before you move to the next.", "vi": "Các câu đi theo thứ tự bài đọc. Tìm đúng chỗ của câu này rồi mới sang câu sau."},
+      {"en": "Underline the exact claim: who, what, how much, how often. Words such as all, only, first and never decide many answers.", "vi": "Gạch chân điều câu đó khẳng định: ai, cái gì, bao nhiêu, bao lâu một lần. Những từ như all, only, first, never quyết định nhiều đáp án."},
+      {"en": "Look for a sentence that settles the claim. If you can point to one that agrees, choose TRUE; to one that cannot be true together with it, choose FALSE.", "vi": "Tìm một câu trong bài đủ để kết luận. Chỉ ra được câu đồng ý thì chọn TRUE; chỉ ra được câu không thể cùng đúng với nó thì chọn FALSE."},
+      {"en": "If the topic is there but nothing settles the claim, choose NOT GIVEN and move on. Do not search the whole passage again.", "vi": "Nếu chủ đề có trong bài mà không câu nào đủ để kết luận, chọn NOT GIVEN rồi làm tiếp. Đừng đọc lại cả bài để tìm."}
+    ],
+    "traps": [
+      {"en": "FALSE needs a contradiction. A missing detail is NOT GIVEN, even when the statement sounds unlikely.", "vi": "FALSE phải có câu mâu thuẫn. Thiếu chi tiết là NOT GIVEN, dù câu đó nghe rất vô lý."},
+      {"en": "The same words can carry a different meaning: \"popularized\" is not \"invented\", and \"may\" is not \"will\".", "vi": "Cùng từ ngữ nhưng ý có thể khác: \"popularized\" không phải \"invented\", \"may\" không phải \"will\"."},
+      {"en": "A comparison needs both sides. If the passage gives only one figure, a statement that compares two is NOT GIVEN.", "vi": "So sánh cần đủ hai vế. Bài chỉ cho một số liệu thì câu so sánh hai bên là NOT GIVEN."}
+    ],
+    "text": ["The village bakery opened in 1962 and has never closed for a full day, not even during the floods of 1987. Its owner, Mrs Hale, bakes rye bread every morning and sells most of it before noon."],
+    "items": [
+      {"prompt": "The bakery stayed open during the floods of 1987.", "options": [], "answer": "TRUE",
+        "explain": {"en": "\"Has never closed for a full day, not even during the floods\" says the same thing.", "vi": "\"Has never closed for a full day, not even during the floods\" nói đúng ý này."}},
+      {"prompt": "Mrs Hale sells most of her bread in the afternoon.", "options": [], "answer": "FALSE",
+        "explain": {"en": "She sells most of it before noon, so the afternoon is impossible.", "vi": "Bà bán gần hết trước buổi trưa, nên không thể là buổi chiều."}},
+      {"prompt": "Mrs Hale opened the bakery herself.", "options": [], "answer": "NOT GIVEN",
+        "explain": {"en": "She owns it now. The passage does not say who opened it in 1962.", "vi": "Hiện bà là chủ. Bài không nói ai mở tiệm năm 1962."}}
+    ]
+  },
+  "CHOICE": {
+    "asked": {
+      "en": "You choose the one option that answers a question or finishes a sentence. The other three are wrong or are not supported by the passage.",
+      "vi": "Bạn chọn một phương án duy nhất trả lời câu hỏi hoặc hoàn thành câu. Ba phương án còn lại sai hoặc không có căn cứ trong bài."
+    },
+    "method": [
+      {"en": "Read the question without the options and find the lines it is about.", "vi": "Đọc câu hỏi trước, chưa nhìn các phương án, rồi tìm những dòng liên quan."},
+      {"en": "Answer it in your own words first. Then look for the option that means the same.", "vi": "Tự trả lời bằng lời của mình trước. Sau đó tìm phương án cùng nghĩa."},
+      {"en": "Check every other option against the text and name what is wrong with it.", "vi": "Đối chiếu từng phương án còn lại với bài và chỉ ra nó sai ở đâu."},
+      {"en": "For a question on purpose or attitude, ask why the writer included the example, not what the example says.", "vi": "Với câu hỏi về mục đích hoặc thái độ, hãy hỏi vì sao tác giả đưa ví dụ vào, không phải ví dụ kể gì."}
+    ],
+    "traps": [
+      {"en": "An option that repeats words from the passage is often wrong. The right one is usually reworded.", "vi": "Phương án lặp lại từ trong bài thường sai. Phương án đúng hay được diễn đạt lại."},
+      {"en": "An option can be true and still not answer the question.", "vi": "Một phương án có thể đúng sự thật mà vẫn không trả lời câu hỏi."},
+      {"en": "Half-right options add a cause, a limit or a word such as always that the passage does not give.", "vi": "Phương án đúng một nửa hay thêm nguyên nhân, giới hạn hoặc từ như always mà bài không nói."}
+    ],
+    "text": ["When the library moved its quiet room to the top floor, complaints about noise stopped, but so did many visits. Older readers found the stairs tiring, and few knew that a lift existed at the back of the building."],
+    "items": [
+      {"prompt": "Why did many readers stop using the quiet room?", "options": ["It had become too noisy.", "It was hard for them to reach.", "The lift was out of order.", "It was smaller than before."], "answer": "B",
+        "explain": {"en": "The stairs were tiring and few knew about the lift. A is the opposite, and C and D are not in the text.", "vi": "Cầu thang mệt và ít người biết có thang máy. A nói ngược lại; C và D không có trong bài."}}
+    ]
+  },
+  "COMPLETION": {
+    "asked": {
+      "en": "You fill a gap with words taken from the passage without changing them. Read the word limit first: one word too many makes the answer wrong.",
+      "vi": "Bạn điền vào chỗ trống bằng từ lấy nguyên từ bài đọc. Đọc giới hạn số từ trước: thừa một từ là sai."
+    },
+    "method": [
+      {"en": "Decide what the gap needs before you search: a noun, an adjective, a number, singular or plural.", "vi": "Trước khi tìm, xác định chỗ trống cần gì: danh từ, tính từ, con số, số ít hay số nhiều."},
+      {"en": "Choose a word in the sentence that is hard to replace, such as a name or a date, and find it in the passage.", "vi": "Chọn trong câu một từ khó thay thế, như tên riêng hay năm, rồi tìm nó trong bài."},
+      {"en": "Match the meaning around the gap with the passage. The sentence is reworded; the missing words are not.", "vi": "So nghĩa quanh chỗ trống với bài đọc. Câu đã được viết lại, còn từ cần điền thì giữ nguyên."},
+      {"en": "Read the finished sentence. It must be good grammar and mean what the passage means.", "vi": "Đọc lại cả câu đã điền. Câu phải đúng ngữ pháp và đúng ý bài đọc."}
+    ],
+    "traps": [
+      {"en": "Do not repeat a word that already stands next to the gap.", "vi": "Đừng lặp lại từ đã đứng sẵn cạnh chỗ trống."},
+      {"en": "Copy the spelling and the ending. \"Crop\" is wrong when the passage says \"crops\".", "vi": "Chép đúng chính tả và đuôi từ. Bài viết \"crops\" mà điền \"crop\" là sai."},
+      {"en": "Two nearby words may both fit the grammar. Only one fits the meaning.", "vi": "Hai từ gần nhau có thể cùng hợp ngữ pháp. Chỉ một từ hợp nghĩa."}
+    ],
+    "text": ["Beekeepers in the valley once lost whole colonies each winter. Losses fell sharply after they began wrapping the hives in sheep's wool, which holds warmth but lets damp air escape."],
+    "items": [
+      {"prompt": "Far fewer colonies died once the hives were covered with ____.", "options": [], "answer": "sheep's wool",
+        "explain": {"en": "\"Losses fell sharply\" is \"far fewer died\", and \"wrapping\" is \"covered\". The gap needs a material.", "vi": "\"Losses fell sharply\" là \"far fewer died\", \"wrapping\" là \"covered\". Chỗ trống cần tên một chất liệu."}},
+      {"prompt": "The material works because ____ can pass through it.", "options": [], "answer": "damp air",
+        "explain": {"en": "\"Lets damp air escape\" means the air passes through. Warmth is held, so it does not fit.", "vi": "\"Lets damp air escape\" nghĩa là hơi ẩm thoát qua được. Hơi ấm bị giữ lại nên không hợp."}}
+    ]
+  },
+  "HEADING": {
+    "asked": {
+      "en": "You choose a heading that sums up each paragraph. There are more headings than paragraphs, so some are never used.",
+      "vi": "Bạn chọn tiêu đề tóm được ý chính của từng đoạn. Số tiêu đề nhiều hơn số đoạn nên có tiêu đề không dùng đến."
+    },
+    "method": [
+      {"en": "Read the paragraph first and say its point in a few words. Then open the list of headings.", "vi": "Đọc đoạn văn trước và tự tóm ý trong vài từ. Sau đó mới xem danh sách tiêu đề."},
+      {"en": "Give most attention to the first two sentences and the last one, and to words such as but, however and yet.", "vi": "Chú ý nhất hai câu đầu và câu cuối, cùng những từ như but, however, yet."},
+      {"en": "Ask of each heading: does it cover the whole paragraph, or only one example in it?", "vi": "Với mỗi tiêu đề, tự hỏi: nó bao quát cả đoạn hay chỉ một ví dụ trong đoạn?"},
+      {"en": "Do the clear paragraphs first. Every heading you use makes the others easier.", "vi": "Làm đoạn rõ ràng trước. Mỗi tiêu đề đã dùng giúp các đoạn sau dễ hơn."}
+    ],
+    "traps": [
+      {"en": "A heading that repeats a striking word from the paragraph may describe only a detail.", "vi": "Tiêu đề lặp lại một từ nổi bật trong đoạn có thể chỉ nói về một chi tiết."},
+      {"en": "Two headings can look alike. Find the word that makes them different, such as causes and effects.", "vi": "Hai tiêu đề có thể rất giống nhau. Tìm từ làm chúng khác nhau, ví dụ causes và effects."},
+      {"en": "When a paragraph turns with but or however, its point usually comes after the turn.", "vi": "Khi đoạn văn đổi ý bằng but hoặc however, ý chính thường nằm sau chỗ đó."}
+    ],
+    "text": ["The first electric trams were cheered in the streets, and newspapers printed poems about them. Yet within ten years the same newspapers were calling for their removal. Passengers complained of crowding, shopkeepers of noise, and drivers of cars wanted the space."],
+    "items": [
+      {"prompt": "Choose the best heading.", "options": ["Poems about city life", "How trams lost public support", "The first passengers", "Why shopkeepers disliked noise"], "answer": "B",
+        "explain": {"en": "The point comes after \"yet\": people turned against the trams. A, C and D each name one detail.", "vi": "Ý chính nằm sau \"yet\": mọi người quay sang phản đối xe điện. A, C, D chỉ nói về một chi tiết."}}
+    ]
+  }
+}

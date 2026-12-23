@@ -30,7 +30,7 @@ class BuiltInTestsTest {
             val repository = ReadingTestsRepository(db) { 0 }
             val outcome = context.assets.open("learn/reading-tests.json").use { repository.import(it) }
             val tests = repository.tests.first().sortedBy { it.builtInNumber }
-            assertTrue("${tests.size} tests", tests.size >= 3)
+            assertTrue("${tests.size} tests", tests.size >= 6)
             assertEquals(ImportOutcome.Added(tests.size, 0, 0), outcome)
             assertEquals(List(tests.size) { "updraft-${it + 1}" }, tests.map { it.id })
             for (test in tests) {

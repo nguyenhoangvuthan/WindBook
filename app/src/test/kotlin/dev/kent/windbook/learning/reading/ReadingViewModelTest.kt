@@ -85,6 +85,33 @@ class ReadingViewModelTest {
         assertFalse(stored.unavailable)
     }
 
+    @Test fun aFailedLoadIsTriedAgainOnTheNextVisit() = runTest {
+        var full = true
+        val vm = ReadingViewModel(repo) { if (full) throw IOException("no space") else file(builtIn) }
+        assertTrue(vm.state.first { it.tests != null }.unavailable)
+        full = false
+        vm.refresh()
+        val state = vm.loaded()
+        assertEquals(listOf(builtIn), state.tests)
+        assertFalse(state.unavailable)
+    }
+
+    @Test fun aDatabaseThatCannotBeOpenedShowsTheMessageAndRecovers() = runTest {
+        val folder = File(tmp.root, "blocked").apply { writeText("a file where the folder should be") }
+        val blocked = ReadingTestsDatabase.open(ApplicationProvider.getApplicationContext(), File(folder, "r.db").path, AndroidSQLiteDriver())
+        try {
+            val vm = ReadingViewModel(ReadingTestsRepository(blocked) { now }) { file(builtIn) }
+            vm.refresh()
+            assertTrue(vm.state.first { it.tests != null }.unavailable)
+            folder.delete()
+            folder.mkdir()
+            vm.refresh()
+            assertEquals(listOf(builtIn), vm.loaded().tests)
+        } finally {
+            blocked.close()
+        }
+    }
+
     @Test fun aDamagedAssetCountsAsUnavailable() = runTest {
         assertTrue(ReadingViewModel(repo) { "{".byteInputStream() }.state.first { it.tests != null }.unavailable)
     }

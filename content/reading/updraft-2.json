@@ -140,7 +140,7 @@
     },
     {
      "kind": "GRAMMAR",
-     "text": "not because ..., but/and because ...",
+     "text": "because ... and not because ...",
      "meaning_vi": "nêu lý do thật và bác bỏ lý do khác",
      "sentence": "In many projects a single species is planted in straight rows, on ground chosen because it is empty and not because mangroves ever grew there."
     },
@@ -293,7 +293,8 @@
      "prompt": "Plants find it hard to live in the mud of these forests because there is so little ____ in it.",
      "options": [],
      "answers": [
-      "oxygen"
+      "oxygen",
+      "air"
      ],
      "evidence": "waterlogged mud contains hardly any oxygen",
      "explain": {
@@ -340,6 +341,7 @@
      "options": [],
      "answers": [
       "shrimp ponds",
+      "ponds",
       "harbours",
       "farms"
      ],

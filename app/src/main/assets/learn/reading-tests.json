@@ -323,7 +323,8 @@
        "prompt": "A planted roof is able to store ____, but it weighs more than paint.",
        "options": [],
        "answers": [
-        "rainwater"
+        "rainwater",
+        "water"
        ],
        "evidence": "A layer of soil and low plants shields the building and holds rainwater",
        "explain": {
@@ -338,7 +339,8 @@
        "options": [],
        "answers": [
         "raised motorway",
-        "motorway"
+        "motorway",
+        "road"
        ],
        "evidence": "by the 1970s a raised motorway ran above it",
        "explain": {
@@ -500,7 +502,7 @@
         "Sending the hour along a wire",
         "A law that confirmed existing practice",
         "A worldwide system with exceptions",
-        "Acting before the state could",
+        "Keeping the design out of government hands",
         "A better method of finding longitude",
         "A danger as well as a nuisance",
         "When small differences did no harm",
@@ -526,7 +528,7 @@
         "Sending the hour along a wire",
         "A law that confirmed existing practice",
         "A worldwide system with exceptions",
-        "Acting before the state could",
+        "Keeping the design out of government hands",
         "A better method of finding longitude",
         "A danger as well as a nuisance",
         "When small differences did no harm",
@@ -552,7 +554,7 @@
         "Sending the hour along a wire",
         "A law that confirmed existing practice",
         "A worldwide system with exceptions",
-        "Acting before the state could",
+        "Keeping the design out of government hands",
         "A better method of finding longitude",
         "A danger as well as a nuisance",
         "When small differences did no harm",
@@ -578,7 +580,7 @@
         "Sending the hour along a wire",
         "A law that confirmed existing practice",
         "A worldwide system with exceptions",
-        "Acting before the state could",
+        "Keeping the design out of government hands",
         "A better method of finding longitude",
         "A danger as well as a nuisance",
         "When small differences did no harm",
@@ -604,7 +606,7 @@
         "Sending the hour along a wire",
         "A law that confirmed existing practice",
         "A worldwide system with exceptions",
-        "Acting before the state could",
+        "Keeping the design out of government hands",
         "A better method of finding longitude",
         "A danger as well as a nuisance",
         "When small differences did no harm",
@@ -630,7 +632,7 @@
         "Sending the hour along a wire",
         "A law that confirmed existing practice",
         "A worldwide system with exceptions",
-        "Acting before the state could",
+        "Keeping the design out of government hands",
         "A better method of finding longitude",
         "A danger as well as a nuisance",
         "When small differences did no harm",
@@ -656,7 +658,7 @@
         "Sending the hour along a wire",
         "A law that confirmed existing practice",
         "A worldwide system with exceptions",
-        "Acting before the state could",
+        "Keeping the design out of government hands",
         "A better method of finding longitude",
         "A danger as well as a nuisance",
         "When small differences did no harm",
@@ -682,7 +684,7 @@
         "Sending the hour along a wire",
         "A law that confirmed existing practice",
         "A worldwide system with exceptions",
-        "Acting before the state could",
+        "Keeping the design out of government hands",
         "A better method of finding longitude",
         "A danger as well as a nuisance",
         "When small differences did no harm",
@@ -806,7 +808,7 @@
       "What the curve does not explain is why the loss occurs. The simplest idea is that memories fade with time, like a photograph left in sunlight. Yet time alone cannot be the whole story. In 1924 two American psychologists, John Jenkins and Karl Dallenbach, compared what people remembered after equal periods of sleep and of ordinary waking life. Far more survived the hours of sleep. If the passing of time were enough to destroy memories, the two periods ought to have done equal damage. The authors took the view that old material is driven out by the new experiences of the day.",
       "Psychologists call this interference, and it operates in both directions. A new telephone number makes the previous one harder to recall, but an old password can also slip out when the new one is wanted. The more closely two memories resemble each other, the more they compete. Laboratory studies show that when the kind of material changes, for instance from one category of words to another, performance promptly recovers. It may follow that a student who has two similar subjects to revise would be wise to separate them with something quite different.",
       "A third explanation is that much of what seems lost has only been mislaid. Nearly everyone knows the sensation of having a word on the tip of the tongue. When psychologists produced this state in the laboratory in the 1960s, people who could not supply the word were often able to give its first letter or its number of syllables. The memory was evidently still there. What they lacked was a cue that would lead them to it. The same thing happens outside the laboratory when a smell, a tune or a return to a childhood street brings back scenes that had not come to mind for years.",
-      "Perhaps the most useful discovery concerns practice. In a study published in 2006, Henry Roediger and Jeffrey Karpicke asked some students to read a passage again and again, and others to read it and then write down, several times, whatever they could remember. When both groups were examined after five minutes, those who had reread the text were slightly ahead, with 81 per cent against 75. A week later the order had been reversed, and by a wide margin: those who had tested themselves recalled 61 per cent, the others only 40. Rereading produces a comfortable feeling of mastery that does not last. The effort of recall is less pleasant, but it is the effort that strengthens the memory.",
+      "Perhaps the most useful discovery concerns practice. In a study published in 2006, Henry Roediger and Jeffrey Karpicke asked some students to read a passage again and again, and others to read it and then write down, several times, whatever they could remember. When the students were examined after only five minutes, those who had reread the text were slightly ahead. A week later the order had been reversed, and by a wide margin: those who had tested themselves could still recall 61 per cent of the passage, the others no more than 40. Rereading produces a comfortable feeling of mastery that does not last. The effort of recall is less pleasant, but it is the effort that strengthens the memory.",
       "It would be a mistake, then, to regard forgetting simply as a defect. A mind that kept every shopping list and every parking place with equal clarity would have trouble finding the one that matters today. By letting go of what is never used, memory stays up to date. The line that Ebbinghaus drew so patiently may show not the failure of a machine, but the price of keeping it fit for use."
      ],
      "notes": [
@@ -1011,7 +1013,7 @@
       {
        "id": "updraft-1-p3-q06",
        "type": "TFNG",
-       "prompt": "This temporary failure to produce a word is more common among older people.",
+       "prompt": "Being unable for a moment to find a word that one knows is more common among older people.",
        "options": [],
        "answers": [
         "NOT GIVEN"
@@ -1144,15 +1146,15 @@
       {
        "id": "updraft-1-p3-q14",
        "type": "COMPLETION",
-       "prompt": "In the 2006 study, rereading gave better results only when students were examined after ____.",
+       "prompt": "What makes a memory stronger is the ____ that a person puts into remembering.",
        "options": [],
        "answers": [
-        "five minutes"
+        "effort"
        ],
-       "evidence": "When both groups were examined after five minutes, those who had reread the text were slightly ahead",
+       "evidence": "The effort of recall is less pleasant, but it is the effort that strengthens the memory.",
        "explain": {
-        "en": "The readers were ahead after five minutes; a week later the order was reversed.",
-        "vi": "Nhóm đọc lại hơn điểm sau năm phút; một tuần sau thì thứ tự đảo ngược."
+        "en": "Recalling something is less pleasant than rereading, but the effort strengthens the memory.",
+        "vi": "Nhớ lại thì vất vả hơn đọc lại, nhưng chính nỗ lực đó làm trí nhớ bền hơn."
        }
       }
      ]
@@ -1294,7 +1296,7 @@
       },
       {
        "kind": "GRAMMAR",
-       "text": "not because ..., but/and because ...",
+       "text": "because ... and not because ...",
        "meaning_vi": "nêu lý do thật và bác bỏ lý do khác",
        "sentence": "In many projects a single species is planted in straight rows, on ground chosen because it is empty and not because mangroves ever grew there."
       },
@@ -1439,7 +1441,8 @@
        "prompt": "Plants find it hard to live in the mud of these forests because there is so little ____ in it.",
        "options": [],
        "answers": [
-        "oxygen"
+        "oxygen",
+        "air"
        ],
        "evidence": "waterlogged mud contains hardly any oxygen",
        "explain": {
@@ -1483,6 +1486,7 @@
        "options": [],
        "answers": [
         "shrimp ponds",
+        "ponds",
         "harbours",
         "farms"
        ],
@@ -2599,10 +2603,11 @@
       {
        "id": "updraft-3-p1-q09",
        "type": "COMPLETION",
-       "prompt": "Scientists learned how a body clock works by studying ____.",
+       "prompt": "The Nobel Prize of 2017 rewarded a discovery about the body clock of ____.",
        "options": [],
        "answers": [
-        "fruit flies"
+        "fruit flies",
+        "flies"
        ],
        "evidence": "for discovering, in fruit flies, how such a clock is able to run",
        "explain": {
@@ -3422,7 +3427,7 @@
       {
        "id": "updraft-3-p3-q11",
        "type": "COMPLETION",
-       "prompt": "The two men calculated distances that they could not measure directly by means of ____.",
+       "prompt": "The survey was a long series of ____, whose sides were worked out one after another.",
        "options": [],
        "answers": [
         "triangles"

@@ -294,10 +294,11 @@
     {
      "id": "updraft-3-p1-q09",
      "type": "COMPLETION",
-     "prompt": "Scientists learned how a body clock works by studying ____.",
+     "prompt": "The Nobel Prize of 2017 rewarded a discovery about the body clock of ____.",
      "options": [],
      "answers": [
-      "fruit flies"
+      "fruit flies",
+      "flies"
      ],
      "evidence": "for discovering, in fruit flies, how such a clock is able to run",
      "explain": {
@@ -1161,7 +1162,7 @@
     {
      "id": "updraft-3-p3-q11",
      "type": "COMPLETION",
-     "prompt": "The two men calculated distances that they could not measure directly by means of ____.",
+     "prompt": "The survey was a long series of ____, whose sides were worked out one after another.",
      "options": [],
      "answers": [
       "triangles"

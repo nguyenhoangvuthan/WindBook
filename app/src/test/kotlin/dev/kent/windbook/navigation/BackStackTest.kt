@@ -61,6 +61,22 @@ class BackStackTest {
         assertEquals(listOf(LibraryKey, SettingsKey), stack)
     }
 
+    @Test fun theNotesShortcutOpensSavedWordsInTheLearnTab() {
+        val stack = mutableListOf<NavKey>(LibraryKey, NotesKey)
+        stack.openSavedWords()
+        assertEquals(listOf(LibraryKey, LearnWordsKey), stack)
+        assertEquals(TopLevelTab.LEARN, LearnWordsKey.topLevelTab())
+        stack.selectTab(TopLevelTab.LEARN)
+        assertEquals(LearnWordsKey, stack.last())
+    }
+
+    @Test fun aSubmittedAttemptIsReplacedByItsResult() {
+        val stack = mutableListOf<NavKey>(LibraryKey, LearnKey, ReadingAttemptKey("a"))
+        stack.showResult("a")
+        stack.showResult("a")
+        assertEquals(listOf(LibraryKey, LearnKey, ReadingResultKey("a")), stack)
+    }
+
     @Test fun readerOpenedFromReadingTabReturnsToIt() {
         val stack = mutableListOf<NavKey>(LibraryKey)
         stack.selectTab(TopLevelTab.READING)

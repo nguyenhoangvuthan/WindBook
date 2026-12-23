@@ -91,8 +91,7 @@ interface ReadingTestsDao {
     @Query("DELETE FROM attempt_answers WHERE attempt_id = :attemptId AND question_id = :questionId")
     suspend fun deleteAnswer(attemptId: String, questionId: String)
 
-    @Query("SELECT question_id FROM excluded_questions WHERE test_id = :testId AND revision = :revision")
-    fun excluded(testId: String, revision: Int): Flow<List<String>>
+    @Query("SELECT * FROM excluded_questions") fun excluded(): Flow<List<ExcludedQuestionEntity>>
     @Insert(onConflict = OnConflictStrategy.IGNORE) suspend fun exclude(question: ExcludedQuestionEntity)
     @Query("DELETE FROM excluded_questions WHERE test_id = :testId AND revision = :revision AND question_id = :questionId")
     suspend fun include(testId: String, revision: Int, questionId: String)

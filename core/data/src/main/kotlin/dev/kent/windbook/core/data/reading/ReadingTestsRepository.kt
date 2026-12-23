@@ -31,6 +31,13 @@ enum class Reason { NOT_A_TEST_FILE, NEWER_FORMAT, DAMAGED, TOO_LARGE }
 
 private class RejectedFile(val reason: Reason) : Exception()
 
+/** Questions left out of every score because the reader called their key wrong. */
+class Exclusions(private val rows: List<ExcludedQuestionEntity> = emptyList()) {
+    /** Question ids for this revision of [test]. */
+    fun of(test: ReadingTest): Set<String> =
+        rows.filter { it.testId == test.id && it.revision == test.revision }.mapTo(HashSet()) { it.questionId }
+}
+
 /** Reading tests imported from one file, and the reader's attempts at them. */
 class ReadingTestsRepository(private val db: ReadingTestsDatabase, private val clock: () -> Long = System::currentTimeMillis) {
     private val dao = db.dao()
@@ -110,8 +117,7 @@ class ReadingTestsRepository(private val db: ReadingTestsDatabase, private val c
 
     suspend fun deleteTest(id: String) = dao.deleteTest(id)
 
-    /** Ids of the questions left out of every score of this revision of [test]. */
-    fun excluded(test: ReadingTest): Flow<Set<String>> = dao.excluded(test.id, test.revision).map { it.toSet() }
+    val excluded: Flow<Exclusions> = dao.excluded().map(::Exclusions)
 
     suspend fun setExcluded(test: ReadingTest, questionId: String, excluded: Boolean) {
         if (excluded) dao.exclude(ExcludedQuestionEntity(test.id, test.revision, questionId))

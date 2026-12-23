@@ -1,6 +1,8 @@
 package dev.kent.windbook.learning
 
+import androidx.compose.material3.Text
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -19,10 +21,21 @@ class LearnScreenTest {
     @get:Rule val compose = createComposeRule()
 
     @Test fun emptyCollectionExplainsWhereToSaveWords() {
-        compose.setContent { LearnScreen(emptyList(), onOpen = { _, _ -> }, onDelete = {}, pronounce = {}) }
+        compose.setContent { LearnScreen(emptyList(), onOpen = { _, _ -> }, onDelete = {}, pronounce = {}, startWithWords = true) }
         compose.onNodeWithText("Learn English").assertIsDisplayed()
         compose.onNodeWithText("No saved words or phrases yet.").assertIsDisplayed()
         compose.onNodeWithText("Save words from the AI card while reading.").assertIsDisplayed()
+    }
+
+    @Test fun readingComesFirstAndSavedWordsAreOneTapAway() {
+        compose.setContent { LearnScreen(emptyList(), onOpen = { _, _ -> }, onDelete = {}, pronounce = {}, reading = { Text("Reading home") }) }
+        compose.onNodeWithText("Reading home").assertIsDisplayed()
+        compose.onNodeWithText("IELTS Reading").assertIsSelected()
+        compose.onNodeWithText("My words").performClick()
+        compose.onNodeWithText("No saved words or phrases yet.").assertIsDisplayed()
+        compose.onNodeWithText("Reading home").assertDoesNotExist()
+        compose.onNodeWithText("IELTS Reading").performClick()
+        compose.onNodeWithText("Reading home").assertIsDisplayed()
     }
 
     @Test fun searchesByTermAndMeaningAndOpensTheSource() {
@@ -35,7 +48,7 @@ class LearnScreenTest {
         var opened: Pair<String, String>? = null
         compose.setContent {
             LearnScreen(listOf(word), onOpen = { book, annotation -> opened = book to annotation },
-                onDelete = {}, pronounce = {})
+                onDelete = {}, pronounce = {}, startWithWords = true)
         }
         val search = compose.onNodeWithText("Search saved vocabulary")
         search.performTextInput("missing")

@@ -202,7 +202,7 @@ class ReadingTestsRepositoryTest {
         repo.setExcluded(test, "h1", true)
         repo.setExcluded(test, "h2", true)
         repo.setExcluded(test, "h2", false)
-        assertEquals(setOf("h1"), repo.excluded(test).first())
-        assertEquals(emptySet<String>(), repo.excluded(test.copy(revision = 2)).first())
+        assertEquals(setOf("h1"), repo.excluded.first().of(test))
+        assertEquals(emptySet<String>(), repo.excluded.first().of(test.copy(revision = 2)))
     }
 }

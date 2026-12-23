@@ -125,6 +125,12 @@ object AppModule {
         dev.kent.windbook.core.data.reading.ReadingTestsRepository(dev.kent.windbook.core.data.reading.ReadingTestsDatabase.create(context))
 
     @Provides @Singleton
+    fun testFiles(@ApplicationContext context: Context): dev.kent.windbook.learning.reading.TestFileOpener =
+        dev.kent.windbook.learning.reading.TestFileOpener { uri ->
+            context.contentResolver.openInputStream(uri) ?: throw java.io.FileNotFoundException("No content")
+        }
+
+    @Provides @Singleton
     fun displayPreferences(db: WindBookDatabase): DisplayPreferencesRepository =
         DisplayPreferencesRepository(db.bookPreferencesDao())
 

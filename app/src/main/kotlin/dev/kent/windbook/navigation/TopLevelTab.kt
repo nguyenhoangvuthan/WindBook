@@ -14,4 +14,5 @@ enum class TopLevelTab(val key: NavKey, @StringRes val label: Int) {
 }
 
 /** The tab this key is the root of, or null for screens that hide the tab bar (the reader). */
-fun NavKey.topLevelTab(): TopLevelTab? = TopLevelTab.entries.firstOrNull { it.key == this }
+fun NavKey.topLevelTab(): TopLevelTab? =
+    if (this == LearnWordsKey) TopLevelTab.LEARN else TopLevelTab.entries.firstOrNull { it.key == this }

@@ -7,11 +7,13 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.viewmodel.navigation3.rememberViewModelStoreNavEntryDecorator
+import androidx.navigation3.runtime.NavKey
 import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
 import dev.kent.windbook.learning.LearnRoute
+import dev.kent.windbook.learning.reading.ReadingHomeRoute
 import dev.kent.windbook.library.LibraryRoute
 import dev.kent.windbook.notes.NotesRoute
 import dev.kent.windbook.reader.ReaderRoute
@@ -52,12 +54,11 @@ fun WindBookNavHost() {
                 entry<NotesKey> {
                     NotesRoute(
                         onOpen = { bookId, annotationId -> backStack.openReader(bookId, annotationId) },
-                        onVocabulary = { backStack.selectTab(TopLevelTab.LEARN) },
+                        onVocabulary = { backStack.openSavedWords() },
                     )
                 }
-                entry<LearnKey> {
-                    LearnRoute(onOpen = { bookId, annotationId -> backStack.openReader(bookId, annotationId) })
-                }
+                entry<LearnKey> { LearnEntry(backStack, startWithWords = false) }
+                entry<LearnWordsKey> { LearnEntry(backStack, startWithWords = true) }
                 entry<SettingsKey> { SettingsRoute(onFolders = { backStack.add(FolderKey()) }) }
                 entry<FolderKey> { key ->
                     dev.kent.windbook.folders.FolderRoute(key.folderId, pickNewFolder = key.pickNewFolder,
@@ -75,4 +76,17 @@ fun WindBookNavHost() {
             },
         )
     }
+}
+
+@Composable
+private fun LearnEntry(backStack: MutableList<NavKey>, startWithWords: Boolean) = LearnRoute(
+    onOpen = { bookId, annotationId -> backStack.openReader(bookId, annotationId) },
+    startWithWords = startWithWords,
+) {
+    ReadingHomeRoute(
+        onLesson = { backStack.openOnce(ReadingLessonKey(it.name)) },
+        onNotes = { testId, passageId -> backStack.openOnce(ReadingNotesKey(testId, passageId)) },
+        onAttempt = { backStack.openOnce(ReadingAttemptKey(it)) },
+        onResult = { backStack.openOnce(ReadingResultKey(it)) },
+    )
 }

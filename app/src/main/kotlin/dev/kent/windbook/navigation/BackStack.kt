@@ -18,7 +18,24 @@ fun MutableList<NavKey>.openReader(bookId: String, annotationId: String? = null)
  * back from any tab returns to Library (Material guidance) and the stack never grows.
  */
 fun MutableList<NavKey>.selectTab(tab: TopLevelTab) {
-    if (lastOrNull() == tab.key) return
+    if (lastOrNull()?.topLevelTab() == tab) return
     while (size > 1) removeAt(lastIndex)
     if (tab != TopLevelTab.LIBRARY) add(tab.key)
+}
+
+/** The shortcut in Notes: the Learn tab, showing saved words. */
+fun MutableList<NavKey>.openSavedWords() {
+    selectTab(TopLevelTab.LIBRARY)
+    add(LearnWordsKey)
+}
+
+/** Replaces a submitted attempt by its result, so back returns to the Learn tab and not into the closed test. */
+fun MutableList<NavKey>.showResult(attemptId: String) {
+    removeAll { it == ReadingAttemptKey(attemptId) }
+    if (lastOrNull() != ReadingResultKey(attemptId)) add(ReadingResultKey(attemptId))
+}
+
+/** Adds [key] unless a double tap already did. */
+fun MutableList<NavKey>.openOnce(key: NavKey) {
+    if (lastOrNull() != key) add(key)
 }

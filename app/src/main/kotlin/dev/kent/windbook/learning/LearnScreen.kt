@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -33,21 +34,22 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import dev.kent.windbook.R
 import dev.kent.windbook.core.data.db.VocabularyRow
 import dev.kent.windbook.ui.components.EmptyState
+import dev.kent.windbook.ui.components.Pill
 import dev.kent.windbook.ui.components.ScreenTitle
 import dev.kent.windbook.ui.components.TabScreenInsets
 import dev.kent.windbook.ui.icons.WindBookIcons
 import dev.kent.windbook.ui.theme.PillShape
 
 @Composable
-fun LearnRoute(onOpen: (String, String) -> Unit) {
+fun LearnRoute(onOpen: (String, String) -> Unit, startWithWords: Boolean, reading: @Composable () -> Unit) {
     val viewModel = hiltViewModel<LearnViewModel>()
     val pronunciation = hiltViewModel<PronunciationViewModel>()
     val words by viewModel.words.collectAsStateWithLifecycle()
     val deletionFailed by viewModel.deletionFailed.collectAsStateWithLifecycle()
 
-    LearnScreen(words, onOpen, viewModel::deleteWord) { term ->
-        PronunciationAction(term, pronunciation, showHint = false)
-    }
+    LearnScreen(words, onOpen, viewModel::deleteWord,
+        pronounce = { term -> PronunciationAction(term, pronunciation, showHint = false) },
+        startWithWords = startWithWords, reading = reading)
     PronunciationFeedback(pronunciation)
     if (deletionFailed) {
         AlertDialog(
@@ -68,13 +70,24 @@ internal fun LearnScreen(
     onOpen: (String, String) -> Unit,
     onDelete: (String) -> Unit,
     pronounce: @Composable (String) -> Unit,
+    startWithWords: Boolean = false,
+    reading: @Composable () -> Unit = {},
 ) {
     var query by rememberSaveable { mutableStateOf("") }
+    var showWords by rememberSaveable { mutableStateOf(startWithWords) }
     Column(
         Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)
             .windowInsetsPadding(TabScreenInsets).imePadding(),
     ) {
         ScreenTitle(stringResource(R.string.learn_title))
+        FlowRow(Modifier.padding(horizontal = 16.dp).selectableGroup(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Pill(stringResource(R.string.reading_segment), onClick = { showWords = false }, selected = !showWords)
+            Pill(stringResource(R.string.learn_words_segment), onClick = { showWords = true }, selected = showWords)
+        }
+        if (!showWords) {
+            reading()
+            return@Column
+        }
         if (words == null) return@Column
         if (words.isEmpty()) {
             EmptyState(

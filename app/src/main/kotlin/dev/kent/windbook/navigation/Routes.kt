@@ -18,6 +18,23 @@ data object NotesKey : NavKey
 @Serializable
 data object LearnKey : NavKey
 
+/** The Learn tab opened on the saved words. */
+@Serializable
+data object LearnWordsKey : NavKey
+
+/** [type] is a QuestionType name. */
+@Serializable
+data class ReadingLessonKey(val type: String) : NavKey
+
+@Serializable
+data class ReadingNotesKey(val testId: String, val passageId: String) : NavKey
+
+@Serializable
+data class ReadingAttemptKey(val attemptId: String) : NavKey
+
+@Serializable
+data class ReadingResultKey(val attemptId: String) : NavKey
+
 @Serializable
 data object SettingsKey : NavKey
 

@@ -23,4 +23,4 @@ Branch `ielts-reading`, Android 0.1.20 (code 21). Spec `docs/superpowers/specs/2
 | 17 | TalkBack | NOT CHECKED | |
 | 18 | Owner's phone, import speed and cover speed | NOT CHECKED | |
 
-To repeat: copy the prepared test file to `Download`, open Learn and tap Add tests.
+To repeat on 0.1.20: copy the prepared test file to `Download`, open Learn and tap Add tests. From 0.1.22 the tests are part of the app and that button is gone.

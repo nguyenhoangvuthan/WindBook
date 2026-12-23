@@ -107,4 +107,48 @@ class LayoutFidelityDeviceTest {
         assertEquals("Chapter One", page.eval("document.querySelectorAll(${org.json.JSONObject.quote(selector)}).length===1&&document.querySelector(${org.json.JSONObject.quote(selector)}).textContent"))
         assertEquals("true", page.eval(navigationVisibilityScript(locator)!!))
     }
+
+    /** How many line pieces the text of `#id` is drawn in; 1 means the word was not split. */
+    private fun LayoutPage.pieces(id: String) =
+        eval("(function(){const r=document.createRange();r.selectNodeContents(document.getElementById('$id'));return r.getClientRects().length;})()")
+    private fun LayoutPage.insideColumn(id: String) =
+        eval("document.getElementById('$id').getBoundingClientRect().right<=document.getElementById('b1').getBoundingClientRect().right+1")
+
+    @Test fun tableThatFitsKeepsWordsWhole() = LayoutPage(
+        css = ".n{width:5%}",
+        body = "<table id=\"t\"><tr><td class=\"n\"><span id=\"w\">Responsibility</span></td><td>${"some longer cell text ".repeat(4)}</td><td>${"more cell text here ".repeat(4)}</td></tr></table>$PROSE",
+    ).use { page ->
+        assertEquals("1", page.pieces("w"))
+        assertEquals("null", page.mark("t", "table"))
+        assertEquals("true", page.insideColumn("t"))
+    }
+
+    @Test fun tooWideTableBreaksInsteadOfSpilling() = LayoutPage(
+        css = "", body = "<table id=\"t\"><tr><td id=\"cell\">Internationalization</td>${"<td>Internationalization</td>".repeat(7)}</tr></table>$PROSE",
+    ).use { page ->
+        assertEquals("wide", page.mark("t", "table"))
+        assertEquals("true", page.insideColumn("t"))
+        assertEquals(.85 * page.rem(), page.size("cell"), 0.1)
+    }
+
+    @Test fun tableIsMeasuredAgainWhenTheTextGrows() = LayoutPage(
+        css = "", body = "<table id=\"t\"><tr><td><span id=\"w\">Responsibility</span></td><td>Responsibility</td><td>Responsibility</td></tr></table>$PROSE",
+    ).use { page ->
+        assertEquals("null", page.mark("t", "table"))
+        page.apply(ReaderTypography(size = 200))
+        assertEquals("wide", page.mark("t", "table"))
+        assertEquals("true", page.insideColumn("t"))
+        page.apply(ReaderTypography(size = 100))
+        assertEquals("null", page.mark("t", "table"))
+        assertEquals("1", page.pieces("w"))
+    }
+
+    @Test fun longTableOverSeveralPagesIsNotMistakenForWide() = LayoutPage(
+        css = "", body = "<table id=\"t\">${(1..80).joinToString("") { "<tr><td>Row $it</td><td>short text</td></tr>" }}</table>$PROSE",
+    ).use { page -> assertEquals("null", page.mark("t", "table")) }
+
+    @Test fun originalFormattingKeepsTodaysTableWrapping() = LayoutPage(
+        css = "", body = "<table><tr><td id=\"cell\">Responsibility</td></tr></table>$PROSE",
+        typography = ReaderTypography(originalLayout = true),
+    ).use { page -> assertEquals("anywhere", page.css("cell", "overflowWrap")) }
 }

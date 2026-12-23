@@ -72,7 +72,7 @@ class LibraryScreenTest {
 
     @Test fun emptyLibraryOffersFilesAndFolderDirectly() {
         var folders = 0
-        compose.setContent { LibraryScreen(LibraryUiState(isLibraryEmpty = true), actions.copy(onFoldersClick = { folders++ })) }
+        compose.setContent { LibraryScreen(LibraryUiState(isLoading = false), actions.copy(onFoldersClick = { folders++ })) }
         compose.onNodeWithText("Choose files").assertIsDisplayed().performClick()
         assertEquals(1, importClicks)
         compose.onNodeWithText("Choose folder").assertIsDisplayed().performClick()
@@ -81,9 +81,15 @@ class LibraryScreenTest {
         compose.onNodeWithText("Add books").assertDoesNotExist()
     }
 
+    @Test fun aLibraryStillLoadingIsNotCalledEmpty() {
+        compose.setContent { LibraryScreen(LibraryUiState(), actions) }
+        compose.onNodeWithText("Choose files").assertDoesNotExist()
+        compose.onNodeWithText("Choose folder").assertDoesNotExist()
+    }
+
     @Config(qualifiers = "vi")
     @Test fun emptyLibraryOffersVietnameseFileAndFolderChoices() {
-        compose.setContent { LibraryScreen(LibraryUiState(isLibraryEmpty = true), actions) }
+        compose.setContent { LibraryScreen(LibraryUiState(isLoading = false), actions) }
         compose.onNodeWithText("Chọn tệp sách").assertIsDisplayed()
         compose.onNodeWithText("Chọn thư mục").assertIsDisplayed()
     }

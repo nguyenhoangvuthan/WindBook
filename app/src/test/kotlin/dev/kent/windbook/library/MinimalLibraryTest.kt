@@ -35,7 +35,7 @@ class MinimalLibraryTest {
     }
     @Test fun emptyLibraryOffersTheFileChoiceDirectly() {
         var files=0
-        compose.setContent {LibraryScreen(LibraryUiState(),actions(files={files++}))}
+        compose.setContent {LibraryScreen(LibraryUiState(isLoading=false),actions(files={files++}))}
         compose.onNodeWithText("Choose files").performClick()
         assertEquals(1,files)
     }

@@ -42,6 +42,8 @@ data class LibraryUiState(
     val sort: LibrarySort = LibrarySort.RECENT,
     val layout: LibraryLayout = LibraryLayout.GRID,
     val isImporting: Boolean = false,
+    /** True until the library has been read once, so a full library is never called empty at start. */
+    val isLoading: Boolean = true,
     val isLibraryEmpty: Boolean = true,
     /** Every book in the library, ignoring search and filter (header count). */
     val bookCount: Int = 0,
@@ -97,6 +99,7 @@ class LibraryViewModel @Inject constructor(
             availableFormats = available,
             sort = sort,
             layout = layout,
+            isLoading = false,
             isLibraryEmpty = all.isEmpty(),
             bookCount = all.size,
         )

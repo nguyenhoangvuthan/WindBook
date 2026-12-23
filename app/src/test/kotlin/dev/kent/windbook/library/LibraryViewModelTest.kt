@@ -25,6 +25,7 @@ import kotlinx.coroutines.test.runTest
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
 import org.junit.Assert.assertNull
 import org.junit.Before
 import org.junit.Rule
@@ -92,6 +93,16 @@ class LibraryViewModelTest {
             assertEquals("Emma", state.items.single().book.title)
             // The header count is the whole library, not the search result.
             assertEquals(2, state.bookCount)
+            cancelAndIgnoreRemainingEvents()
+        }
+    }
+
+    @Test fun anEmptyLibraryIsReportedOnlyAfterItWasRead() = runTest {
+        viewModel(backgroundScope).state.test {
+            var state = awaitItem()
+            assertTrue(state.isLoading)
+            while (state.isLoading) state = awaitItem()
+            assertTrue(state.isLibraryEmpty)
             cancelAndIgnoreRemainingEvents()
         }
     }

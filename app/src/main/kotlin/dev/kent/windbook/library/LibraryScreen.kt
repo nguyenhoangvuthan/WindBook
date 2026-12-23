@@ -187,7 +187,7 @@ fun LibraryScreen(
         contentWindowInsets = TabScreenInsets,
     ) { padding ->
         if (state.isLibraryEmpty) {
-            EmptyState(
+            if (!state.isLoading) EmptyState(
                 title = stringResource(R.string.tab_library),
                 body = stringResource(R.string.empty_library),
                 // Both choices are offered right here; the Add books dialog is only for a library that already has books.

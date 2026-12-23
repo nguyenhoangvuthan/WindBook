@@ -49,6 +49,17 @@ def runs(paragraphs):
     return found
 
 
+def sections(markup):
+    """Paragraph texts, split where a heading starts a new topic."""
+    parts = [[]]
+    for heading, paragraph in re.findall(r'<(h[1-6])\b|<p\b[^>]*>(.*?)</p>', markup, re.S):
+        if heading:
+            parts.append([])
+        elif clean(paragraph):
+            parts[-1].append(clean(paragraph))
+    return [part for part in parts if part]
+
+
 def scan(library):
     out = []
     for folder, _, files in os.walk(library):
@@ -65,8 +76,7 @@ def scan(library):
                     markup = book.read(chapter).decode('utf-8', 'ignore')
                     if '<pre' in markup or '<code' in markup:
                         continue
-                    paragraphs = [clean(m) for m in re.findall(r'<p\b[^>]*>(.*?)</p>', markup, re.S)]
-                    for run in runs([p for p in paragraphs if p]):
+                    for run in [r for section in sections(markup) for r in runs(section)]:
                         text = ' '.join(run)
                         personal = len(re.findall(r'\b(I|my|me|you|your)\b', text)) / len(text.split())
                         out.append({'id': hashlib.sha256(text.encode()).hexdigest()[:10], 'file': os.path.relpath(path, library),

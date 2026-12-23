@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'reading-tests'))
 from checks import reject, gap_sentence
-from passages import clean, stands_alone, runs
+from passages import clean, sections, stands_alone, runs
 
 PASSAGE = {'paragraphs': [
     'The old lighthouse was built by local fishermen after a violent storm destroyed the harbour wall. It guided ships for ninety years.',
@@ -67,6 +67,10 @@ class PassageTest(unittest.TestCase):
     def test_footnote_marks_are_removed(self):
         self.assertEqual(clean('It was true<sup>12</sup> &amp; <i>new</i>.'), 'It was true & new.')
         self.assertEqual(clean('mistaking it for the truth.20 That is how'), 'mistaking it for the truth. That is how')
+
+    def test_a_heading_starts_a_new_section(self):
+        markup = '<p>One.</p><h2>New topic</h2><p>Two.</p><p class="x">Three.</p>'
+        self.assertEqual(sections(markup), [['One.'], ['Two.', 'Three.']])
 
     def test_first_sentence_must_stand_alone(self):
         self.assertTrue(stands_alone('Lighthouses were once common.'))

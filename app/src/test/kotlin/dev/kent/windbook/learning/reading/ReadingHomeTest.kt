@@ -78,9 +78,9 @@ class ReadingHomeTest {
         calls.clear()
         // Only a passage with notes is offered under Learning.
         compose.onNodeWithTag(READING_HOME_TAG).performScrollToNode(hasText("Words and grammar by passage"))
-        tap("The harbour · Invented harbour book")
+        tap("Invented harbour book")
         assertEquals(listOf<Any>("reading-a" to "harbour"), calls)
-        compose.onAllNodesWithText("The lamp · Invented lamp book").assertCountEquals(0)
+        compose.onAllNodesWithText("Invented lamp book").assertCountEquals(0)
     }
 
     @Test fun anUnfinishedAttemptCanBeResumedOrDiscardedAfterAsking() {

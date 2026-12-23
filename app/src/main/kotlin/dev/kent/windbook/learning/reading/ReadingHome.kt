@@ -21,6 +21,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -88,11 +89,18 @@ internal fun ReadingHome(state: ReadingHomeState, actions: ReadingHomeActions) {
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         item { SectionHeading(stringResource(R.string.reading_learning)) }
-        item { LinkCard(stringResource(R.string.reading_types_title), QuestionType.entries.map { stringResource(it.labelRes()) to { actions.onLesson(it) } }) }
+        item {
+            ReadingCard {
+                Text(stringResource(R.string.reading_types_title), style = MaterialTheme.typography.titleMedium)
+                for (type in QuestionType.entries) Link(stringResource(type.labelRes())) { actions.onLesson(type) }
+            }
+        }
         val noted = state.tests.orEmpty().flatMap { test -> test.passages.filter { it.notes.isNotEmpty() }.map { test.id to it } }
         if (noted.isNotEmpty()) item {
-            LinkCard(stringResource(R.string.reading_notes_title),
-                noted.map { (testId, passage) -> "${passage.title} · ${passage.source}" to { actions.onNotes(testId, passage.id) } })
+            ReadingCard {
+                Text(stringResource(R.string.reading_notes_title), style = MaterialTheme.typography.titleMedium)
+                for ((testId, passage) in noted) Link(passage.title, passage.source) { actions.onNotes(testId, passage.id) }
+            }
         }
         item { SectionHeading(stringResource(R.string.reading_exam)) }
         if (state.unfinished.isNotEmpty()) {
@@ -120,12 +128,14 @@ internal fun ReadingHome(state: ReadingHomeState, actions: ReadingHomeActions) {
 }
 
 @Composable
-private fun LinkCard(title: String, links: List<Pair<String, () -> Unit>>) = ReadingCard {
-    Text(title, style = MaterialTheme.typography.titleMedium)
-    for ((label, onClick) in links) TextButton(onClick = onClick, contentPadding = LinkPadding) { Text(label) }
-}
-
-private val LinkPadding = PaddingValues(vertical = 8.dp)
+private fun Link(label: String, detail: String? = null, onClick: () -> Unit) =
+    // Without side padding the usual round button shape would cut off the corners of a long text.
+    TextButton(onClick = onClick, shape = RectangleShape, contentPadding = PaddingValues(vertical = 8.dp)) {
+        Column {
+            Text(label)
+            detail?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+        }
+    }
 
 @Composable
 private fun UnfinishedCard(attempt: Attempt, onResume: (String) -> Unit, onDiscard: () -> Unit) = ReadingCard {
@@ -168,7 +178,7 @@ private fun TestCard(test: ReadingTest, onStart: (String, Scope) -> Unit, onDele
             }
         }
     }
-    TextButton(onClick = onDelete, contentPadding = LinkPadding) { Text(stringResource(R.string.reading_delete_test)) }
+    Link(stringResource(R.string.reading_delete_test), onClick = onDelete)
 }
 
 /** One submitted attempt, opening its result. Also used for earlier attempts on the result screen. */
@@ -176,7 +186,7 @@ private fun TestCard(test: ReadingTest, onStart: (String, Scope) -> Unit, onDele
 internal fun FinishedAttempt(attempt: Attempt, score: Score, onResult: (String) -> Unit) = ReadingCard {
     val day = DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT).format(Date(attempt.startedAt))
     Text(attempt.label(), style = MaterialTheme.typography.titleMedium)
-    TextButton(onClick = { onResult(attempt.id) }, contentPadding = LinkPadding) { Text("${score.label()} · $day") }
+    Link("${score.label()} · $day") { onResult(attempt.id) }
 }
 
 @Composable

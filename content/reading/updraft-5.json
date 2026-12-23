@@ -1,0 +1,1224 @@
+{
+ "id": "updraft-5",
+ "revision": 1,
+ "title": "Reading test 5",
+ "passages": [
+  {
+   "id": "desk-in-the-crowd",
+   "title": "A Desk in the Crowd",
+   "source": "work",
+   "facts": [
+    "https://en.wikipedia.org/wiki/Open_plan",
+    "https://en.wikipedia.org/wiki/Action_Office",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6030579",
+    "https://www.bps.org.uk/research-digest/open-plan-offices-drive-down-face-face-interactions-and-increase-use-email",
+    "https://www.sciencedaily.com/releases/2010/09/100921101344.htm"
+   ],
+   "paragraphs": [
+    "In the offices of the early twentieth century, clerks sat at rows of identical desks, facing the same way, where a supervisor could watch them all. The arrangement was borrowed from industry. Engineers had shown that a factory produced more when every movement was planned, and employers saw no reason why letters should be handled differently from machine parts. In the 1950s a German team tried something gentler. Their \"office landscape\" kept the large floor but broke up the rows. People who worked together sat close together, and the groups were separated by curved screens and large plants.",
+    "The American designer Robert Propst went further. He had studied how information moves through a workplace, and the furniture that he brought out in 1964 was intended to give each person privacy, space and a choice of working positions. Later versions relied on light panels that could be joined in many ways. Companies soon noticed that they could also be joined in the cheapest way, as a grid of small square boxes. The cubicle had arrived, and hardly anyone loved it. Near the end of his life Propst said that he had hoped to free office workers from boxes, and regretted that his own invention had been used to build more of them.",
+    "It is not surprising, then, that taking the walls down again looked like progress. An open floor costs less to build than separate rooms, and it seemed to promise something more valuable than savings. If colleagues could see one another, they would talk, and out of the talk would come ideas. For years this was repeated more often than it was tested.",
+    "A careful test came in 2018. Two researchers followed employees at two large companies that were about to remove their internal walls. For several weeks before the change, and again after it, the participants wore a badge that recorded when they were facing another person and speaking. Messages were counted on the companies' own servers. The result was the opposite of what the architects had promised. Time spent talking face to face fell by about seventy per cent, while the use of email and instant messages rose. At one of the firms, managers reported that productivity had gone down as well.",
+    "The researchers suggest that people who are exposed to everyone's eyes look for other ways to be alone. They put on headphones, keep their gaze on the screen, and send a message to someone three metres away because a spoken question would be heard by thirty others. The study has its limits, and they should be stated. It covered only two firms, and both had moved to an extreme design with no barriers whatever. It does show, however, that being able to see a colleague is not the same as feeling free to disturb one.",
+    "Noise is the complaint heard most often, but the trouble is not simply how loud it is. The steady hum of a ventilator is quickly forgotten. Speech is not, because the mind cannot help following it. Half of a conversation is worse still. In an experiment at Cornell University, volunteers performed tasks such as keeping a cursor on a moving dot while recordings were played to them. A complete telephone conversation did them no harm, but when only one of the two speakers could be heard, their results suffered. The likely reason is that a listener can guess where a full dialogue is going, whereas each new remark in half a dialogue comes as a surprise.",
+    "Open floors have also been linked with more days lost to sickness, although it is not certain whether shared air or strain is to blame. None of this means that every worker should be given a door to close. Separate rooms are expensive, and newcomers pick up a good deal by overhearing how others deal with a difficult customer. The more useful question is what a person has to do in the next hour. Checking a contract calls for silence, planning a campaign calls for company, and most jobs contain some of each. Offices that offer both kinds of space, and allow people to move between them, treat the open floor as one tool among several and not as a belief about how human beings ought to work."
+   ],
+   "notes": [
+    {
+     "kind": "WORD",
+     "text": "identical",
+     "meaning_vi": "giống hệt nhau",
+     "sentence": "In the offices of the early twentieth century, clerks sat at rows of identical desks, facing the same way, where a supervisor could watch them all."
+    },
+    {
+     "kind": "WORD",
+     "text": "supervisor",
+     "meaning_vi": "người giám sát",
+     "sentence": "In the offices of the early twentieth century, clerks sat at rows of identical desks, facing the same way, where a supervisor could watch them all."
+    },
+    {
+     "kind": "WORD",
+     "text": "employer",
+     "meaning_vi": "người sử dụng lao động, chủ",
+     "sentence": "Engineers had shown that a factory produced more when every movement was planned, and employers saw no reason why letters should be handled differently from machine parts."
+    },
+    {
+     "kind": "WORD",
+     "text": "privacy",
+     "meaning_vi": "sự riêng tư",
+     "sentence": "He had studied how information moves through a workplace, and the furniture that he brought out in 1964 was intended to give each person privacy, space and a choice of working positions."
+    },
+    {
+     "kind": "WORD",
+     "text": "grid",
+     "meaning_vi": "mạng ô vuông",
+     "sentence": "Companies soon noticed that they could also be joined in the cheapest way, as a grid of small square boxes."
+    },
+    {
+     "kind": "WORD",
+     "text": "internal",
+     "meaning_vi": "bên trong",
+     "sentence": "Two researchers followed employees at two large companies that were about to remove their internal walls."
+    },
+    {
+     "kind": "WORD",
+     "text": "opposite",
+     "meaning_vi": "điều trái ngược",
+     "sentence": "The result was the opposite of what the architects had promised."
+    },
+    {
+     "kind": "WORD",
+     "text": "expose",
+     "meaning_vi": "phơi bày, để lộ ra",
+     "sentence": "The researchers suggest that people who are exposed to everyone's eyes look for other ways to be alone."
+    },
+    {
+     "kind": "WORD",
+     "text": "barrier",
+     "meaning_vi": "rào cản, vách ngăn",
+     "sentence": "It covered only two firms, and both had moved to an extreme design with no barriers whatever."
+    },
+    {
+     "kind": "WORD",
+     "text": "steady",
+     "meaning_vi": "đều đều, ổn định",
+     "sentence": "The steady hum of a ventilator is quickly forgotten."
+    },
+    {
+     "kind": "WORD",
+     "text": "strain",
+     "meaning_vi": "sự căng thẳng",
+     "sentence": "Open floors have also been linked with more days lost to sickness, although it is not certain whether shared air or strain is to blame."
+    },
+    {
+     "kind": "WORD",
+     "text": "newcomer",
+     "meaning_vi": "người mới đến",
+     "sentence": "Separate rooms are expensive, and newcomers pick up a good deal by overhearing how others deal with a difficult customer."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "bring out",
+     "meaning_vi": "tung ra, giới thiệu (sản phẩm)",
+     "sentence": "He had studied how information moves through a workplace, and the furniture that he brought out in 1964 was intended to give each person privacy, space and a choice of working positions."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "be about to do",
+     "meaning_vi": "sắp làm gì",
+     "sentence": "Two researchers followed employees at two large companies that were about to remove their internal walls."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "cannot help doing",
+     "meaning_vi": "không thể không làm gì",
+     "sentence": "Speech is not, because the mind cannot help following it."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "be to blame",
+     "meaning_vi": "là nguyên nhân, có lỗi",
+     "sentence": "Open floors have also been linked with more days lost to sickness, although it is not certain whether shared air or strain is to blame."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "pick up",
+     "meaning_vi": "học lỏm, tiếp thu dần",
+     "sentence": "Separate rooms are expensive, and newcomers pick up a good deal by overhearing how others deal with a difficult customer."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "deal with",
+     "meaning_vi": "xử lý, giải quyết",
+     "sentence": "Separate rooms are expensive, and newcomers pick up a good deal by overhearing how others deal with a difficult customer."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "If ... could ..., they would ...",
+     "meaning_vi": "câu điều kiện loại 2: giả định ở hiện tại",
+     "sentence": "If colleagues could see one another, they would talk, and out of the talk would come ideas."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "see no reason why ...",
+     "meaning_vi": "không thấy lý do gì mà ...",
+     "sentence": "Engineers had shown that a factory produced more when every movement was planned, and employers saw no reason why letters should be handled differently from machine parts."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "not simply how ...",
+     "meaning_vi": "mệnh đề danh ngữ làm bổ ngữ: không chỉ là chuyện ... đến mức nào",
+     "sentence": "Noise is the complaint heard most often, but the trouble is not simply how loud it is."
+    }
+   ],
+   "questions": [
+    {
+     "id": "updraft-5-p1-q01",
+     "type": "TFNG",
+     "prompt": "The layout of early twentieth-century offices followed ideas that came from factories.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "The arrangement was borrowed from industry.",
+     "explain": {
+      "en": "The arrangement was borrowed from industry.",
+      "vi": "Cách sắp xếp ấy được vay mượn từ công nghiệp."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p1-q02",
+     "type": "TFNG",
+     "prompt": "In the German office landscape, people doing the same work were placed near each other.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "People who worked together sat close together",
+     "explain": {
+      "en": "People who worked together sat close together.",
+      "vi": "Những người làm việc cùng nhau được ngồi gần nhau."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p1-q03",
+     "type": "TFNG",
+     "prompt": "Plants were used in the office landscape because they improved the air.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "The plants separated the groups; the passage says nothing about air quality.",
+      "vi": "Cây dùng để ngăn cách các nhóm; bài không nói gì về chất lượng không khí."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p1-q04",
+     "type": "TFNG",
+     "prompt": "Employees in the 2018 study wrote fewer emails once the walls had gone.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "the use of email and instant messages rose",
+     "explain": {
+      "en": "The use of email rose.",
+      "vi": "Lượng email tăng lên chứ không giảm."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p1-q05",
+     "type": "TFNG",
+     "prompt": "After the study, the two companies put their walls back.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "The passage does not say what the companies did afterwards.",
+      "vi": "Bài không cho biết sau đó hai công ty làm gì."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p1-q06",
+     "type": "CHOICE",
+     "prompt": "What does the writer say about Propst's furniture?",
+     "options": [
+      "It was too expensive for most companies.",
+      "It was used in a way he had not intended.",
+      "It was copied from a German design.",
+      "It gave workers less privacy from the start."
+     ],
+     "answers": [
+      "B"
+     ],
+     "evidence": "Companies soon noticed that they could also be joined in the cheapest way",
+     "explain": {
+      "en": "Propst wanted privacy and choice; companies used the panels to make cheap boxes.",
+      "vi": "Propst muốn sự riêng tư và nhiều lựa chọn; các công ty lại dùng tấm vách để ghép thành những ô rẻ tiền."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p1-q07",
+     "type": "CHOICE",
+     "prompt": "Which weakness of the 2018 study is mentioned?",
+     "options": [
+      "The equipment failed to record some conversations.",
+      "The participants knew what the researchers expected.",
+      "The first weeks after the change were left out.",
+      "The offices were unusually open."
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "both had moved to an extreme design with no barriers whatever",
+     "explain": {
+      "en": "Both firms had chosen an extreme design without any barriers.",
+      "vi": "Cả hai công ty đều chọn kiểu thiết kế cực đoan, không có vách ngăn nào."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p1-q08",
+     "type": "CHOICE",
+     "prompt": "Why does half a conversation disturb listeners more than a whole one?",
+     "options": [
+      "They cannot tell what will come next.",
+      "They find the speaker impolite.",
+      "People tend to speak louder on the telephone.",
+      "It lasts longer than they expect."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "each new remark in half a dialogue comes as a surprise",
+     "explain": {
+      "en": "The next remark cannot be guessed, so it keeps attracting attention.",
+      "vi": "Không đoán được câu tiếp theo nên người nghe cứ bị cuốn sự chú ý vào đó."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p1-q09",
+     "type": "COMPLETION",
+     "prompt": "In the 2018 study, a ____ showed when participants were in conversation with somebody.",
+     "options": [],
+     "answers": [
+      "badge"
+     ],
+     "evidence": "the participants wore a badge that recorded when they were facing another person and speaking",
+     "explain": {
+      "en": "The badge recorded when they were facing someone and speaking.",
+      "vi": "Chiếc thẻ đeo (badge) ghi lại lúc họ đối diện và nói chuyện với ai đó."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p1-q10",
+     "type": "COMPLETION",
+     "prompt": "Managers in one company said that ____ had fallen after the change.",
+     "options": [],
+     "answers": [
+      "productivity"
+     ],
+     "evidence": "managers reported that productivity had gone down as well",
+     "explain": {
+      "en": "Managers reported that productivity had gone down.",
+      "vi": "Ban quản lý cho biết năng suất đã giảm."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p1-q11",
+     "type": "COMPLETION",
+     "prompt": "Workers in open offices may use ____ to shut themselves off from others.",
+     "options": [],
+     "answers": [
+      "headphones"
+     ],
+     "evidence": "They put on headphones, keep their gaze on the screen",
+     "explain": {
+      "en": "They put on headphones in order to be alone.",
+      "vi": "Họ đeo tai nghe để tách mình ra khỏi người khác."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p1-q12",
+     "type": "COMPLETION",
+     "prompt": "Volunteers at Cornell had to follow a ____ on a screen while listening.",
+     "options": [],
+     "answers": [
+      "moving dot",
+      "dot"
+     ],
+     "evidence": "keeping a cursor on a moving dot while recordings were played to them",
+     "explain": {
+      "en": "They kept a cursor on a moving dot.",
+      "vi": "Họ phải giữ con trỏ trên một chấm đang di chuyển."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p1-q13",
+     "type": "COMPLETION",
+     "prompt": "The writer thinks that reading through a contract requires ____.",
+     "options": [],
+     "answers": [
+      "silence"
+     ],
+     "evidence": "Checking a contract calls for silence",
+     "explain": {
+      "en": "Checking a contract calls for silence.",
+      "vi": "Kiểm tra hợp đồng thì cần yên tĩnh."
+     },
+     "review": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "how-birds-find-their-way",
+   "title": "How Birds Find Their Way",
+   "source": "nature",
+   "facts": [
+    "https://en.wikipedia.org/wiki/Bird_migration",
+    "https://en.wikipedia.org/wiki/Animal_navigation",
+    "https://en.wikipedia.org/wiki/Magnetoreception",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMC11285401&format=json&resultType=core",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17744052&format=json&resultType=core",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24805233&format=json&resultType=core"
+   ],
+   "paragraphs": [
+    "An Arctic tern that had been marked as a chick on the Farne Islands, off the coast of England, was found three months later in Melbourne, Australia, more than 22,000 kilometres away by sea. Nobody had shown it the route. Feats of this kind are usually described as finding the way, but that phrase covers two separate tasks. One is to keep a direction, as a walker does with a compass. The other is to know where one is, for which a compass is of no use without a map.",
+    "In the 1950s the Dutch scientist Albert Perdeck found a simple way to tell the two apart. He caught thousands of starlings that were passing through the Netherlands on their autumn journey, put them on an aeroplane, and let them go in Switzerland. Birds that had made the trip in earlier years corrected for the change and headed for their usual winter home. Those on their first journey did not. They flew on in the direction that would have been right from the Netherlands, and so arrived in countries where their relatives never spent the winter.",
+    "The obvious conclusion was that young starlings inherit a direction while older ones have learned a place. But starlings are sociable, and critics pointed out that the released birds might simply have joined local flocks and gone wherever those were going. In 2024 a team in the Netherlands returned to the original records and added data on starlings that lived near the places of release. The young strangers had not gone the way of the locals. After more than sixty years, Perdeck's explanation had survived.",
+    "How is a direction kept? By day many birds rely on the sun, but this is less easy than it sounds, for the sun does not stand still. A bird that wants to go south must keep it on the left in the morning and on the right in the afternoon, at least in Europe. It can do so only if it has some sense of the hour. Animals carry such a sense inside them, and it goes on running even when they are kept away from daylight.",
+    "Small birds often travel after dark, when they can use the stars. In 1970 Stephen Emlen reported what happened when he raised young buntings by hand and controlled what they saw of the sky. Those that had never seen it could not choose a direction in autumn. Those that had watched a normal sky turning in a planetarium went south. The third group had been shown a false sky that revolved around the wrong star, and they set off in a direction that would have been correct if that star had marked the north. They had not been born with a map of the stars. They had learned which part of the sky does not move.",
+    "Even under thick cloud, many birds in a closed cage still hop towards the side where they ought to be going. In 1972 two German researchers reported that robins could be turned round by changing the magnetic field about them. The birds do not read it as we read a compass, since they respond to the angle at which the field meets the ground and not to the difference between north and south. How they detect it is still debated. The leading idea involves a protein in the eye that reacts to blue light, which would mean that a robin in some way sees the field.",
+    "A practical difficulty led to one of the oddest findings in this area. At the University of Oldenburg, robins kept in wooden huts on the campus failed to find any direction at all, although the same tests had worked elsewhere. The researchers covered the walls with aluminium and connected it to the earth. The birds recovered their sense of direction, and lost it again whenever the protection was removed. What had confused them was weak electromagnetic noise, of the kind given off by ordinary electrical equipment in a town.",
+    "None of these methods is perfect. Clouds hide the sun and stars, and a compass of any kind says nothing about position. Pigeons, which have been studied more closely than most, also make use of smells and of roads, rivers and other features they remember. It seems that birds do not depend on a single instrument but compare several, trusting whichever is most reliable at the moment. A pilot with one failed gauge does much the same."
+   ],
+   "notes": [
+    {
+     "kind": "WORD",
+     "text": "feat",
+     "meaning_vi": "kỳ công",
+     "sentence": "Feats of this kind are usually described as finding the way, but that phrase covers two separate tasks."
+    },
+    {
+     "kind": "WORD",
+     "text": "separate",
+     "meaning_vi": "riêng biệt",
+     "sentence": "Feats of this kind are usually described as finding the way, but that phrase covers two separate tasks."
+    },
+    {
+     "kind": "WORD",
+     "text": "inherit",
+     "meaning_vi": "thừa hưởng, được di truyền",
+     "sentence": "The obvious conclusion was that young starlings inherit a direction while older ones have learned a place."
+    },
+    {
+     "kind": "WORD",
+     "text": "sociable",
+     "meaning_vi": "thích sống theo bầy, hòa đồng",
+     "sentence": "But starlings are sociable, and critics pointed out that the released birds might simply have joined local flocks and gone wherever those were going."
+    },
+    {
+     "kind": "WORD",
+     "text": "flock",
+     "meaning_vi": "đàn (chim)",
+     "sentence": "But starlings are sociable, and critics pointed out that the released birds might simply have joined local flocks and gone wherever those were going."
+    },
+    {
+     "kind": "WORD",
+     "text": "revolve",
+     "meaning_vi": "quay quanh",
+     "sentence": "The third group had been shown a false sky that revolved around the wrong star, and they set off in a direction that would have been correct if that star had marked the north."
+    },
+    {
+     "kind": "WORD",
+     "text": "detect",
+     "meaning_vi": "phát hiện, cảm nhận",
+     "sentence": "How they detect it is still debated."
+    },
+    {
+     "kind": "WORD",
+     "text": "debate",
+     "meaning_vi": "tranh luận",
+     "sentence": "How they detect it is still debated."
+    },
+    {
+     "kind": "WORD",
+     "text": "protein",
+     "meaning_vi": "chất đạm, protein",
+     "sentence": "The leading idea involves a protein in the eye that reacts to blue light, which would mean that a robin in some way sees the field."
+    },
+    {
+     "kind": "WORD",
+     "text": "recover",
+     "meaning_vi": "lấy lại, hồi phục",
+     "sentence": "The birds recovered their sense of direction, and lost it again whenever the protection was removed."
+    },
+    {
+     "kind": "WORD",
+     "text": "position",
+     "meaning_vi": "vị trí",
+     "sentence": "Clouds hide the sun and stars, and a compass of any kind says nothing about position."
+    },
+    {
+     "kind": "WORD",
+     "text": "reliable",
+     "meaning_vi": "đáng tin cậy",
+     "sentence": "It seems that birds do not depend on a single instrument but compare several, trusting whichever is most reliable at the moment."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "tell apart",
+     "meaning_vi": "phân biệt",
+     "sentence": "In the 1950s the Dutch scientist Albert Perdeck found a simple way to tell the two apart."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "head for",
+     "meaning_vi": "đi về phía",
+     "sentence": "Birds that had made the trip in earlier years corrected for the change and headed for their usual winter home."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "point out",
+     "meaning_vi": "chỉ ra",
+     "sentence": "But starlings are sociable, and critics pointed out that the released birds might simply have joined local flocks and gone wherever those were going."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "stand still",
+     "meaning_vi": "đứng yên",
+     "sentence": "By day many birds rely on the sun, but this is less easy than it sounds, for the sun does not stand still."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "set off",
+     "meaning_vi": "lên đường",
+     "sentence": "The third group had been shown a false sky that revolved around the wrong star, and they set off in a direction that would have been correct if that star had marked the north."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "be of no use",
+     "meaning_vi": "chẳng có tác dụng gì",
+     "sentence": "The other is to know where one is, for which a compass is of no use without a map."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "for which ...",
+     "meaning_vi": "giới từ + which: mà để làm việc đó thì ...",
+     "sentence": "The other is to know where one is, for which a compass is of no use without a map."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "might have + V3",
+     "meaning_vi": "phỏng đoán về quá khứ: có thể đã ...",
+     "sentence": "But starlings are sociable, and critics pointed out that the released birds might simply have joined local flocks and gone wherever those were going."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "would have been ... if ... had ...",
+     "meaning_vi": "câu điều kiện loại 3: điều không có thật trong quá khứ",
+     "sentence": "The third group had been shown a false sky that revolved around the wrong star, and they set off in a direction that would have been correct if that star had marked the north."
+    }
+   ],
+   "questions": [
+    {
+     "id": "updraft-5-p2-q01",
+     "type": "HEADING",
+     "prompt": "Paragraph A",
+     "options": [
+      "Studying birds that never migrate",
+      "One phrase, two different skills",
+      "The advantage of having made the journey before",
+      "Why large birds prefer to travel by day",
+      "A theory passes a later test",
+      "A compass that needs a clock",
+      "Harm done by human technology",
+      "The search for the point that stays still",
+      "Flocks that follow a leader",
+      "Combining many kinds of information",
+      "Guided by a force that humans cannot feel"
+     ],
+     "answers": [
+      "B"
+     ],
+     "evidence": "that phrase covers two separate tasks",
+     "explain": {
+      "en": "Finding the way covers keeping a direction and knowing one's position.",
+      "vi": "\"Tìm đường\" gồm hai việc: giữ hướng và biết mình đang ở đâu."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p2-q02",
+     "type": "HEADING",
+     "prompt": "Paragraph B",
+     "options": [
+      "Studying birds that never migrate",
+      "One phrase, two different skills",
+      "The advantage of having made the journey before",
+      "Why large birds prefer to travel by day",
+      "A theory passes a later test",
+      "A compass that needs a clock",
+      "Harm done by human technology",
+      "The search for the point that stays still",
+      "Flocks that follow a leader",
+      "Combining many kinds of information",
+      "Guided by a force that humans cannot feel"
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "Birds that had made the trip in earlier years corrected for the change",
+     "explain": {
+      "en": "Only birds that had travelled before corrected for the change.",
+      "vi": "Chỉ những con từng đi trước đó mới điều chỉnh được."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p2-q03",
+     "type": "HEADING",
+     "prompt": "Paragraph C",
+     "options": [
+      "Studying birds that never migrate",
+      "One phrase, two different skills",
+      "The advantage of having made the journey before",
+      "Why large birds prefer to travel by day",
+      "A theory passes a later test",
+      "A compass that needs a clock",
+      "Harm done by human technology",
+      "The search for the point that stays still",
+      "Flocks that follow a leader",
+      "Combining many kinds of information",
+      "Guided by a force that humans cannot feel"
+     ],
+     "answers": [
+      "E"
+     ],
+     "evidence": "After more than sixty years, Perdeck's explanation had survived.",
+     "explain": {
+      "en": "The 2024 study tested Perdeck's explanation again and it survived.",
+      "vi": "Nghiên cứu năm 2024 kiểm tra lại và cách giải thích của Perdeck vẫn đứng vững."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p2-q04",
+     "type": "HEADING",
+     "prompt": "Paragraph D",
+     "options": [
+      "Studying birds that never migrate",
+      "One phrase, two different skills",
+      "The advantage of having made the journey before",
+      "Why large birds prefer to travel by day",
+      "A theory passes a later test",
+      "A compass that needs a clock",
+      "Harm done by human technology",
+      "The search for the point that stays still",
+      "Flocks that follow a leader",
+      "Combining many kinds of information",
+      "Guided by a force that humans cannot feel"
+     ],
+     "answers": [
+      "F"
+     ],
+     "evidence": "It can do so only if it has some sense of the hour.",
+     "explain": {
+      "en": "The sun moves, so a bird must know the time to use it.",
+      "vi": "Mặt trời di chuyển nên chim phải biết giờ mới dùng nó để định hướng được."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p2-q05",
+     "type": "HEADING",
+     "prompt": "Paragraph E",
+     "options": [
+      "Studying birds that never migrate",
+      "One phrase, two different skills",
+      "The advantage of having made the journey before",
+      "Why large birds prefer to travel by day",
+      "A theory passes a later test",
+      "A compass that needs a clock",
+      "Harm done by human technology",
+      "The search for the point that stays still",
+      "Flocks that follow a leader",
+      "Combining many kinds of information",
+      "Guided by a force that humans cannot feel"
+     ],
+     "answers": [
+      "H"
+     ],
+     "evidence": "They had learned which part of the sky does not move.",
+     "explain": {
+      "en": "The young birds learn which part of the sky does not move.",
+      "vi": "Chim non học xem phần nào của bầu trời đứng yên."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p2-q06",
+     "type": "HEADING",
+     "prompt": "Paragraph F",
+     "options": [
+      "Studying birds that never migrate",
+      "One phrase, two different skills",
+      "The advantage of having made the journey before",
+      "Why large birds prefer to travel by day",
+      "A theory passes a later test",
+      "A compass that needs a clock",
+      "Harm done by human technology",
+      "The search for the point that stays still",
+      "Flocks that follow a leader",
+      "Combining many kinds of information",
+      "Guided by a force that humans cannot feel"
+     ],
+     "answers": [
+      "K"
+     ],
+     "evidence": "robins could be turned round by changing the magnetic field about them",
+     "explain": {
+      "en": "The paragraph is about the magnetic field, which people do not sense.",
+      "vi": "Đoạn này nói về từ trường, thứ con người không cảm nhận được."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p2-q07",
+     "type": "HEADING",
+     "prompt": "Paragraph G",
+     "options": [
+      "Studying birds that never migrate",
+      "One phrase, two different skills",
+      "The advantage of having made the journey before",
+      "Why large birds prefer to travel by day",
+      "A theory passes a later test",
+      "A compass that needs a clock",
+      "Harm done by human technology",
+      "The search for the point that stays still",
+      "Flocks that follow a leader",
+      "Combining many kinds of information",
+      "Guided by a force that humans cannot feel"
+     ],
+     "answers": [
+      "G"
+     ],
+     "evidence": "What had confused them was weak electromagnetic noise",
+     "explain": {
+      "en": "Noise from electrical equipment confused the robins.",
+      "vi": "Nhiễu từ thiết bị điện đã làm chim mất phương hướng."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p2-q08",
+     "type": "HEADING",
+     "prompt": "Paragraph H",
+     "options": [
+      "Studying birds that never migrate",
+      "One phrase, two different skills",
+      "The advantage of having made the journey before",
+      "Why large birds prefer to travel by day",
+      "A theory passes a later test",
+      "A compass that needs a clock",
+      "Harm done by human technology",
+      "The search for the point that stays still",
+      "Flocks that follow a leader",
+      "Combining many kinds of information",
+      "Guided by a force that humans cannot feel"
+     ],
+     "answers": [
+      "J"
+     ],
+     "evidence": "birds do not depend on a single instrument but compare several",
+     "explain": {
+      "en": "Birds compare several sources of information.",
+      "vi": "Chim đối chiếu nhiều nguồn thông tin khác nhau."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p2-q09",
+     "type": "CHOICE",
+     "prompt": "What happened to the starlings on their first journey?",
+     "options": [
+      "They returned to the Netherlands.",
+      "They stayed in Switzerland for the winter.",
+      "They kept to a direction that no longer suited them.",
+      "They followed birds that had travelled before."
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "They flew on in the direction that would have been right from the Netherlands",
+     "explain": {
+      "en": "They flew on in the direction that would have been right from the Netherlands.",
+      "vi": "Chúng cứ bay theo hướng vốn chỉ đúng nếu xuất phát từ Hà Lan."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p2-q10",
+     "type": "CHOICE",
+     "prompt": "What objection was raised to Perdeck's conclusion?",
+     "options": [
+      "The young birds could have copied others.",
+      "Too few birds had been caught.",
+      "The flight had damaged the birds' senses.",
+      "The records of his work were incomplete."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "the released birds might simply have joined local flocks",
+     "explain": {
+      "en": "Critics said the birds might have joined local flocks.",
+      "vi": "Người phản biện cho rằng lũ chim có thể chỉ nhập vào các đàn địa phương."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p2-q11",
+     "type": "CHOICE",
+     "prompt": "What did Emlen's third group of buntings show?",
+     "options": [
+      "Young birds are born knowing the stars.",
+      "Birds can travel without seeing the sky.",
+      "Birds ignore a sky that is not real.",
+      "Birds rely on the way the sky turns."
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "The third group had been shown a false sky that revolved around the wrong star",
+     "explain": {
+      "en": "They took the star around which the false sky turned as north.",
+      "vi": "Chúng coi ngôi sao mà bầu trời giả quay quanh là hướng bắc."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p2-q12",
+     "type": "CHOICE",
+     "prompt": "How does a robin's magnetic sense differ from a compass?",
+     "options": [
+      "It works only in complete darkness.",
+      "It does not tell north from south.",
+      "It is more accurate than any instrument.",
+      "It stops working when the bird is caged."
+     ],
+     "answers": [
+      "B"
+     ],
+     "evidence": "they respond to the angle at which the field meets the ground and not to the difference between north and south",
+     "explain": {
+      "en": "The birds respond to the angle of the field, not to north and south.",
+      "vi": "Chim phản ứng với góc nghiêng của từ trường chứ không phân biệt bắc và nam."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p2-q13",
+     "type": "CHOICE",
+     "prompt": "What solved the problem at Oldenburg?",
+     "options": [
+      "Moving the tests to another town",
+      "Using birds that had been raised by hand",
+      "Screening the huts with metal",
+      "Switching off the lights on the campus"
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "The researchers covered the walls with aluminium",
+     "explain": {
+      "en": "The walls were covered with aluminium.",
+      "vi": "Họ bọc các bức tường bằng nhôm."
+     },
+     "review": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "a-vaccine-that-can-travel",
+   "title": "A Vaccine That Can Travel",
+   "source": "science",
+   "facts": [
+    "https://en.wikipedia.org/wiki/Balmis_Expedition",
+    "https://en.wikipedia.org/wiki/Smallpox_vaccine",
+    "https://en.wikipedia.org/wiki/Vaccine_vial_monitor",
+    "https://en.wikipedia.org/wiki/Vaccine_storage",
+    "https://en.wikipedia.org/wiki/Cold_chain",
+    "https://en.wikipedia.org/wiki/Solar-powered_refrigerator",
+    "https://www.gavi.org/vaccineswork/vaccine-cold-chain-history",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17382434&format=json&resultType=core"
+   ],
+   "paragraphs": [
+    "On 30 November 1803 a ship left the Spanish port of Corunna with twenty-two boys on board, most of them orphans and none older than ten. They were not passengers so much as containers. The king of Spain wished to send the new vaccine against smallpox to his colonies in America, but the material kept its strength for only a short time outside a living body. The doctor in charge, Francisco Balmis, therefore vaccinated the children one after another during the voyage. When a blister formed on one child's arm, fluid from it was passed to the next, and in this way the vaccine reached the other side of the ocean alive. The expedition is still admired for its results. It also states, more sharply than any textbook, a problem that medicine has never quite escaped: it is of little use to possess a vaccine that cannot travel.",
+    "For smallpox the answer was found by a London scientist, Leslie Collier, about a century and a half later. By freezing the vaccine and then removing the water, he obtained a powder that survived for long periods in tropical heat. This was what made it sensible to think of wiping out the disease everywhere. The campaign had many other needs, among them money, patience and good maps, but a health worker could now walk for days with the vaccine in a bag. The last person to catch smallpox naturally fell ill in Somalia in October 1977.",
+    "Success brought ambition. In 1974 the World Health Organization had already launched a programme to protect the world's children against several more diseases, including measles, polio and tetanus. Most of these vaccines could not be turned into a powder that tolerated heat. They had to be held between two and eight degrees Celsius from the factory to the moment of injection, and that journey led through airports, regional stores, district clinics and, finally, villages without electricity. The term \"cold chain\" was well chosen. A chain is as good as its worst link, and here a broken link leaves no trace, for a vaccine that has been spoiled by warmth looks exactly like one that has not.",
+    "One of the first people to examine the chain in detail was John Lloyd, who reported in 1977 on a trial in Ghana. What he described was less a shortage of science than a shortage of dependable refrigerators. In the districts the electricity came and went or did not exist, and refrigerators that burned kerosene were known for their poor performance. His proposals were modest. Store a permanent reserve of ice in the cabinet, so that a power cut does not matter for some hours. Pack boxes with enough ice to stay cold for a week if nobody opens them. The principle behind both was that equipment should be designed for the day on which things go wrong.",
+    "Cold, however, can be overdone. Several common vaccines contain aluminium salts, which strengthen their effect, and if these vaccines freeze, the salts separate out and the protection is lost for good. For decades the training of staff had dwelt on the danger of heat, and in their anxiety to avoid it many surrounded their vials with too much ice. In 2007 a review of studies from around the world found freezing at every stage of the chain. Between 14 and 35 per cent of the refrigerators and shipments examined had exposed vaccine to temperatures below zero. The damage was the more serious because hardly anybody had been looking for it.",
+    "What was missing was a witness, something that would travel with the vaccine and report on how it had been treated. The solution came into use in 1996 and is about the size of a fingernail. It is a label with a circle on it, and inside the circle is a pale square that slowly darkens in the warmth, and faster the hotter it is. As long as the square is lighter than the ring around it, the vaccine may be given. Once the two match, the vial must be thrown away. Such a label cannot reveal freezing, but it did something that no refrigerator could. It moved the decision from the laboratory to the nurse, who no longer had to choose between destroying good vaccine out of caution and giving bad vaccine out of hope.",
+    "Machines have improved too. Early solar refrigerators depended on batteries, which soon wore out in hot climates or were borrowed for other purposes. Many newer ones have no battery for cooling at all. When the sun shines they make ice, and at night the ice keeps the cabinet cold, so that Lloyd's reserve has in effect been combined with a free supply of power. Yet the demands grow as well. Some of the vaccines against Covid-19 at first had to be kept at about minus seventy degrees, a requirement that even hospitals in rich countries found hard to meet, and one that was plainly not written with a village clinic in mind.",
+    "It would be easy to tell this story as a victory of engineering, and in part it is. But the inventions that changed most were seldom those that produced more cold. Collier's powder removed the need for it. The label admitted that the chain would sometimes fail, and made the failure visible. There is a lesson here for whoever designs the next vaccine. The conditions in which it can be stored are usually treated as a detail to be settled at the end, when the science is complete. For the child at the far end of the road they may decide whether there is a vaccine at all."
+   ],
+   "notes": [
+    {
+     "kind": "WORD",
+     "text": "orphan",
+     "meaning_vi": "trẻ mồ côi",
+     "sentence": "On 30 November 1803 a ship left the Spanish port of Corunna with twenty-two boys on board, most of them orphans and none older than ten."
+    },
+    {
+     "kind": "WORD",
+     "text": "container",
+     "meaning_vi": "vật chứa",
+     "sentence": "They were not passengers so much as containers."
+    },
+    {
+     "kind": "WORD",
+     "text": "colony",
+     "meaning_vi": "thuộc địa",
+     "sentence": "The king of Spain wished to send the new vaccine against smallpox to his colonies in America, but the material kept its strength for only a short time outside a living body."
+    },
+    {
+     "kind": "WORD",
+     "text": "possess",
+     "meaning_vi": "sở hữu, có",
+     "sentence": "It also states, more sharply than any textbook, a problem that medicine has never quite escaped: it is of little use to possess a vaccine that cannot travel."
+    },
+    {
+     "kind": "WORD",
+     "text": "sensible",
+     "meaning_vi": "hợp lý",
+     "sentence": "This was what made it sensible to think of wiping out the disease everywhere."
+    },
+    {
+     "kind": "WORD",
+     "text": "ambition",
+     "meaning_vi": "tham vọng",
+     "sentence": "Success brought ambition."
+    },
+    {
+     "kind": "WORD",
+     "text": "tolerate",
+     "meaning_vi": "chịu được",
+     "sentence": "Most of these vaccines could not be turned into a powder that tolerated heat."
+    },
+    {
+     "kind": "WORD",
+     "text": "dependable",
+     "meaning_vi": "đáng tin cậy",
+     "sentence": "What he described was less a shortage of science than a shortage of dependable refrigerators."
+    },
+    {
+     "kind": "WORD",
+     "text": "modest",
+     "meaning_vi": "khiêm tốn",
+     "sentence": "His proposals were modest."
+    },
+    {
+     "kind": "WORD",
+     "text": "anxiety",
+     "meaning_vi": "sự lo lắng",
+     "sentence": "For decades the training of staff had dwelt on the danger of heat, and in their anxiety to avoid it many surrounded their vials with too much ice."
+    },
+    {
+     "kind": "WORD",
+     "text": "caution",
+     "meaning_vi": "sự thận trọng",
+     "sentence": "It moved the decision from the laboratory to the nurse, who no longer had to choose between destroying good vaccine out of caution and giving bad vaccine out of hope."
+    },
+    {
+     "kind": "WORD",
+     "text": "requirement",
+     "meaning_vi": "yêu cầu",
+     "sentence": "Some of the vaccines against Covid-19 at first had to be kept at about minus seventy degrees, a requirement that even hospitals in rich countries found hard to meet, and one that was plainly not written with a village clinic in mind."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "in charge",
+     "meaning_vi": "phụ trách",
+     "sentence": "The doctor in charge, Francisco Balmis, therefore vaccinated the children one after another during the voyage."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "wipe out",
+     "meaning_vi": "xóa sổ, tiêu diệt",
+     "sentence": "This was what made it sensible to think of wiping out the disease everywhere."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "leave no trace",
+     "meaning_vi": "không để lại dấu vết",
+     "sentence": "A chain is as good as its worst link, and here a broken link leaves no trace, for a vaccine that has been spoiled by warmth looks exactly like one that has not."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "for good",
+     "meaning_vi": "vĩnh viễn",
+     "sentence": "Several common vaccines contain aluminium salts, which strengthen their effect, and if these vaccines freeze, the salts separate out and the protection is lost for good."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "dwell on",
+     "meaning_vi": "nhấn mạnh, nói mãi về",
+     "sentence": "For decades the training of staff had dwelt on the danger of heat, and in their anxiety to avoid it many surrounded their vials with too much ice."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "wear out",
+     "meaning_vi": "mòn, hỏng dần",
+     "sentence": "Early solar refrigerators depended on batteries, which soon wore out in hot climates or were borrowed for other purposes."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "not ... so much as ...",
+     "meaning_vi": "không hẳn là ... mà đúng hơn là ...",
+     "sentence": "They were not passengers so much as containers."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "less ... than ...",
+     "meaning_vi": "là ... thì ít mà ... thì nhiều",
+     "sentence": "What he described was less a shortage of science than a shortage of dependable refrigerators."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "the more + tính từ + because",
+     "meaning_vi": "càng ... hơn vì ...",
+     "sentence": "The damage was the more serious because hardly anybody had been looking for it."
+    }
+   ],
+   "questions": [
+    {
+     "id": "updraft-5-p3-q01",
+     "type": "TFNG",
+     "prompt": "The boys on the Spanish ship were all vaccinated before it left port.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "vaccinated the children one after another during the voyage",
+     "explain": {
+      "en": "They were vaccinated one after another during the voyage.",
+      "vi": "Các em được tiêm lần lượt trong suốt chuyến đi."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p3-q02",
+     "type": "TFNG",
+     "prompt": "Collier's vaccine had to be protected from high temperatures.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "he obtained a powder that survived for long periods in tropical heat",
+     "explain": {
+      "en": "The powder survived for long periods in tropical heat.",
+      "vi": "Loại bột này chịu được cái nóng nhiệt đới trong thời gian dài."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p3-q03",
+     "type": "TFNG",
+     "prompt": "It is impossible to see that a vaccine has been damaged by heat.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "a vaccine that has been spoiled by warmth looks exactly like one that has not",
+     "explain": {
+      "en": "A spoiled vaccine looks exactly like a good one.",
+      "vi": "Vắc-xin hỏng vì nóng trông y hệt vắc-xin còn tốt."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p3-q04",
+     "type": "TFNG",
+     "prompt": "Lloyd's proposals were first put into practice in Ghana.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "He reported on a trial in Ghana, but the passage does not say where his proposals were first used.",
+      "vi": "Ông viết báo cáo về đợt thử nghiệm ở Ghana, nhưng bài không nói đề xuất được áp dụng ở đâu trước."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p3-q05",
+     "type": "TFNG",
+     "prompt": "According to the 2007 review, freezing occurred in all parts of the cold chain.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "found freezing at every stage of the chain",
+     "explain": {
+      "en": "The review found freezing at every stage.",
+      "vi": "Bài tổng quan phát hiện tình trạng đóng băng ở mọi khâu."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p3-q06",
+     "type": "TFNG",
+     "prompt": "The first labels were more expensive than the vaccines they protected.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "The passage describes the size and use of the label, not its price.",
+      "vi": "Bài tả kích thước và cách dùng nhãn, không nói đến giá."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p3-q07",
+     "type": "CHOICE",
+     "prompt": "Why does the writer begin with the voyage of 1803?",
+     "options": [
+      "To criticise the treatment of orphans in Spain",
+      "To show that smallpox was once common in America",
+      "To praise a doctor whose work has been forgotten",
+      "To introduce a difficulty that still exists today"
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "a problem that medicine has never quite escaped",
+     "explain": {
+      "en": "The voyage states a problem that medicine has never quite escaped.",
+      "vi": "Chuyến đi nêu lên một vấn đề mà y học đến nay vẫn chưa thoát khỏi hẳn."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p3-q08",
+     "type": "CHOICE",
+     "prompt": "What idea lay behind Lloyd's proposals?",
+     "options": [
+      "Equipment should cope with failure.",
+      "Clinics should have their own power stations.",
+      "Vaccines should be delivered once a week.",
+      "Scientists should visit the villages."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "equipment should be designed for the day on which things go wrong",
+     "explain": {
+      "en": "Equipment should be designed for the day on which things go wrong.",
+      "vi": "Thiết bị phải được thiết kế cho cái ngày mọi thứ trục trặc."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p3-q09",
+     "type": "CHOICE",
+     "prompt": "Why did staff allow vaccines to freeze?",
+     "options": [
+      "Their thermometers were not accurate.",
+      "They wanted to make the vaccines stronger.",
+      "They had been taught to worry about heat.",
+      "They had no time to unpack the ice."
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "the training of staff had dwelt on the danger of heat",
+     "explain": {
+      "en": "Their training had stressed the danger of heat, so they used too much ice.",
+      "vi": "Họ được dạy phải đề phòng cái nóng nên cho quá nhiều đá."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p3-q10",
+     "type": "CHOICE",
+     "prompt": "What does the writer suggest in the final paragraph?",
+     "options": [
+      "Engineers deserve more credit than doctors.",
+      "Storage should be planned from the start.",
+      "Refrigerators will soon be unnecessary in most countries.",
+      "Vaccines should be sent to villages before cities."
+     ],
+     "answers": [
+      "B"
+     ],
+     "evidence": "usually treated as a detail to be settled at the end",
+     "explain": {
+      "en": "The writer regrets that storage is treated as a detail to be settled at the end.",
+      "vi": "Tác giả tiếc rằng điều kiện bảo quản thường bị coi là chi tiết để đến cuối mới tính."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p3-q11",
+     "type": "COMPLETION",
+     "prompt": "Lloyd found that refrigerators running on ____ often worked badly.",
+     "options": [],
+     "answers": [
+      "kerosene"
+     ],
+     "evidence": "refrigerators that burned kerosene were known for their poor performance",
+     "explain": {
+      "en": "Refrigerators that burned kerosene performed poorly.",
+      "vi": "Tủ lạnh chạy bằng dầu hỏa (kerosene) hoạt động kém."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p3-q12",
+     "type": "COMPLETION",
+     "prompt": "Vaccines that contain ____ lose their effect if they are frozen.",
+     "options": [],
+     "answers": [
+      "aluminium salts",
+      "aluminium"
+     ],
+     "evidence": "Several common vaccines contain aluminium salts",
+     "explain": {
+      "en": "If they freeze, the aluminium salts separate out.",
+      "vi": "Khi đóng băng, muối nhôm tách ra và vắc-xin mất tác dụng."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p3-q13",
+     "type": "COMPLETION",
+     "prompt": "A vaccine can be used while the ____ on its label is paler than the ring.",
+     "options": [],
+     "answers": [
+      "square"
+     ],
+     "evidence": "As long as the square is lighter than the ring around it, the vaccine may be given.",
+     "explain": {
+      "en": "The square must be lighter than the ring.",
+      "vi": "Ô vuông phải nhạt màu hơn vòng tròn bao quanh."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-5-p3-q14",
+     "type": "COMPLETION",
+     "prompt": "Many recent solar refrigerators store cold in the form of ____ instead of using a battery.",
+     "options": [],
+     "answers": [
+      "ice"
+     ],
+     "evidence": "at night the ice keeps the cabinet cold",
+     "explain": {
+      "en": "They make ice by day, and the ice keeps the cabinet cold at night.",
+      "vi": "Ban ngày tủ làm đá, ban đêm đá giữ lạnh cho tủ."
+     },
+     "review": "accepted"
+    }
+   ]
+  }
+ ]
+}

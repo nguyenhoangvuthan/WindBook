@@ -121,6 +121,10 @@ object AppModule {
         BookSourcesRepository(db, folders)
 
     @Provides @Singleton
+    fun readingTests(@ApplicationContext context: Context): dev.kent.windbook.core.data.reading.ReadingTestsRepository =
+        dev.kent.windbook.core.data.reading.ReadingTestsRepository(dev.kent.windbook.core.data.reading.ReadingTestsDatabase.create(context))
+
+    @Provides @Singleton
     fun displayPreferences(db: WindBookDatabase): DisplayPreferencesRepository =
         DisplayPreferencesRepository(db.bookPreferencesDao())
 

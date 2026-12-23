@@ -174,6 +174,12 @@ class ReaderHostFragment : Fragment() {
         return current.go(target,false)
     }
 
+    /** Index of the anchor passed last, at or before the page now shown; null when none was. */
+    suspend fun lastReachedAnchor(ids: List<String>): Int? {
+        val current=navigator as? EpubNavigatorFragment ?: return null
+        return kotlinx.coroutines.withTimeoutOrNull(1500) {current.evaluateJavascript(reachedAnchorScript(ids))}?.toIntOrNull()?.takeIf {it in ids.indices}
+    }
+
     /** A deliberate jump completes only when its resource and requested anchor are visible. */
     suspend fun navigate(locatorJson: String): NavigationResult {
         readerMoved()

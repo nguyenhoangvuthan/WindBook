@@ -18,7 +18,7 @@ private const val LINK_RETURN_PAGES=3
 /** One jump can report several places (the start of the file, then the linked one) before the page rests. */
 private const val LINK_ARRIVAL_MS=1500L
 
-internal data class ContentsUi(val loading: Boolean=false,val entries: List<ContentsEntry> = emptyList(),val failed: Boolean=false,val unavailable: Boolean=false)
+internal data class ContentsUi(val loading: Boolean=false,val entries: List<ContentsEntry> = emptyList(),val failed: Boolean=false,val unavailable: Boolean=false,val currentId: String?=null)
 internal data class SearchUi(val query: String="",val loading: Boolean=false,val hits: List<ReaderSearchHit> = emptyList(),val more: Boolean=false,val failed: Boolean=false,val limited: Boolean=false)
 
 @HiltViewModel(assistedFactory=ReaderControlsViewModel.Factory::class)
@@ -58,6 +58,8 @@ class ReaderControlsViewModel @AssistedInject constructor(
     private var locator: String?=null
     private var progression=0.0
     private var chapter: String?=null
+    /** Asks the page now shown which of some anchors was passed last; set while an EPUB page is on screen. */
+    internal var reachedAnchor: (suspend (List<String>)->Int?)?=null
     internal val contents=MutableStateFlow(ContentsUi())
     internal val bookmarks=MutableStateFlow<List<BookmarkEntity>>(emptyList())
     internal val request=MutableStateFlow<NavigationRequest?>(null)
@@ -114,8 +116,10 @@ class ReaderControlsViewModel @AssistedInject constructor(
                 binding?.join()
                 if(session!==expected) return@launch
                 if(expected !is PdfSession) {
-                    val entries=ReaderNavigationController(expected).contents()
-                    if(session===expected) contents.value=ContentsUi(entries=entries)
+                    val reader=ReaderNavigationController(expected)
+                    val entries=reader.contents()
+                    val current=reader.currentEntry(entries,locator) {ids ->reachedAnchor?.invoke(ids)}
+                    if(session===expected) contents.value=ContentsUi(entries=entries,currentId=current)
                     return@launch
                 }
                 val fingerprint=sha ?: throw ReaderException("No verified source")
@@ -131,7 +135,8 @@ class ReaderControlsViewModel @AssistedInject constructor(
                         if(!contentsRepository.save(bookId,fingerprint,requireNotNull(result))) throw ReaderException("Revision changed")
                     }
                 }
-                if(session===expected) {val prepared=requireNotNull(result);contents.value=ContentsUi(entries=prepared.entries,unavailable=prepared.status==ContentsStatus.UNAVAILABLE)}
+                if(session===expected) {val prepared=requireNotNull(result);contents.value=ContentsUi(entries=prepared.entries,unavailable=prepared.status==ContentsStatus.UNAVAILABLE,
+                    currentId=currentPdfEntry(prepared.entries,expected.pageOf(locator)+1))}
             } catch(e: CancellationException) {throw e}
             catch(_: Exception) {if(session===expected) contents.value=ContentsUi(failed=true)}
         }

@@ -13,6 +13,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
@@ -72,7 +74,7 @@ internal fun ReaderReadyScreen(bookId: String,current: ReaderUiState.Ready,reade
                 }
                 contents.unavailable -> Text(stringResource(R.string.reader_contents_unavailable),Modifier.padding(20.dp))
                 contents.entries.isEmpty() -> Text(stringResource(R.string.reader_contents_empty),Modifier.padding(20.dp))
-                else -> ReaderContentsList(contents.entries,chapter) {entry ->controls.jumpTo(entry);scope.launch {drawer.close()}}
+                else -> ReaderContentsList(contents.entries,contents.currentId) {entry ->controls.jumpTo(entry);scope.launch {drawer.close()}}
             }
         }
     }) {
@@ -112,17 +114,15 @@ internal fun ReaderReadyScreen(bookId: String,current: ReaderUiState.Ready,reade
 }
 
 @Composable
-internal fun ReaderContentsList(entries: List<ContentsEntry>,currentTitle: String?,onSelect: (ContentsEntry)->Unit) {
-    val rows=remember(entries) {
-        buildList<Pair<ContentsEntry,Int>> {
-            fun addNodes(nodes: List<ContentsEntry>,depth: Int) {nodes.forEach {add(it to depth);addNodes(it.children,depth+1)}}
-            addNodes(entries,0)
-        }
-    }
-    LazyColumn {
+internal fun ReaderContentsList(entries: List<ContentsEntry>,currentId: String?,onSelect: (ContentsEntry)->Unit) {
+    val rows=remember(entries) {entries.flattened()}
+    // Two rows of context above the current one; the list is composed anew each time the contents open.
+    val state=androidx.compose.foundation.lazy.rememberLazyListState((rows.indexOfFirst {it.first.id==currentId}-2).coerceAtLeast(0))
+    LazyColumn(state=state) {
         items(rows,key={it.first.id}) {(entry,depth)->
             val enabled=entry.page!=null || entry.locatorJson!=null
-            Row(Modifier.fillMaxWidth().background(if(currentTitle!=null && entry.title==currentTitle) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.surface)
+            val current=entry.id==currentId
+            Row(Modifier.fillMaxWidth().semantics {selected=current}.background(if(current) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.surface)
                 .clickable(enabled=enabled,role=Role.Button) {onSelect(entry)}.heightIn(min=48.dp).padding(start=20.dp+(depth.coerceAtMost(6)*16).dp,end=16.dp,top=12.dp,bottom=12.dp)) {
                 Text(entry.title.ifBlank {stringResource(R.string.reader_section,rows.indexOfFirst {it.first.id==entry.id}+1)},modifier=Modifier.weight(1f),color=if(enabled) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurfaceVariant)
                 entry.page?.let {Text(it.toString(),Modifier.padding(start=8.dp))}

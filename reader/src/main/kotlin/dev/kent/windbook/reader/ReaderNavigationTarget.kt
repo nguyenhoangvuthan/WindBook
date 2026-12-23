@@ -86,6 +86,22 @@ private fun targetScript(target: Locator,scroll: Boolean,rangeOperation:String?=
 internal fun navigationVisibilityScript(target: Locator): String? = targetScript(target,false)
 internal fun navigationScrollScript(target: Locator): String? = targetScript(target,true)
 
+/** The index in [ids] of the last anchor, by its place on the pages, that is not beyond the page now shown; -1 for none. */
+internal fun reachedAnchorScript(ids: List<String>): String="""
+    (function(){try{
+      const rtl=getComputedStyle(document.documentElement).direction==='rtl';
+      let best=-1,at=null;
+      ${org.json.JSONArray(ids)}.forEach((id,i)=>{
+        const e=document.getElementById(id)||document.getElementById(decodeURIComponent(id));if(!e)return;
+        const r=e.getClientRects()[0]||e.getBoundingClientRect();
+        const page=Math.floor((rtl?innerWidth-r.right:r.left)/innerWidth+.01);
+        if(page>0||page===0&&r.top>=innerHeight)return;
+        if(!at||page>at[0]||page===at[0]&&r.top>=at[1]){best=i;at=[page,r.top];}
+      });
+      return best;
+    }catch(e){return -1;}})()
+""".trimIndent()
+
 /**
  * Capture only a bounded quote at the visible caret, rather than returning a whole long element.
  * Readium may identify an element by the layout marks of [layoutScript]; those can change between

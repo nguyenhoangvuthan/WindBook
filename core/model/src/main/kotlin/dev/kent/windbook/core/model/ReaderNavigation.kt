@@ -22,6 +22,17 @@ class ReaderJumpHistory {
 
 data class ContentsEntry(val id: String, val title: String, val page: Int? = null,
     val children: List<ContentsEntry> = emptyList(), val locatorJson: String? = null)
+/** The entries in reading order, parents before their children, with their depth. */
+fun List<ContentsEntry>.flattened(depth: Int = 0): List<Pair<ContentsEntry, Int>> =
+    flatMap { listOf(it to depth) + it.children.flattened(depth + 1) }
+
+/** The id of the entry that [page] (from 1) belongs to: the last one that starts at or before it. */
+fun currentPdfEntry(entries: List<ContentsEntry>, page: Int): String? {
+    val started = entries.flattened().map { it.first }.filter { (it.page ?: return@filter false) <= page }
+    val latest = started.maxOfOrNull { it.page!! }
+    return started.lastOrNull { it.page == latest }?.id
+}
+
 enum class ContentsStatus { READY, EMPTY, UNAVAILABLE }
 data class PdfContents(val status: ContentsStatus, val entries: List<ContentsEntry> = emptyList())
 

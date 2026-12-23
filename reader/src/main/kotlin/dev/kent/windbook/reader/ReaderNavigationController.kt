@@ -31,6 +31,28 @@ class ReaderNavigationController(private val session: ReaderSession) {
         // Normalized TXT sections are resources, not invented chapters.
         nodes(if(toc.isEmpty() && session.format==BookFormat.TXT) pub.readingOrder else toc,"",0)
     }
+    /**
+     * The id of the entry the reader is in. Entries are matched by file, never by title: titles repeat, and
+     * Readium knows none for a file that only `#anchors` point into. Inside a file [reached] tells which of
+     * some anchors was passed last (an index, null for none).
+     */
+    suspend fun currentEntry(entries: List<ContentsEntry>,locatorJson: String?,reached: suspend (List<String>)->Int?): String? {
+        val order=publication?.readingOrder?.map {it.url().removeFragment().toString()} ?: return null
+        val file=locatorJson?.toLocatorOrNull()?.href?.removeFragment()?.toString() ?: return null
+        val here=order.indexOf(file)
+        val rows=entries.flattened().mapNotNull {(entry,_) ->
+            val locator=entry.locatorJson?.toLocatorOrNull() ?: return@mapNotNull null
+            Triple(entry.id,locator.href.removeFragment().toString(),locator.locations.fragments.firstOrNull())
+        }
+        val inFile=rows.filter {it.second==file}
+        val anchored=inFile.filter {it.third!=null}
+        if(anchored.isNotEmpty()) reached(anchored.map {it.third!!})?.let(anchored::getOrNull)?.let {return it.first}
+        inFile.lastOrNull {it.third==null}?.let {return it.first}
+        // Nothing starts here yet, so the reader is still in the chapter that began in an earlier file.
+        val earlier=rows.map {it to order.indexOf(it.second)}.filter {(_,at) -> at in 0 until here}
+        val last=earlier.maxOfOrNull {it.second}
+        return earlier.lastOrNull {it.second==last}?.first?.first
+    }
     suspend fun position(fraction: Double): String? {
         if(!fraction.isFinite()) return null
         val pub=publication ?: return null

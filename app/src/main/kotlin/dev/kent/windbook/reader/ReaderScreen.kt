@@ -233,6 +233,12 @@ internal fun ReaderSurface(state: ReaderUiState.Ready, viewModel: ReaderViewMode
         controls.completed(pending.id,fragment.navigate(pending.locatorJson))
     }
 
+    DisposableEffect(controls,hostRef.value) {
+        val host=hostRef.value
+        controls.reachedAnchor=host?.let {it::lastReachedAnchor}
+        onDispose {controls.reachedAnchor=null}
+    }
+
     DisposableEffect(dispatcher) {
         val turner = KeyEventDispatcher.PageTurner { forward -> hostRef.value?.turnPage(forward) ?: false }
         dispatcher.register(turner)

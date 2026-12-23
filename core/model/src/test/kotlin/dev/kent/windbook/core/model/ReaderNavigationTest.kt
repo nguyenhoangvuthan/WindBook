@@ -12,6 +12,17 @@ class ReaderNavigationTest {
         assertNull(seekPage(Double.NaN, 100))
         assertNull(seekPage(.4, 0))
     }
+    @Test fun currentPdfEntryIsTheDeepestOneAtOrBeforeThePage() {
+        val contents = listOf(
+            ContentsEntry("a", "One", 3, listOf(ContentsEntry("a1", "Same page", 3), ContentsEntry("a2", "Later", 7))),
+            ContentsEntry("lost", "No page"), ContentsEntry("b", "Two", 10), ContentsEntry("back", "Out of order", 5))
+        assertNull(currentPdfEntry(contents, 2))
+        assertEquals("a1", currentPdfEntry(contents, 3))
+        assertEquals("back", currentPdfEntry(contents, 6))
+        assertEquals("a2", currentPdfEntry(contents, 9))
+        assertEquals("b", currentPdfEntry(contents, 500))
+        assertNull(currentPdfEntry(emptyList(), 5))
+    }
     @Test fun historyRetainsFullAnchorsAndEvictsOldest() {
         val history = ReaderJumpHistory()
         repeat(12) { history.record("origin-$it", "target-$it") }

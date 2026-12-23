@@ -22,6 +22,17 @@ class ReaderControlsUiTest {
         // Aa moved to the top bar; it must not be duplicated in the menu.
         compose.onNodeWithText("Reading appearance (Aa)").assertDoesNotExist()
     }
+    @Test fun contentsOpenAtTheCurrentEntryAndMarkOnlyThatOne() {
+        val entries=(1..80).map {dev.kent.windbook.core.model.ContentsEntry("e$it",if(it%2==0) "Exercises" else "Chapter $it",page=it)}
+        compose.setContent {ReaderContentsList(entries,"e60") {}}
+        compose.onNode(isSelected()).assertIsDisplayed().assertTextContains("Exercises")
+        compose.onAllNodes(isSelected()).assertCountEquals(1)
+        compose.onNodeWithText("Chapter 1").assertDoesNotExist()
+    }
+    @Test fun contentsWithoutACurrentEntryOpenAtTheTop() {
+        compose.setContent {ReaderContentsList(listOf(dev.kent.windbook.core.model.ContentsEntry("a","Chapter 1",page=1)),null) {}}
+        compose.onNodeWithText("Chapter 1").assertIsDisplayed().assertIsNotSelected()
+    }
     @Test fun appearanceIsOneTapAwayForReflowableBooks() {
         var taps=0
         compose.setContent {ReaderOverlay(true,"Book",null,.5,false,{}, {},onAppearance={taps++})}

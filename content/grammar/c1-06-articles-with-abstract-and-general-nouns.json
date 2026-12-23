@@ -1,0 +1,193 @@
+{
+ "id": "c1-06-articles-with-abstract-and-general-nouns",
+ "level": "C1",
+ "title": {
+  "en": "Articles with abstract and general nouns",
+  "vi": "Mạo từ với danh từ trừu tượng và nghĩa khái quát"
+ },
+ "pattern": "Ø education · the education of girls · the computer (type) · the rich",
+ "rule": [
+  {
+   "en": "An abstract noun in general has no article: Education reduces poverty. It takes the when a phrase after it says which one: the education of rural children.",
+   "vi": "Danh từ trừu tượng nói chung thì không có mạo từ: Education reduces poverty. Khi có cụm từ phía sau cho biết cụ thể là cái nào thì dùng the: the education of rural children."
+  },
+  {
+   "en": "An adjective before the noun does not call for the by itself: modern art, public health, French history.",
+   "vi": "Chỉ có tính từ đứng trước thì chưa đủ để dùng the: modern art, public health, French history."
+  },
+  {
+   "en": "The + singular countable noun can stand for a whole type, above all inventions and species: The bicycle changed rural life.",
+   "vi": "The + danh từ đếm được số ít có thể chỉ cả một loại, nhất là phát minh và loài vật: The bicycle changed rural life."
+  },
+  {
+   "en": "A / an can come before an abstract noun when it means a kind or an amount of: a good knowledge of Greek, a deep fear of water.",
+   "vi": "Dùng được a / an trước danh từ trừu tượng khi nói về một kiểu, một mức độ: a good knowledge of Greek, a deep fear of water."
+  }
+ ],
+ "examples": [
+  {
+   "text": "Freedom is easy to praise and hard to protect.",
+   "vi": "Tự do thì dễ ca ngợi mà khó gìn giữ."
+  },
+  {
+   "text": "The freedom of the press is protected by law.",
+   "vi": "Quyền tự do báo chí được pháp luật bảo vệ."
+  },
+  {
+   "text": "The compass made long voyages safer.",
+   "vi": "La bàn giúp những chuyến đi biển dài ngày an toàn hơn."
+  },
+  {
+   "text": "The unemployed often need training rather than advice.",
+   "vi": "Người thất nghiệp thường cần được đào tạo hơn là nghe lời khuyên."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "The society expects too much of young parents.",
+   "right": "Society expects too much of young parents.",
+   "why": {
+    "en": "Society in general takes no article.",
+    "vi": "Nói về xã hội nói chung thì không dùng the, dù rất nhiều bài viết mắc lỗi này."
+   }
+  },
+  {
+   "wrong": "Importance of clean water is clear.",
+   "right": "The importance of clean water is clear.",
+   "why": {
+    "en": "Of clean water says which importance, so the is needed.",
+    "vi": "Of clean water cho biết tầm quan trọng của cái gì, nên phải có the."
+   }
+  },
+  {
+   "wrong": "Rich should pay higher taxes.",
+   "right": "The rich should pay higher taxes.",
+   "why": {
+    "en": "The + adjective means a group of people.",
+    "vi": "The + tính từ dùng để chỉ cả một nhóm người."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "CORRECT",
+   "prompt": "The nature has always inspired painters.",
+   "wrong": "The nature",
+   "answers": [
+    "Nature"
+   ],
+   "explain": {
+    "en": "Nature, the natural world in general, takes no article.",
+    "vi": "Nature nghĩa là thiên nhiên nói chung thì không dùng mạo từ."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "____ of this region goes back three thousand years.",
+   "options": [
+    "History",
+    "A history",
+    "The history",
+    "Histories"
+   ],
+   "answers": [
+    "The history"
+   ],
+   "explain": {
+    "en": "Of this region says which history.",
+    "vi": "Of this region cho biết là lịch sử của vùng nào nên dùng the."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which phrase completes the sentence? \"The exhibition covers ____ from 1900 to 1950.\"",
+   "options": [
+    "the modern art",
+    "modern art",
+    "a modern art",
+    "modern arts"
+   ],
+   "answers": [
+    "modern art"
+   ],
+   "explain": {
+    "en": "An adjective alone does not make the noun specific.",
+    "vi": "Chỉ có tính từ modern thì danh từ vẫn mang nghĩa chung."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "Invention of the printing press made books cheaper.",
+   "wrong": "Invention",
+   "answers": [
+    "The invention"
+   ],
+   "explain": {
+    "en": "Of the printing press says which invention.",
+    "vi": "Of the printing press cho biết là phát minh nào nên phải có the."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "The course gives students ____ of business law.",
+   "hint": "a / an / the / – + good knowledge",
+   "answers": [
+    "a good knowledge",
+    "good knowledge"
+   ],
+   "explain": {
+    "en": "A good knowledge means a certain level of it; without the article it is also possible.",
+    "vi": "A good knowledge nghĩa là nắm được ở một mức nhất định; bỏ mạo từ cũng chấp nhận được."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "What does \"The horse was replaced by the tractor\" mean here?",
+   "options": [
+    "One particular horse was exchanged for one tractor.",
+    "A horse and a tractor were sold together.",
+    "Tractors in general took over the work of horses in general.",
+    "Several farmers lost their favourite horses."
+   ],
+   "answers": [
+    "Tractors in general took over the work of horses in general."
+   ],
+   "explain": {
+    "en": "The + singular noun stands for the whole type.",
+    "vi": "The + danh từ số ít ở đây đại diện cho cả loại."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "Elderly are often lonely in big cities.",
+   "wrong": "Elderly",
+   "answers": [
+    "The elderly",
+    "Elderly people",
+    "Old people",
+    "Older people"
+   ],
+   "explain": {
+    "en": "The + adjective names a group of people.",
+    "vi": "Phải có the đứng trước tính từ để chỉ cả nhóm người: the elderly."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which sentence is correct?",
+   "options": [
+    "Technology alone cannot solve the problem of hunger.",
+    "The technology alone cannot solve problem of hunger.",
+    "Technology alone cannot solve the problem of the hunger.",
+    "A technology alone cannot solve problem of the hunger."
+   ],
+   "answers": [
+    "Technology alone cannot solve the problem of hunger."
+   ],
+   "explain": {
+    "en": "Technology and hunger are general; problem is singular, countable and made specific by of hunger.",
+    "vi": "Technology và hunger mang nghĩa chung nên không có mạo từ; problem đếm được, số ít, lại được of hunger xác định nên có the."
+   }
+  }
+ ]
+}

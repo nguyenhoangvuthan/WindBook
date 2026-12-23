@@ -1,0 +1,180 @@
+{
+ "id": "b1-01-present-perfect-or-past-simple",
+ "level": "B1",
+ "title": {
+  "en": "Present perfect or past simple",
+  "vi": "Hiện tại hoàn thành hay quá khứ đơn"
+ },
+ "pattern": "have / has + V3 · V2",
+ "rule": [
+  {
+   "en": "Use the past simple when the time is finished and known: yesterday, in 2019, when I was a child.",
+   "vi": "Dùng quá khứ đơn khi việc xảy ra vào một thời điểm đã qua và xác định: yesterday, in 2019, when I was a child."
+  },
+  {
+   "en": "Use the present perfect when the past is linked to now: the period is not over (this week, so far), or the experience matters and not its date.",
+   "vi": "Dùng hiện tại hoàn thành khi việc trong quá khứ còn dính với hiện tại: khoảng thời gian chưa hết (this week, so far), hoặc ta chỉ nói đến trải nghiệm chứ không nói lúc nào."
+  },
+  {
+   "en": "For something that began in the past and still goes on, use the present perfect with since + starting point or for + length of time.",
+   "vi": "Việc bắt đầu trong quá khứ mà đến nay vẫn còn thì dùng hiện tại hoàn thành, đi với since + mốc bắt đầu hoặc for + khoảng thời gian."
+  }
+ ],
+ "examples": [
+  {
+   "text": "I have lived in Da Nang since 2018.",
+   "vi": "Tôi sống ở Đà Nẵng từ năm 2018 đến nay."
+  },
+  {
+   "text": "She finished the report last night.",
+   "vi": "Tối qua cô ấy đã viết xong bản báo cáo."
+  },
+  {
+   "text": "Have you ever eaten snails?",
+   "vi": "Bạn đã ăn ốc bao giờ chưa?"
+  },
+  {
+   "text": "The number of cyclists has doubled since 2010, although it fell slightly last year.",
+   "vi": "Số người đi xe đạp đã tăng gấp đôi từ năm 2010, tuy năm ngoái có giảm nhẹ."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I have seen him yesterday.",
+   "right": "I saw him yesterday.",
+   "why": {
+    "en": "Vietnamese \"đã\" covers both tenses, but in English a finished time such as yesterday needs the past simple.",
+    "vi": "Tiếng Việt dùng \"đã\" cho cả hai thì, còn tiếng Anh thì khác: đã có mốc thời gian qua rồi như yesterday thì phải dùng quá khứ đơn."
+   }
+  },
+  {
+   "wrong": "I live here since 2018.",
+   "right": "I have lived here since 2018.",
+   "why": {
+    "en": "Since links the past with now, so the present simple is not enough.",
+    "vi": "Since nối quá khứ với hiện tại nên không dùng hiện tại đơn, dù tiếng Việt chỉ nói \"tôi sống ở đây từ 2018\"."
+   }
+  },
+  {
+   "wrong": "She has worked here since five years.",
+   "right": "She has worked here for five years.",
+   "why": {
+    "en": "Five years is a length of time, not a starting point.",
+    "vi": "Five years là một khoảng thời gian, không phải mốc bắt đầu, nên dùng for."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "CHOICE",
+   "prompt": "My parents ____ their first computer in 1998.",
+   "options": [
+    "have bought",
+    "bought",
+    "have been buying",
+    "buy"
+   ],
+   "answers": [
+    "bought"
+   ],
+   "explain": {
+    "en": "In 1998 is a finished time, so the past simple is needed.",
+    "vi": "In 1998 là mốc đã qua hẳn nên dùng quá khứ đơn."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "Nobody ____ this room since the fire three years ago.",
+   "hint": "use",
+   "answers": [
+    "has used"
+   ],
+   "explain": {
+    "en": "Since the fire describes a period that lasts until now. Nobody takes a singular verb.",
+    "vi": "Since the fire là khoảng thời gian kéo dài đến bây giờ nên dùng hiện tại hoàn thành. Nobody đi với động từ số ít."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "Astronomers have discovered this planet in 1846.",
+   "wrong": "have discovered",
+   "answers": [
+    "discovered"
+   ],
+   "explain": {
+    "en": "A date in the past does not go with the present perfect.",
+    "vi": "Đã có năm cụ thể trong quá khứ thì không dùng hiện tại hoàn thành."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "We ____ to that museum twice last summer.",
+   "hint": "go",
+   "answers": [
+    "went"
+   ],
+   "explain": {
+    "en": "Last summer is over, so the past simple is right, even with twice.",
+    "vi": "Last summer đã qua rồi nên dùng quá khứ đơn, dù trong câu có twice."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "It is only Tuesday, and she ____ three exams so far this week.",
+   "options": [
+    "took",
+    "takes",
+    "has taken",
+    "was taking"
+   ],
+   "answers": [
+    "has taken"
+   ],
+   "explain": {
+    "en": "This week is not over, and so far means until now.",
+    "vi": "Tuần này chưa hết, và so far nghĩa là \"cho đến lúc này\", nên dùng hiện tại hoàn thành."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "How long do you know your best friend?",
+   "wrong": "do you know",
+   "answers": [
+    "have you known"
+   ],
+   "explain": {
+    "en": "The friendship began in the past and still goes on.",
+    "vi": "Hai người quen nhau từ trước và nay vẫn là bạn, nên hỏi bằng hiện tại hoàn thành."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "Prices ____ sharply between 2008 and 2010, and then stayed level.",
+   "hint": "rise",
+   "answers": [
+    "rose"
+   ],
+   "explain": {
+    "en": "Between 2008 and 2010 is a closed period. The past of rise is rose.",
+    "vi": "Từ 2008 đến 2010 là giai đoạn đã khép lại. Quá khứ của rise là rose."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which sentence is correct?",
+   "options": [
+    "He works here for ten years and still enjoys it.",
+    "He has worked here for ten years and still enjoys it.",
+    "He has worked here since ten years and still enjoys it.",
+    "He worked here since ten years and still enjoys it."
+   ],
+   "answers": [
+    "He has worked here for ten years and still enjoys it."
+   ],
+   "explain": {
+    "en": "He still works there, so the present perfect is needed; ten years is a length of time and goes with for.",
+    "vi": "Anh ấy vẫn đang làm ở đó nên dùng hiện tại hoàn thành; ten years là khoảng thời gian nên đi với for."
+   }
+  }
+ ]
+}

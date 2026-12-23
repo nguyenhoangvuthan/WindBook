@@ -1,0 +1,1247 @@
+{
+ "id": "updraft-4",
+ "revision": 1,
+ "title": "Reading test 4",
+ "passages": [
+  {
+   "id": "first-coins",
+   "title": "The First Coins",
+   "source": "money",
+   "facts": [
+    "https://en.wikipedia.org/wiki/Electrum",
+    "https://en.wikipedia.org/wiki/Coin",
+    "https://en.wikipedia.org/wiki/Croeseid",
+    "https://en.wikipedia.org/wiki/Phanes_coins",
+    "https://coinweek.com/ancient-coins/the-ancient-coins-of-phanes/",
+    "https://www.bbc.co.uk/ahistoryoftheworld/objects/7cEz771FSeOLptGIElaquA",
+    "https://www.smithsonianmag.com/smart-news/worlds-oldest-known-coin-mint-found-china-180978394/",
+    "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+    "https://sardisexpedition.org/en/essays/latw-greenewalt-gold-silver-refining",
+    "https://money.org/uploads/virtualexhibits/hom/case1/1-Lydia%20card.pdf",
+    "https://www.coinweek.com/ancient-coins-first-official-coin/",
+    "https://www.gutenberg.org/files/2707/2707-0.txt"
+   ],
+   "paragraphs": [
+    "Cities, temples and armies managed without coins for many centuries. People settled their debts in grain, in cloth or in metal, and silver was simply weighed. There was nothing primitive about this. A merchant carried scales, cut a piece from a bar or a ring, and handed over the amount that had been agreed. The weak point was quality. Scales can tell a buyer how heavy a lump is, but not whether copper has been hidden inside it, so a careful trader also had to test whatever he was given.",
+    "The first coins in the western world appeared around 650 BC in Lydia, a kingdom in what is now western Turkey, and in the Greek cities on the coast beside it. They were small lumps of electrum, a pale mixture of gold and silver that is found naturally in the region. Each lump was made to a fixed weight and then struck with a hammer, which left the mark of a punch on one side. Later ones carried a picture as well, often the head of a lion. Hardly any had writing. A rare exception announces in Greek that it is the sign of Phanes, although nobody can now say who Phanes was.",
+    "Electrum was an odd choice. The share of gold in it varies from one place to the next and cannot be judged by eye. Modern analysis has made the puzzle stranger still. The natural metal of the region is thought to be more than seventy per cent gold, but in the early coins the figure is little more than half. The Lydians were evidently adding silver. Some scholars suspect a trick, by which the royal workshop kept part of the gold and gave out coins for more than they were worth. Others see a service: a controlled recipe made each coin like the next, and the royal mark was a promise to stand behind it.",
+    "Who needed such objects? For a long time the usual answer was trade. Herodotus, a Greek historian writing some two centuries later, reported that the Lydians were the first people to use gold and silver coins and also the first to keep shops, and it is tempting to connect the two. Yet the coins fit this picture badly. The commonest, a third of the full weight, is generally thought to have been worth about a month's living, far too much for a loaf of bread. The smallest, on the other hand, weighed roughly 0.15 grams. Change as tiny as that is no use for paying an army, and suggests that at least some people were buying ordinary things with it.",
+    "Many historians therefore look to the state rather than the market. A ruler with soldiers to pay had to make a great many equal payments, and counting out a hundred identical pieces is quicker than weighing a hundred portions of metal. The same pieces could later come back to him as taxes. Others think of religion. Some of the oldest coins ever found lay in the foundations of the temple of Artemis at Ephesus, where they were probably offerings, and it has been argued that the earliest were closer to medals than to money. These explanations do not exclude one another. An object made for one purpose is often borrowed for a second.",
+    "The doubt about electrum was removed in the middle of the sixth century BC. Under Croesus, the last king of Lydia, workers in the capital learned to separate the two metals. They heated thin sheets of the mixture with brick dust and salt, which drew out the silver and left the gold behind. The king could then issue some coins of pure gold and others of pure silver, and anyone could work out what they were worth from their weight. When the Persians conquered Lydia, they did not abolish this system. They went on striking the same coins, with the same lion and bull.",
+    "Lydia was not the only place to have the idea. At Guanzhuang in central China, archaeologists have excavated a workshop that began casting bronze coins at some time between 640 and 550 BC. These were poured into clay moulds rather than struck, contained no precious metal, and had the shape of small spades. No link between the two regions has been shown, so money of a fixed size and form may well have been invented more than once. What the lions and the spades had in common was not the metal but the guarantee. A stranger no longer needed to test every piece, because somebody powerful had put his name to it."
+   ],
+   "notes": [
+    {
+     "kind": "WORD",
+     "text": "settle",
+     "meaning_vi": "thanh toán (nợ), dàn xếp",
+     "sentence": "People settled their debts in grain, in cloth or in metal, and silver was simply weighed."
+    },
+    {
+     "kind": "WORD",
+     "text": "primitive",
+     "meaning_vi": "thô sơ, sơ khai",
+     "sentence": "There was nothing primitive about this."
+    },
+    {
+     "kind": "WORD",
+     "text": "lump",
+     "meaning_vi": "cục, tảng",
+     "sentence": "Scales can tell a buyer how heavy a lump is, but not whether copper has been hidden inside it, so a careful trader also had to test whatever he was given."
+    },
+    {
+     "kind": "WORD",
+     "text": "fixed",
+     "meaning_vi": "cố định, ấn định sẵn",
+     "sentence": "Each lump was made to a fixed weight and then struck with a hammer, which left the mark of a punch on one side."
+    },
+    {
+     "kind": "WORD",
+     "text": "strike",
+     "meaning_vi": "dập, đóng (tiền)",
+     "sentence": "Each lump was made to a fixed weight and then struck with a hammer, which left the mark of a punch on one side."
+    },
+    {
+     "kind": "WORD",
+     "text": "evidently",
+     "meaning_vi": "rõ ràng là",
+     "sentence": "The Lydians were evidently adding silver."
+    },
+    {
+     "kind": "WORD",
+     "text": "suspect",
+     "meaning_vi": "nghi ngờ",
+     "sentence": "Some scholars suspect a trick, by which the royal workshop kept part of the gold and gave out coins for more than they were worth."
+    },
+    {
+     "kind": "WORD",
+     "text": "tempting",
+     "meaning_vi": "hấp dẫn, khiến người ta muốn làm",
+     "sentence": "Herodotus, a Greek historian writing some two centuries later, reported that the Lydians were the first people to use gold and silver coins and also the first to keep shops, and it is tempting to connect the two."
+    },
+    {
+     "kind": "WORD",
+     "text": "identical",
+     "meaning_vi": "giống hệt nhau",
+     "sentence": "A ruler with soldiers to pay had to make a great many equal payments, and counting out a hundred identical pieces is quicker than weighing a hundred portions of metal."
+    },
+    {
+     "kind": "WORD",
+     "text": "portion",
+     "meaning_vi": "phần",
+     "sentence": "A ruler with soldiers to pay had to make a great many equal payments, and counting out a hundred identical pieces is quicker than weighing a hundred portions of metal."
+    },
+    {
+     "kind": "WORD",
+     "text": "abolish",
+     "meaning_vi": "bãi bỏ",
+     "sentence": "When the Persians conquered Lydia, they did not abolish this system."
+    },
+    {
+     "kind": "WORD",
+     "text": "guarantee",
+     "meaning_vi": "sự bảo đảm",
+     "sentence": "What the lions and the spades had in common was not the metal but the guarantee."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "hand over",
+     "meaning_vi": "giao, trao",
+     "sentence": "A merchant carried scales, cut a piece from a bar or a ring, and handed over the amount that had been agreed."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "the weak point",
+     "meaning_vi": "điểm yếu",
+     "sentence": "The weak point was quality."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "judge by eye",
+     "meaning_vi": "ước lượng bằng mắt",
+     "sentence": "The share of gold in it varies from one place to the next and cannot be judged by eye."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "stand behind",
+     "meaning_vi": "đứng ra bảo đảm cho",
+     "sentence": "Others see a service: a controlled recipe made each coin like the next, and the royal mark was a promise to stand behind it."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "work out",
+     "meaning_vi": "tính ra, tìm ra",
+     "sentence": "The king could then issue some coins of pure gold and others of pure silver, and anyone could work out what they were worth from their weight."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "put one's name to",
+     "meaning_vi": "đứng tên bảo đảm cho",
+     "sentence": "A stranger no longer needed to test every piece, because somebody powerful had put his name to it."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "whether ...",
+     "meaning_vi": "mệnh đề danh ngữ với whether: liệu ... hay không",
+     "sentence": "Scales can tell a buyer how heavy a lump is, but not whether copper has been hidden inside it, so a careful trader also had to test whatever he was given."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "from one place to the next",
+     "meaning_vi": "cấu trúc from ... to ...: từ nơi này sang nơi khác",
+     "sentence": "The share of gold in it varies from one place to the next and cannot be judged by eye."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "rather than + V3",
+     "meaning_vi": "thay vì được ...",
+     "sentence": "These were poured into clay moulds rather than struck, contained no precious metal, and had the shape of small spades."
+    }
+   ],
+   "questions": [
+    {
+     "id": "updraft-4-p1-q01",
+     "type": "TFNG",
+     "prompt": "Before coins existed, payments in silver were made without measuring the metal.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "silver was simply weighed",
+     "explain": {
+      "en": "The passage says silver was weighed, so it was measured.",
+      "vi": "Bài nói bạc được đem cân, tức là có đo lường."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p1-q02",
+     "type": "TFNG",
+     "prompt": "Lydian merchants who sold impure metal were punished by the king.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "The passage mentions hidden copper, but says nothing about punishment.",
+      "vi": "Bài có nhắc đến chuyện giấu đồng bên trong, nhưng không nói gì về việc trừng phạt."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p1-q03",
+     "type": "TFNG",
+     "prompt": "The metal of the first Lydian coins occurs in nature.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "a pale mixture of gold and silver that is found naturally in the region",
+     "explain": {
+      "en": "Electrum is found naturally in the region.",
+      "vi": "Electrum là hợp kim có sẵn trong tự nhiên ở vùng này."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p1-q04",
+     "type": "TFNG",
+     "prompt": "Most early coins from Lydia had no words on them.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "Hardly any had writing.",
+     "explain": {
+      "en": "\"Hardly any had writing\" means that almost all were without words.",
+      "vi": "\"Hardly any had writing\" nghĩa là gần như không đồng nào có chữ."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p1-q05",
+     "type": "TFNG",
+     "prompt": "Historians have been able to identify Phanes.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "nobody can now say who Phanes was",
+     "explain": {
+      "en": "Nobody can now say who Phanes was.",
+      "vi": "Đến nay không ai biết Phanes là người nào."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p1-q06",
+     "type": "CHOICE",
+     "prompt": "What has modern analysis of the early coins shown?",
+     "options": [
+      "They were covered with a thin layer of gold.",
+      "They came from several different kingdoms.",
+      "They hold less gold than the local metal.",
+      "They are older than Herodotus believed."
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "The natural metal of the region is thought to be more than seventy per cent gold, but in the early coins the figure is little more than half.",
+     "explain": {
+      "en": "The natural metal is more than 70 per cent gold, the coins little more than half.",
+      "vi": "Kim loại tự nhiên có hơn 70 phần trăm vàng, còn đồng tiền chỉ hơn một nửa một chút."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p1-q07",
+     "type": "CHOICE",
+     "prompt": "Why does the writer say how much the commonest coin was worth?",
+     "options": [
+      "To show that it did not suit small purchases",
+      "To prove that armies were the first to ask for coins",
+      "To explain how the Lydians conquered their neighbours",
+      "To suggest that people in Lydia were badly paid for their work"
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "far too much for a loaf of bread",
+     "explain": {
+      "en": "A coin worth a month's living was far too much for everyday shopping.",
+      "vi": "Một đồng tiền đủ sống cả tháng thì quá lớn để mua những món lặt vặt."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p1-q08",
+     "type": "CHOICE",
+     "prompt": "What do the smallest coins suggest?",
+     "options": [
+      "They were made for paying large armies.",
+      "They were given only as presents to a temple.",
+      "They were lost soon after they had been struck.",
+      "They were used for everyday purchases."
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "at least some people were buying ordinary things with it",
+     "explain": {
+      "en": "Such small change suggests that people bought ordinary things with it.",
+      "vi": "Tiền lẻ nhỏ như vậy cho thấy có người dùng nó để mua đồ thường ngày."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p1-q09",
+     "type": "COMPLETION",
+     "prompt": "Scales did not show a buyer whether ____ was concealed in a piece of silver.",
+     "options": [],
+     "answers": [
+      "copper"
+     ],
+     "evidence": "not whether copper has been hidden inside it",
+     "explain": {
+      "en": "Copper could be hidden inside the lump.",
+      "vi": "Đồng có thể bị giấu bên trong cục kim loại."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p1-q10",
+     "type": "COMPLETION",
+     "prompt": "Coins may have helped a ruler to collect ____ as well as to pay his men.",
+     "options": [],
+     "answers": [
+      "taxes"
+     ],
+     "evidence": "The same pieces could later come back to him as taxes.",
+     "explain": {
+      "en": "The coins could come back to the ruler as taxes.",
+      "vi": "Những đồng tiền ấy có thể quay về tay nhà vua dưới dạng thuế."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p1-q11",
+     "type": "COMPLETION",
+     "prompt": "The coins under the temple at Ephesus were probably ____ to the goddess.",
+     "options": [],
+     "answers": [
+      "offerings"
+     ],
+     "evidence": "where they were probably offerings",
+     "explain": {
+      "en": "They were probably offerings, that is, gifts to a god.",
+      "vi": "Chúng có lẽ là đồ dâng cúng (offerings) cho nữ thần."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p1-q12",
+     "type": "COMPLETION",
+     "prompt": "To obtain pure gold, the Lydians heated electrum with brick dust and ____.",
+     "options": [],
+     "answers": [
+      "salt"
+     ],
+     "evidence": "They heated thin sheets of the mixture with brick dust and salt",
+     "explain": {
+      "en": "Salt and brick dust drew the silver out.",
+      "vi": "Muối và bột gạch kéo bạc ra, để lại vàng."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p1-q13",
+     "type": "COMPLETION",
+     "prompt": "Coins from the Chinese workshop looked like small ____.",
+     "options": [],
+     "answers": [
+      "spades"
+     ],
+     "evidence": "had the shape of small spades",
+     "explain": {
+      "en": "The bronze coins had the shape of small spades.",
+      "vi": "Đồng tiền bằng đồng thiếc có hình chiếc xẻng nhỏ."
+     },
+     "review": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "eyes-above-the-weather",
+   "title": "Eyes Above the Weather",
+   "source": "space",
+   "facts": [
+    "https://www.metoffice.gov.uk/blog/2026/how-do-weather-satellites-work",
+    "https://airandspace.si.edu/stories/editorial/cloudy-chance-orbital-observation",
+    "https://www.ecmwf.int/en/about/media-centre/news/2026/satellite-data-weather-forecasts",
+    "https://cimss.ssec.wisc.edu/goes/misc/wv/wv_intro.html",
+    "https://en.wikipedia.org/wiki/Weather_satellite",
+    "https://en.wikipedia.org/wiki/TIROS-1",
+    "https://science.nasa.gov/mission/tiros/",
+    "https://www.ospo.noaa.gov/Operations/POES/index.html",
+    "https://www.nesdis.noaa.gov/our-satellites/currently-flying/joint-polar-satellite-system",
+    "https://wmo.int/media/news/europes-most-advanced-weather-satellite-now-fully-operational",
+    "https://www.metoffice.gov.uk/blog/2024/operational-satellite-a-landmark-moment-for-weather-forecasts",
+    "https://www.aoml.noaa.gov/hrd-faq/",
+    "https://www.ecmwf.int/sites/default/files/elibrary/2015/11061-impact-satellite-data-nwp.pdf",
+    "https://www.ecmwf.int/sites/default/files/elibrary/2013/9301-impact-satellite-data.pdf"
+   ],
+   "paragraphs": [
+    "Until the middle of the last century a storm at sea could be seen only by the ships that were unlucky enough to be in it. Forecasters worked from reports sent in by weather stations, balloons, ships and aircraft. On land these formed a reasonable net. Over the oceans, deserts and polar regions, which make up most of the planet, the net had enormous holes, and nobody could draw what was happening inside them.",
+    "On 1 April 1960 the United States launched TIROS-1, a drum about a metre across with two small television cameras. It could send pictures straight down to a ground station or keep them on tape until one came within range. The satellite stopped working properly after only 78 days. By then it had returned more than 22,000 pictures, and among them forecasters could recognise whole storms, arranged in patterns that no one had ever seen complete. After that, few people asked whether such machines were worth their cost.",
+    "Many of its successors follow a similar path, though a higher one. They circle between 800 and 900 kilometres above the ground and pass close to both poles on each trip. While the satellite goes round, the Earth turns beneath it, so that every circuit covers a new band of the surface, and any given place is viewed twice a day. Because these satellites fly low, their pictures are rich in detail. Their weakness is the gap between visits. A thunderstorm can be born, do its damage and die before the next one arrives.",
+    "The remedy is to go much further out. At a height of almost 36,000 kilometres above the equator, a satellite takes exactly one day to go round. Since the Earth takes the same time to turn, the satellite appears to hang motionless above one spot. From there it watches nearly half the globe at once, and the newest European models complete a full picture every ten minutes. Run together, the pictures show clouds swelling and drifting as in a film. The price is distance. Fine detail is harder to obtain, and the regions around the poles are seen at a poor angle or not at all.",
+    "Ordinary cameras need daylight, but weather does not stop at sunset. Satellites therefore also record infrared radiation, which everything gives off according to its temperature. In such a picture the ground is warm and the cloud above it is cooler. Air grows colder with height, so the coldest cloud tops are also the tallest, and very tall clouds usually mean violent weather. A forecaster can thus judge at midnight which part of a storm deserves most attention. In a hurricane, the contrast between the warm eye and the cold cloud around it even gives an estimate of its strength.",
+    "Between the clouds the air looks empty, yet it is full of water in the form of gas. No eye can see it. It does, however, absorb and give off infrared radiation in a narrow band, and an instrument tuned to that band shows moist air as pale and dry air as dark. The resulting images look like smoke in a slow river. As the moisture is carried along by the wind, it also reveals how air is moving several kilometres up, in places where there is no cloud to follow.",
+    "It is easy to forget that none of these machines measures the weather itself. They do not touch the air. They detect radiation, and computers must work backwards from it to the temperature, humidity or wind that would have produced it. That calculation can go wrong, and an instrument in orbit may slowly drift from its original setting. Thermometers on the ground and balloons in the air have therefore not become museum pieces. They supply the figures against which the satellites are checked, and without them the errors would pass unnoticed.",
+    "The benefit of all this has not been shared out evenly. Europe and North America already had plenty of stations, and satellites improved their forecasts moderately. The southern half of the world is mostly water, with few people to read a thermometer, and there the improvement was far greater. Orbiting instruments have also turned out to be useful for things that their designers hardly considered. They follow dust from the Sahara as it crosses the Atlantic, ash from volcanoes, and smoke from forest fires. But their chief gift remains time. A coast that is warned two days ahead can empty its beaches; one that is not can only count its losses."
+   ],
+   "notes": [
+    {
+     "kind": "WORD",
+     "text": "reasonable",
+     "meaning_vi": "tương đối ổn, chấp nhận được",
+     "sentence": "On land these formed a reasonable net."
+    },
+    {
+     "kind": "WORD",
+     "text": "recognise",
+     "meaning_vi": "nhận ra",
+     "sentence": "By then it had returned more than 22,000 pictures, and among them forecasters could recognise whole storms, arranged in patterns that no one had ever seen complete."
+    },
+    {
+     "kind": "WORD",
+     "text": "successor",
+     "meaning_vi": "cái kế tiếp, thế hệ sau",
+     "sentence": "Many of its successors follow a similar path, though a higher one."
+    },
+    {
+     "kind": "WORD",
+     "text": "circuit",
+     "meaning_vi": "một vòng (bay, chạy)",
+     "sentence": "While the satellite goes round, the Earth turns beneath it, so that every circuit covers a new band of the surface, and any given place is viewed twice a day."
+    },
+    {
+     "kind": "WORD",
+     "text": "remedy",
+     "meaning_vi": "cách khắc phục",
+     "sentence": "The remedy is to go much further out."
+    },
+    {
+     "kind": "WORD",
+     "text": "motionless",
+     "meaning_vi": "bất động",
+     "sentence": "Since the Earth takes the same time to turn, the satellite appears to hang motionless above one spot."
+    },
+    {
+     "kind": "WORD",
+     "text": "swell",
+     "meaning_vi": "phình ra, dâng lên",
+     "sentence": "Run together, the pictures show clouds swelling and drifting as in a film."
+    },
+    {
+     "kind": "WORD",
+     "text": "violent",
+     "meaning_vi": "dữ dội",
+     "sentence": "Air grows colder with height, so the coldest cloud tops are also the tallest, and very tall clouds usually mean violent weather."
+    },
+    {
+     "kind": "WORD",
+     "text": "contrast",
+     "meaning_vi": "sự tương phản",
+     "sentence": "In a hurricane, the contrast between the warm eye and the cold cloud around it even gives an estimate of its strength."
+    },
+    {
+     "kind": "WORD",
+     "text": "absorb",
+     "meaning_vi": "hấp thụ",
+     "sentence": "It does, however, absorb and give off infrared radiation in a narrow band, and an instrument tuned to that band shows moist air as pale and dry air as dark."
+    },
+    {
+     "kind": "WORD",
+     "text": "humidity",
+     "meaning_vi": "độ ẩm",
+     "sentence": "They detect radiation, and computers must work backwards from it to the temperature, humidity or wind that would have produced it."
+    },
+    {
+     "kind": "WORD",
+     "text": "moderately",
+     "meaning_vi": "ở mức vừa phải",
+     "sentence": "Europe and North America already had plenty of stations, and satellites improved their forecasts moderately."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "within range",
+     "meaning_vi": "trong tầm (thu, bắn)",
+     "sentence": "It could send pictures straight down to a ground station or keep them on tape until one came within range."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "rich in detail",
+     "meaning_vi": "nhiều chi tiết",
+     "sentence": "Because these satellites fly low, their pictures are rich in detail."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "give off",
+     "meaning_vi": "tỏa ra, phát ra",
+     "sentence": "Satellites therefore also record infrared radiation, which everything gives off according to its temperature."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "go wrong",
+     "meaning_vi": "sai, trục trặc",
+     "sentence": "That calculation can go wrong, and an instrument in orbit may slowly drift from its original setting."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "pass unnoticed",
+     "meaning_vi": "trôi qua mà không ai để ý",
+     "sentence": "They supply the figures against which the satellites are checked, and without them the errors would pass unnoticed."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "turn out to be",
+     "meaning_vi": "hóa ra là",
+     "sentence": "Orbiting instruments have also turned out to be useful for things that their designers hardly considered."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "be unlucky enough to V",
+     "meaning_vi": "không may đến mức ...",
+     "sentence": "Until the middle of the last century a storm at sea could be seen only by the ships that were unlucky enough to be in it."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "against which ...",
+     "meaning_vi": "giới từ + which trong mệnh đề quan hệ: mà dựa vào đó để đối chiếu",
+     "sentence": "They supply the figures against which the satellites are checked, and without them the errors would pass unnoticed."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "one that is not can only ...",
+     "meaning_vi": "one thay cho danh từ đã nhắc và lược động từ (one that is not = a coast that is not warned)",
+     "sentence": "A coast that is warned two days ahead can empty its beaches; one that is not can only count its losses."
+    }
+   ],
+   "questions": [
+    {
+     "id": "updraft-4-p2-q01",
+     "type": "HEADING",
+     "prompt": "Paragraph A",
+     "options": [
+      "The view when the sun has gone",
+      "Why the first project was abandoned",
+      "Always above the same place",
+      "Help for those who had least",
+      "Large blanks on the map",
+      "The rising cost of a launch",
+      "A brief success that settled the matter",
+      "A picture of what cannot be seen",
+      "A new strip on every trip",
+      "Why older instruments are still needed",
+      "Rival nations share their data"
+     ],
+     "answers": [
+      "E"
+     ],
+     "evidence": "the net had enormous holes",
+     "explain": {
+      "en": "Oceans, deserts and polar regions were holes in the net of reports.",
+      "vi": "Đại dương, sa mạc và vùng cực là những khoảng trống trong mạng lưới quan trắc."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p2-q02",
+     "type": "HEADING",
+     "prompt": "Paragraph B",
+     "options": [
+      "The view when the sun has gone",
+      "Why the first project was abandoned",
+      "Always above the same place",
+      "Help for those who had least",
+      "Large blanks on the map",
+      "The rising cost of a launch",
+      "A brief success that settled the matter",
+      "A picture of what cannot be seen",
+      "A new strip on every trip",
+      "Why older instruments are still needed",
+      "Rival nations share their data"
+     ],
+     "answers": [
+      "G"
+     ],
+     "evidence": "After that, few people asked whether such machines were worth their cost.",
+     "explain": {
+      "en": "TIROS-1 worked for only 78 days, but few people doubted the value of satellites afterwards.",
+      "vi": "TIROS-1 chỉ chạy 78 ngày, nhưng sau đó ít ai còn nghi ngờ giá trị của vệ tinh."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p2-q03",
+     "type": "HEADING",
+     "prompt": "Paragraph C",
+     "options": [
+      "The view when the sun has gone",
+      "Why the first project was abandoned",
+      "Always above the same place",
+      "Help for those who had least",
+      "Large blanks on the map",
+      "The rising cost of a launch",
+      "A brief success that settled the matter",
+      "A picture of what cannot be seen",
+      "A new strip on every trip",
+      "Why older instruments are still needed",
+      "Rival nations share their data"
+     ],
+     "answers": [
+      "I"
+     ],
+     "evidence": "every circuit covers a new band of the surface",
+     "explain": {
+      "en": "The Earth turns below, so each circuit covers a new band.",
+      "vi": "Trái Đất quay bên dưới nên mỗi vòng bay quét một dải mới."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p2-q04",
+     "type": "HEADING",
+     "prompt": "Paragraph D",
+     "options": [
+      "The view when the sun has gone",
+      "Why the first project was abandoned",
+      "Always above the same place",
+      "Help for those who had least",
+      "Large blanks on the map",
+      "The rising cost of a launch",
+      "A brief success that settled the matter",
+      "A picture of what cannot be seen",
+      "A new strip on every trip",
+      "Why older instruments are still needed",
+      "Rival nations share their data"
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "the satellite appears to hang motionless above one spot",
+     "explain": {
+      "en": "The satellite keeps pace with the Earth and stays above one spot.",
+      "vi": "Vệ tinh quay cùng nhịp với Trái Đất nên luôn ở trên một điểm."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p2-q05",
+     "type": "HEADING",
+     "prompt": "Paragraph E",
+     "options": [
+      "The view when the sun has gone",
+      "Why the first project was abandoned",
+      "Always above the same place",
+      "Help for those who had least",
+      "Large blanks on the map",
+      "The rising cost of a launch",
+      "A brief success that settled the matter",
+      "A picture of what cannot be seen",
+      "A new strip on every trip",
+      "Why older instruments are still needed",
+      "Rival nations share their data"
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "Ordinary cameras need daylight, but weather does not stop at sunset.",
+     "explain": {
+      "en": "The paragraph is about infrared pictures, which also work at night.",
+      "vi": "Đoạn này nói về ảnh hồng ngoại, thứ dùng được cả ban đêm."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p2-q06",
+     "type": "HEADING",
+     "prompt": "Paragraph F",
+     "options": [
+      "The view when the sun has gone",
+      "Why the first project was abandoned",
+      "Always above the same place",
+      "Help for those who had least",
+      "Large blanks on the map",
+      "The rising cost of a launch",
+      "A brief success that settled the matter",
+      "A picture of what cannot be seen",
+      "A new strip on every trip",
+      "Why older instruments are still needed",
+      "Rival nations share their data"
+     ],
+     "answers": [
+      "H"
+     ],
+     "evidence": "No eye can see it.",
+     "explain": {
+      "en": "Water in the form of gas is invisible, but the instrument shows it.",
+      "vi": "Hơi nước mắt thường không thấy, nhưng thiết bị cho thấy được."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p2-q07",
+     "type": "HEADING",
+     "prompt": "Paragraph G",
+     "options": [
+      "The view when the sun has gone",
+      "Why the first project was abandoned",
+      "Always above the same place",
+      "Help for those who had least",
+      "Large blanks on the map",
+      "The rising cost of a launch",
+      "A brief success that settled the matter",
+      "A picture of what cannot be seen",
+      "A new strip on every trip",
+      "Why older instruments are still needed",
+      "Rival nations share their data"
+     ],
+     "answers": [
+      "J"
+     ],
+     "evidence": "They supply the figures against which the satellites are checked",
+     "explain": {
+      "en": "Ground instruments are needed to check the satellites.",
+      "vi": "Vẫn cần thiết bị trên mặt đất để kiểm tra vệ tinh."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p2-q08",
+     "type": "HEADING",
+     "prompt": "Paragraph H",
+     "options": [
+      "The view when the sun has gone",
+      "Why the first project was abandoned",
+      "Always above the same place",
+      "Help for those who had least",
+      "Large blanks on the map",
+      "The rising cost of a launch",
+      "A brief success that settled the matter",
+      "A picture of what cannot be seen",
+      "A new strip on every trip",
+      "Why older instruments are still needed",
+      "Rival nations share their data"
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "there the improvement was far greater",
+     "explain": {
+      "en": "The south had few stations and gained the most.",
+      "vi": "Nam bán cầu có ít trạm quan trắc và được lợi nhiều nhất."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p2-q09",
+     "type": "CHOICE",
+     "prompt": "What is the main disadvantage of the satellites in paragraph C?",
+     "options": [
+      "They cannot fly over the poles.",
+      "They may miss an event that is soon over.",
+      "They send back pictures with little detail.",
+      "They are easily damaged by storms."
+     ],
+     "answers": [
+      "B"
+     ],
+     "evidence": "A thunderstorm can be born, do its damage and die before the next one arrives.",
+     "explain": {
+      "en": "A short storm may come and go between two visits.",
+      "vi": "Một cơn dông ngắn có thể hình thành rồi tan giữa hai lượt bay qua."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p2-q10",
+     "type": "CHOICE",
+     "prompt": "What disadvantage do the satellites in paragraph D have, compared with those in paragraph C?",
+     "options": [
+      "They return to the same place less often.",
+      "They can see only a narrow band at a time.",
+      "They send pictures only while the sun is up.",
+      "They show small features less clearly."
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "Fine detail is harder to obtain",
+     "explain": {
+      "en": "The price of the greater distance is that fine detail is harder to obtain.",
+      "vi": "Cái giá của khoảng cách xa là khó thấy được chi tiết nhỏ."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p2-q11",
+     "type": "CHOICE",
+     "prompt": "What does a very cold cloud top tell a forecaster?",
+     "options": [
+      "The cloud reaches a great height.",
+      "The ground below it is frozen.",
+      "The storm is about to end.",
+      "The picture was taken after midnight."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "the coldest cloud tops are also the tallest",
+     "explain": {
+      "en": "Air grows colder with height, so a very cold top is very high.",
+      "vi": "Càng lên cao càng lạnh, nên đỉnh mây rất lạnh tức là mây rất cao."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p2-q12",
+     "type": "CHOICE",
+     "prompt": "How do images of moisture help where the sky is clear?",
+     "options": [
+      "They show where rain fell the day before.",
+      "They make the pictures of clouds sharper.",
+      "They show the movement of the air.",
+      "They measure the depth of rivers."
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "it also reveals how air is moving several kilometres up",
+     "explain": {
+      "en": "The moisture is carried by the wind, so it shows how the air moves.",
+      "vi": "Hơi ẩm bị gió cuốn theo nên cho thấy không khí đang di chuyển thế nào."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p2-q13",
+     "type": "CHOICE",
+     "prompt": "What does the writer regard as the greatest value of weather satellites?",
+     "options": [
+      "They have replaced costly stations on the ground.",
+      "They give people a chance to act early.",
+      "They discovered dust that crosses the Atlantic.",
+      "They were designed to serve many purposes."
+     ],
+     "answers": [
+      "B"
+     ],
+     "evidence": "But their chief gift remains time.",
+     "explain": {
+      "en": "Their chief gift is time: people can be warned.",
+      "vi": "Món quà lớn nhất là thời gian: người dân được cảnh báo sớm."
+     },
+     "review": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "when-a-language-falls-silent",
+   "title": "When a Language Falls Silent",
+   "source": "language",
+   "facts": [
+    "https://en.wikipedia.org/wiki/Tuone_Udaina",
+    "https://en.wikipedia.org/wiki/Dalmatian_language",
+    "https://total-croatia-news.com/lifestyle/vegliot-dialect-2/",
+    "https://www.anu.edu.au/news/all-news/1500-endangered-languages-at-high-risk",
+    "https://en.wikipedia.org/wiki/Language_death",
+    "https://en.wikipedia.org/wiki/Hawaiian_language",
+    "https://en.wikipedia.org/wiki/%CA%BBAha_P%C5%ABnana_Leo",
+    "https://en.wikipedia.org/wiki/Cornish_language",
+    "https://news.exeter.ac.uk/faculty-of-humanities-arts-and-social-sciences/cornish-continued-to-be-used-throughout-the-19th-century-long-after-the-death-of-dolly-pentreath-new-book-shows/",
+    "https://ora.ox.ac.uk/objects/uuid:d720997d-0f39-4578-8bec-3591a24d8799/files/mf4b82194abedeb51592a92ea57afc4bb",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8825282",
+    "https://www.nlm.nih.gov/nativevoices/timeline/749.html",
+    "https://www.nlm.nih.gov/nativevoices/timeline/561.html",
+    "https://civilbeat.org/2026/06/makana-eyre-how-an-1896-ban-failed-to-kill-the-hawaiian-language/",
+    "https://www.ahapunanaleo.org/history-hl-1",
+    "https://www.omniglot.com/writing/cornish.htm",
+    "https://www.exeter.ac.uk/research/centres/ics/research/cornishlanguageanddialect/thestatusofthecornishlanguage1777-1904/",
+    "https://qz.com/969597/hebrew-was-the-only-language-ever-to-be-revived-from-extinction-there-may-soon-be-another"
+   ],
+   "paragraphs": [
+    "On 10 June 1898 an explosion during the building of a road on the island of Krk, in the Adriatic Sea, killed a man of seventy-four named Tuone Udaina. As far as anyone could discover, he was the last person able to hold a conversation in Dalmatian, a language that had grown out of Latin along that coast. The year before, a young linguist called Matteo Bartoli had sat with him and written down his words and stories. Udaina was not an ideal witness. He had picked up the language as a boy from older members of his family, and he had not spoken it for about twenty years. Yet almost everything that is known about the Dalmatian of the island rests on his memory.",
+    "Stories like this are popular because they give the end of a language a date and a face. They are also misleading. A language with one speaker has already stopped doing what languages do, since there is nobody left to answer. By the time a last speaker is found and photographed, the decisive event lies decades in the past, and no one recorded it because it did not look like an event. It took place in kitchens, when parents who had two languages used only one of them to their children.",
+    "That quiet decision is now being taken on a very large scale. There are about 7,000 languages in the world, and in 2021 a team led by the Australian National University warned that 1,500 of them might no longer be spoken by the end of this century. The researchers compared thousands of languages to learn which conditions go together with decline. Some results were unexpected. Living beside speakers of other languages was not in itself a danger. Two things that most governments are proud of were: the more roads a region had, and the more years its people had spent at school, the greater the risk to its smaller languages.",
+    "It would be foolish to conclude that roads and schools are harmful. They bring work, medicine and news. What they alter is the calculation that a family makes. Once a village is an hour from a town, the language of the town is the language of wages, and if lessons are given in it too, a child who speaks anything else seems to start with a handicap. Nor has the calculation always been free. In Hawaii a law of 1896 made English the language of teaching in schools, and children were punished for speaking Hawaiian there. To say that such families chose English is true only in the sense that a person chooses to leave a house that is on fire.",
+    "Between the generation that speaks the old language and the one that does not, there is usually a third, and linguists find it the most revealing. Its members follow a grandmother's story without difficulty but reply in the other language. Their vocabulary shrinks to food, greetings and jokes. Rare grammatical forms go first, because nobody corrects their absence. Asked whether they speak the language, such people often say no, out of shame at their mistakes, and so they do not use it to their own children. The chain is broken by the very people who could still have repaired it.",
+    "Does it matter? Some argue that it does not, and that a world with fewer languages would be a world with fewer misunderstandings. But this supposes that a person must give up one language in order to gain another, whereas in much of Africa and Asia it is quite ordinary to use two or three. Defenders of small languages usually answer that each contains knowledge found nowhere else, such as names for plants, or ways of describing the sea. That is so, but it is a visitor's argument. It values a language for what outsiders might learn from it. Speakers themselves more often mention something simpler, namely that there are songs, prayers and insults which do not survive translation, and people to whom they would like to address them.",
+    "Decline can sometimes be reversed. Dolly Pentreath, who sold fish and died in Cornwall in 1777, was long described as the last speaker of Cornish, though recent research has found it in use throughout the following century. A handbook published by Henry Jenner in 1904 is commonly treated as the start of its revival, and today several hundred people speak it fluently, nearly all of them as a second language. In Hawaii the attempt began with the very young. In 1984 a group of teachers opened a nursery where elders talked to children in Hawaiian all day long. It was illegal at the time, and the ban on teaching in Hawaiian was not lifted until two years later. Schools followed, and many thousands of people in the islands now speak the language at home.",
+    "The two cases suggest what matters most. Dictionaries and recordings are precious, and without Bartoli's notebooks Dalmatian would be little more than a name. But a recording keeps a language as a museum keeps a boat, dry and complete and going nowhere. What Cornish enthusiasts lacked for a long time, and what the Hawaiian nursery set out to create, was a place where the language was needed for something. A language is safe not when it has been written down, but when a child uses it to complain about supper."
+   ],
+   "notes": [
+    {
+     "kind": "WORD",
+     "text": "ideal",
+     "meaning_vi": "lý tưởng",
+     "sentence": "Udaina was not an ideal witness."
+    },
+    {
+     "kind": "WORD",
+     "text": "witness",
+     "meaning_vi": "nhân chứng",
+     "sentence": "Udaina was not an ideal witness."
+    },
+    {
+     "kind": "WORD",
+     "text": "misleading",
+     "meaning_vi": "gây hiểu lầm",
+     "sentence": "They are also misleading."
+    },
+    {
+     "kind": "WORD",
+     "text": "decisive",
+     "meaning_vi": "có tính quyết định",
+     "sentence": "By the time a last speaker is found and photographed, the decisive event lies decades in the past, and no one recorded it because it did not look like an event."
+    },
+    {
+     "kind": "WORD",
+     "text": "decline",
+     "meaning_vi": "sự suy tàn, suy giảm",
+     "sentence": "The researchers compared thousands of languages to learn which conditions go together with decline."
+    },
+    {
+     "kind": "WORD",
+     "text": "harmful",
+     "meaning_vi": "có hại",
+     "sentence": "It would be foolish to conclude that roads and schools are harmful."
+    },
+    {
+     "kind": "WORD",
+     "text": "alter",
+     "meaning_vi": "làm thay đổi",
+     "sentence": "What they alter is the calculation that a family makes."
+    },
+    {
+     "kind": "WORD",
+     "text": "handicap",
+     "meaning_vi": "sự bất lợi, thiệt thòi",
+     "sentence": "Once a village is an hour from a town, the language of the town is the language of wages, and if lessons are given in it too, a child who speaks anything else seems to start with a handicap."
+    },
+    {
+     "kind": "WORD",
+     "text": "revealing",
+     "meaning_vi": "bộc lộ nhiều điều",
+     "sentence": "Between the generation that speaks the old language and the one that does not, there is usually a third, and linguists find it the most revealing."
+    },
+    {
+     "kind": "WORD",
+     "text": "insult",
+     "meaning_vi": "lời xúc phạm, câu chửi",
+     "sentence": "Speakers themselves more often mention something simpler, namely that there are songs, prayers and insults which do not survive translation, and people to whom they would like to address them."
+    },
+    {
+     "kind": "WORD",
+     "text": "reverse",
+     "meaning_vi": "đảo ngược",
+     "sentence": "Decline can sometimes be reversed."
+    },
+    {
+     "kind": "WORD",
+     "text": "precious",
+     "meaning_vi": "quý giá",
+     "sentence": "Dictionaries and recordings are precious, and without Bartoli's notebooks Dalmatian would be little more than a name."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "rest on",
+     "meaning_vi": "dựa trên",
+     "sentence": "Yet almost everything that is known about the Dalmatian of the island rests on his memory."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "on a large scale",
+     "meaning_vi": "trên quy mô lớn",
+     "sentence": "That quiet decision is now being taken on a very large scale."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "in itself",
+     "meaning_vi": "tự bản thân nó",
+     "sentence": "Living beside speakers of other languages was not in itself a danger."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "give up",
+     "meaning_vi": "từ bỏ",
+     "sentence": "But this supposes that a person must give up one language in order to gain another, whereas in much of Africa and Asia it is quite ordinary to use two or three."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "lift a ban",
+     "meaning_vi": "bãi bỏ lệnh cấm",
+     "sentence": "It was illegal at the time, and the ban on teaching in Hawaiian was not lifted until two years later."
+    },
+    {
+     "kind": "PHRASE",
+     "text": "set out to",
+     "meaning_vi": "bắt tay vào, chủ định làm",
+     "sentence": "What Cornish enthusiasts lacked for a long time, and what the Hawaiian nursery set out to create, was a place where the language was needed for something."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "the more ..., the greater ...",
+     "meaning_vi": "so sánh kép: càng ... thì càng ...",
+     "sentence": "Two things that most governments are proud of were: the more roads a region had, and the more years its people had spent at school, the greater the risk to its smaller languages."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "Nor has + S + V3",
+     "meaning_vi": "đảo ngữ sau nor: và cũng không ...",
+     "sentence": "Nor has the calculation always been free."
+    },
+    {
+     "kind": "GRAMMAR",
+     "text": "not when ..., but when ...",
+     "meaning_vi": "cấu trúc đối lập not ... but ...: không phải khi ... mà là khi ...",
+     "sentence": "A language is safe not when it has been written down, but when a child uses it to complain about supper."
+    }
+   ],
+   "questions": [
+    {
+     "id": "updraft-4-p3-q01",
+     "type": "TFNG",
+     "prompt": "Bartoli paid Udaina for the time they spent together.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "The passage says that Bartoli wrote down his words, but nothing about payment.",
+      "vi": "Bài chỉ nói Bartoli ghi lại lời ông, không nhắc gì đến tiền công."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p3-q02",
+     "type": "TFNG",
+     "prompt": "When Bartoli met him, Udaina had not used Dalmatian for many years.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "he had not spoken it for about twenty years",
+     "explain": {
+      "en": "He had not spoken it for about twenty years.",
+      "vi": "Ông đã không nói tiếng này khoảng hai mươi năm."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p3-q03",
+     "type": "TFNG",
+     "prompt": "The 2021 study found that small languages are at risk wherever other languages are spoken nearby.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "Living beside speakers of other languages was not in itself a danger.",
+     "explain": {
+      "en": "Living beside other languages was not in itself a danger.",
+      "vi": "Sống cạnh người nói tiếng khác tự nó không phải là mối nguy."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p3-q04",
+     "type": "TFNG",
+     "prompt": "According to the study, longer schooling went together with a higher risk for small languages.",
+     "options": [],
+     "answers": [
+      "TRUE"
+     ],
+     "evidence": "the more years its people had spent at school, the greater the risk to its smaller languages",
+     "explain": {
+      "en": "More years at school went with greater risk.",
+      "vi": "Số năm đi học càng nhiều thì nguy cơ càng lớn."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p3-q05",
+     "type": "TFNG",
+     "prompt": "Many parents in Hawaii protested against the law of 1896.",
+     "options": [],
+     "answers": [
+      "NOT GIVEN"
+     ],
+     "evidence": "",
+     "explain": {
+      "en": "The law and the punishments are mentioned, but no protest.",
+      "vi": "Bài có nhắc đạo luật và việc trừng phạt, nhưng không nói gì về phản đối."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p3-q06",
+     "type": "TFNG",
+     "prompt": "Nobody used Cornish after the death of Dolly Pentreath.",
+     "options": [],
+     "answers": [
+      "FALSE"
+     ],
+     "evidence": "recent research has found it in use throughout the following century",
+     "explain": {
+      "en": "Recent research found the language in use in the following century.",
+      "vi": "Nghiên cứu gần đây cho thấy tiếng Cornwall vẫn được dùng suốt thế kỷ sau đó."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p3-q07",
+     "type": "CHOICE",
+     "prompt": "What is the writer's criticism of stories about last speakers?",
+     "options": [
+      "They are usually invented by journalists.",
+      "They make small languages seem more important than large ones.",
+      "They are based on people with poor memories.",
+      "They hide the moment when a language was really lost."
+     ],
+     "answers": [
+      "D"
+     ],
+     "evidence": "the decisive event lies decades in the past",
+     "explain": {
+      "en": "The decisive event happened decades earlier, when parents stopped passing the language on.",
+      "vi": "Sự việc quyết định đã xảy ra từ mấy chục năm trước, khi cha mẹ thôi truyền lại ngôn ngữ cho con."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p3-q08",
+     "type": "CHOICE",
+     "prompt": "Why does the writer mention a house on fire?",
+     "options": [
+      "To describe how quickly a language can disappear",
+      "To show that some choices are hardly choices",
+      "To compare a school with a dangerous building",
+      "To blame parents who gave up Hawaiian"
+     ],
+     "answers": [
+      "B"
+     ],
+     "evidence": "To say that such families chose English is true only in the sense that a person chooses to leave a house that is on fire.",
+     "explain": {
+      "en": "A person in a burning house has no real choice, and nor did these families.",
+      "vi": "Người ở trong căn nhà đang cháy thật ra không có lựa chọn, và các gia đình này cũng vậy."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p3-q09",
+     "type": "CHOICE",
+     "prompt": "What does the writer think of the argument that small languages contain special knowledge?",
+     "options": [
+      "It is correct but looks from the outside.",
+      "It is false because translation is always possible.",
+      "It is the reason most speakers give themselves.",
+      "It has persuaded governments to act."
+     ],
+     "answers": [
+      "A"
+     ],
+     "evidence": "That is so, but it is a visitor's argument.",
+     "explain": {
+      "en": "The writer accepts it (\"That is so\") but calls it a visitor's argument.",
+      "vi": "Tác giả thừa nhận là đúng (\"That is so\") nhưng gọi đó là lập luận của người ngoài."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p3-q10",
+     "type": "CHOICE",
+     "prompt": "Which statement best sums up the final paragraph?",
+     "options": [
+      "Recordings of small languages are a waste of money.",
+      "Museums should do more to protect languages.",
+      "Daily use protects a language better than records do.",
+      "Children learn a language best from a dictionary."
+     ],
+     "answers": [
+      "C"
+     ],
+     "evidence": "A language is safe not when it has been written down, but when a child uses it to complain about supper.",
+     "explain": {
+      "en": "A language is safe when it is used every day, not when it has been recorded.",
+      "vi": "Một ngôn ngữ an toàn khi được dùng hằng ngày, chứ không phải khi đã được ghi chép lại."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p3-q11",
+     "type": "COMPLETION",
+     "prompt": "The words that the middle generation keeps are mostly for greetings, jokes and ____.",
+     "options": [],
+     "answers": [
+      "food"
+     ],
+     "evidence": "Their vocabulary shrinks to food, greetings and jokes.",
+     "explain": {
+      "en": "Their vocabulary shrinks to food, greetings and jokes.",
+      "vi": "Vốn từ của họ chỉ còn lại chuyện ăn uống, chào hỏi và đùa vui."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p3-q12",
+     "type": "COMPLETION",
+     "prompt": "Many in this generation deny that they speak the language, because their errors fill them with ____.",
+     "options": [],
+     "answers": [
+      "shame"
+     ],
+     "evidence": "out of shame at their mistakes",
+     "explain": {
+      "en": "They say no out of shame at their mistakes.",
+      "vi": "Họ nói không vì xấu hổ về lỗi của mình."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p3-q13",
+     "type": "COMPLETION",
+     "prompt": "The Cornish revival is often said to have begun with a ____ that came out in 1904.",
+     "options": [],
+     "answers": [
+      "handbook"
+     ],
+     "evidence": "A handbook published by Henry Jenner in 1904 is commonly treated as the start of its revival",
+     "explain": {
+      "en": "Jenner's handbook of 1904 is treated as the start.",
+      "vi": "Cuốn cẩm nang (handbook) của Jenner năm 1904 được coi là điểm khởi đầu."
+     },
+     "review": "accepted"
+    },
+    {
+     "id": "updraft-4-p3-q14",
+     "type": "COMPLETION",
+     "prompt": "At the Hawaiian nursery, ____ spoke the language to the children.",
+     "options": [],
+     "answers": [
+      "elders"
+     ],
+     "evidence": "a nursery where elders talked to children in Hawaiian all day long",
+     "explain": {
+      "en": "Elders talked to the children in Hawaiian all day.",
+      "vi": "Những người lớn tuổi (elders) nói tiếng Hawaii với bọn trẻ suốt ngày."
+     },
+     "review": "accepted"
+    }
+   ]
+  }
+ ]
+}

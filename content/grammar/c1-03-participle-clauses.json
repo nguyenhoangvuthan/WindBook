@@ -1,0 +1,188 @@
+{
+ "id": "c1-03-participle-clauses",
+ "level": "C1",
+ "title": {
+  "en": "Participle clauses",
+  "vi": "Mệnh đề phân từ"
+ },
+ "pattern": "V-ing … , S + V · V3 … , S + V · Having + V3 … , S + V",
+ "rule": [
+  {
+   "en": "A participle clause shortens a longer clause of time, reason or result. Its subject is the subject of the main clause.",
+   "vi": "Mệnh đề phân từ rút gọn một mệnh đề chỉ thời gian, lý do hoặc kết quả. Chủ ngữ của nó cũng chính là chủ ngữ của mệnh đề chính."
+  },
+  {
+   "en": "V-ing has an active meaning: Walking home, she found a purse. V3 has a passive one: Built in 1890, the station needs repair.",
+   "vi": "V-ing mang nghĩa chủ động: Walking home, she found a purse. V3 mang nghĩa bị động: Built in 1890, the station needs repair."
+  },
+  {
+   "en": "Having + V3 shows that one action was finished before the other. For the negative, put not first: Not knowing the way, …",
+   "vi": "Having + V3 cho biết một việc đã xong trước việc kia. Phủ định thì đặt not lên đầu: Not knowing the way, …"
+  },
+  {
+   "en": "Check the subject. \"Walking home, the rain started\" says that the rain was walking.",
+   "vi": "Luôn kiểm tra chủ ngữ. \"Walking home, the rain started\" hóa ra cơn mưa đang đi bộ về nhà."
+  }
+ ],
+ "examples": [
+  {
+   "text": "Not knowing the language, he relied on gestures.",
+   "vi": "Vì không biết tiếng, anh phải ra hiệu bằng tay."
+  },
+  {
+   "text": "Having lost the election, she returned to teaching.",
+   "vi": "Sau khi thất cử, bà quay lại nghề dạy học."
+  },
+  {
+   "text": "Written in simple English, the guide is easy to follow.",
+   "vi": "Được viết bằng tiếng Anh đơn giản, cuốn hướng dẫn rất dễ theo."
+  },
+  {
+   "text": "The river burst its banks, flooding hundreds of homes.",
+   "vi": "Sông vỡ bờ, làm ngập hàng trăm ngôi nhà."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "Walking home, the rain started.",
+   "right": "Walking home, I was caught in the rain.",
+   "why": {
+    "en": "The subject of the main clause must be the one who walks.",
+    "vi": "Chủ ngữ của mệnh đề chính phải là người đang đi bộ."
+   }
+  },
+  {
+   "wrong": "Building in 1890, the station needs repair.",
+   "right": "Built in 1890, the station needs repair.",
+   "why": {
+    "en": "The station was built: passive, so V3.",
+    "vi": "Nhà ga \"được xây\" nên dùng V3, không dùng V-ing."
+   }
+  },
+  {
+   "wrong": "Having not a map, we got lost.",
+   "right": "Not having a map, we got lost.",
+   "why": {
+    "en": "Not comes before the participle.",
+    "vi": "Not đứng trước phân từ."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "GAP",
+   "prompt": "____ in 1911, the theatre is older than most of the houses around it.",
+   "hint": "build",
+   "answers": [
+    "Built",
+    "Having been built"
+   ],
+   "explain": {
+    "en": "The theatre was built, so the past participle is needed.",
+    "vi": "Nhà hát \"được xây\" nên dùng V3 mang nghĩa bị động."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Looking through the window, ____.",
+   "options": [
+    "two men were in the garden",
+    "the garden had two men in it",
+    "she saw two men in the garden",
+    "there were two men in the garden"
+   ],
+   "answers": [
+    "she saw two men in the garden"
+   ],
+   "explain": {
+    "en": "The person who looks must be the subject of the main clause.",
+    "vi": "Người nhìn qua cửa sổ phải là chủ ngữ của mệnh đề chính."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "Knowing not what to say, he kept silent.",
+   "wrong": "Knowing not",
+   "answers": [
+    "Not knowing"
+   ],
+   "explain": {
+    "en": "Not stands before the participle.",
+    "vi": "Not đứng trước phân từ: not knowing."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "____ all her savings, she could not pay the next month's rent.",
+   "hint": "spend",
+   "answers": [
+    "Having spent"
+   ],
+   "explain": {
+    "en": "The spending was finished before; having + V3 shows the order.",
+    "vi": "Việc tiêu hết tiền xảy ra trước, dùng having + V3 để cho thấy thứ tự."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "In 1902 the volcano erupted, ____ the town below.",
+   "options": [
+    "destroyed",
+    "destroying",
+    "was destroying",
+    "to be destroyed"
+   ],
+   "answers": [
+    "destroying"
+   ],
+   "explain": {
+    "en": "V-ing after the main clause shows the result.",
+    "vi": "V-ing đứng sau mệnh đề chính nêu kết quả của sự việc."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "Seeing from the air, the fields look like a chessboard.",
+   "wrong": "Seeing",
+   "answers": [
+    "Seen",
+    "When seen",
+    "Viewed"
+   ],
+   "explain": {
+    "en": "The fields are seen by somebody: passive.",
+    "vi": "Cánh đồng \"được nhìn thấy\" từ trên cao nên dùng V3."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "Having finish the survey, the team went home.",
+   "wrong": "finish",
+   "answers": [
+    "finished",
+    "completed"
+   ],
+   "explain": {
+    "en": "Having is followed by V3.",
+    "vi": "Sau having là V3."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which sentence has a problem with its subject?",
+   "options": [
+    "Driving to work, I saw a deer cross the road.",
+    "Frightened by the car, the deer ran away.",
+    "Having braked in time, I avoided the deer.",
+    "Driving to work, a deer ran across the road."
+   ],
+   "answers": [
+    "Driving to work, a deer ran across the road."
+   ],
+   "explain": {
+    "en": "It says that the deer was driving to work.",
+    "vi": "Câu này thành ra con nai lái xe đi làm, vì chủ ngữ của mệnh đề chính là a deer."
+   }
+  }
+ ]
+}

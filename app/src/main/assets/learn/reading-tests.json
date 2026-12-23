@@ -3483,6 +3483,3481 @@
      ]
     }
    ]
+  },
+  {
+   "id": "updraft-4",
+   "revision": 1,
+   "title": "Reading test 4",
+   "passages": [
+    {
+     "id": "first-coins",
+     "title": "The First Coins",
+     "source": "money",
+     "paragraphs": [
+      "Cities, temples and armies managed without coins for many centuries. People settled their debts in grain, in cloth or in metal, and silver was simply weighed. There was nothing primitive about this. A merchant carried scales, cut a piece from a bar or a ring, and handed over the amount that had been agreed. The weak point was quality. Scales can tell a buyer how heavy a lump is, but not whether copper has been hidden inside it, so a careful trader also had to test whatever he was given.",
+      "The first coins in the western world appeared around 650 BC in Lydia, a kingdom in what is now western Turkey, and in the Greek cities on the coast beside it. They were small lumps of electrum, a pale mixture of gold and silver that is found naturally in the region. Each lump was made to a fixed weight and then struck with a hammer, which left the mark of a punch on one side. Later ones carried a picture as well, often the head of a lion. Hardly any had writing. A rare exception announces in Greek that it is the sign of Phanes, although nobody can now say who Phanes was.",
+      "Electrum was an odd choice. The share of gold in it varies from one place to the next and cannot be judged by eye. Modern analysis has made the puzzle stranger still. The natural metal of the region is thought to be more than seventy per cent gold, but in the early coins the figure is little more than half. The Lydians were evidently adding silver. Some scholars suspect a trick, by which the royal workshop kept part of the gold and gave out coins for more than they were worth. Others see a service: a controlled recipe made each coin like the next, and the royal mark was a promise to stand behind it.",
+      "Who needed such objects? For a long time the usual answer was trade. Herodotus, a Greek historian writing some two centuries later, reported that the Lydians were the first people to use gold and silver coins and also the first to keep shops, and it is tempting to connect the two. Yet the coins fit this picture badly. The commonest, a third of the full weight, is generally thought to have been worth about a month's living, far too much for a loaf of bread. The smallest, on the other hand, weighed roughly 0.15 grams. Change as tiny as that is no use for paying an army, and suggests that at least some people were buying ordinary things with it.",
+      "Many historians therefore look to the state rather than the market. A ruler with soldiers to pay had to make a great many equal payments, and counting out a hundred identical pieces is quicker than weighing a hundred portions of metal. The same pieces could later come back to him as taxes. Others think of religion. Some of the oldest coins ever found lay in the foundations of the temple of Artemis at Ephesus, where they were probably offerings, and it has been argued that the earliest were closer to medals than to money. These explanations do not exclude one another. An object made for one purpose is often borrowed for a second.",
+      "The doubt about electrum was removed in the middle of the sixth century BC. Under Croesus, the last king of Lydia, workers in the capital learned to separate the two metals. They heated thin sheets of the mixture with brick dust and salt, which drew out the silver and left the gold behind. The king could then issue some coins of pure gold and others of pure silver, and anyone could work out what they were worth from their weight. When the Persians conquered Lydia, they did not abolish this system. They went on striking the same coins, with the same lion and bull.",
+      "Lydia was not the only place to have the idea. At Guanzhuang in central China, archaeologists have excavated a workshop that began casting bronze coins at some time between 640 and 550 BC. These were poured into clay moulds rather than struck, contained no precious metal, and had the shape of small spades. No link between the two regions has been shown, so money of a fixed size and form may well have been invented more than once. What the lions and the spades had in common was not the metal but the guarantee. A stranger no longer needed to test every piece, because somebody powerful had put his name to it."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "settle",
+       "meaning_vi": "thanh toán (nợ), dàn xếp",
+       "sentence": "People settled their debts in grain, in cloth or in metal, and silver was simply weighed."
+      },
+      {
+       "kind": "WORD",
+       "text": "primitive",
+       "meaning_vi": "thô sơ, sơ khai",
+       "sentence": "There was nothing primitive about this."
+      },
+      {
+       "kind": "WORD",
+       "text": "lump",
+       "meaning_vi": "cục, tảng",
+       "sentence": "Scales can tell a buyer how heavy a lump is, but not whether copper has been hidden inside it, so a careful trader also had to test whatever he was given."
+      },
+      {
+       "kind": "WORD",
+       "text": "fixed",
+       "meaning_vi": "cố định, ấn định sẵn",
+       "sentence": "Each lump was made to a fixed weight and then struck with a hammer, which left the mark of a punch on one side."
+      },
+      {
+       "kind": "WORD",
+       "text": "strike",
+       "meaning_vi": "dập, đóng (tiền)",
+       "sentence": "Each lump was made to a fixed weight and then struck with a hammer, which left the mark of a punch on one side."
+      },
+      {
+       "kind": "WORD",
+       "text": "evidently",
+       "meaning_vi": "rõ ràng là",
+       "sentence": "The Lydians were evidently adding silver."
+      },
+      {
+       "kind": "WORD",
+       "text": "suspect",
+       "meaning_vi": "nghi ngờ",
+       "sentence": "Some scholars suspect a trick, by which the royal workshop kept part of the gold and gave out coins for more than they were worth."
+      },
+      {
+       "kind": "WORD",
+       "text": "tempting",
+       "meaning_vi": "hấp dẫn, khiến người ta muốn làm",
+       "sentence": "Herodotus, a Greek historian writing some two centuries later, reported that the Lydians were the first people to use gold and silver coins and also the first to keep shops, and it is tempting to connect the two."
+      },
+      {
+       "kind": "WORD",
+       "text": "identical",
+       "meaning_vi": "giống hệt nhau",
+       "sentence": "A ruler with soldiers to pay had to make a great many equal payments, and counting out a hundred identical pieces is quicker than weighing a hundred portions of metal."
+      },
+      {
+       "kind": "WORD",
+       "text": "portion",
+       "meaning_vi": "phần",
+       "sentence": "A ruler with soldiers to pay had to make a great many equal payments, and counting out a hundred identical pieces is quicker than weighing a hundred portions of metal."
+      },
+      {
+       "kind": "WORD",
+       "text": "abolish",
+       "meaning_vi": "bãi bỏ",
+       "sentence": "When the Persians conquered Lydia, they did not abolish this system."
+      },
+      {
+       "kind": "WORD",
+       "text": "guarantee",
+       "meaning_vi": "sự bảo đảm",
+       "sentence": "What the lions and the spades had in common was not the metal but the guarantee."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "hand over",
+       "meaning_vi": "giao, trao",
+       "sentence": "A merchant carried scales, cut a piece from a bar or a ring, and handed over the amount that had been agreed."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "the weak point",
+       "meaning_vi": "điểm yếu",
+       "sentence": "The weak point was quality."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "judge by eye",
+       "meaning_vi": "ước lượng bằng mắt",
+       "sentence": "The share of gold in it varies from one place to the next and cannot be judged by eye."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "stand behind",
+       "meaning_vi": "đứng ra bảo đảm cho",
+       "sentence": "Others see a service: a controlled recipe made each coin like the next, and the royal mark was a promise to stand behind it."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "work out",
+       "meaning_vi": "tính ra, tìm ra",
+       "sentence": "The king could then issue some coins of pure gold and others of pure silver, and anyone could work out what they were worth from their weight."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "put one's name to",
+       "meaning_vi": "đứng tên bảo đảm cho",
+       "sentence": "A stranger no longer needed to test every piece, because somebody powerful had put his name to it."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "whether ...",
+       "meaning_vi": "mệnh đề danh ngữ với whether: liệu ... hay không",
+       "sentence": "Scales can tell a buyer how heavy a lump is, but not whether copper has been hidden inside it, so a careful trader also had to test whatever he was given."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "from one place to the next",
+       "meaning_vi": "cấu trúc from ... to ...: từ nơi này sang nơi khác",
+       "sentence": "The share of gold in it varies from one place to the next and cannot be judged by eye."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "rather than + V3",
+       "meaning_vi": "thay vì được ...",
+       "sentence": "These were poured into clay moulds rather than struck, contained no precious metal, and had the shape of small spades."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-4-p1-q01",
+       "type": "TFNG",
+       "prompt": "Before coins existed, payments in silver were made without measuring the metal.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "silver was simply weighed",
+       "explain": {
+        "en": "The passage says silver was weighed, so it was measured.",
+        "vi": "Bài nói bạc được đem cân, tức là có đo lường."
+       }
+      },
+      {
+       "id": "updraft-4-p1-q02",
+       "type": "TFNG",
+       "prompt": "Lydian merchants who sold impure metal were punished by the king.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The passage mentions hidden copper, but says nothing about punishment.",
+        "vi": "Bài có nhắc đến chuyện giấu đồng bên trong, nhưng không nói gì về việc trừng phạt."
+       }
+      },
+      {
+       "id": "updraft-4-p1-q03",
+       "type": "TFNG",
+       "prompt": "The metal of the first Lydian coins occurs in nature.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "a pale mixture of gold and silver that is found naturally in the region",
+       "explain": {
+        "en": "Electrum is found naturally in the region.",
+        "vi": "Electrum là hợp kim có sẵn trong tự nhiên ở vùng này."
+       }
+      },
+      {
+       "id": "updraft-4-p1-q04",
+       "type": "TFNG",
+       "prompt": "Most early coins from Lydia had no words on them.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "Hardly any had writing.",
+       "explain": {
+        "en": "\"Hardly any had writing\" means that almost all were without words.",
+        "vi": "\"Hardly any had writing\" nghĩa là gần như không đồng nào có chữ."
+       }
+      },
+      {
+       "id": "updraft-4-p1-q05",
+       "type": "TFNG",
+       "prompt": "Historians have been able to identify Phanes.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "nobody can now say who Phanes was",
+       "explain": {
+        "en": "Nobody can now say who Phanes was.",
+        "vi": "Đến nay không ai biết Phanes là người nào."
+       }
+      },
+      {
+       "id": "updraft-4-p1-q06",
+       "type": "CHOICE",
+       "prompt": "What has modern analysis of the early coins shown?",
+       "options": [
+        "They were covered with a thin layer of gold.",
+        "They came from several different kingdoms.",
+        "They hold less gold than the local metal.",
+        "They are older than Herodotus believed."
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "The natural metal of the region is thought to be more than seventy per cent gold, but in the early coins the figure is little more than half.",
+       "explain": {
+        "en": "The natural metal is more than 70 per cent gold, the coins little more than half.",
+        "vi": "Kim loại tự nhiên có hơn 70 phần trăm vàng, còn đồng tiền chỉ hơn một nửa một chút."
+       }
+      },
+      {
+       "id": "updraft-4-p1-q07",
+       "type": "CHOICE",
+       "prompt": "Why does the writer say how much the commonest coin was worth?",
+       "options": [
+        "To show that it did not suit small purchases",
+        "To prove that armies were the first to ask for coins",
+        "To explain how the Lydians conquered their neighbours",
+        "To suggest that people in Lydia were badly paid for their work"
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "far too much for a loaf of bread",
+       "explain": {
+        "en": "A coin worth a month's living was far too much for everyday shopping.",
+        "vi": "Một đồng tiền đủ sống cả tháng thì quá lớn để mua những món lặt vặt."
+       }
+      },
+      {
+       "id": "updraft-4-p1-q08",
+       "type": "CHOICE",
+       "prompt": "What do the smallest coins suggest?",
+       "options": [
+        "They were made for paying large armies.",
+        "They were given only as presents to a temple.",
+        "They were lost soon after they had been struck.",
+        "They were used for everyday purchases."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "at least some people were buying ordinary things with it",
+       "explain": {
+        "en": "Such small change suggests that people bought ordinary things with it.",
+        "vi": "Tiền lẻ nhỏ như vậy cho thấy có người dùng nó để mua đồ thường ngày."
+       }
+      },
+      {
+       "id": "updraft-4-p1-q09",
+       "type": "COMPLETION",
+       "prompt": "Scales did not show a buyer whether ____ was concealed in a piece of silver.",
+       "options": [],
+       "answers": [
+        "copper"
+       ],
+       "evidence": "not whether copper has been hidden inside it",
+       "explain": {
+        "en": "Copper could be hidden inside the lump.",
+        "vi": "Đồng có thể bị giấu bên trong cục kim loại."
+       }
+      },
+      {
+       "id": "updraft-4-p1-q10",
+       "type": "COMPLETION",
+       "prompt": "Coins may have helped a ruler to collect ____ as well as to pay his men.",
+       "options": [],
+       "answers": [
+        "taxes"
+       ],
+       "evidence": "The same pieces could later come back to him as taxes.",
+       "explain": {
+        "en": "The coins could come back to the ruler as taxes.",
+        "vi": "Những đồng tiền ấy có thể quay về tay nhà vua dưới dạng thuế."
+       }
+      },
+      {
+       "id": "updraft-4-p1-q11",
+       "type": "COMPLETION",
+       "prompt": "The coins under the temple at Ephesus were probably ____ to the goddess.",
+       "options": [],
+       "answers": [
+        "offerings"
+       ],
+       "evidence": "where they were probably offerings",
+       "explain": {
+        "en": "They were probably offerings, that is, gifts to a god.",
+        "vi": "Chúng có lẽ là đồ dâng cúng (offerings) cho nữ thần."
+       }
+      },
+      {
+       "id": "updraft-4-p1-q12",
+       "type": "COMPLETION",
+       "prompt": "To obtain pure gold, the Lydians heated electrum with brick dust and ____.",
+       "options": [],
+       "answers": [
+        "salt"
+       ],
+       "evidence": "They heated thin sheets of the mixture with brick dust and salt",
+       "explain": {
+        "en": "Salt and brick dust drew the silver out.",
+        "vi": "Muối và bột gạch kéo bạc ra, để lại vàng."
+       }
+      },
+      {
+       "id": "updraft-4-p1-q13",
+       "type": "COMPLETION",
+       "prompt": "Coins from the Chinese workshop looked like small ____.",
+       "options": [],
+       "answers": [
+        "spades"
+       ],
+       "evidence": "had the shape of small spades",
+       "explain": {
+        "en": "The bronze coins had the shape of small spades.",
+        "vi": "Đồng tiền bằng đồng thiếc có hình chiếc xẻng nhỏ."
+       }
+      }
+     ]
+    },
+    {
+     "id": "eyes-above-the-weather",
+     "title": "Eyes Above the Weather",
+     "source": "space",
+     "paragraphs": [
+      "Until the middle of the last century a storm at sea could be seen only by the ships that were unlucky enough to be in it. Forecasters worked from reports sent in by weather stations, balloons, ships and aircraft. On land these formed a reasonable net. Over the oceans, deserts and polar regions, which make up most of the planet, the net had enormous holes, and nobody could draw what was happening inside them.",
+      "On 1 April 1960 the United States launched TIROS-1, a drum about a metre across with two small television cameras. It could send pictures straight down to a ground station or keep them on tape until one came within range. The satellite stopped working properly after only 78 days. By then it had returned more than 22,000 pictures, and among them forecasters could recognise whole storms, arranged in patterns that no one had ever seen complete. After that, few people asked whether such machines were worth their cost.",
+      "Many of its successors follow a similar path, though a higher one. They circle between 800 and 900 kilometres above the ground and pass close to both poles on each trip. While the satellite goes round, the Earth turns beneath it, so that every circuit covers a new band of the surface, and any given place is viewed twice a day. Because these satellites fly low, their pictures are rich in detail. Their weakness is the gap between visits. A thunderstorm can be born, do its damage and die before the next one arrives.",
+      "The remedy is to go much further out. At a height of almost 36,000 kilometres above the equator, a satellite takes exactly one day to go round. Since the Earth takes the same time to turn, the satellite appears to hang motionless above one spot. From there it watches nearly half the globe at once, and the newest European models complete a full picture every ten minutes. Run together, the pictures show clouds swelling and drifting as in a film. The price is distance. Fine detail is harder to obtain, and the regions around the poles are seen at a poor angle or not at all.",
+      "Ordinary cameras need daylight, but weather does not stop at sunset. Satellites therefore also record infrared radiation, which everything gives off according to its temperature. In such a picture the ground is warm and the cloud above it is cooler. Air grows colder with height, so the coldest cloud tops are also the tallest, and very tall clouds usually mean violent weather. A forecaster can thus judge at midnight which part of a storm deserves most attention. In a hurricane, the contrast between the warm eye and the cold cloud around it even gives an estimate of its strength.",
+      "Between the clouds the air looks empty, yet it is full of water in the form of gas. No eye can see it. It does, however, absorb and give off infrared radiation in a narrow band, and an instrument tuned to that band shows moist air as pale and dry air as dark. The resulting images look like smoke in a slow river. As the moisture is carried along by the wind, it also reveals how air is moving several kilometres up, in places where there is no cloud to follow.",
+      "It is easy to forget that none of these machines measures the weather itself. They do not touch the air. They detect radiation, and computers must work backwards from it to the temperature, humidity or wind that would have produced it. That calculation can go wrong, and an instrument in orbit may slowly drift from its original setting. Thermometers on the ground and balloons in the air have therefore not become museum pieces. They supply the figures against which the satellites are checked, and without them the errors would pass unnoticed.",
+      "The benefit of all this has not been shared out evenly. Europe and North America already had plenty of stations, and satellites improved their forecasts moderately. The southern half of the world is mostly water, with few people to read a thermometer, and there the improvement was far greater. Orbiting instruments have also turned out to be useful for things that their designers hardly considered. They follow dust from the Sahara as it crosses the Atlantic, ash from volcanoes, and smoke from forest fires. But their chief gift remains time. A coast that is warned two days ahead can empty its beaches; one that is not can only count its losses."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "reasonable",
+       "meaning_vi": "tương đối ổn, chấp nhận được",
+       "sentence": "On land these formed a reasonable net."
+      },
+      {
+       "kind": "WORD",
+       "text": "recognise",
+       "meaning_vi": "nhận ra",
+       "sentence": "By then it had returned more than 22,000 pictures, and among them forecasters could recognise whole storms, arranged in patterns that no one had ever seen complete."
+      },
+      {
+       "kind": "WORD",
+       "text": "successor",
+       "meaning_vi": "cái kế tiếp, thế hệ sau",
+       "sentence": "Many of its successors follow a similar path, though a higher one."
+      },
+      {
+       "kind": "WORD",
+       "text": "circuit",
+       "meaning_vi": "một vòng (bay, chạy)",
+       "sentence": "While the satellite goes round, the Earth turns beneath it, so that every circuit covers a new band of the surface, and any given place is viewed twice a day."
+      },
+      {
+       "kind": "WORD",
+       "text": "remedy",
+       "meaning_vi": "cách khắc phục",
+       "sentence": "The remedy is to go much further out."
+      },
+      {
+       "kind": "WORD",
+       "text": "motionless",
+       "meaning_vi": "bất động",
+       "sentence": "Since the Earth takes the same time to turn, the satellite appears to hang motionless above one spot."
+      },
+      {
+       "kind": "WORD",
+       "text": "swell",
+       "meaning_vi": "phình ra, dâng lên",
+       "sentence": "Run together, the pictures show clouds swelling and drifting as in a film."
+      },
+      {
+       "kind": "WORD",
+       "text": "violent",
+       "meaning_vi": "dữ dội",
+       "sentence": "Air grows colder with height, so the coldest cloud tops are also the tallest, and very tall clouds usually mean violent weather."
+      },
+      {
+       "kind": "WORD",
+       "text": "contrast",
+       "meaning_vi": "sự tương phản",
+       "sentence": "In a hurricane, the contrast between the warm eye and the cold cloud around it even gives an estimate of its strength."
+      },
+      {
+       "kind": "WORD",
+       "text": "absorb",
+       "meaning_vi": "hấp thụ",
+       "sentence": "It does, however, absorb and give off infrared radiation in a narrow band, and an instrument tuned to that band shows moist air as pale and dry air as dark."
+      },
+      {
+       "kind": "WORD",
+       "text": "humidity",
+       "meaning_vi": "độ ẩm",
+       "sentence": "They detect radiation, and computers must work backwards from it to the temperature, humidity or wind that would have produced it."
+      },
+      {
+       "kind": "WORD",
+       "text": "moderately",
+       "meaning_vi": "ở mức vừa phải",
+       "sentence": "Europe and North America already had plenty of stations, and satellites improved their forecasts moderately."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "within range",
+       "meaning_vi": "trong tầm (thu, bắn)",
+       "sentence": "It could send pictures straight down to a ground station or keep them on tape until one came within range."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "rich in detail",
+       "meaning_vi": "nhiều chi tiết",
+       "sentence": "Because these satellites fly low, their pictures are rich in detail."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "give off",
+       "meaning_vi": "tỏa ra, phát ra",
+       "sentence": "Satellites therefore also record infrared radiation, which everything gives off according to its temperature."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "go wrong",
+       "meaning_vi": "sai, trục trặc",
+       "sentence": "That calculation can go wrong, and an instrument in orbit may slowly drift from its original setting."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "pass unnoticed",
+       "meaning_vi": "trôi qua mà không ai để ý",
+       "sentence": "They supply the figures against which the satellites are checked, and without them the errors would pass unnoticed."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "turn out to be",
+       "meaning_vi": "hóa ra là",
+       "sentence": "Orbiting instruments have also turned out to be useful for things that their designers hardly considered."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "be unlucky enough to V",
+       "meaning_vi": "không may đến mức ...",
+       "sentence": "Until the middle of the last century a storm at sea could be seen only by the ships that were unlucky enough to be in it."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "against which ...",
+       "meaning_vi": "giới từ + which trong mệnh đề quan hệ: mà dựa vào đó để đối chiếu",
+       "sentence": "They supply the figures against which the satellites are checked, and without them the errors would pass unnoticed."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "one that is not can only ...",
+       "meaning_vi": "one thay cho danh từ đã nhắc và lược động từ (one that is not = a coast that is not warned)",
+       "sentence": "A coast that is warned two days ahead can empty its beaches; one that is not can only count its losses."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-4-p2-q01",
+       "type": "HEADING",
+       "prompt": "Paragraph A",
+       "options": [
+        "The view when the sun has gone",
+        "Why the first project was abandoned",
+        "Always above the same place",
+        "Help for those who had least",
+        "Large blanks on the map",
+        "The rising cost of a launch",
+        "A brief success that settled the matter",
+        "A picture of what cannot be seen",
+        "A new strip on every trip",
+        "Why older instruments are still needed",
+        "Rival nations share their data"
+       ],
+       "answers": [
+        "E"
+       ],
+       "evidence": "the net had enormous holes",
+       "explain": {
+        "en": "Oceans, deserts and polar regions were holes in the net of reports.",
+        "vi": "Đại dương, sa mạc và vùng cực là những khoảng trống trong mạng lưới quan trắc."
+       }
+      },
+      {
+       "id": "updraft-4-p2-q02",
+       "type": "HEADING",
+       "prompt": "Paragraph B",
+       "options": [
+        "The view when the sun has gone",
+        "Why the first project was abandoned",
+        "Always above the same place",
+        "Help for those who had least",
+        "Large blanks on the map",
+        "The rising cost of a launch",
+        "A brief success that settled the matter",
+        "A picture of what cannot be seen",
+        "A new strip on every trip",
+        "Why older instruments are still needed",
+        "Rival nations share their data"
+       ],
+       "answers": [
+        "G"
+       ],
+       "evidence": "After that, few people asked whether such machines were worth their cost.",
+       "explain": {
+        "en": "TIROS-1 worked for only 78 days, but few people doubted the value of satellites afterwards.",
+        "vi": "TIROS-1 chỉ chạy 78 ngày, nhưng sau đó ít ai còn nghi ngờ giá trị của vệ tinh."
+       }
+      },
+      {
+       "id": "updraft-4-p2-q03",
+       "type": "HEADING",
+       "prompt": "Paragraph C",
+       "options": [
+        "The view when the sun has gone",
+        "Why the first project was abandoned",
+        "Always above the same place",
+        "Help for those who had least",
+        "Large blanks on the map",
+        "The rising cost of a launch",
+        "A brief success that settled the matter",
+        "A picture of what cannot be seen",
+        "A new strip on every trip",
+        "Why older instruments are still needed",
+        "Rival nations share their data"
+       ],
+       "answers": [
+        "I"
+       ],
+       "evidence": "every circuit covers a new band of the surface",
+       "explain": {
+        "en": "The Earth turns below, so each circuit covers a new band.",
+        "vi": "Trái Đất quay bên dưới nên mỗi vòng bay quét một dải mới."
+       }
+      },
+      {
+       "id": "updraft-4-p2-q04",
+       "type": "HEADING",
+       "prompt": "Paragraph D",
+       "options": [
+        "The view when the sun has gone",
+        "Why the first project was abandoned",
+        "Always above the same place",
+        "Help for those who had least",
+        "Large blanks on the map",
+        "The rising cost of a launch",
+        "A brief success that settled the matter",
+        "A picture of what cannot be seen",
+        "A new strip on every trip",
+        "Why older instruments are still needed",
+        "Rival nations share their data"
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "the satellite appears to hang motionless above one spot",
+       "explain": {
+        "en": "The satellite keeps pace with the Earth and stays above one spot.",
+        "vi": "Vệ tinh quay cùng nhịp với Trái Đất nên luôn ở trên một điểm."
+       }
+      },
+      {
+       "id": "updraft-4-p2-q05",
+       "type": "HEADING",
+       "prompt": "Paragraph E",
+       "options": [
+        "The view when the sun has gone",
+        "Why the first project was abandoned",
+        "Always above the same place",
+        "Help for those who had least",
+        "Large blanks on the map",
+        "The rising cost of a launch",
+        "A brief success that settled the matter",
+        "A picture of what cannot be seen",
+        "A new strip on every trip",
+        "Why older instruments are still needed",
+        "Rival nations share their data"
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "Ordinary cameras need daylight, but weather does not stop at sunset.",
+       "explain": {
+        "en": "The paragraph is about infrared pictures, which also work at night.",
+        "vi": "Đoạn này nói về ảnh hồng ngoại, thứ dùng được cả ban đêm."
+       }
+      },
+      {
+       "id": "updraft-4-p2-q06",
+       "type": "HEADING",
+       "prompt": "Paragraph F",
+       "options": [
+        "The view when the sun has gone",
+        "Why the first project was abandoned",
+        "Always above the same place",
+        "Help for those who had least",
+        "Large blanks on the map",
+        "The rising cost of a launch",
+        "A brief success that settled the matter",
+        "A picture of what cannot be seen",
+        "A new strip on every trip",
+        "Why older instruments are still needed",
+        "Rival nations share their data"
+       ],
+       "answers": [
+        "H"
+       ],
+       "evidence": "No eye can see it.",
+       "explain": {
+        "en": "Water in the form of gas is invisible, but the instrument shows it.",
+        "vi": "Hơi nước mắt thường không thấy, nhưng thiết bị cho thấy được."
+       }
+      },
+      {
+       "id": "updraft-4-p2-q07",
+       "type": "HEADING",
+       "prompt": "Paragraph G",
+       "options": [
+        "The view when the sun has gone",
+        "Why the first project was abandoned",
+        "Always above the same place",
+        "Help for those who had least",
+        "Large blanks on the map",
+        "The rising cost of a launch",
+        "A brief success that settled the matter",
+        "A picture of what cannot be seen",
+        "A new strip on every trip",
+        "Why older instruments are still needed",
+        "Rival nations share their data"
+       ],
+       "answers": [
+        "J"
+       ],
+       "evidence": "They supply the figures against which the satellites are checked",
+       "explain": {
+        "en": "Ground instruments are needed to check the satellites.",
+        "vi": "Vẫn cần thiết bị trên mặt đất để kiểm tra vệ tinh."
+       }
+      },
+      {
+       "id": "updraft-4-p2-q08",
+       "type": "HEADING",
+       "prompt": "Paragraph H",
+       "options": [
+        "The view when the sun has gone",
+        "Why the first project was abandoned",
+        "Always above the same place",
+        "Help for those who had least",
+        "Large blanks on the map",
+        "The rising cost of a launch",
+        "A brief success that settled the matter",
+        "A picture of what cannot be seen",
+        "A new strip on every trip",
+        "Why older instruments are still needed",
+        "Rival nations share their data"
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "there the improvement was far greater",
+       "explain": {
+        "en": "The south had few stations and gained the most.",
+        "vi": "Nam bán cầu có ít trạm quan trắc và được lợi nhiều nhất."
+       }
+      },
+      {
+       "id": "updraft-4-p2-q09",
+       "type": "CHOICE",
+       "prompt": "What is the main disadvantage of the satellites in paragraph C?",
+       "options": [
+        "They cannot fly over the poles.",
+        "They may miss an event that is soon over.",
+        "They send back pictures with little detail.",
+        "They are easily damaged by storms."
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "A thunderstorm can be born, do its damage and die before the next one arrives.",
+       "explain": {
+        "en": "A short storm may come and go between two visits.",
+        "vi": "Một cơn dông ngắn có thể hình thành rồi tan giữa hai lượt bay qua."
+       }
+      },
+      {
+       "id": "updraft-4-p2-q10",
+       "type": "CHOICE",
+       "prompt": "What disadvantage do the satellites in paragraph D have, compared with those in paragraph C?",
+       "options": [
+        "They return to the same place less often.",
+        "They can see only a narrow band at a time.",
+        "They send pictures only while the sun is up.",
+        "They show small features less clearly."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "Fine detail is harder to obtain",
+       "explain": {
+        "en": "The price of the greater distance is that fine detail is harder to obtain.",
+        "vi": "Cái giá của khoảng cách xa là khó thấy được chi tiết nhỏ."
+       }
+      },
+      {
+       "id": "updraft-4-p2-q11",
+       "type": "CHOICE",
+       "prompt": "What does a very cold cloud top tell a forecaster?",
+       "options": [
+        "The cloud reaches a great height.",
+        "The ground below it is frozen.",
+        "The storm is about to end.",
+        "The picture was taken after midnight."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "the coldest cloud tops are also the tallest",
+       "explain": {
+        "en": "Air grows colder with height, so a very cold top is very high.",
+        "vi": "Càng lên cao càng lạnh, nên đỉnh mây rất lạnh tức là mây rất cao."
+       }
+      },
+      {
+       "id": "updraft-4-p2-q12",
+       "type": "CHOICE",
+       "prompt": "How do images of moisture help where the sky is clear?",
+       "options": [
+        "They show where rain fell the day before.",
+        "They make the pictures of clouds sharper.",
+        "They show the movement of the air.",
+        "They measure the depth of rivers."
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "it also reveals how air is moving several kilometres up",
+       "explain": {
+        "en": "The moisture is carried by the wind, so it shows how the air moves.",
+        "vi": "Hơi ẩm bị gió cuốn theo nên cho thấy không khí đang di chuyển thế nào."
+       }
+      },
+      {
+       "id": "updraft-4-p2-q13",
+       "type": "CHOICE",
+       "prompt": "What does the writer regard as the greatest value of weather satellites?",
+       "options": [
+        "They have replaced costly stations on the ground.",
+        "They give people a chance to act early.",
+        "They discovered dust that crosses the Atlantic.",
+        "They were designed to serve many purposes."
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "But their chief gift remains time.",
+       "explain": {
+        "en": "Their chief gift is time: people can be warned.",
+        "vi": "Món quà lớn nhất là thời gian: người dân được cảnh báo sớm."
+       }
+      }
+     ]
+    },
+    {
+     "id": "when-a-language-falls-silent",
+     "title": "When a Language Falls Silent",
+     "source": "language",
+     "paragraphs": [
+      "On 10 June 1898 an explosion during the building of a road on the island of Krk, in the Adriatic Sea, killed a man of seventy-four named Tuone Udaina. As far as anyone could discover, he was the last person able to hold a conversation in Dalmatian, a language that had grown out of Latin along that coast. The year before, a young linguist called Matteo Bartoli had sat with him and written down his words and stories. Udaina was not an ideal witness. He had picked up the language as a boy from older members of his family, and he had not spoken it for about twenty years. Yet almost everything that is known about the Dalmatian of the island rests on his memory.",
+      "Stories like this are popular because they give the end of a language a date and a face. They are also misleading. A language with one speaker has already stopped doing what languages do, since there is nobody left to answer. By the time a last speaker is found and photographed, the decisive event lies decades in the past, and no one recorded it because it did not look like an event. It took place in kitchens, when parents who had two languages used only one of them to their children.",
+      "That quiet decision is now being taken on a very large scale. There are about 7,000 languages in the world, and in 2021 a team led by the Australian National University warned that 1,500 of them might no longer be spoken by the end of this century. The researchers compared thousands of languages to learn which conditions go together with decline. Some results were unexpected. Living beside speakers of other languages was not in itself a danger. Two things that most governments are proud of were: the more roads a region had, and the more years its people had spent at school, the greater the risk to its smaller languages.",
+      "It would be foolish to conclude that roads and schools are harmful. They bring work, medicine and news. What they alter is the calculation that a family makes. Once a village is an hour from a town, the language of the town is the language of wages, and if lessons are given in it too, a child who speaks anything else seems to start with a handicap. Nor has the calculation always been free. In Hawaii a law of 1896 made English the language of teaching in schools, and children were punished for speaking Hawaiian there. To say that such families chose English is true only in the sense that a person chooses to leave a house that is on fire.",
+      "Between the generation that speaks the old language and the one that does not, there is usually a third, and linguists find it the most revealing. Its members follow a grandmother's story without difficulty but reply in the other language. Their vocabulary shrinks to food, greetings and jokes. Rare grammatical forms go first, because nobody corrects their absence. Asked whether they speak the language, such people often say no, out of shame at their mistakes, and so they do not use it to their own children. The chain is broken by the very people who could still have repaired it.",
+      "Does it matter? Some argue that it does not, and that a world with fewer languages would be a world with fewer misunderstandings. But this supposes that a person must give up one language in order to gain another, whereas in much of Africa and Asia it is quite ordinary to use two or three. Defenders of small languages usually answer that each contains knowledge found nowhere else, such as names for plants, or ways of describing the sea. That is so, but it is a visitor's argument. It values a language for what outsiders might learn from it. Speakers themselves more often mention something simpler, namely that there are songs, prayers and insults which do not survive translation, and people to whom they would like to address them.",
+      "Decline can sometimes be reversed. Dolly Pentreath, who sold fish and died in Cornwall in 1777, was long described as the last speaker of Cornish, though recent research has found it in use throughout the following century. A handbook published by Henry Jenner in 1904 is commonly treated as the start of its revival, and today several hundred people speak it fluently, nearly all of them as a second language. In Hawaii the attempt began with the very young. In 1984 a group of teachers opened a nursery where elders talked to children in Hawaiian all day long. It was illegal at the time, and the ban on teaching in Hawaiian was not lifted until two years later. Schools followed, and many thousands of people in the islands now speak the language at home.",
+      "The two cases suggest what matters most. Dictionaries and recordings are precious, and without Bartoli's notebooks Dalmatian would be little more than a name. But a recording keeps a language as a museum keeps a boat, dry and complete and going nowhere. What Cornish enthusiasts lacked for a long time, and what the Hawaiian nursery set out to create, was a place where the language was needed for something. A language is safe not when it has been written down, but when a child uses it to complain about supper."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "ideal",
+       "meaning_vi": "lý tưởng",
+       "sentence": "Udaina was not an ideal witness."
+      },
+      {
+       "kind": "WORD",
+       "text": "witness",
+       "meaning_vi": "nhân chứng",
+       "sentence": "Udaina was not an ideal witness."
+      },
+      {
+       "kind": "WORD",
+       "text": "misleading",
+       "meaning_vi": "gây hiểu lầm",
+       "sentence": "They are also misleading."
+      },
+      {
+       "kind": "WORD",
+       "text": "decisive",
+       "meaning_vi": "có tính quyết định",
+       "sentence": "By the time a last speaker is found and photographed, the decisive event lies decades in the past, and no one recorded it because it did not look like an event."
+      },
+      {
+       "kind": "WORD",
+       "text": "decline",
+       "meaning_vi": "sự suy tàn, suy giảm",
+       "sentence": "The researchers compared thousands of languages to learn which conditions go together with decline."
+      },
+      {
+       "kind": "WORD",
+       "text": "harmful",
+       "meaning_vi": "có hại",
+       "sentence": "It would be foolish to conclude that roads and schools are harmful."
+      },
+      {
+       "kind": "WORD",
+       "text": "alter",
+       "meaning_vi": "làm thay đổi",
+       "sentence": "What they alter is the calculation that a family makes."
+      },
+      {
+       "kind": "WORD",
+       "text": "handicap",
+       "meaning_vi": "sự bất lợi, thiệt thòi",
+       "sentence": "Once a village is an hour from a town, the language of the town is the language of wages, and if lessons are given in it too, a child who speaks anything else seems to start with a handicap."
+      },
+      {
+       "kind": "WORD",
+       "text": "revealing",
+       "meaning_vi": "bộc lộ nhiều điều",
+       "sentence": "Between the generation that speaks the old language and the one that does not, there is usually a third, and linguists find it the most revealing."
+      },
+      {
+       "kind": "WORD",
+       "text": "insult",
+       "meaning_vi": "lời xúc phạm, câu chửi",
+       "sentence": "Speakers themselves more often mention something simpler, namely that there are songs, prayers and insults which do not survive translation, and people to whom they would like to address them."
+      },
+      {
+       "kind": "WORD",
+       "text": "reverse",
+       "meaning_vi": "đảo ngược",
+       "sentence": "Decline can sometimes be reversed."
+      },
+      {
+       "kind": "WORD",
+       "text": "precious",
+       "meaning_vi": "quý giá",
+       "sentence": "Dictionaries and recordings are precious, and without Bartoli's notebooks Dalmatian would be little more than a name."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "rest on",
+       "meaning_vi": "dựa trên",
+       "sentence": "Yet almost everything that is known about the Dalmatian of the island rests on his memory."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "on a large scale",
+       "meaning_vi": "trên quy mô lớn",
+       "sentence": "That quiet decision is now being taken on a very large scale."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "in itself",
+       "meaning_vi": "tự bản thân nó",
+       "sentence": "Living beside speakers of other languages was not in itself a danger."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "give up",
+       "meaning_vi": "từ bỏ",
+       "sentence": "But this supposes that a person must give up one language in order to gain another, whereas in much of Africa and Asia it is quite ordinary to use two or three."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "lift a ban",
+       "meaning_vi": "bãi bỏ lệnh cấm",
+       "sentence": "It was illegal at the time, and the ban on teaching in Hawaiian was not lifted until two years later."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "set out to",
+       "meaning_vi": "bắt tay vào, chủ định làm",
+       "sentence": "What Cornish enthusiasts lacked for a long time, and what the Hawaiian nursery set out to create, was a place where the language was needed for something."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "the more ..., the greater ...",
+       "meaning_vi": "so sánh kép: càng ... thì càng ...",
+       "sentence": "Two things that most governments are proud of were: the more roads a region had, and the more years its people had spent at school, the greater the risk to its smaller languages."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "Nor has + S + V3",
+       "meaning_vi": "đảo ngữ sau nor: và cũng không ...",
+       "sentence": "Nor has the calculation always been free."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "not when ..., but when ...",
+       "meaning_vi": "cấu trúc đối lập not ... but ...: không phải khi ... mà là khi ...",
+       "sentence": "A language is safe not when it has been written down, but when a child uses it to complain about supper."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-4-p3-q01",
+       "type": "TFNG",
+       "prompt": "Bartoli paid Udaina for the time they spent together.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The passage says that Bartoli wrote down his words, but nothing about payment.",
+        "vi": "Bài chỉ nói Bartoli ghi lại lời ông, không nhắc gì đến tiền công."
+       }
+      },
+      {
+       "id": "updraft-4-p3-q02",
+       "type": "TFNG",
+       "prompt": "When Bartoli met him, Udaina had not used Dalmatian for many years.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "he had not spoken it for about twenty years",
+       "explain": {
+        "en": "He had not spoken it for about twenty years.",
+        "vi": "Ông đã không nói tiếng này khoảng hai mươi năm."
+       }
+      },
+      {
+       "id": "updraft-4-p3-q03",
+       "type": "TFNG",
+       "prompt": "The 2021 study found that small languages are at risk wherever other languages are spoken nearby.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "Living beside speakers of other languages was not in itself a danger.",
+       "explain": {
+        "en": "Living beside other languages was not in itself a danger.",
+        "vi": "Sống cạnh người nói tiếng khác tự nó không phải là mối nguy."
+       }
+      },
+      {
+       "id": "updraft-4-p3-q04",
+       "type": "TFNG",
+       "prompt": "According to the study, longer schooling went together with a higher risk for small languages.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "the more years its people had spent at school, the greater the risk to its smaller languages",
+       "explain": {
+        "en": "More years at school went with greater risk.",
+        "vi": "Số năm đi học càng nhiều thì nguy cơ càng lớn."
+       }
+      },
+      {
+       "id": "updraft-4-p3-q05",
+       "type": "TFNG",
+       "prompt": "Many parents in Hawaii protested against the law of 1896.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The law and the punishments are mentioned, but no protest.",
+        "vi": "Bài có nhắc đạo luật và việc trừng phạt, nhưng không nói gì về phản đối."
+       }
+      },
+      {
+       "id": "updraft-4-p3-q06",
+       "type": "TFNG",
+       "prompt": "Nobody used Cornish after the death of Dolly Pentreath.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "recent research has found it in use throughout the following century",
+       "explain": {
+        "en": "Recent research found the language in use in the following century.",
+        "vi": "Nghiên cứu gần đây cho thấy tiếng Cornwall vẫn được dùng suốt thế kỷ sau đó."
+       }
+      },
+      {
+       "id": "updraft-4-p3-q07",
+       "type": "CHOICE",
+       "prompt": "What is the writer's criticism of stories about last speakers?",
+       "options": [
+        "They are usually invented by journalists.",
+        "They make small languages seem more important than large ones.",
+        "They are based on people with poor memories.",
+        "They hide the moment when a language was really lost."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "the decisive event lies decades in the past",
+       "explain": {
+        "en": "The decisive event happened decades earlier, when parents stopped passing the language on.",
+        "vi": "Sự việc quyết định đã xảy ra từ mấy chục năm trước, khi cha mẹ thôi truyền lại ngôn ngữ cho con."
+       }
+      },
+      {
+       "id": "updraft-4-p3-q08",
+       "type": "CHOICE",
+       "prompt": "Why does the writer mention a house on fire?",
+       "options": [
+        "To describe how quickly a language can disappear",
+        "To show that some choices are hardly choices",
+        "To compare a school with a dangerous building",
+        "To blame parents who gave up Hawaiian"
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "To say that such families chose English is true only in the sense that a person chooses to leave a house that is on fire.",
+       "explain": {
+        "en": "A person in a burning house has no real choice, and nor did these families.",
+        "vi": "Người ở trong căn nhà đang cháy thật ra không có lựa chọn, và các gia đình này cũng vậy."
+       }
+      },
+      {
+       "id": "updraft-4-p3-q09",
+       "type": "CHOICE",
+       "prompt": "What does the writer think of the argument that small languages contain special knowledge?",
+       "options": [
+        "It is correct but looks from the outside.",
+        "It is false because translation is always possible.",
+        "It is the reason most speakers give themselves.",
+        "It has persuaded governments to act."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "That is so, but it is a visitor's argument.",
+       "explain": {
+        "en": "The writer accepts it (\"That is so\") but calls it a visitor's argument.",
+        "vi": "Tác giả thừa nhận là đúng (\"That is so\") nhưng gọi đó là lập luận của người ngoài."
+       }
+      },
+      {
+       "id": "updraft-4-p3-q10",
+       "type": "CHOICE",
+       "prompt": "Which statement best sums up the final paragraph?",
+       "options": [
+        "Recordings of small languages are a waste of money.",
+        "Museums should do more to protect languages.",
+        "Daily use protects a language better than records do.",
+        "Children learn a language best from a dictionary."
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "A language is safe not when it has been written down, but when a child uses it to complain about supper.",
+       "explain": {
+        "en": "A language is safe when it is used every day, not when it has been recorded.",
+        "vi": "Một ngôn ngữ an toàn khi được dùng hằng ngày, chứ không phải khi đã được ghi chép lại."
+       }
+      },
+      {
+       "id": "updraft-4-p3-q11",
+       "type": "COMPLETION",
+       "prompt": "The words that the middle generation keeps are mostly for greetings, jokes and ____.",
+       "options": [],
+       "answers": [
+        "food"
+       ],
+       "evidence": "Their vocabulary shrinks to food, greetings and jokes.",
+       "explain": {
+        "en": "Their vocabulary shrinks to food, greetings and jokes.",
+        "vi": "Vốn từ của họ chỉ còn lại chuyện ăn uống, chào hỏi và đùa vui."
+       }
+      },
+      {
+       "id": "updraft-4-p3-q12",
+       "type": "COMPLETION",
+       "prompt": "Many in this generation deny that they speak the language, because their errors fill them with ____.",
+       "options": [],
+       "answers": [
+        "shame"
+       ],
+       "evidence": "out of shame at their mistakes",
+       "explain": {
+        "en": "They say no out of shame at their mistakes.",
+        "vi": "Họ nói không vì xấu hổ về lỗi của mình."
+       }
+      },
+      {
+       "id": "updraft-4-p3-q13",
+       "type": "COMPLETION",
+       "prompt": "The Cornish revival is often said to have begun with a ____ that came out in 1904.",
+       "options": [],
+       "answers": [
+        "handbook"
+       ],
+       "evidence": "A handbook published by Henry Jenner in 1904 is commonly treated as the start of its revival",
+       "explain": {
+        "en": "Jenner's handbook of 1904 is treated as the start.",
+        "vi": "Cuốn cẩm nang (handbook) của Jenner năm 1904 được coi là điểm khởi đầu."
+       }
+      },
+      {
+       "id": "updraft-4-p3-q14",
+       "type": "COMPLETION",
+       "prompt": "At the Hawaiian nursery, ____ spoke the language to the children.",
+       "options": [],
+       "answers": [
+        "elders"
+       ],
+       "evidence": "a nursery where elders talked to children in Hawaiian all day long",
+       "explain": {
+        "en": "Elders talked to the children in Hawaiian all day.",
+        "vi": "Những người lớn tuổi (elders) nói tiếng Hawaii với bọn trẻ suốt ngày."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "updraft-5",
+   "revision": 1,
+   "title": "Reading test 5",
+   "passages": [
+    {
+     "id": "desk-in-the-crowd",
+     "title": "A Desk in the Crowd",
+     "source": "work",
+     "paragraphs": [
+      "In the offices of the early twentieth century, clerks sat at rows of identical desks, facing the same way, where a supervisor could watch them all. The arrangement was borrowed from industry. Engineers had shown that a factory produced more when every movement was planned, and employers saw no reason why letters should be handled differently from machine parts. In the 1950s a German team tried something gentler. Their \"office landscape\" kept the large floor but broke up the rows. People who worked together sat close together, and the groups were separated by curved screens and large plants.",
+      "The American designer Robert Propst went further. He had studied how information moves through a workplace, and the furniture that he brought out in 1964 was intended to give each person privacy, space and a choice of working positions. Later versions relied on light panels that could be joined in many ways. Companies soon noticed that they could also be joined in the cheapest way, as a grid of small square boxes. The cubicle had arrived, and hardly anyone loved it. Near the end of his life Propst said that he had hoped to free office workers from boxes, and regretted that his own invention had been used to build more of them.",
+      "It is not surprising, then, that taking the walls down again looked like progress. An open floor costs less to build than separate rooms, and it seemed to promise something more valuable than savings. If colleagues could see one another, they would talk, and out of the talk would come ideas. For years this was repeated more often than it was tested.",
+      "A careful test came in 2018. Two researchers followed employees at two large companies that were about to remove their internal walls. For several weeks before the change, and again after it, the participants wore a badge that recorded when they were facing another person and speaking. Messages were counted on the companies' own servers. The result was the opposite of what the architects had promised. Time spent talking face to face fell by about seventy per cent, while the use of email and instant messages rose. At one of the firms, managers reported that productivity had gone down as well.",
+      "The researchers suggest that people who are exposed to everyone's eyes look for other ways to be alone. They put on headphones, keep their gaze on the screen, and send a message to someone three metres away because a spoken question would be heard by thirty others. The study has its limits, and they should be stated. It covered only two firms, and both had moved to an extreme design with no barriers whatever. It does show, however, that being able to see a colleague is not the same as feeling free to disturb one.",
+      "Noise is the complaint heard most often, but the trouble is not simply how loud it is. The steady hum of a ventilator is quickly forgotten. Speech is not, because the mind cannot help following it. Half of a conversation is worse still. In an experiment at Cornell University, volunteers performed tasks such as keeping a cursor on a moving dot while recordings were played to them. A complete telephone conversation did them no harm, but when only one of the two speakers could be heard, their results suffered. The likely reason is that a listener can guess where a full dialogue is going, whereas each new remark in half a dialogue comes as a surprise.",
+      "Open floors have also been linked with more days lost to sickness, although it is not certain whether shared air or strain is to blame. None of this means that every worker should be given a door to close. Separate rooms are expensive, and newcomers pick up a good deal by overhearing how others deal with a difficult customer. The more useful question is what a person has to do in the next hour. Checking a contract calls for silence, planning a campaign calls for company, and most jobs contain some of each. Offices that offer both kinds of space, and allow people to move between them, treat the open floor as one tool among several and not as a belief about how human beings ought to work."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "identical",
+       "meaning_vi": "giống hệt nhau",
+       "sentence": "In the offices of the early twentieth century, clerks sat at rows of identical desks, facing the same way, where a supervisor could watch them all."
+      },
+      {
+       "kind": "WORD",
+       "text": "supervisor",
+       "meaning_vi": "người giám sát",
+       "sentence": "In the offices of the early twentieth century, clerks sat at rows of identical desks, facing the same way, where a supervisor could watch them all."
+      },
+      {
+       "kind": "WORD",
+       "text": "employer",
+       "meaning_vi": "người sử dụng lao động, chủ",
+       "sentence": "Engineers had shown that a factory produced more when every movement was planned, and employers saw no reason why letters should be handled differently from machine parts."
+      },
+      {
+       "kind": "WORD",
+       "text": "privacy",
+       "meaning_vi": "sự riêng tư",
+       "sentence": "He had studied how information moves through a workplace, and the furniture that he brought out in 1964 was intended to give each person privacy, space and a choice of working positions."
+      },
+      {
+       "kind": "WORD",
+       "text": "grid",
+       "meaning_vi": "mạng ô vuông",
+       "sentence": "Companies soon noticed that they could also be joined in the cheapest way, as a grid of small square boxes."
+      },
+      {
+       "kind": "WORD",
+       "text": "internal",
+       "meaning_vi": "bên trong",
+       "sentence": "Two researchers followed employees at two large companies that were about to remove their internal walls."
+      },
+      {
+       "kind": "WORD",
+       "text": "opposite",
+       "meaning_vi": "điều trái ngược",
+       "sentence": "The result was the opposite of what the architects had promised."
+      },
+      {
+       "kind": "WORD",
+       "text": "expose",
+       "meaning_vi": "phơi bày, để lộ ra",
+       "sentence": "The researchers suggest that people who are exposed to everyone's eyes look for other ways to be alone."
+      },
+      {
+       "kind": "WORD",
+       "text": "barrier",
+       "meaning_vi": "rào cản, vách ngăn",
+       "sentence": "It covered only two firms, and both had moved to an extreme design with no barriers whatever."
+      },
+      {
+       "kind": "WORD",
+       "text": "steady",
+       "meaning_vi": "đều đều, ổn định",
+       "sentence": "The steady hum of a ventilator is quickly forgotten."
+      },
+      {
+       "kind": "WORD",
+       "text": "strain",
+       "meaning_vi": "sự căng thẳng",
+       "sentence": "Open floors have also been linked with more days lost to sickness, although it is not certain whether shared air or strain is to blame."
+      },
+      {
+       "kind": "WORD",
+       "text": "newcomer",
+       "meaning_vi": "người mới đến",
+       "sentence": "Separate rooms are expensive, and newcomers pick up a good deal by overhearing how others deal with a difficult customer."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "bring out",
+       "meaning_vi": "tung ra, giới thiệu (sản phẩm)",
+       "sentence": "He had studied how information moves through a workplace, and the furniture that he brought out in 1964 was intended to give each person privacy, space and a choice of working positions."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "be about to do",
+       "meaning_vi": "sắp làm gì",
+       "sentence": "Two researchers followed employees at two large companies that were about to remove their internal walls."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "cannot help doing",
+       "meaning_vi": "không thể không làm gì",
+       "sentence": "Speech is not, because the mind cannot help following it."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "be to blame",
+       "meaning_vi": "là nguyên nhân, có lỗi",
+       "sentence": "Open floors have also been linked with more days lost to sickness, although it is not certain whether shared air or strain is to blame."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "pick up",
+       "meaning_vi": "học lỏm, tiếp thu dần",
+       "sentence": "Separate rooms are expensive, and newcomers pick up a good deal by overhearing how others deal with a difficult customer."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "deal with",
+       "meaning_vi": "xử lý, giải quyết",
+       "sentence": "Separate rooms are expensive, and newcomers pick up a good deal by overhearing how others deal with a difficult customer."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "If ... could ..., they would ...",
+       "meaning_vi": "câu điều kiện loại 2: giả định ở hiện tại",
+       "sentence": "If colleagues could see one another, they would talk, and out of the talk would come ideas."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "see no reason why ...",
+       "meaning_vi": "không thấy lý do gì mà ...",
+       "sentence": "Engineers had shown that a factory produced more when every movement was planned, and employers saw no reason why letters should be handled differently from machine parts."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "not simply how ...",
+       "meaning_vi": "mệnh đề danh ngữ làm bổ ngữ: không chỉ là chuyện ... đến mức nào",
+       "sentence": "Noise is the complaint heard most often, but the trouble is not simply how loud it is."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-5-p1-q01",
+       "type": "TFNG",
+       "prompt": "The layout of early twentieth-century offices followed ideas that came from factories.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "The arrangement was borrowed from industry.",
+       "explain": {
+        "en": "The arrangement was borrowed from industry.",
+        "vi": "Cách sắp xếp ấy được vay mượn từ công nghiệp."
+       }
+      },
+      {
+       "id": "updraft-5-p1-q02",
+       "type": "TFNG",
+       "prompt": "In the German office landscape, colleagues who worked with one another had their desks near each other.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "People who worked together sat close together",
+       "explain": {
+        "en": "People who worked together sat close together.",
+        "vi": "Những người làm việc cùng nhau được ngồi gần nhau."
+       }
+      },
+      {
+       "id": "updraft-5-p1-q03",
+       "type": "TFNG",
+       "prompt": "Plants were used in the office landscape because they improved the air.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The plants separated the groups; the passage says nothing about air quality.",
+        "vi": "Cây dùng để ngăn cách các nhóm; bài không nói gì về chất lượng không khí."
+       }
+      },
+      {
+       "id": "updraft-5-p1-q04",
+       "type": "TFNG",
+       "prompt": "Employees in the 2018 study wrote fewer emails once the walls had gone.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "the use of email and instant messages rose",
+       "explain": {
+        "en": "The use of email rose.",
+        "vi": "Lượng email tăng lên chứ không giảm."
+       }
+      },
+      {
+       "id": "updraft-5-p1-q05",
+       "type": "TFNG",
+       "prompt": "After the study, the two companies put their walls back.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The passage does not say what the companies did afterwards.",
+        "vi": "Bài không cho biết sau đó hai công ty làm gì."
+       }
+      },
+      {
+       "id": "updraft-5-p1-q06",
+       "type": "CHOICE",
+       "prompt": "What does the writer say about Propst's furniture?",
+       "options": [
+        "It was too expensive for most companies.",
+        "It was used in a way he had not intended.",
+        "It was copied from a German design.",
+        "It gave workers less privacy from the start."
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "Companies soon noticed that they could also be joined in the cheapest way",
+       "explain": {
+        "en": "Propst wanted privacy and choice; companies used the panels to make cheap boxes.",
+        "vi": "Propst muốn sự riêng tư và nhiều lựa chọn; các công ty lại dùng tấm vách để ghép thành những ô rẻ tiền."
+       }
+      },
+      {
+       "id": "updraft-5-p1-q07",
+       "type": "CHOICE",
+       "prompt": "Which weakness of the 2018 study is mentioned?",
+       "options": [
+        "The equipment failed to record some conversations.",
+        "The participants knew what the researchers expected.",
+        "The first weeks after the change were left out.",
+        "The offices were unusually open."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "both had moved to an extreme design with no barriers whatever",
+       "explain": {
+        "en": "Both firms had chosen an extreme design without any barriers.",
+        "vi": "Cả hai công ty đều chọn kiểu thiết kế cực đoan, không có vách ngăn nào."
+       }
+      },
+      {
+       "id": "updraft-5-p1-q08",
+       "type": "CHOICE",
+       "prompt": "Why does half a conversation disturb listeners more than a whole one?",
+       "options": [
+        "They cannot tell what will come next.",
+        "They find the speaker impolite.",
+        "People tend to speak louder on the telephone.",
+        "It lasts longer than they expect."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "each new remark in half a dialogue comes as a surprise",
+       "explain": {
+        "en": "The next remark cannot be guessed, so it keeps attracting attention.",
+        "vi": "Không đoán được câu tiếp theo nên người nghe cứ bị cuốn sự chú ý vào đó."
+       }
+      },
+      {
+       "id": "updraft-5-p1-q09",
+       "type": "COMPLETION",
+       "prompt": "In the 2018 study, a ____ showed when participants were in conversation with somebody.",
+       "options": [],
+       "answers": [
+        "badge"
+       ],
+       "evidence": "the participants wore a badge that recorded when they were facing another person and speaking",
+       "explain": {
+        "en": "The badge recorded when they were facing someone and speaking.",
+        "vi": "Chiếc thẻ đeo (badge) ghi lại lúc họ đối diện và nói chuyện với ai đó."
+       }
+      },
+      {
+       "id": "updraft-5-p1-q10",
+       "type": "COMPLETION",
+       "prompt": "Managers in one company said that ____ had fallen after the change.",
+       "options": [],
+       "answers": [
+        "productivity"
+       ],
+       "evidence": "managers reported that productivity had gone down as well",
+       "explain": {
+        "en": "Managers reported that productivity had gone down.",
+        "vi": "Ban quản lý cho biết năng suất đã giảm."
+       }
+      },
+      {
+       "id": "updraft-5-p1-q11",
+       "type": "COMPLETION",
+       "prompt": "Some workers wear ____ to shut themselves off from others.",
+       "options": [],
+       "answers": [
+        "headphones"
+       ],
+       "evidence": "They put on headphones, keep their gaze on the screen",
+       "explain": {
+        "en": "They put on headphones in order to be alone.",
+        "vi": "Họ đeo tai nghe để tách mình ra khỏi người khác."
+       }
+      },
+      {
+       "id": "updraft-5-p1-q12",
+       "type": "COMPLETION",
+       "prompt": "Volunteers at Cornell had to follow a ____ on a screen while listening.",
+       "options": [],
+       "answers": [
+        "moving dot",
+        "dot"
+       ],
+       "evidence": "keeping a cursor on a moving dot while recordings were played to them",
+       "explain": {
+        "en": "They kept a cursor on a moving dot.",
+        "vi": "Họ phải giữ con trỏ trên một chấm đang di chuyển."
+       }
+      },
+      {
+       "id": "updraft-5-p1-q13",
+       "type": "COMPLETION",
+       "prompt": "The writer thinks that reading through a contract requires ____.",
+       "options": [],
+       "answers": [
+        "silence"
+       ],
+       "evidence": "Checking a contract calls for silence",
+       "explain": {
+        "en": "Checking a contract calls for silence.",
+        "vi": "Kiểm tra hợp đồng thì cần yên tĩnh."
+       }
+      }
+     ]
+    },
+    {
+     "id": "how-birds-find-their-way",
+     "title": "How Birds Find Their Way",
+     "source": "nature",
+     "paragraphs": [
+      "An Arctic tern that had been marked as a chick on the Farne Islands, off the coast of England, was found three months later in Melbourne, Australia, more than 22,000 kilometres away by sea. Nobody had shown it the route. Feats of this kind are usually described as finding the way, but that phrase covers two separate tasks. One is to keep a direction, as a walker does with a compass. The other is to know where one is, for which a compass is of no use without a map.",
+      "In 1958 the Dutch scientist Albert Perdeck described a simple way to tell the two apart. Thousands of starlings that were passing through the Netherlands on their autumn journey had been caught, put on an aeroplane, and let go in Switzerland. Birds that had made the trip in earlier years corrected for the change and headed for their usual winter home. Those on their first journey did not. They flew on in the direction that would have been right from the Netherlands, and so missed the region where their relatives spent the winter.",
+      "The obvious conclusion was that young starlings inherit a direction while older ones have learned a place. But starlings are sociable, and critics pointed out that the released birds might simply have joined local flocks and gone wherever those were going. In 2024 a team in the Netherlands returned to the original records and added data on starlings that lived near the places of release. The young strangers had not gone the way of the locals. After more than sixty years, Perdeck's explanation had survived.",
+      "How is a direction kept? By day many birds rely on the sun, but this is less easy than it sounds, for the sun does not stand still. A bird that wants to go south must keep it on the left in the morning and on the right in the afternoon, at least in Europe. It can do so only if it has some sense of the hour. Animals carry such a sense inside them, and it goes on running even when they are kept away from daylight.",
+      "Small birds often travel after dark, when they can use the stars. In 1970 Stephen Emlen reported what happened when he raised young buntings by hand and controlled what they saw of the sky. Those that had never seen it could not choose a direction in autumn. Those that had watched a normal sky turning in a planetarium went south. The third group had been shown a false sky that revolved around the wrong star, and they set off in a direction that would have been correct if that star had marked the north. They had not been born with a map of the stars. They had learned which part of the sky does not move.",
+      "Even under thick cloud, many birds in a closed cage still hop towards the side where they ought to be going. In 1972 two German researchers reported that robins could be turned round by changing the magnetic field about them. The birds do not read it as we read a compass, since they respond to the angle at which the field meets the ground and not to the difference between north and south. How they detect it is still debated. The leading idea involves a protein in the eye that reacts to blue light, which would mean that a robin in some way sees the field.",
+      "A practical difficulty led to one of the oddest findings in this area. At the University of Oldenburg, robins kept in wooden huts on the campus failed to find the direction in which they should have been going. The researchers covered the walls with aluminium and connected it to the earth. The birds recovered their sense of direction, and lost it again whenever the protection was removed. What had confused them was weak electromagnetic noise, of the kind given off by ordinary electrical equipment in a town.",
+      "None of these methods is perfect. Clouds hide the sun and stars, and a compass of any kind says nothing about position. Pigeons, which have been studied more closely than most, also make use of smells and of roads, rivers and other features they remember. It seems that birds do not depend on a single instrument but compare several, trusting whichever is most reliable at the moment. A pilot with one failed gauge does much the same."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "feat",
+       "meaning_vi": "kỳ công",
+       "sentence": "Feats of this kind are usually described as finding the way, but that phrase covers two separate tasks."
+      },
+      {
+       "kind": "WORD",
+       "text": "separate",
+       "meaning_vi": "riêng biệt",
+       "sentence": "Feats of this kind are usually described as finding the way, but that phrase covers two separate tasks."
+      },
+      {
+       "kind": "WORD",
+       "text": "inherit",
+       "meaning_vi": "thừa hưởng, được di truyền",
+       "sentence": "The obvious conclusion was that young starlings inherit a direction while older ones have learned a place."
+      },
+      {
+       "kind": "WORD",
+       "text": "sociable",
+       "meaning_vi": "thích sống theo bầy, hòa đồng",
+       "sentence": "But starlings are sociable, and critics pointed out that the released birds might simply have joined local flocks and gone wherever those were going."
+      },
+      {
+       "kind": "WORD",
+       "text": "flock",
+       "meaning_vi": "đàn (chim)",
+       "sentence": "But starlings are sociable, and critics pointed out that the released birds might simply have joined local flocks and gone wherever those were going."
+      },
+      {
+       "kind": "WORD",
+       "text": "revolve",
+       "meaning_vi": "quay quanh",
+       "sentence": "The third group had been shown a false sky that revolved around the wrong star, and they set off in a direction that would have been correct if that star had marked the north."
+      },
+      {
+       "kind": "WORD",
+       "text": "detect",
+       "meaning_vi": "phát hiện, cảm nhận",
+       "sentence": "How they detect it is still debated."
+      },
+      {
+       "kind": "WORD",
+       "text": "debate",
+       "meaning_vi": "tranh luận",
+       "sentence": "How they detect it is still debated."
+      },
+      {
+       "kind": "WORD",
+       "text": "protein",
+       "meaning_vi": "chất đạm, protein",
+       "sentence": "The leading idea involves a protein in the eye that reacts to blue light, which would mean that a robin in some way sees the field."
+      },
+      {
+       "kind": "WORD",
+       "text": "recover",
+       "meaning_vi": "lấy lại, hồi phục",
+       "sentence": "The birds recovered their sense of direction, and lost it again whenever the protection was removed."
+      },
+      {
+       "kind": "WORD",
+       "text": "position",
+       "meaning_vi": "vị trí",
+       "sentence": "Clouds hide the sun and stars, and a compass of any kind says nothing about position."
+      },
+      {
+       "kind": "WORD",
+       "text": "reliable",
+       "meaning_vi": "đáng tin cậy",
+       "sentence": "It seems that birds do not depend on a single instrument but compare several, trusting whichever is most reliable at the moment."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "tell apart",
+       "meaning_vi": "phân biệt",
+       "sentence": "In 1958 the Dutch scientist Albert Perdeck described a simple way to tell the two apart."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "head for",
+       "meaning_vi": "đi về phía",
+       "sentence": "Birds that had made the trip in earlier years corrected for the change and headed for their usual winter home."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "point out",
+       "meaning_vi": "chỉ ra",
+       "sentence": "But starlings are sociable, and critics pointed out that the released birds might simply have joined local flocks and gone wherever those were going."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "stand still",
+       "meaning_vi": "đứng yên",
+       "sentence": "By day many birds rely on the sun, but this is less easy than it sounds, for the sun does not stand still."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "set off",
+       "meaning_vi": "lên đường",
+       "sentence": "The third group had been shown a false sky that revolved around the wrong star, and they set off in a direction that would have been correct if that star had marked the north."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "be of no use",
+       "meaning_vi": "chẳng có tác dụng gì",
+       "sentence": "The other is to know where one is, for which a compass is of no use without a map."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "for which ...",
+       "meaning_vi": "giới từ + which: mà để làm việc đó thì ...",
+       "sentence": "The other is to know where one is, for which a compass is of no use without a map."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "might have + V3",
+       "meaning_vi": "phỏng đoán về quá khứ: có thể đã ...",
+       "sentence": "But starlings are sociable, and critics pointed out that the released birds might simply have joined local flocks and gone wherever those were going."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "would have been ... if ... had ...",
+       "meaning_vi": "câu điều kiện loại 3: điều không có thật trong quá khứ",
+       "sentence": "The third group had been shown a false sky that revolved around the wrong star, and they set off in a direction that would have been correct if that star had marked the north."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-5-p2-q01",
+       "type": "HEADING",
+       "prompt": "Paragraph A",
+       "options": [
+        "Studying birds that never migrate",
+        "One phrase, two different skills",
+        "The advantage of having made the journey before",
+        "Why large birds prefer to travel by day",
+        "A theory passes a later test",
+        "A compass that needs a clock",
+        "Harm done by human technology",
+        "The search for the point that stays still",
+        "Flocks that follow a leader",
+        "Combining many kinds of information",
+        "Guided by a force that humans cannot feel"
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "that phrase covers two separate tasks",
+       "explain": {
+        "en": "Finding the way covers keeping a direction and knowing one's position.",
+        "vi": "\"Tìm đường\" gồm hai việc: giữ hướng và biết mình đang ở đâu."
+       }
+      },
+      {
+       "id": "updraft-5-p2-q02",
+       "type": "HEADING",
+       "prompt": "Paragraph B",
+       "options": [
+        "Studying birds that never migrate",
+        "One phrase, two different skills",
+        "The advantage of having made the journey before",
+        "Why large birds prefer to travel by day",
+        "A theory passes a later test",
+        "A compass that needs a clock",
+        "Harm done by human technology",
+        "The search for the point that stays still",
+        "Flocks that follow a leader",
+        "Combining many kinds of information",
+        "Guided by a force that humans cannot feel"
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "Birds that had made the trip in earlier years corrected for the change",
+       "explain": {
+        "en": "Only birds that had travelled before corrected for the change.",
+        "vi": "Chỉ những con từng đi trước đó mới điều chỉnh được."
+       }
+      },
+      {
+       "id": "updraft-5-p2-q03",
+       "type": "HEADING",
+       "prompt": "Paragraph C",
+       "options": [
+        "Studying birds that never migrate",
+        "One phrase, two different skills",
+        "The advantage of having made the journey before",
+        "Why large birds prefer to travel by day",
+        "A theory passes a later test",
+        "A compass that needs a clock",
+        "Harm done by human technology",
+        "The search for the point that stays still",
+        "Flocks that follow a leader",
+        "Combining many kinds of information",
+        "Guided by a force that humans cannot feel"
+       ],
+       "answers": [
+        "E"
+       ],
+       "evidence": "After more than sixty years, Perdeck's explanation had survived.",
+       "explain": {
+        "en": "The 2024 study tested Perdeck's explanation again and it survived.",
+        "vi": "Nghiên cứu năm 2024 kiểm tra lại và cách giải thích của Perdeck vẫn đứng vững."
+       }
+      },
+      {
+       "id": "updraft-5-p2-q04",
+       "type": "HEADING",
+       "prompt": "Paragraph D",
+       "options": [
+        "Studying birds that never migrate",
+        "One phrase, two different skills",
+        "The advantage of having made the journey before",
+        "Why large birds prefer to travel by day",
+        "A theory passes a later test",
+        "A compass that needs a clock",
+        "Harm done by human technology",
+        "The search for the point that stays still",
+        "Flocks that follow a leader",
+        "Combining many kinds of information",
+        "Guided by a force that humans cannot feel"
+       ],
+       "answers": [
+        "F"
+       ],
+       "evidence": "It can do so only if it has some sense of the hour.",
+       "explain": {
+        "en": "The sun moves, so a bird must know the time to use it.",
+        "vi": "Mặt trời di chuyển nên chim phải biết giờ mới dùng nó để định hướng được."
+       }
+      },
+      {
+       "id": "updraft-5-p2-q05",
+       "type": "HEADING",
+       "prompt": "Paragraph E",
+       "options": [
+        "Studying birds that never migrate",
+        "One phrase, two different skills",
+        "The advantage of having made the journey before",
+        "Why large birds prefer to travel by day",
+        "A theory passes a later test",
+        "A compass that needs a clock",
+        "Harm done by human technology",
+        "The search for the point that stays still",
+        "Flocks that follow a leader",
+        "Combining many kinds of information",
+        "Guided by a force that humans cannot feel"
+       ],
+       "answers": [
+        "H"
+       ],
+       "evidence": "They had learned which part of the sky does not move.",
+       "explain": {
+        "en": "The young birds learn which part of the sky does not move.",
+        "vi": "Chim non học xem phần nào của bầu trời đứng yên."
+       }
+      },
+      {
+       "id": "updraft-5-p2-q06",
+       "type": "HEADING",
+       "prompt": "Paragraph F",
+       "options": [
+        "Studying birds that never migrate",
+        "One phrase, two different skills",
+        "The advantage of having made the journey before",
+        "Why large birds prefer to travel by day",
+        "A theory passes a later test",
+        "A compass that needs a clock",
+        "Harm done by human technology",
+        "The search for the point that stays still",
+        "Flocks that follow a leader",
+        "Combining many kinds of information",
+        "Guided by a force that humans cannot feel"
+       ],
+       "answers": [
+        "K"
+       ],
+       "evidence": "robins could be turned round by changing the magnetic field about them",
+       "explain": {
+        "en": "The paragraph is about the magnetic field, which people do not sense.",
+        "vi": "Đoạn này nói về từ trường, thứ con người không cảm nhận được."
+       }
+      },
+      {
+       "id": "updraft-5-p2-q07",
+       "type": "HEADING",
+       "prompt": "Paragraph G",
+       "options": [
+        "Studying birds that never migrate",
+        "One phrase, two different skills",
+        "The advantage of having made the journey before",
+        "Why large birds prefer to travel by day",
+        "A theory passes a later test",
+        "A compass that needs a clock",
+        "Harm done by human technology",
+        "The search for the point that stays still",
+        "Flocks that follow a leader",
+        "Combining many kinds of information",
+        "Guided by a force that humans cannot feel"
+       ],
+       "answers": [
+        "G"
+       ],
+       "evidence": "What had confused them was weak electromagnetic noise",
+       "explain": {
+        "en": "Noise from electrical equipment confused the robins.",
+        "vi": "Nhiễu từ thiết bị điện đã làm chim mất phương hướng."
+       }
+      },
+      {
+       "id": "updraft-5-p2-q08",
+       "type": "HEADING",
+       "prompt": "Paragraph H",
+       "options": [
+        "Studying birds that never migrate",
+        "One phrase, two different skills",
+        "The advantage of having made the journey before",
+        "Why large birds prefer to travel by day",
+        "A theory passes a later test",
+        "A compass that needs a clock",
+        "Harm done by human technology",
+        "The search for the point that stays still",
+        "Flocks that follow a leader",
+        "Combining many kinds of information",
+        "Guided by a force that humans cannot feel"
+       ],
+       "answers": [
+        "J"
+       ],
+       "evidence": "birds do not depend on a single instrument but compare several",
+       "explain": {
+        "en": "Birds compare several sources of information.",
+        "vi": "Chim đối chiếu nhiều nguồn thông tin khác nhau."
+       }
+      },
+      {
+       "id": "updraft-5-p2-q09",
+       "type": "CHOICE",
+       "prompt": "What happened to the starlings on their first journey?",
+       "options": [
+        "They returned to the Netherlands.",
+        "They stayed in Switzerland for the winter.",
+        "They kept to a direction that no longer suited them.",
+        "They followed birds that had travelled before."
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "They flew on in the direction that would have been right from the Netherlands",
+       "explain": {
+        "en": "They flew on in the direction that would have been right from the Netherlands.",
+        "vi": "Chúng cứ bay theo hướng vốn chỉ đúng nếu xuất phát từ Hà Lan."
+       }
+      },
+      {
+       "id": "updraft-5-p2-q10",
+       "type": "CHOICE",
+       "prompt": "What objection was raised to Perdeck's conclusion?",
+       "options": [
+        "The young birds could have copied others.",
+        "Too few birds had been caught.",
+        "The flight had damaged the birds' senses.",
+        "The records of his work were incomplete."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "the released birds might simply have joined local flocks",
+       "explain": {
+        "en": "Critics said the birds might have joined local flocks.",
+        "vi": "Người phản biện cho rằng lũ chim có thể chỉ nhập vào các đàn địa phương."
+       }
+      },
+      {
+       "id": "updraft-5-p2-q11",
+       "type": "CHOICE",
+       "prompt": "What did Emlen's third group of buntings show?",
+       "options": [
+        "Young birds are born knowing the stars.",
+        "Birds can travel without seeing the sky.",
+        "Birds ignore a sky that is not real.",
+        "Birds rely on the way the sky turns."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "The third group had been shown a false sky that revolved around the wrong star",
+       "explain": {
+        "en": "They took the star around which the false sky turned as north.",
+        "vi": "Chúng coi ngôi sao mà bầu trời giả quay quanh là hướng bắc."
+       }
+      },
+      {
+       "id": "updraft-5-p2-q12",
+       "type": "CHOICE",
+       "prompt": "How does a robin's magnetic sense differ from a compass?",
+       "options": [
+        "It works only in complete darkness.",
+        "It does not tell north from south.",
+        "It is more accurate than any instrument.",
+        "It stops working when the bird is caged."
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "they respond to the angle at which the field meets the ground and not to the difference between north and south",
+       "explain": {
+        "en": "The birds respond to the angle of the field, not to north and south.",
+        "vi": "Chim phản ứng với góc nghiêng của từ trường chứ không phân biệt bắc và nam."
+       }
+      },
+      {
+       "id": "updraft-5-p2-q13",
+       "type": "CHOICE",
+       "prompt": "What solved the problem at Oldenburg?",
+       "options": [
+        "Moving the tests to another town",
+        "Using birds that had been raised by hand",
+        "Screening the huts with metal",
+        "Switching off the lights on the campus"
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "The researchers covered the walls with aluminium",
+       "explain": {
+        "en": "The walls were covered with aluminium.",
+        "vi": "Họ bọc các bức tường bằng nhôm."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a-vaccine-that-can-travel",
+     "title": "A Vaccine That Can Travel",
+     "source": "science",
+     "paragraphs": [
+      "On 30 November 1803 a ship left the Spanish port of Corunna with twenty-two boys on board, most of them orphans and none older than ten. They were not passengers so much as containers. The king of Spain wished to send the new vaccine against smallpox to his colonies in America, but the material kept its strength for only a short time outside a living body. The doctor in charge, Francisco Balmis, therefore vaccinated the children in turn during the voyage, two at a time. When blisters formed on their arms, fluid from these was passed to the next pair, and in this way the vaccine reached the other side of the ocean alive. The expedition is still admired for its results. It also states, more sharply than any textbook, a problem that medicine has never quite escaped: it is of little use to possess a vaccine that cannot travel.",
+      "For smallpox the answer was found by a London scientist, Leslie Collier, about a century and a half later. By freezing the vaccine and then removing the water, he obtained a powder that survived for long periods in tropical heat. This was what made it sensible to think of wiping out the disease everywhere. The campaign had many other needs, among them money, patience and good maps, but a health worker could now walk for days with the vaccine in a bag. The last person to catch smallpox naturally fell ill in Somalia in October 1977.",
+      "Success brought ambition. In 1974 the World Health Organization had already launched a programme to protect the world's children against several more diseases, including measles, polio and tetanus. Most of these vaccines could not be turned into a powder that tolerated heat. They had to be held between two and eight degrees Celsius from the factory to the moment of injection, and that journey led through airports, regional stores, district clinics and, finally, villages without electricity. The term \"cold chain\" was well chosen. A chain is as good as its worst link, and here a broken link leaves no trace, for a vaccine that has been spoiled by warmth looks exactly like one that has not.",
+      "One of the first people to examine the chain in detail was John Lloyd, who reported in 1977 on a trial in Ghana. What he described was less a shortage of science than a shortage of dependable refrigerators. In the districts the electricity came and went or did not exist, and refrigerators that burned kerosene were known for their poor performance. His proposals were modest. Store a permanent reserve of ice in the cabinet, so that a power cut does not matter for some hours. Pack boxes with enough ice to stay cold for a week if nobody opens them. The principle behind both was that equipment should be designed for the day on which things go wrong.",
+      "Cold, however, can be overdone. Several common vaccines contain aluminium salts, which strengthen their effect, and if these vaccines freeze, the salts separate out and the protection is lost for good. For decades the training of staff had dwelt on the danger of heat, and in their anxiety to avoid it many surrounded their vials with too much ice. In 2007 a review of studies from around the world found freezing at every stage of the chain. Between 14 and 35 per cent of the refrigerators and shipments examined had exposed vaccine to temperatures below zero. The damage was the more serious because hardly anybody had been looking for it.",
+      "What was missing was a witness, something that would travel with the vaccine and report on how it had been treated. The solution came into use in 1996 and is about the size of a fingernail. It is a label with a circle on it, and inside the circle is a pale square that slowly darkens in the warmth, and faster the hotter it is. As long as the square is lighter than the ring around it, the vaccine may be given. Once the two match, the vial must be thrown away. Such a label cannot reveal freezing, but it did something that no refrigerator could. It moved the decision from the laboratory to the nurse, who no longer had to choose between destroying good vaccine out of caution and giving bad vaccine out of hope.",
+      "Machines have improved too. Early solar refrigerators depended on batteries, which needed constant care and wore out within a few years. Many newer ones have no battery for cooling at all. When the sun shines they make ice, and at night the ice keeps the cabinet cold, so that Lloyd's reserve has in effect been combined with a free supply of power. Yet the demands grow as well. Some of the vaccines against Covid-19 at first had to be kept at about minus seventy degrees, a requirement that even hospitals in rich countries found hard to meet, and one that was plainly not written with a village clinic in mind.",
+      "It would be easy to tell this story as a victory of engineering, and in part it is. But the inventions that changed most were seldom those that produced more cold. Collier's powder removed the need for it. The label admitted that the chain would sometimes fail, and made the failure visible. There is a lesson here for whoever designs the next vaccine. The conditions in which it can be stored are usually treated as a detail to be settled at the end, when the science is complete. For the child at the far end of the road they may decide whether there is a vaccine at all."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "orphan",
+       "meaning_vi": "trẻ mồ côi",
+       "sentence": "On 30 November 1803 a ship left the Spanish port of Corunna with twenty-two boys on board, most of them orphans and none older than ten."
+      },
+      {
+       "kind": "WORD",
+       "text": "container",
+       "meaning_vi": "vật chứa",
+       "sentence": "They were not passengers so much as containers."
+      },
+      {
+       "kind": "WORD",
+       "text": "colony",
+       "meaning_vi": "thuộc địa",
+       "sentence": "The king of Spain wished to send the new vaccine against smallpox to his colonies in America, but the material kept its strength for only a short time outside a living body."
+      },
+      {
+       "kind": "WORD",
+       "text": "possess",
+       "meaning_vi": "sở hữu, có",
+       "sentence": "It also states, more sharply than any textbook, a problem that medicine has never quite escaped: it is of little use to possess a vaccine that cannot travel."
+      },
+      {
+       "kind": "WORD",
+       "text": "sensible",
+       "meaning_vi": "hợp lý",
+       "sentence": "This was what made it sensible to think of wiping out the disease everywhere."
+      },
+      {
+       "kind": "WORD",
+       "text": "ambition",
+       "meaning_vi": "tham vọng",
+       "sentence": "Success brought ambition."
+      },
+      {
+       "kind": "WORD",
+       "text": "tolerate",
+       "meaning_vi": "chịu được",
+       "sentence": "Most of these vaccines could not be turned into a powder that tolerated heat."
+      },
+      {
+       "kind": "WORD",
+       "text": "dependable",
+       "meaning_vi": "đáng tin cậy",
+       "sentence": "What he described was less a shortage of science than a shortage of dependable refrigerators."
+      },
+      {
+       "kind": "WORD",
+       "text": "modest",
+       "meaning_vi": "khiêm tốn",
+       "sentence": "His proposals were modest."
+      },
+      {
+       "kind": "WORD",
+       "text": "anxiety",
+       "meaning_vi": "sự lo lắng",
+       "sentence": "For decades the training of staff had dwelt on the danger of heat, and in their anxiety to avoid it many surrounded their vials with too much ice."
+      },
+      {
+       "kind": "WORD",
+       "text": "caution",
+       "meaning_vi": "sự thận trọng",
+       "sentence": "It moved the decision from the laboratory to the nurse, who no longer had to choose between destroying good vaccine out of caution and giving bad vaccine out of hope."
+      },
+      {
+       "kind": "WORD",
+       "text": "requirement",
+       "meaning_vi": "yêu cầu",
+       "sentence": "Some of the vaccines against Covid-19 at first had to be kept at about minus seventy degrees, a requirement that even hospitals in rich countries found hard to meet, and one that was plainly not written with a village clinic in mind."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "in charge",
+       "meaning_vi": "phụ trách",
+       "sentence": "The doctor in charge, Francisco Balmis, therefore vaccinated the children in turn during the voyage, two at a time."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "wipe out",
+       "meaning_vi": "xóa sổ, tiêu diệt",
+       "sentence": "This was what made it sensible to think of wiping out the disease everywhere."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "leave no trace",
+       "meaning_vi": "không để lại dấu vết",
+       "sentence": "A chain is as good as its worst link, and here a broken link leaves no trace, for a vaccine that has been spoiled by warmth looks exactly like one that has not."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "for good",
+       "meaning_vi": "vĩnh viễn",
+       "sentence": "Several common vaccines contain aluminium salts, which strengthen their effect, and if these vaccines freeze, the salts separate out and the protection is lost for good."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "dwell on",
+       "meaning_vi": "nhấn mạnh, nói mãi về",
+       "sentence": "For decades the training of staff had dwelt on the danger of heat, and in their anxiety to avoid it many surrounded their vials with too much ice."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "wear out",
+       "meaning_vi": "mòn, hỏng dần",
+       "sentence": "Early solar refrigerators depended on batteries, which needed constant care and wore out within a few years."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "not ... so much as ...",
+       "meaning_vi": "không hẳn là ... mà đúng hơn là ...",
+       "sentence": "They were not passengers so much as containers."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "less ... than ...",
+       "meaning_vi": "là ... thì ít mà ... thì nhiều",
+       "sentence": "What he described was less a shortage of science than a shortage of dependable refrigerators."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "the more + tính từ + because",
+       "meaning_vi": "càng ... hơn vì ...",
+       "sentence": "The damage was the more serious because hardly anybody had been looking for it."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-5-p3-q01",
+       "type": "TFNG",
+       "prompt": "The boys on the Spanish ship were all vaccinated before it left port.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "vaccinated the children in turn during the voyage",
+       "explain": {
+        "en": "They were vaccinated in turn, two at a time, during the voyage.",
+        "vi": "Các em được chủng lần lượt, mỗi lần hai em, trong suốt chuyến đi."
+       }
+      },
+      {
+       "id": "updraft-5-p3-q02",
+       "type": "TFNG",
+       "prompt": "Collier's vaccine had to be protected from high temperatures.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "he obtained a powder that survived for long periods in tropical heat",
+       "explain": {
+        "en": "The powder survived for long periods in tropical heat.",
+        "vi": "Loại bột này chịu được cái nóng nhiệt đới trong thời gian dài."
+       }
+      },
+      {
+       "id": "updraft-5-p3-q03",
+       "type": "TFNG",
+       "prompt": "Nobody can recognise a vaccine damaged by heat from its appearance.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "a vaccine that has been spoiled by warmth looks exactly like one that has not",
+       "explain": {
+        "en": "A spoiled vaccine looks exactly like a good one.",
+        "vi": "Vắc-xin hỏng vì nóng trông y hệt vắc-xin còn tốt."
+       }
+      },
+      {
+       "id": "updraft-5-p3-q04",
+       "type": "TFNG",
+       "prompt": "Lloyd's proposals were first put into practice in Ghana.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "He reported on a trial in Ghana, but the passage does not say where his proposals were first used.",
+        "vi": "Ông viết báo cáo về đợt thử nghiệm ở Ghana, nhưng bài không nói đề xuất được áp dụng ở đâu trước."
+       }
+      },
+      {
+       "id": "updraft-5-p3-q05",
+       "type": "TFNG",
+       "prompt": "According to the 2007 review, freezing occurred in all parts of the cold chain.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "found freezing at every stage of the chain",
+       "explain": {
+        "en": "The review found freezing at every stage.",
+        "vi": "Bài tổng quan phát hiện tình trạng đóng băng ở mọi khâu."
+       }
+      },
+      {
+       "id": "updraft-5-p3-q06",
+       "type": "TFNG",
+       "prompt": "The first labels were more expensive than the vaccines they protected.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The passage describes the size and use of the label, not its price.",
+        "vi": "Bài tả kích thước và cách dùng nhãn, không nói đến giá."
+       }
+      },
+      {
+       "id": "updraft-5-p3-q07",
+       "type": "CHOICE",
+       "prompt": "Why does the writer begin with the voyage of 1803?",
+       "options": [
+        "To criticise the treatment of orphans in Spain",
+        "To show that smallpox was once common in America",
+        "To praise a doctor whose work has been forgotten",
+        "To introduce a difficulty that still exists today"
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "a problem that medicine has never quite escaped",
+       "explain": {
+        "en": "The voyage states a problem that medicine has never quite escaped.",
+        "vi": "Chuyến đi nêu lên một vấn đề mà y học đến nay vẫn chưa thoát khỏi hẳn."
+       }
+      },
+      {
+       "id": "updraft-5-p3-q08",
+       "type": "CHOICE",
+       "prompt": "What idea lay behind Lloyd's proposals?",
+       "options": [
+        "Equipment should cope with failure.",
+        "Clinics should have their own power stations.",
+        "Vaccines should be delivered once a week.",
+        "Scientists should visit the villages."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "equipment should be designed for the day on which things go wrong",
+       "explain": {
+        "en": "Equipment should be designed for the day on which things go wrong.",
+        "vi": "Thiết bị phải được thiết kế cho cái ngày mọi thứ trục trặc."
+       }
+      },
+      {
+       "id": "updraft-5-p3-q09",
+       "type": "CHOICE",
+       "prompt": "Why did staff allow vaccines to freeze?",
+       "options": [
+        "Their thermometers were not accurate.",
+        "They wanted to make the vaccines stronger.",
+        "They had been taught to worry about heat.",
+        "They had no time to unpack the ice."
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "the training of staff had dwelt on the danger of heat",
+       "explain": {
+        "en": "Their training had stressed the danger of heat, so they used too much ice.",
+        "vi": "Họ được dạy phải đề phòng cái nóng nên cho quá nhiều đá."
+       }
+      },
+      {
+       "id": "updraft-5-p3-q10",
+       "type": "CHOICE",
+       "prompt": "What does the writer suggest in the final paragraph?",
+       "options": [
+        "Engineers deserve more credit than doctors.",
+        "Storage should be planned from the start.",
+        "Refrigerators will soon be unnecessary in most countries.",
+        "Vaccines should be sent to villages before cities."
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "usually treated as a detail to be settled at the end",
+       "explain": {
+        "en": "The writer regrets that storage is treated as a detail to be settled at the end.",
+        "vi": "Tác giả tiếc rằng điều kiện bảo quản thường bị coi là chi tiết để đến cuối mới tính."
+       }
+      },
+      {
+       "id": "updraft-5-p3-q11",
+       "type": "COMPLETION",
+       "prompt": "Lloyd found that refrigerators running on ____ often worked badly.",
+       "options": [],
+       "answers": [
+        "kerosene"
+       ],
+       "evidence": "refrigerators that burned kerosene were known for their poor performance",
+       "explain": {
+        "en": "Refrigerators that burned kerosene performed poorly.",
+        "vi": "Tủ lạnh chạy bằng dầu hỏa (kerosene) hoạt động kém."
+       }
+      },
+      {
+       "id": "updraft-5-p3-q12",
+       "type": "COMPLETION",
+       "prompt": "Vaccines that contain ____ lose their effect if they are frozen.",
+       "options": [],
+       "answers": [
+        "aluminium salts",
+        "aluminium"
+       ],
+       "evidence": "Several common vaccines contain aluminium salts",
+       "explain": {
+        "en": "If they freeze, the aluminium salts separate out.",
+        "vi": "Khi đóng băng, muối nhôm tách ra và vắc-xin mất tác dụng."
+       }
+      },
+      {
+       "id": "updraft-5-p3-q13",
+       "type": "COMPLETION",
+       "prompt": "A vaccine can be used while the ____ on its label is paler than the ring.",
+       "options": [],
+       "answers": [
+        "square"
+       ],
+       "evidence": "As long as the square is lighter than the ring around it, the vaccine may be given.",
+       "explain": {
+        "en": "The square must be lighter than the ring.",
+        "vi": "Ô vuông phải nhạt màu hơn vòng tròn bao quanh."
+       }
+      },
+      {
+       "id": "updraft-5-p3-q14",
+       "type": "COMPLETION",
+       "prompt": "Many recent solar refrigerators store cold in the form of ____ instead of using a battery.",
+       "options": [],
+       "answers": [
+        "ice"
+       ],
+       "evidence": "at night the ice keeps the cabinet cold",
+       "explain": {
+        "en": "They make ice by day, and the ice keeps the cabinet cold at night.",
+        "vi": "Ban ngày tủ làm đá, ban đêm đá giữ lạnh cho tủ."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "updraft-6",
+   "revision": 1,
+   "title": "Reading test 6",
+   "passages": [
+    {
+     "id": "return-of-the-tram",
+     "title": "The Return of the Tram",
+     "source": "cities",
+     "paragraphs": [
+      "On the first of May 1960 the last tram in Strasbourg made its final journey, and buses took over. Nantes, at the other end of France, had closed its lines two years earlier, and Paris had done so before the war. Only a handful of places, among them Lille and Saint-Étienne, kept part of what they had. In most of the country the tram was now something that grandparents talked about, like coal fires and steam trains.",
+      "The reasons had seemed convincing. Rails were expensive to maintain, and a line could not be moved when people did. A bus could go wherever there was a road. Above all, governments had been spending on roads since the 1930s, and the private car was regarded as the future. What few people foresaw was the effect of success. As cars multiplied, the buses that were supposed to be so flexible stood in the same queues as everybody else, as if they were nothing more than large cars.",
+      "In 1975, with oil suddenly expensive, a French minister invited a number of large cities to consider some form of electric transport running along a fixed route. Nantes was not on his list. It went ahead all the same, and in January 1985 opened what is generally regarded as the first modern tramway in the country. Grenoble, which had been invited, followed two years later with vehicles whose low floors allowed wheelchairs and prams to roll straight in from the platform. Neither city was imitating the past. The new trams were long and quiet, and for much of the way they had a track to themselves, out of reach of the traffic.",
+      "Strasbourg took longer to make up its mind. During the local elections of 1989 one side wanted a small automatic metro, while the other wanted trams, and pointed out that these would cost far less for every kilometre. The second side won. The new mayor, Catherine Trautmann, made it her aim both to improve public transport and to reduce the number of cars. Price was only half of the argument. A metro would have hidden public transport underground and left the streets to the car, whereas a tramway obliged the city to decide what its streets were for. From 1992 cars were kept out of more and more of the city centre, and the first line opened in November 1994.",
+      "Steel wheels on steel rails roll with very little resistance, so a tram can carry a heavy load for a modest amount of energy, and one long vehicle does the work of several buses. Yet engineers and planners give different accounts of why the tram succeeded. For planners the great merit of rails is the very thing that once condemned them. Since a line cannot easily be moved, families and businesses dare to settle beside it. In Lyon, people use their cars less in the areas served by trams. Today 28 French cities have modern networks.",
+      "Not every project has gone well. Edinburgh's new trams carried their first passengers only in 2014, years late and far over budget, after a long series of delays and disputes. In Caen and Nancy, vehicles that were guided by a rail but ran on rubber tyres proved so troublesome that both cities gave them up, Caen in favour of ordinary trams and Nancy in favour of trolleybuses. Other towns have asked whether tracks are needed at all. A bus with its own lane, wide doors and priority at traffic lights offers many of the same advantages at a lower price, and several French towns have chosen exactly that.",
+      "The most instructive case may be a city that had nothing to bring back. Melbourne kept its trams through the years when others were scrapping theirs, partly because its streets were wide enough for everyone, and partly because the unions resisted. There was also a less heroic reason. The tracks were set in concrete, and the head of the tramways argued successfully that it would cost too much to rip them out. With some 250 kilometres of route, Melbourne now has the largest tram network in the world. Its good fortune suggests a certain modesty. Cities are shaped by great plans, but also by things that happened to be too much trouble to remove."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "convincing",
+       "meaning_vi": "có sức thuyết phục",
+       "sentence": "The reasons had seemed convincing."
+      },
+      {
+       "kind": "WORD",
+       "text": "foresee",
+       "meaning_vi": "thấy trước, lường trước",
+       "sentence": "What few people foresaw was the effect of success."
+      },
+      {
+       "kind": "WORD",
+       "text": "flexible",
+       "meaning_vi": "linh hoạt",
+       "sentence": "As cars multiplied, the buses that were supposed to be so flexible stood in the same queues as everybody else, as if they were nothing more than large cars."
+      },
+      {
+       "kind": "WORD",
+       "text": "imitate",
+       "meaning_vi": "bắt chước",
+       "sentence": "Neither city was imitating the past."
+      },
+      {
+       "kind": "WORD",
+       "text": "oblige",
+       "meaning_vi": "buộc, bắt phải",
+       "sentence": "A metro would have hidden public transport underground and left the streets to the car, whereas a tramway obliged the city to decide what its streets were for."
+      },
+      {
+       "kind": "WORD",
+       "text": "resistance",
+       "meaning_vi": "lực cản, sự cản trở",
+       "sentence": "Steel wheels on steel rails roll with very little resistance, so a tram can carry a heavy load for a modest amount of energy, and one long vehicle does the work of several buses."
+      },
+      {
+       "kind": "WORD",
+       "text": "merit",
+       "meaning_vi": "ưu điểm, giá trị",
+       "sentence": "For planners the great merit of rails is the very thing that once condemned them."
+      },
+      {
+       "kind": "WORD",
+       "text": "condemn",
+       "meaning_vi": "kết tội, khiến phải bị loại bỏ",
+       "sentence": "For planners the great merit of rails is the very thing that once condemned them."
+      },
+      {
+       "kind": "WORD",
+       "text": "troublesome",
+       "meaning_vi": "gây rắc rối",
+       "sentence": "In Caen and Nancy, vehicles that were guided by a rail but ran on rubber tyres proved so troublesome that both cities gave them up, Caen in favour of ordinary trams and Nancy in favour of trolleybuses."
+      },
+      {
+       "kind": "WORD",
+       "text": "priority",
+       "meaning_vi": "quyền ưu tiên",
+       "sentence": "A bus with its own lane, wide doors and priority at traffic lights offers many of the same advantages at a lower price, and several French towns have chosen exactly that."
+      },
+      {
+       "kind": "WORD",
+       "text": "instructive",
+       "meaning_vi": "bổ ích, đem lại bài học",
+       "sentence": "The most instructive case may be a city that had nothing to bring back."
+      },
+      {
+       "kind": "WORD",
+       "text": "scrap",
+       "meaning_vi": "loại bỏ, bán sắt vụn",
+       "sentence": "Melbourne kept its trams through the years when others were scrapping theirs, partly because its streets were wide enough for everyone, and partly because the unions resisted."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "take over",
+       "meaning_vi": "thay thế, tiếp quản",
+       "sentence": "On the first of May 1960 the last tram in Strasbourg made its final journey, and buses took over."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "a handful of",
+       "meaning_vi": "một số ít",
+       "sentence": "Only a handful of places, among them Lille and Saint-Étienne, kept part of what they had."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "make up one's mind",
+       "meaning_vi": "quyết định",
+       "sentence": "Strasbourg took longer to make up its mind."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "go ahead",
+       "meaning_vi": "cứ tiến hành",
+       "sentence": "It went ahead all the same, and in January 1985 opened what is generally regarded as the first modern tramway in the country."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "give up",
+       "meaning_vi": "từ bỏ",
+       "sentence": "In Caen and Nancy, vehicles that were guided by a rail but ran on rubber tyres proved so troublesome that both cities gave them up, Caen in favour of ordinary trams and Nancy in favour of trolleybuses."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "rip out",
+       "meaning_vi": "dỡ bỏ, giật ra",
+       "sentence": "The tracks were set in concrete, and the head of the tramways argued successfully that it would cost too much to rip them out."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "as if they were ...",
+       "meaning_vi": "as if + quá khứ: như thể là ... (không có thật)",
+       "sentence": "As cars multiplied, the buses that were supposed to be so flexible stood in the same queues as everybody else, as if they were nothing more than large cars."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "so + adj + that ...",
+       "meaning_vi": "quá ... đến nỗi ...",
+       "sentence": "In Caen and Nancy, vehicles that were guided by a rail but ran on rubber tyres proved so troublesome that both cities gave them up, Caen in favour of ordinary trams and Nancy in favour of trolleybuses."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "may be a city that had ...",
+       "meaning_vi": "may diễn đạt ý thận trọng: có lẽ là ...",
+       "sentence": "The most instructive case may be a city that had nothing to bring back."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-6-p1-q01",
+       "type": "TFNG",
+       "prompt": "The buses that replaced trams in Strasbourg were cheaper for passengers.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The passage says buses took over, but nothing about fares.",
+        "vi": "Bài nói xe buýt thay thế tàu điện, nhưng không nói gì về giá vé."
+       }
+      },
+      {
+       "id": "updraft-6-p1-q02",
+       "type": "TFNG",
+       "prompt": "By 1960 there were no trams left anywhere in France.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "Only a handful of places, among them Lille and Saint-Étienne, kept part of what they had.",
+       "explain": {
+        "en": "Lille and Saint-Étienne were among the places that kept some lines.",
+        "vi": "Lille và Saint-Étienne nằm trong số ít nơi còn giữ lại một phần."
+       }
+      },
+      {
+       "id": "updraft-6-p1-q03",
+       "type": "TFNG",
+       "prompt": "Nantes built its new line at the invitation of a minister.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "Nantes was not on his list.",
+       "explain": {
+        "en": "Nantes was not among the cities invited.",
+        "vi": "Nantes không nằm trong danh sách được mời."
+       }
+      },
+      {
+       "id": "updraft-6-p1-q04",
+       "type": "TFNG",
+       "prompt": "People in wheelchairs could board the trams in Grenoble without steps.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "low floors allowed wheelchairs and prams to roll straight in from the platform",
+       "explain": {
+        "en": "Low floors allowed wheelchairs to roll straight in.",
+        "vi": "Sàn thấp cho phép xe lăn đi thẳng vào."
+       }
+      },
+      {
+       "id": "updraft-6-p1-q05",
+       "type": "TFNG",
+       "prompt": "Driving has become less common in parts of Lyon that have trams.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "people use their cars less in the areas served by trams",
+       "explain": {
+        "en": "People there use their cars less.",
+        "vi": "Người dân ở những khu đó dùng ô tô ít hơn trước."
+       }
+      },
+      {
+       "id": "updraft-6-p1-q06",
+       "type": "CHOICE",
+       "prompt": "According to the writer, how did a tramway differ from a metro in Strasbourg?",
+       "options": [
+        "It was supported by both sides in the election.",
+        "It could be built without closing any roads.",
+        "It forced people to think about the use of streets.",
+        "It could carry a larger number of passengers each day."
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "a tramway obliged the city to decide what its streets were for",
+       "explain": {
+        "en": "A tramway obliged the city to decide what its streets were for.",
+        "vi": "Tàu điện buộc thành phố phải quyết định đường phố dùng để làm gì."
+       }
+      },
+      {
+       "id": "updraft-6-p1-q07",
+       "type": "CHOICE",
+       "prompt": "Why do planners value rails?",
+       "options": [
+        "They use less energy than roads.",
+        "They show that a route will last.",
+        "They are cheaper to repair than they used to be.",
+        "They can be moved when a district changes."
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "Since a line cannot easily be moved, families and businesses dare to settle beside it.",
+       "explain": {
+        "en": "A line cannot easily be moved, so people trust it.",
+        "vi": "Tuyến đường ray khó dời đi nên người dân và doanh nghiệp yên tâm định cư."
+       }
+      },
+      {
+       "id": "updraft-6-p1-q08",
+       "type": "CHOICE",
+       "prompt": "What point does the writer make with the example of Melbourne?",
+       "options": [
+        "Trams need wide streets in order to succeed.",
+        "Unions should have more influence on transport.",
+        "Large networks are built by people with great plans.",
+        "Cities may benefit from what they failed to do."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "things that happened to be too much trouble to remove",
+       "explain": {
+        "en": "Melbourne has its network partly because removing it was too much trouble.",
+        "vi": "Melbourne còn mạng lưới tàu điện một phần vì tháo dỡ quá phiền phức."
+       }
+      },
+      {
+       "id": "updraft-6-p1-q09",
+       "type": "COMPLETION",
+       "prompt": "Besides wheelchairs, ____ could easily be taken onto the new trams in Grenoble.",
+       "options": [],
+       "answers": [
+        "prams"
+       ],
+       "evidence": "low floors allowed wheelchairs and prams to roll straight in from the platform",
+       "explain": {
+        "en": "Prams and wheelchairs could roll straight in.",
+        "vi": "Xe đẩy trẻ em (prams) và xe lăn đều đi thẳng vào tàu được."
+       }
+      },
+      {
+       "id": "updraft-6-p1-q10",
+       "type": "COMPLETION",
+       "prompt": "From 1992 it became harder to drive through the ____ of Strasbourg.",
+       "options": [],
+       "answers": [
+        "city centre",
+        "centre"
+       ],
+       "evidence": "From 1992 cars were kept out of more and more of the city centre",
+       "explain": {
+        "en": "Cars were kept out of more and more of the city centre.",
+        "vi": "Ô tô bị cấm ở ngày càng nhiều nơi trong trung tâm thành phố."
+       }
+      },
+      {
+       "id": "updraft-6-p1-q11",
+       "type": "COMPLETION",
+       "prompt": "Caen and Nancy had difficulties with vehicles that used ____.",
+       "options": [],
+       "answers": [
+        "rubber tyres",
+        "tyres"
+       ],
+       "evidence": "vehicles that were guided by a rail but ran on rubber tyres proved so troublesome",
+       "explain": {
+        "en": "The vehicles ran on rubber tyres and were troublesome.",
+        "vi": "Loại xe chạy bằng bánh cao su này gặp quá nhiều trục trặc."
+       }
+      },
+      {
+       "id": "updraft-6-p1-q12",
+       "type": "COMPLETION",
+       "prompt": "Some French towns have chosen buses that have a separate ____ on the road.",
+       "options": [],
+       "answers": [
+        "lane"
+       ],
+       "evidence": "A bus with its own lane, wide doors and priority at traffic lights",
+       "explain": {
+        "en": "The bus has its own lane.",
+        "vi": "Xe buýt có làn đường riêng."
+       }
+      },
+      {
+       "id": "updraft-6-p1-q13",
+       "type": "COMPLETION",
+       "prompt": "In Melbourne, removing tracks that lay in ____ was considered too expensive.",
+       "options": [],
+       "answers": [
+        "concrete"
+       ],
+       "evidence": "The tracks were set in concrete",
+       "explain": {
+        "en": "The tracks were set in concrete.",
+        "vi": "Đường ray được đặt trong bê tông."
+       }
+      }
+     ]
+    },
+    {
+     "id": "two-wheels",
+     "title": "Two Wheels",
+     "source": "technology",
+     "paragraphs": [
+      "In 1817 a German nobleman, Karl von Drais, showed the public in Mannheim a wooden machine with two wheels, one behind the other, and a saddle between them. It had no pedals. The rider sat astride it and pushed against the ground with his feet, left and right in turn, as if running while seated. What Drais had really discovered was not a vehicle but a fact that nobody had expected, namely that a person could stay upright on two wheels by steering.",
+      "For a short while the running machine was all the rage. It reached Paris and London, where it was called the hobby-horse or dandy horse after the elegant young men who paraded on it in the parks. It was a toy for people with money and time, and it was of little use on a rough road or a hill. Riders took to the footpaths instead, to the annoyance of walkers, and several cities banned it. Within a few years it had gone out of fashion, and for the next four decades little was heard of two-wheeled travel.",
+      "Or so it is usually said. In Scotland there is a tradition that a blacksmith, Kirkpatrick Macmillan, built a machine driven by foot levers in about 1839. The evidence is thin. A Glasgow newspaper reported that a gentleman riding a vehicle \"of ingenious design\" had knocked over a little girl and been fined five shillings, but it did not give his name, and the case for Macmillan was put forward by a relative half a century afterwards. Historians still disagree about how much of it to believe.",
+      "What is certain is that in the 1860s mechanics in Paris fixed pedals to the front wheel. The new velocipede sold in large numbers, and indoor rinks were opened where people could learn to ride it. Its frame was stiff, its wheels were bound with iron, and the streets were paved with stones. The English name for it, boneshaker, needs no explanation.",
+      "With pedals fixed directly to the wheel, one turn of the feet gave one turn of the wheel. The only way to go faster was therefore to make the wheel bigger, and in the 1870s it grew until its size was limited by nothing but the length of the rider's leg. The high bicycle was light and quick. But the rider sat almost directly above the front axle, and if the wheel struck a stone he went over the handlebars head first. This happened so often that there was a phrase for it: taking a header.",
+      "The cure was a chain. If the pedals were placed between the wheels and connected to the rear one by a chain running over two toothed rings of different sizes, a small wheel could be made to turn several times for each turn of the feet. Speed no longer depended on height. Several inventors worked on the idea, and the Rover, which John Kemp Starley produced in Coventry in 1885, brought the parts together so well that it still looks familiar. It was sold as the safety bicycle, and the older type was soon a curiosity.",
+      "Small wheels had one defect, which was that they shook the rider more than large ones. In 1888 John Boyd Dunlop, a Scottish animal doctor working in Belfast, came up with a rubber tyre filled with air. He had made it for his son's tricycle, and nothing suggested that it would interest serious riders. That changed in 1889, when a man named Willie Hume used the new tyres to win race after race, first in Ireland and then in England. Air, it turned out, was not only comfortable. It was fast.",
+      "The results went well beyond sport. A bicycle did not have to be fed or stabled, and it allowed people of ordinary means to live, work and look for friends further from home. Cyclists were among the first to demand smooth roads, from which motorists later profited. Women took to the safety bicycle in great numbers, and long heavy skirts gave way to clothes in which it was possible to move. In 1896 the American campaigner Susan B. Anthony, then in her seventies, declared that cycling had done more to free women than anything else in the world. She may have exaggerated, but she had been fighting for that freedom for nearly half a century and was in a position to judge."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "nobleman",
+       "meaning_vi": "nhà quý tộc",
+       "sentence": "In 1817 a German nobleman, Karl von Drais, showed the public in Mannheim a wooden machine with two wheels, one behind the other, and a saddle between them."
+      },
+      {
+       "kind": "WORD",
+       "text": "saddle",
+       "meaning_vi": "yên xe",
+       "sentence": "In 1817 a German nobleman, Karl von Drais, showed the public in Mannheim a wooden machine with two wheels, one behind the other, and a saddle between them."
+      },
+      {
+       "kind": "WORD",
+       "text": "upright",
+       "meaning_vi": "thẳng đứng",
+       "sentence": "What Drais had really discovered was not a vehicle but a fact that nobody had expected, namely that a person could stay upright on two wheels by steering."
+      },
+      {
+       "kind": "WORD",
+       "text": "elegant",
+       "meaning_vi": "thanh lịch, sang trọng",
+       "sentence": "It reached Paris and London, where it was called the hobby-horse or dandy horse after the elegant young men who paraded on it in the parks."
+      },
+      {
+       "kind": "WORD",
+       "text": "blacksmith",
+       "meaning_vi": "thợ rèn",
+       "sentence": "In Scotland there is a tradition that a blacksmith, Kirkpatrick Macmillan, built a machine driven by foot levers in about 1839."
+      },
+      {
+       "kind": "WORD",
+       "text": "evidence",
+       "meaning_vi": "bằng chứng",
+       "sentence": "The evidence is thin."
+      },
+      {
+       "kind": "WORD",
+       "text": "stiff",
+       "meaning_vi": "cứng, không đàn hồi",
+       "sentence": "Its frame was stiff, its wheels were bound with iron, and the streets were paved with stones."
+      },
+      {
+       "kind": "WORD",
+       "text": "axle",
+       "meaning_vi": "trục bánh xe",
+       "sentence": "But the rider sat almost directly above the front axle, and if the wheel struck a stone he went over the handlebars head first."
+      },
+      {
+       "kind": "WORD",
+       "text": "curiosity",
+       "meaning_vi": "vật lạ, đồ hiếm",
+       "sentence": "It was sold as the safety bicycle, and the older type was soon a curiosity."
+      },
+      {
+       "kind": "WORD",
+       "text": "defect",
+       "meaning_vi": "khiếm khuyết",
+       "sentence": "Small wheels had one defect, which was that they shook the rider more than large ones."
+      },
+      {
+       "kind": "WORD",
+       "text": "familiar",
+       "meaning_vi": "quen thuộc",
+       "sentence": "Several inventors worked on the idea, and the Rover, which John Kemp Starley produced in Coventry in 1885, brought the parts together so well that it still looks familiar."
+      },
+      {
+       "kind": "WORD",
+       "text": "exaggerate",
+       "meaning_vi": "phóng đại, nói quá",
+       "sentence": "She may have exaggerated, but she had been fighting for that freedom for nearly half a century and was in a position to judge."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "in turn",
+       "meaning_vi": "lần lượt",
+       "sentence": "The rider sat astride it and pushed against the ground with his feet, left and right in turn, as if running while seated."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "all the rage",
+       "meaning_vi": "đang là mốt, rất thịnh hành",
+       "sentence": "For a short while the running machine was all the rage."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "go out of fashion",
+       "meaning_vi": "hết thời, lỗi mốt",
+       "sentence": "Within a few years it had gone out of fashion, and for the next four decades little was heard of two-wheeled travel."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "put forward",
+       "meaning_vi": "đưa ra, đề xuất",
+       "sentence": "A Glasgow newspaper reported that a gentleman riding a vehicle \"of ingenious design\" had knocked over a little girl and been fined five shillings, but it did not give his name, and the case for Macmillan was put forward by a relative half a century afterwards."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "come up with",
+       "meaning_vi": "nghĩ ra",
+       "sentence": "In 1888 John Boyd Dunlop, a Scottish animal doctor working in Belfast, came up with a rubber tyre filled with air."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "give way to",
+       "meaning_vi": "nhường chỗ cho",
+       "sentence": "Women took to the safety bicycle in great numbers, and long heavy skirts gave way to clothes in which it was possible to move."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "The only way to ... was to ...",
+       "meaning_vi": "cách duy nhất để ... là ...",
+       "sentence": "The only way to go faster was therefore to make the wheel bigger, and in the 1870s it grew until its size was limited by nothing but the length of the rider's leg."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "nothing suggested that it would ...",
+       "meaning_vi": "would chỉ tương lai nhìn từ quá khứ: không có gì cho thấy rồi nó sẽ ...",
+       "sentence": "He had made it for his son's tricycle, and nothing suggested that it would interest serious riders."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "clothes in which ...",
+       "meaning_vi": "giới từ + which trong mệnh đề quan hệ",
+       "sentence": "Women took to the safety bicycle in great numbers, and long heavy skirts gave way to clothes in which it was possible to move."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-6-p2-q01",
+       "type": "HEADING",
+       "prompt": "Paragraph A",
+       "options": [
+        "A long ride across a continent",
+        "Freedom of movement, freedom of dress",
+        "Popular in spite of its discomfort",
+        "A fashion that did not last",
+        "Speed without the need for size",
+        "A government prize for invention",
+        "A claim that remains in doubt",
+        "A higher seat and a harder fall",
+        "From a child's toy to the race track",
+        "Balance before pedals",
+        "Why early factories failed"
+       ],
+       "answers": [
+        "J"
+       ],
+       "evidence": "a person could stay upright on two wheels by steering",
+       "explain": {
+        "en": "Drais's machine had no pedals, but showed that one could balance on two wheels.",
+        "vi": "Xe của Drais không có bàn đạp nhưng cho thấy người ta giữ được thăng bằng trên hai bánh."
+       }
+      },
+      {
+       "id": "updraft-6-p2-q02",
+       "type": "HEADING",
+       "prompt": "Paragraph B",
+       "options": [
+        "A long ride across a continent",
+        "Freedom of movement, freedom of dress",
+        "Popular in spite of its discomfort",
+        "A fashion that did not last",
+        "Speed without the need for size",
+        "A government prize for invention",
+        "A claim that remains in doubt",
+        "A higher seat and a harder fall",
+        "From a child's toy to the race track",
+        "Balance before pedals",
+        "Why early factories failed"
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "Within a few years it had gone out of fashion",
+       "explain": {
+        "en": "The running machine went out of fashion within a few years.",
+        "vi": "Chỉ vài năm sau, chiếc xe này đã hết thời."
+       }
+      },
+      {
+       "id": "updraft-6-p2-q03",
+       "type": "HEADING",
+       "prompt": "Paragraph C",
+       "options": [
+        "A long ride across a continent",
+        "Freedom of movement, freedom of dress",
+        "Popular in spite of its discomfort",
+        "A fashion that did not last",
+        "Speed without the need for size",
+        "A government prize for invention",
+        "A claim that remains in doubt",
+        "A higher seat and a harder fall",
+        "From a child's toy to the race track",
+        "Balance before pedals",
+        "Why early factories failed"
+       ],
+       "answers": [
+        "G"
+       ],
+       "evidence": "Historians still disagree about how much of it to believe.",
+       "explain": {
+        "en": "The evidence for Macmillan is thin and historians disagree.",
+        "vi": "Bằng chứng về Macmillan rất ít và giới sử học vẫn chưa thống nhất."
+       }
+      },
+      {
+       "id": "updraft-6-p2-q04",
+       "type": "HEADING",
+       "prompt": "Paragraph D",
+       "options": [
+        "A long ride across a continent",
+        "Freedom of movement, freedom of dress",
+        "Popular in spite of its discomfort",
+        "A fashion that did not last",
+        "Speed without the need for size",
+        "A government prize for invention",
+        "A claim that remains in doubt",
+        "A higher seat and a harder fall",
+        "From a child's toy to the race track",
+        "Balance before pedals",
+        "Why early factories failed"
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "The new velocipede sold in large numbers",
+       "explain": {
+        "en": "It sold well although it was called the boneshaker.",
+        "vi": "Xe bán rất chạy dù bị gọi là \"cỗ xe rung xương\"."
+       }
+      },
+      {
+       "id": "updraft-6-p2-q05",
+       "type": "HEADING",
+       "prompt": "Paragraph E",
+       "options": [
+        "A long ride across a continent",
+        "Freedom of movement, freedom of dress",
+        "Popular in spite of its discomfort",
+        "A fashion that did not last",
+        "Speed without the need for size",
+        "A government prize for invention",
+        "A claim that remains in doubt",
+        "A higher seat and a harder fall",
+        "From a child's toy to the race track",
+        "Balance before pedals",
+        "Why early factories failed"
+       ],
+       "answers": [
+        "H"
+       ],
+       "evidence": "he went over the handlebars head first",
+       "explain": {
+        "en": "The rider of a high bicycle could be thrown over the handlebars.",
+        "vi": "Người đi xe bánh cao có thể bị hất qua tay lái."
+       }
+      },
+      {
+       "id": "updraft-6-p2-q06",
+       "type": "HEADING",
+       "prompt": "Paragraph F",
+       "options": [
+        "A long ride across a continent",
+        "Freedom of movement, freedom of dress",
+        "Popular in spite of its discomfort",
+        "A fashion that did not last",
+        "Speed without the need for size",
+        "A government prize for invention",
+        "A claim that remains in doubt",
+        "A higher seat and a harder fall",
+        "From a child's toy to the race track",
+        "Balance before pedals",
+        "Why early factories failed"
+       ],
+       "answers": [
+        "E"
+       ],
+       "evidence": "Speed no longer depended on height.",
+       "explain": {
+        "en": "The chain allowed a small wheel to go fast.",
+        "vi": "Nhờ có xích, bánh nhỏ cũng chạy nhanh được."
+       }
+      },
+      {
+       "id": "updraft-6-p2-q07",
+       "type": "HEADING",
+       "prompt": "Paragraph G",
+       "options": [
+        "A long ride across a continent",
+        "Freedom of movement, freedom of dress",
+        "Popular in spite of its discomfort",
+        "A fashion that did not last",
+        "Speed without the need for size",
+        "A government prize for invention",
+        "A claim that remains in doubt",
+        "A higher seat and a harder fall",
+        "From a child's toy to the race track",
+        "Balance before pedals",
+        "Why early factories failed"
+       ],
+       "answers": [
+        "I"
+       ],
+       "evidence": "a man named Willie Hume used the new tyres to win race after race",
+       "explain": {
+        "en": "The tyre was made for a child's tricycle and then won races.",
+        "vi": "Chiếc lốp vốn làm cho xe ba bánh của trẻ con, về sau thắng hết cuộc đua này đến cuộc đua khác."
+       }
+      },
+      {
+       "id": "updraft-6-p2-q08",
+       "type": "HEADING",
+       "prompt": "Paragraph H",
+       "options": [
+        "A long ride across a continent",
+        "Freedom of movement, freedom of dress",
+        "Popular in spite of its discomfort",
+        "A fashion that did not last",
+        "Speed without the need for size",
+        "A government prize for invention",
+        "A claim that remains in doubt",
+        "A higher seat and a harder fall",
+        "From a child's toy to the race track",
+        "Balance before pedals",
+        "Why early factories failed"
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "long heavy skirts gave way to clothes in which it was possible to move",
+       "explain": {
+        "en": "The bicycle changed how people travelled and what women wore.",
+        "vi": "Xe đạp làm thay đổi việc đi lại và cả cách ăn mặc của phụ nữ."
+       }
+      },
+      {
+       "id": "updraft-6-p2-q09",
+       "type": "CHOICE",
+       "prompt": "What was the weakness of the running machine as a means of travel?",
+       "options": [
+        "It could be ridden only in parks.",
+        "It did badly on poor roads and slopes.",
+        "It was too heavy for one person to steer.",
+        "It was no faster than an ordinary walk."
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "it was of little use on a rough road or a hill",
+       "explain": {
+        "en": "It was of little use on a rough road or a hill.",
+        "vi": "Nó gần như vô dụng trên đường gồ ghề hoặc đường dốc."
+       }
+      },
+      {
+       "id": "updraft-6-p2-q10",
+       "type": "CHOICE",
+       "prompt": "What does the writer say about the Glasgow newspaper report?",
+       "options": [
+        "It was written fifty years after the event.",
+        "It described the machine in detail.",
+        "It proved that Macmillan was the inventor.",
+        "It left out an important piece of information."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "it did not give his name",
+       "explain": {
+        "en": "The report did not give the rider's name.",
+        "vi": "Bài báo không nêu tên người đi xe."
+       }
+      },
+      {
+       "id": "updraft-6-p2-q11",
+       "type": "CHOICE",
+       "prompt": "Why did the front wheel of the bicycle grow in the 1870s?",
+       "options": [
+        "The pedals were attached to it.",
+        "Riders wanted a better view.",
+        "Large wheels were cheaper to make.",
+        "Streets had become smoother."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "With pedals fixed directly to the wheel, one turn of the feet gave one turn of the wheel.",
+       "explain": {
+        "en": "With pedals fixed to the wheel, only a bigger wheel could go faster.",
+        "vi": "Bàn đạp gắn thẳng vào bánh nên muốn nhanh hơn chỉ có cách làm bánh to hơn."
+       }
+      },
+      {
+       "id": "updraft-6-p2-q12",
+       "type": "CHOICE",
+       "prompt": "What does the writer say about the Rover?",
+       "options": [
+        "It was the first bicycle ever to be driven by a chain.",
+        "It was slower than the bicycle that it replaced.",
+        "It made good use of an idea shared by others.",
+        "It looks strange to people who see it today."
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "Several inventors worked on the idea, and the Rover",
+       "explain": {
+        "en": "Several inventors worked on the idea; the Rover brought the parts together well.",
+        "vi": "Nhiều nhà phát minh cùng theo đuổi ý tưởng này; chiếc Rover đã kết hợp các bộ phận lại thật khéo."
+       }
+      },
+      {
+       "id": "updraft-6-p2-q13",
+       "type": "CHOICE",
+       "prompt": "What is the writer's opinion of Anthony's statement?",
+       "options": [
+        "It may go too far but deserves respect.",
+        "It was made mainly to sell bicycles.",
+        "It was unfair to earlier campaigners.",
+        "It is supported by modern research on women."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "She may have exaggerated, but she had been fighting for that freedom for nearly half a century",
+       "explain": {
+        "en": "She may have exaggerated, but she was in a position to judge.",
+        "vi": "Có thể bà nói hơi quá, nhưng bà đủ tư cách để đánh giá."
+       }
+      }
+     ]
+    },
+    {
+     "id": "without-asking-us",
+     "title": "Without Asking Us",
+     "source": "mind",
+     "paragraphs": [
+      "Most people have arrived home with no memory of having locked the office door. The door was locked nevertheless. In 2002 the psychologist Wendy Wood and her colleagues asked volunteers to note, hour by hour, what they were doing and what was on their minds. More than two fifths of the actions recorded were things that people did almost every day and usually in the same place, and while doing them they were often thinking about something else. That is a better definition of a habit than mere frequency. A habit is an action that has become attached to a situation, so that the situation can start it without asking us.",
+      "How little our wishes come into it was shown by an experiment with popcorn. Visitors to a cinema were handed a bucket on their way in. Some buckets were fresh and others were a week old, and nobody could mistake one for the other. People who seldom ate popcorn at the cinema left most of the old kind, as one would expect. People who always ate it there finished about as much of the stale popcorn as of the fresh. They did not claim to like it. They simply went on.",
+      "Two further tests explained why. When the same offer was made in a meeting room where music videos were being shown, even the regular popcorn eaters refused the stale kind, for nothing about a meeting room told their hands what to do. In the cinema itself, some visitors were asked to eat with the hand that they did not normally use. This small awkwardness was enough. They began to notice what was in their mouths and ate less of it. A strong habit had been interrupted neither by argument nor by effort, but by a change so slight that it would have seemed pointless in advance.",
+      "If habits are so powerful, how long does it take to acquire one? A popular answer is twenty-one days. It can be traced to Maxwell Maltz, a plastic surgeon, who remarked in a book of 1960 that patients needed at least that long to get used to a new face. In the retelling, \"at least\" dropped out, and so did the face. The question was not properly examined until a group at University College London asked 96 volunteers to choose one simple action, such as drinking a glass of water after breakfast, and to do it daily for twelve weeks. Each day they reported how automatic it felt.",
+      "On average the action became as automatic as it was going to be after 66 days. This figure has since replaced the older one on countless websites, and in the same careless way. Behind the average lay a range that ran from 18 days to 254, the last being an estimate, since the study was over by then. Easy actions settled sooner than demanding ones. More useful than any single number was the shape of the curve. The first repetitions made the greatest difference, later ones added less and less, and at last the line levelled off. Missing one day did no measurable harm, though people who missed many days did not get far.",
+      "The brain has good reasons for working in this way. While an action is new, it has to be supervised step by step. As it is repeated in the same setting, control passes to structures deep inside the brain, among them the basal ganglia, and attention is set free for other things. The bargain is excellent as long as circumstances stay the same. Its price is that the deeper system does not ask whether the result is still worth having. Nor does it forget. A habit that has not been practised for years may lie quiet rather than disappear, and may wake when the old situation returns, as many former smokers discover at a party.",
+      "This throws doubt on the usual advice, which is to try harder. Determination is needed to begin, but it tires, while the situation that prompts the habit is there every day. A study of students who moved to a new university points to a better method. Their old habits of exercising, reading a newspaper or watching television continued only where the surroundings had stayed much the same. Where these had changed, the habits broke down, and what the students did next depended on what they actually intended. A move of house or a new job is therefore a rare opening, a few weeks in which behaviour is unusually ready to listen to reason.",
+      "For the rest of the time it is wiser to arrange a room than to make a resolution. Someone who wants to look at a telephone less can leave it in another room, and someone who wants to play the guitar can take it out of its case. This sounds too trivial to be called self-control, and perhaps that is the point. We tend to admire people who resist temptation and to blame those who give in, when the difference between them may lie less in their characters than in their kitchens. The same knowledge, one should add, is available to those who design shops and screens. They have been arranging our rooms for some time."
+     ],
+     "notes": [
+      {
+       "kind": "WORD",
+       "text": "nevertheless",
+       "meaning_vi": "dù vậy",
+       "sentence": "The door was locked nevertheless."
+      },
+      {
+       "kind": "WORD",
+       "text": "frequency",
+       "meaning_vi": "tần suất",
+       "sentence": "That is a better definition of a habit than mere frequency."
+      },
+      {
+       "kind": "WORD",
+       "text": "stale",
+       "meaning_vi": "cũ, ỉu (đồ ăn)",
+       "sentence": "People who always ate it there finished about as much of the stale popcorn as of the fresh."
+      },
+      {
+       "kind": "WORD",
+       "text": "awkwardness",
+       "meaning_vi": "sự vụng về, bất tiện",
+       "sentence": "This small awkwardness was enough."
+      },
+      {
+       "kind": "WORD",
+       "text": "pointless",
+       "meaning_vi": "vô nghĩa, vô ích",
+       "sentence": "A strong habit had been interrupted neither by argument nor by effort, but by a change so slight that it would have seemed pointless in advance."
+      },
+      {
+       "kind": "WORD",
+       "text": "acquire",
+       "meaning_vi": "có được, tập được",
+       "sentence": "If habits are so powerful, how long does it take to acquire one?"
+      },
+      {
+       "kind": "WORD",
+       "text": "careless",
+       "meaning_vi": "cẩu thả",
+       "sentence": "This figure has since replaced the older one on countless websites, and in the same careless way."
+      },
+      {
+       "kind": "WORD",
+       "text": "supervise",
+       "meaning_vi": "giám sát",
+       "sentence": "While an action is new, it has to be supervised step by step."
+      },
+      {
+       "kind": "WORD",
+       "text": "circumstances",
+       "meaning_vi": "hoàn cảnh",
+       "sentence": "The bargain is excellent as long as circumstances stay the same."
+      },
+      {
+       "kind": "WORD",
+       "text": "determination",
+       "meaning_vi": "sự quyết tâm",
+       "sentence": "Determination is needed to begin, but it tires, while the situation that prompts the habit is there every day."
+      },
+      {
+       "kind": "WORD",
+       "text": "trivial",
+       "meaning_vi": "vặt vãnh, không đáng kể",
+       "sentence": "This sounds too trivial to be called self-control, and perhaps that is the point."
+      },
+      {
+       "kind": "WORD",
+       "text": "temptation",
+       "meaning_vi": "sự cám dỗ",
+       "sentence": "We tend to admire people who resist temptation and to blame those who give in, when the difference between them may lie less in their characters than in their kitchens."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "be traced to",
+       "meaning_vi": "có nguồn gốc từ, truy ra được từ",
+       "sentence": "It can be traced to Maxwell Maltz, a plastic surgeon, who remarked in a book of 1960 that patients needed at least that long to get used to a new face."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "get used to",
+       "meaning_vi": "làm quen với",
+       "sentence": "It can be traced to Maxwell Maltz, a plastic surgeon, who remarked in a book of 1960 that patients needed at least that long to get used to a new face."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "level off",
+       "meaning_vi": "chững lại, đi ngang",
+       "sentence": "The first repetitions made the greatest difference, later ones added less and less, and at last the line levelled off."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "step by step",
+       "meaning_vi": "từng bước một",
+       "sentence": "While an action is new, it has to be supervised step by step."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "break down",
+       "meaning_vi": "tan vỡ, không còn hoạt động",
+       "sentence": "Where these had changed, the habits broke down, and what the students did next depended on what they actually intended."
+      },
+      {
+       "kind": "PHRASE",
+       "text": "give in",
+       "meaning_vi": "đầu hàng, chịu thua",
+       "sentence": "We tend to admire people who resist temptation and to blame those who give in, when the difference between them may lie less in their characters than in their kitchens."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "so slight that ...",
+       "meaning_vi": "so + tính từ + that: nhỏ đến mức ...",
+       "sentence": "A strong habit had been interrupted neither by argument nor by effort, but by a change so slight that it would have seemed pointless in advance."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "Nor does it ...",
+       "meaning_vi": "đảo ngữ sau nor: và nó cũng không ...",
+       "sentence": "Nor does it forget."
+      },
+      {
+       "kind": "GRAMMAR",
+       "text": "less in ... than in ...",
+       "meaning_vi": "không hẳn ở ... mà ở ...",
+       "sentence": "We tend to admire people who resist temptation and to blame those who give in, when the difference between them may lie less in their characters than in their kitchens."
+      }
+     ],
+     "questions": [
+      {
+       "id": "updraft-6-p3-q01",
+       "type": "TFNG",
+       "prompt": "Volunteers in the 2002 study often had their minds on other matters while acting out of habit.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "while doing them they were often thinking about something else",
+       "explain": {
+        "en": "They were often thinking about something else.",
+        "vi": "Trong lúc làm, họ thường nghĩ sang chuyện khác."
+       }
+      },
+      {
+       "id": "updraft-6-p3-q02",
+       "type": "TFNG",
+       "prompt": "Older volunteers in the 2002 study reported more habits than younger ones.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The passage does not compare age groups.",
+        "vi": "Bài không so sánh các nhóm tuổi."
+       }
+      },
+      {
+       "id": "updraft-6-p3-q03",
+       "type": "TFNG",
+       "prompt": "The cinema in the popcorn experiment was showing a new film.",
+       "options": [],
+       "answers": [
+        "NOT GIVEN"
+       ],
+       "evidence": "",
+       "explain": {
+        "en": "The passage says nothing about the film in the cinema.",
+        "vi": "Bài không nói gì về bộ phim chiếu ở rạp."
+       }
+      },
+      {
+       "id": "updraft-6-p3-q04",
+       "type": "TFNG",
+       "prompt": "Regular popcorn eaters behaved in the same way in the meeting room as in the cinema.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "even the regular popcorn eaters refused the stale kind",
+       "explain": {
+        "en": "In the meeting room they refused the stale popcorn.",
+        "vi": "Ở phòng họp, họ không chịu ăn bỏng ngô cũ."
+       }
+      },
+      {
+       "id": "updraft-6-p3-q05",
+       "type": "TFNG",
+       "prompt": "Maltz was writing about something other than the formation of habits.",
+       "options": [],
+       "answers": [
+        "TRUE"
+       ],
+       "evidence": "patients needed at least that long to get used to a new face",
+       "explain": {
+        "en": "He was writing about patients getting used to a new face.",
+        "vi": "Ông viết về việc bệnh nhân làm quen với khuôn mặt mới."
+       }
+      },
+      {
+       "id": "updraft-6-p3-q06",
+       "type": "TFNG",
+       "prompt": "Participants in the London study who missed a day had to begin again.",
+       "options": [],
+       "answers": [
+        "FALSE"
+       ],
+       "evidence": "Missing one day did no measurable harm",
+       "explain": {
+        "en": "Missing one day did no measurable harm.",
+        "vi": "Bỏ một ngày không gây hại gì đáng kể."
+       }
+      },
+      {
+       "id": "updraft-6-p3-q07",
+       "type": "CHOICE",
+       "prompt": "What did eating with the other hand do?",
+       "options": [
+        "It made the popcorn taste better.",
+        "It made people aware of what they were eating.",
+        "It persuaded people to change their habits for good.",
+        "It caused people to leave the cinema early."
+       ],
+       "answers": [
+        "B"
+       ],
+       "evidence": "They began to notice what was in their mouths and ate less of it.",
+       "explain": {
+        "en": "They began to notice what was in their mouths.",
+        "vi": "Họ bắt đầu để ý mình đang ăn gì."
+       }
+      },
+      {
+       "id": "updraft-6-p3-q08",
+       "type": "CHOICE",
+       "prompt": "What is the writer's complaint about the figure of 66 days?",
+       "options": [
+        "It was invented by websites.",
+        "It is based on too few volunteers.",
+        "It is lower than the true figure.",
+        "It is quoted without the wide range behind it."
+       ],
+       "answers": [
+        "D"
+       ],
+       "evidence": "Behind the average lay a range that ran from 18 days to 254",
+       "explain": {
+        "en": "The average is used carelessly; the range was 18 to 254 days.",
+        "vi": "Con số trung bình bị dùng tùy tiện, trong khi khoảng dao động là từ 18 đến 254 ngày."
+       }
+      },
+      {
+       "id": "updraft-6-p3-q09",
+       "type": "CHOICE",
+       "prompt": "What does the writer say about old habits?",
+       "options": [
+        "They can return after a long time.",
+        "They disappear when life becomes busy.",
+        "They are stored in the same way as facts.",
+        "They are harder to form than new ones."
+       ],
+       "answers": [
+        "A"
+       ],
+       "evidence": "A habit that has not been practised for years may lie quiet rather than disappear",
+       "explain": {
+        "en": "An old habit may lie quiet for years and wake again.",
+        "vi": "Thói quen cũ có thể nằm im nhiều năm rồi quay trở lại."
+       }
+      },
+      {
+       "id": "updraft-6-p3-q10",
+       "type": "CHOICE",
+       "prompt": "What does the writer suggest about people who resist temptation?",
+       "options": [
+        "They have trained their brains since childhood.",
+        "They should help others to do the same.",
+        "They may simply live in more helpful surroundings.",
+        "They are less common than they used to be."
+       ],
+       "answers": [
+        "C"
+       ],
+       "evidence": "the difference between them may lie less in their characters than in their kitchens",
+       "explain": {
+        "en": "The difference may lie in their kitchens rather than their characters.",
+        "vi": "Khác biệt có thể nằm ở căn bếp của họ chứ không phải ở tính cách."
+       }
+      },
+      {
+       "id": "updraft-6-p3-q11",
+       "type": "COMPLETION",
+       "prompt": "In the London study, the first ____ of an action had the largest effect.",
+       "options": [],
+       "answers": [
+        "repetitions"
+       ],
+       "evidence": "The first repetitions made the greatest difference",
+       "explain": {
+        "en": "The first repetitions made the greatest difference.",
+        "vi": "Những lần lặp lại đầu tiên tạo ra khác biệt lớn nhất."
+       }
+      },
+      {
+       "id": "updraft-6-p3-q12",
+       "type": "COMPLETION",
+       "prompt": "When deeper parts of the brain take control, a person's ____ can be used for other things.",
+       "options": [],
+       "answers": [
+        "attention"
+       ],
+       "evidence": "attention is set free for other things",
+       "explain": {
+        "en": "Attention is set free for other things.",
+        "vi": "Sự chú ý được giải phóng để dành cho việc khác."
+       }
+      },
+      {
+       "id": "updraft-6-p3-q13",
+       "type": "COMPLETION",
+       "prompt": "Students kept their old habits only if their new ____ were similar to the old ones.",
+       "options": [],
+       "answers": [
+        "surroundings"
+       ],
+       "evidence": "continued only where the surroundings had stayed much the same",
+       "explain": {
+        "en": "The habits continued only where the surroundings were much the same.",
+        "vi": "Thói quen chỉ còn khi môi trường xung quanh gần như không đổi."
+       }
+      },
+      {
+       "id": "updraft-6-p3-q14",
+       "type": "COMPLETION",
+       "prompt": "The writer thinks that arranging a room is more effective than making a ____.",
+       "options": [],
+       "answers": [
+        "resolution"
+       ],
+       "evidence": "it is wiser to arrange a room than to make a resolution",
+       "explain": {
+        "en": "It is wiser to arrange a room than to make a resolution.",
+        "vi": "Sắp xếp lại căn phòng thì khôn ngoan hơn là đặt ra quyết tâm."
+       }
+      }
+     ]
+    }
+   ]
   }
  ]
 }

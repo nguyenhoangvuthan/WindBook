@@ -1,0 +1,3501 @@
+{
+ "format": 1,
+ "lessons": [
+  {
+   "id": "b1-01-present-perfect-or-past-simple",
+   "level": "B1",
+   "title": {
+    "en": "Present perfect or past simple",
+    "vi": "Hiện tại hoàn thành hay quá khứ đơn"
+   },
+   "pattern": "have / has + V3 · V2",
+   "rule": [
+    {
+     "en": "Use the past simple when the time is finished and known: yesterday, in 2019, when I was a child.",
+     "vi": "Dùng quá khứ đơn khi việc xảy ra vào một thời điểm đã qua và xác định: yesterday, in 2019, when I was a child."
+    },
+    {
+     "en": "Use the present perfect when the past is linked to now: the period is not over (this week, so far), or the experience matters and not its date.",
+     "vi": "Dùng hiện tại hoàn thành khi việc trong quá khứ còn dính với hiện tại: khoảng thời gian chưa hết (this week, so far), hoặc ta chỉ nói đến trải nghiệm chứ không nói lúc nào."
+    },
+    {
+     "en": "For something that began in the past and still goes on, use the present perfect with since + starting point or for + length of time.",
+     "vi": "Việc bắt đầu trong quá khứ mà đến nay vẫn còn thì dùng hiện tại hoàn thành, đi với since + mốc bắt đầu hoặc for + khoảng thời gian."
+    }
+   ],
+   "examples": [
+    {
+     "text": "I have lived in Da Nang since 2018.",
+     "vi": "Tôi sống ở Đà Nẵng từ năm 2018 đến nay."
+    },
+    {
+     "text": "She finished the report last night.",
+     "vi": "Tối qua cô ấy đã viết xong bản báo cáo."
+    },
+    {
+     "text": "Have you ever eaten snails?",
+     "vi": "Bạn đã ăn ốc bao giờ chưa?"
+    },
+    {
+     "text": "The number of cyclists has doubled since 2010, although it fell slightly last year.",
+     "vi": "Số người đi xe đạp đã tăng gấp đôi từ năm 2010, tuy năm ngoái có giảm nhẹ."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I have seen him yesterday.",
+     "right": "I saw him yesterday.",
+     "why": {
+      "en": "Vietnamese \"đã\" covers both tenses, but in English a finished time such as yesterday needs the past simple.",
+      "vi": "Tiếng Việt dùng \"đã\" cho cả hai thì, còn tiếng Anh thì khác: đã có mốc thời gian qua rồi như yesterday thì phải dùng quá khứ đơn."
+     }
+    },
+    {
+     "wrong": "I live here since 2018.",
+     "right": "I have lived here since 2018.",
+     "why": {
+      "en": "Since links the past with now, so the present simple is not enough.",
+      "vi": "Since nối quá khứ với hiện tại nên không dùng hiện tại đơn, dù tiếng Việt chỉ nói \"tôi sống ở đây từ 2018\"."
+     }
+    },
+    {
+     "wrong": "She has worked here since five years.",
+     "right": "She has worked here for five years.",
+     "why": {
+      "en": "Five years is a length of time, not a starting point.",
+      "vi": "Five years là một khoảng thời gian, không phải mốc bắt đầu, nên dùng for."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "b1-01-present-perfect-or-past-simple-1",
+     "kind": "CHOICE",
+     "prompt": "My parents ____ their first computer in 1998.",
+     "options": [
+      "have bought",
+      "bought",
+      "have been buying",
+      "buy"
+     ],
+     "answers": [
+      "bought"
+     ],
+     "explain": {
+      "en": "In 1998 is a finished time, so the past simple is needed.",
+      "vi": "In 1998 là mốc đã qua hẳn nên dùng quá khứ đơn."
+     }
+    },
+    {
+     "id": "b1-01-present-perfect-or-past-simple-2",
+     "kind": "GAP",
+     "prompt": "Nobody ____ this room since the fire three years ago.",
+     "hint": "use",
+     "answers": [
+      "has used"
+     ],
+     "explain": {
+      "en": "Since the fire describes a period that lasts until now. Nobody takes a singular verb.",
+      "vi": "Since the fire là khoảng thời gian kéo dài đến bây giờ nên dùng hiện tại hoàn thành. Nobody đi với động từ số ít."
+     }
+    },
+    {
+     "id": "b1-01-present-perfect-or-past-simple-3",
+     "kind": "CORRECT",
+     "prompt": "Astronomers have discovered this planet in 1846.",
+     "wrong": "have discovered",
+     "answers": [
+      "discovered"
+     ],
+     "explain": {
+      "en": "A date in the past does not go with the present perfect.",
+      "vi": "Đã có năm cụ thể trong quá khứ thì không dùng hiện tại hoàn thành."
+     }
+    },
+    {
+     "id": "b1-01-present-perfect-or-past-simple-4",
+     "kind": "GAP",
+     "prompt": "We ____ to that museum twice last summer.",
+     "hint": "go",
+     "answers": [
+      "went"
+     ],
+     "explain": {
+      "en": "Last summer is over, so the past simple is right, even with twice.",
+      "vi": "Last summer đã qua rồi nên dùng quá khứ đơn, dù trong câu có twice."
+     }
+    },
+    {
+     "id": "b1-01-present-perfect-or-past-simple-5",
+     "kind": "CHOICE",
+     "prompt": "It is only Tuesday, and she ____ three exams so far this week.",
+     "options": [
+      "took",
+      "takes",
+      "has taken",
+      "was taking"
+     ],
+     "answers": [
+      "has taken"
+     ],
+     "explain": {
+      "en": "This week is not over, and so far means until now.",
+      "vi": "Tuần này chưa hết, và so far nghĩa là \"cho đến lúc này\", nên dùng hiện tại hoàn thành."
+     }
+    },
+    {
+     "id": "b1-01-present-perfect-or-past-simple-6",
+     "kind": "CORRECT",
+     "prompt": "How long do you know your best friend?",
+     "wrong": "do you know",
+     "answers": [
+      "have you known"
+     ],
+     "explain": {
+      "en": "The friendship began in the past and still goes on.",
+      "vi": "Hai người quen nhau từ trước và nay vẫn là bạn, nên hỏi bằng hiện tại hoàn thành."
+     }
+    },
+    {
+     "id": "b1-01-present-perfect-or-past-simple-7",
+     "kind": "GAP",
+     "prompt": "Prices ____ sharply between 2008 and 2010, and then stayed level.",
+     "hint": "rise",
+     "answers": [
+      "rose"
+     ],
+     "explain": {
+      "en": "Between 2008 and 2010 is a closed period. The past of rise is rose.",
+      "vi": "Từ 2008 đến 2010 là giai đoạn đã khép lại. Quá khứ của rise là rose."
+     }
+    },
+    {
+     "id": "b1-01-present-perfect-or-past-simple-8",
+     "kind": "CHOICE",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "He works here for ten years and still enjoys it.",
+      "He has worked here for ten years and still enjoys it.",
+      "He has worked here since ten years and still enjoys it.",
+      "He worked here since ten years and still enjoys it."
+     ],
+     "answers": [
+      "He has worked here for ten years and still enjoys it."
+     ],
+     "explain": {
+      "en": "He still works there, so the present perfect is needed; ten years is a length of time and goes with for.",
+      "vi": "Anh ấy vẫn đang làm ở đó nên dùng hiện tại hoàn thành; ten years là khoảng thời gian nên đi với for."
+     }
+    }
+   ]
+  },
+  {
+   "id": "b1-02-articles-and-countable-nouns",
+   "level": "B1",
+   "title": {
+    "en": "Articles and countable nouns",
+    "vi": "Mạo từ và danh từ đếm được"
+   },
+   "pattern": "a / an + 1 · the + known · Ø + plural / uncountable",
+   "rule": [
+    {
+     "en": "A singular countable noun never stands alone: it needs a, an, the, my, this or a similar word.",
+     "vi": "Danh từ đếm được số ít không bao giờ đứng một mình: trước nó phải có a, an, the, my, this hoặc từ tương tự. Tiếng Việt nói \"tôi mua xe\" được, tiếng Anh thì không."
+    },
+    {
+     "en": "Use a / an when you mention one thing for the first time, and the when both sides know which one is meant.",
+     "vi": "Dùng a / an khi nhắc đến một thứ lần đầu; dùng the khi người nghe đã biết là thứ nào."
+    },
+    {
+     "en": "Use no article for plurals and uncountable nouns in general: Dogs need exercise. Water is precious.",
+     "vi": "Nói chung chung về cả loài, cả loại thì danh từ số nhiều và danh từ không đếm được không cần mạo từ: Dogs need exercise. Water is precious."
+    },
+    {
+     "en": "Information, advice, furniture, equipment, homework, luggage and research are uncountable: no a, no -s.",
+     "vi": "Information, advice, furniture, equipment, homework, luggage, research là danh từ không đếm được: không dùng a, không thêm -s."
+    }
+   ],
+   "examples": [
+    {
+     "text": "I bought a bicycle last week. The bicycle is already broken.",
+     "vi": "Tuần trước tôi mua một chiếc xe đạp. Chiếc xe ấy đã hỏng rồi."
+    },
+    {
+     "text": "Children learn languages faster than adults.",
+     "vi": "Trẻ em học ngôn ngữ nhanh hơn người lớn."
+    },
+    {
+     "text": "She gave me some useful advice.",
+     "vi": "Cô ấy cho tôi vài lời khuyên hữu ích."
+    },
+    {
+     "text": "He is an engineer in a small factory.",
+     "vi": "Anh ấy là kỹ sư ở một nhà máy nhỏ."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "My sister is teacher.",
+     "right": "My sister is a teacher.",
+     "why": {
+      "en": "A job is a singular countable noun here, so it needs a.",
+      "vi": "Tiếng Việt nói \"chị tôi là giáo viên\", nhưng teacher đếm được và ở số ít nên phải có a."
+     }
+    },
+    {
+     "wrong": "I need an advice about my homeworks.",
+     "right": "I need some advice about my homework.",
+     "why": {
+      "en": "Advice and homework are uncountable.",
+      "vi": "Advice và homework không đếm được, nên không dùng an và không thêm -s."
+     }
+    },
+    {
+     "wrong": "The life is short.",
+     "right": "Life is short.",
+     "why": {
+      "en": "Life in general takes no article.",
+      "vi": "Nói về cuộc đời nói chung thì không dùng the."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "b1-02-articles-and-countable-nouns-1",
+     "kind": "GAP",
+     "prompt": "My brother is ____ in a children's hospital.",
+     "hint": "nurse",
+     "answers": [
+      "a nurse"
+     ],
+     "explain": {
+      "en": "A job in the singular needs a.",
+      "vi": "Nghề nghiệp ở số ít phải có mạo từ a."
+     }
+    },
+    {
+     "id": "b1-02-articles-and-countable-nouns-2",
+     "kind": "CHOICE",
+     "prompt": "We saw a small house by the river. ____ had no windows.",
+     "options": [
+      "A house",
+      "The house",
+      "House",
+      "Houses"
+     ],
+     "answers": [
+      "The house"
+     ],
+     "explain": {
+      "en": "The house was mentioned in the sentence before, so both sides know which one.",
+      "vi": "Ngôi nhà đã được nhắc ở câu trước nên người đọc biết là nhà nào, vì thế dùng the."
+     }
+    },
+    {
+     "id": "b1-02-articles-and-countable-nouns-3",
+     "kind": "CORRECT",
+     "prompt": "She gave me many informations about the course.",
+     "wrong": "many informations",
+     "answers": [
+      "a lot of information",
+      "lots of information",
+      "much information",
+      "plenty of information",
+      "some information"
+     ],
+     "explain": {
+      "en": "Information is uncountable: no plural -s and no many.",
+      "vi": "Information không đếm được: không thêm -s và không đi với many."
+     }
+    },
+    {
+     "id": "b1-02-articles-and-countable-nouns-4",
+     "kind": "CHOICE",
+     "prompt": "Which sentence correctly describes teenagers and adults in general?",
+     "options": [
+      "The teenagers need more sleep than the adults.",
+      "Teenager needs more sleep than adult.",
+      "Teenagers need more sleep than adults.",
+      "Teenagers need more sleeps than adults."
+     ],
+     "answers": [
+      "Teenagers need more sleep than adults."
+     ],
+     "explain": {
+      "en": "Teenagers and adults in general take no article; sleep is uncountable here.",
+      "vi": "Nói về thiếu niên và người lớn nói chung thì dùng số nhiều, không mạo từ; sleep ở đây không đếm được."
+     }
+    },
+    {
+     "id": "b1-02-articles-and-countable-nouns-5",
+     "kind": "GAP",
+     "prompt": "It took us ____ to cross the lake.",
+     "hint": "a / an / the + hour",
+     "answers": [
+      "an hour"
+     ],
+     "explain": {
+      "en": "Hour begins with a vowel sound because the h is silent.",
+      "vi": "Chữ h trong hour là âm câm, từ này bắt đầu bằng nguyên âm nên dùng an."
+     }
+    },
+    {
+     "id": "b1-02-articles-and-countable-nouns-6",
+     "kind": "CORRECT",
+     "prompt": "He opened a door and found dog asleep on the floor.",
+     "wrong": "dog",
+     "answers": [
+      "a dog"
+     ],
+     "explain": {
+      "en": "Dog is singular, countable and new in the story.",
+      "vi": "Dog là danh từ đếm được, số ít, và mới xuất hiện lần đầu nên cần a."
+     }
+    },
+    {
+     "id": "b1-02-articles-and-countable-nouns-7",
+     "kind": "CHOICE",
+     "prompt": "The museum spent a lot of money on ____.",
+     "options": [
+      "new equipment",
+      "new equipments",
+      "a new equipment",
+      "many new equipment"
+     ],
+     "answers": [
+      "new equipment"
+     ],
+     "explain": {
+      "en": "Equipment is uncountable: no a, no -s, no many.",
+      "vi": "Equipment không đếm được: không dùng a, không thêm -s, không đi với many."
+     }
+    },
+    {
+     "id": "b1-02-articles-and-countable-nouns-8",
+     "kind": "CORRECT",
+     "prompt": "The happiness cannot be bought with money.",
+     "wrong": "The happiness",
+     "answers": [
+      "Happiness"
+     ],
+     "explain": {
+      "en": "Happiness in general takes no article.",
+      "vi": "Nói về hạnh phúc nói chung thì không dùng the."
+     }
+    }
+   ]
+  },
+  {
+   "id": "b1-03-first-and-second-conditional",
+   "level": "B1",
+   "title": {
+    "en": "First and second conditional",
+    "vi": "Câu điều kiện loại 1 và loại 2"
+   },
+   "pattern": "If + present, will + V · If + past, would + V",
+   "rule": [
+    {
+     "en": "First conditional: something that may well happen. If + present simple, will / can / may + base verb.",
+     "vi": "Loại 1: việc hoàn toàn có thể xảy ra. If + hiện tại đơn, will / can / may + động từ nguyên mẫu."
+    },
+    {
+     "en": "Second conditional: something unreal or unlikely, now or in the future. If + past simple, would / could / might + base verb.",
+     "vi": "Loại 2: việc không có thật hoặc khó xảy ra ở hiện tại hay tương lai. If + quá khứ đơn, would / could / might + động từ nguyên mẫu."
+    },
+    {
+     "en": "The past form in the second conditional does not mean past time. With be, were is used for every subject in careful English.",
+     "vi": "Dạng quá khứ ở loại 2 không có nghĩa là chuyện đã qua. Với động từ be, văn viết chỉn chu dùng were cho mọi chủ ngữ."
+    },
+    {
+     "en": "Unless means if not: Unless it rains, we will walk.",
+     "vi": "Unless nghĩa là \"nếu không\": Unless it rains, we will walk."
+    }
+   ],
+   "examples": [
+    {
+     "text": "If the bus is late, I will call you.",
+     "vi": "Nếu xe buýt đến trễ, tôi sẽ gọi cho bạn."
+    },
+    {
+     "text": "If I had more time, I would learn to paint.",
+     "vi": "Nếu có nhiều thời gian hơn, tôi sẽ học vẽ."
+    },
+    {
+     "text": "If cities planted more trees, summers would be easier to bear.",
+     "vi": "Nếu các thành phố trồng nhiều cây hơn, mùa hè sẽ dễ chịu hơn."
+    },
+    {
+     "text": "You will not pass unless you practise.",
+     "vi": "Bạn sẽ không đậu nếu không luyện tập."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "If it will rain, we will stay at home.",
+     "right": "If it rains, we will stay at home.",
+     "why": {
+      "en": "The if-clause of a first conditional uses the present simple.",
+      "vi": "Dù đang nói về tương lai, vế if của loại 1 vẫn dùng hiện tại đơn, không dùng will."
+     }
+    },
+    {
+     "wrong": "If I am you, I would accept the offer.",
+     "right": "If I were you, I would accept the offer.",
+     "why": {
+      "en": "I am not you: the situation is unreal.",
+      "vi": "\"Nếu tôi là bạn\" là chuyện không có thật nên dùng loại 2."
+     }
+    },
+    {
+     "wrong": "Unless you do not hurry, you will miss the train.",
+     "right": "Unless you hurry, you will miss the train.",
+     "why": {
+      "en": "Unless is already negative.",
+      "vi": "Bản thân unless đã mang nghĩa phủ định, không thêm not nữa."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "b1-03-first-and-second-conditional-1",
+     "kind": "GAP",
+     "prompt": "If the shop ____ closed tomorrow, we will order the book online.",
+     "hint": "be",
+     "answers": [
+      "is"
+     ],
+     "explain": {
+      "en": "A real possibility: present simple after if, although it is about tomorrow.",
+      "vi": "Việc có thể xảy ra thật: sau if dùng hiện tại đơn, dù nói về ngày mai."
+     }
+    },
+    {
+     "id": "b1-03-first-and-second-conditional-2",
+     "kind": "CHOICE",
+     "prompt": "If I ____ a car, I would drive to work, but I cannot afford one.",
+     "options": [
+      "have",
+      "had",
+      "will have",
+      "would have"
+     ],
+     "answers": [
+      "had"
+     ],
+     "explain": {
+      "en": "The speaker has no car, so the situation is unreal: past simple after if.",
+      "vi": "Người nói không có xe, đây là chuyện không có thật nên sau if dùng quá khứ đơn."
+     }
+    },
+    {
+     "id": "b1-03-first-and-second-conditional-3",
+     "kind": "CORRECT",
+     "prompt": "If you will heat ice, it melts.",
+     "wrong": "will heat",
+     "answers": [
+      "heat"
+     ],
+     "explain": {
+      "en": "No will after if; a general truth uses the present simple in both parts.",
+      "vi": "Sau if không dùng will; sự thật hiển nhiên thì cả hai vế đều ở hiện tại đơn."
+     }
+    },
+    {
+     "id": "b1-03-first-and-second-conditional-4",
+     "kind": "GAP",
+     "prompt": "What would you do if you ____ a wallet in the street?",
+     "hint": "find",
+     "answers": [
+      "found"
+     ],
+     "explain": {
+      "en": "Would in the question shows an imagined situation, so the past simple follows if.",
+      "vi": "Would trong câu hỏi cho biết đây là tình huống tưởng tượng, nên sau if dùng quá khứ đơn."
+     }
+    },
+    {
+     "id": "b1-03-first-and-second-conditional-5",
+     "kind": "CHOICE",
+     "prompt": "\"If Mai lived nearer, we would see her more often.\" What does it mean?",
+     "options": [
+      "Mai lived near us in the past.",
+      "Mai will move nearer to us soon.",
+      "Mai does not live near us.",
+      "Mai lives near us, and we often see her."
+     ],
+     "answers": [
+      "Mai does not live near us."
+     ],
+     "explain": {
+      "en": "The past form after if shows that the situation is unreal now.",
+      "vi": "Dạng quá khứ sau if cho biết điều đó không đúng với hiện tại."
+     }
+    },
+    {
+     "id": "b1-03-first-and-second-conditional-6",
+     "kind": "CORRECT",
+     "prompt": "She would be healthier if she sleeps more.",
+     "wrong": "sleeps",
+     "answers": [
+      "slept",
+      "were sleeping"
+     ],
+     "explain": {
+      "en": "Would be goes with a past form after if.",
+      "vi": "Vế kết quả dùng would be nên vế if phải ở dạng quá khứ."
+     }
+    },
+    {
+     "id": "b1-03-first-and-second-conditional-7",
+     "kind": "CHOICE",
+     "prompt": "You will not catch the last train ____.",
+     "options": [
+      "unless you leave now",
+      "unless you do not leave now",
+      "if you leave now",
+      "unless you will leave now"
+     ],
+     "answers": [
+      "unless you leave now"
+     ],
+     "explain": {
+      "en": "Unless you leave now = if you do not leave now.",
+      "vi": "Unless you leave now nghĩa là \"nếu bạn không đi ngay bây giờ\"."
+     }
+    },
+    {
+     "id": "b1-03-first-and-second-conditional-8",
+     "kind": "GAP",
+     "prompt": "If governments spent more on buses, fewer people ____ to work by car. Sadly, they do not.",
+     "hint": "drive",
+     "answers": [
+      "would drive",
+      "might drive"
+     ],
+     "explain": {
+      "en": "The last sentence shows that this is unreal, so the result takes would.",
+      "vi": "Câu cuối cho thấy điều này không có thật, nên vế kết quả dùng would."
+     }
+    }
+   ]
+  },
+  {
+   "id": "b1-04-defining-relative-clauses",
+   "level": "B1",
+   "title": {
+    "en": "Defining relative clauses",
+    "vi": "Mệnh đề quan hệ xác định"
+   },
+   "pattern": "noun + who / which / that / whose / where + clause",
+   "rule": [
+    {
+     "en": "A defining clause tells us which person or thing we mean. Use who or that for people and which or that for things. No commas.",
+     "vi": "Mệnh đề quan hệ xác định cho biết đó là người nào, vật nào. Dùng who hoặc that cho người, which hoặc that cho vật. Không đặt dấu phẩy."
+    },
+    {
+     "en": "If the pronoun is the object, it can be left out: the book (that) I read. If it is the subject, it must stay: the man who called.",
+     "vi": "Đại từ làm tân ngữ thì có thể bỏ: the book (that) I read. Làm chủ ngữ thì phải giữ: the man who called."
+    },
+    {
+     "en": "Whose shows possession; where = in which, for places.",
+     "vi": "Whose chỉ sự sở hữu; where dùng cho nơi chốn, nghĩa là in which."
+    },
+    {
+     "en": "Do not repeat the noun with it, him or them inside the clause.",
+     "vi": "Trong mệnh đề quan hệ không nhắc lại danh từ bằng it, him, them nữa."
+    }
+   ],
+   "examples": [
+    {
+     "text": "The woman who lives upstairs is a violinist.",
+     "vi": "Người phụ nữ sống ở tầng trên là nghệ sĩ vĩ cầm."
+    },
+    {
+     "text": "This is the photo that I told you about.",
+     "vi": "Đây là tấm ảnh tôi đã kể với bạn."
+    },
+    {
+     "text": "Students whose parents read to them learn words faster.",
+     "vi": "Những học sinh được cha mẹ đọc sách cho nghe thì học từ nhanh hơn."
+    },
+    {
+     "text": "The village where he was born no longer exists.",
+     "vi": "Ngôi làng nơi ông sinh ra nay không còn nữa."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The book which I bought it is very good.",
+     "right": "The book which I bought is very good.",
+     "why": {
+      "en": "Which already stands for the book.",
+      "vi": "Which đã thay cho the book, không thêm it nữa."
+     }
+    },
+    {
+     "wrong": "The man lives next door is a doctor.",
+     "right": "The man who lives next door is a doctor.",
+     "why": {
+      "en": "The clause needs a subject: who.",
+      "vi": "Tiếng Việt nói \"người đàn ông sống cạnh nhà\" không cần từ nối, nhưng tiếng Anh phải có who làm chủ ngữ."
+     }
+    },
+    {
+     "wrong": "The girl which called you is my cousin.",
+     "right": "The girl who called you is my cousin.",
+     "why": {
+      "en": "Use who or that for people.",
+      "vi": "Nói về người thì dùng who hoặc that, không dùng which."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "b1-04-defining-relative-clauses-1",
+     "kind": "GAP",
+     "prompt": "Do you know the boy ____ is standing by the door?",
+     "hint": "who / which / whose",
+     "answers": [
+      "who",
+      "that"
+     ],
+     "explain": {
+      "en": "A person as the subject of the clause: who or that.",
+      "vi": "Chỉ người và làm chủ ngữ của mệnh đề: dùng who hoặc that."
+     }
+    },
+    {
+     "id": "b1-04-defining-relative-clauses-2",
+     "kind": "CHOICE",
+     "prompt": "An orphan is a child ____ parents have died.",
+     "options": [
+      "who",
+      "which",
+      "whose",
+      "who his"
+     ],
+     "answers": [
+      "whose"
+     ],
+     "explain": {
+      "en": "The parents belong to the child, so whose is needed.",
+      "vi": "Cha mẹ \"của\" đứa trẻ, nên dùng whose."
+     }
+    },
+    {
+     "id": "b1-04-defining-relative-clauses-3",
+     "kind": "CORRECT",
+     "prompt": "The film that we watched it last night was too long.",
+     "wrong": "watched it",
+     "answers": [
+      "watched"
+     ],
+     "explain": {
+      "en": "That already stands for the film; it repeats it.",
+      "vi": "That đã thay cho the film rồi, thêm it là thừa."
+     }
+    },
+    {
+     "id": "b1-04-defining-relative-clauses-4",
+     "kind": "GAP",
+     "prompt": "This is the town ____ my grandparents met in 1960.",
+     "hint": "which / where / who",
+     "answers": [
+      "where",
+      "in which"
+     ],
+     "explain": {
+      "en": "The clause is complete without a subject or object, so we need a word for the place.",
+      "vi": "Mệnh đề sau đã đủ chủ ngữ và tân ngữ, chỉ thiếu nơi chốn nên dùng where."
+     }
+    },
+    {
+     "id": "b1-04-defining-relative-clauses-5",
+     "kind": "CHOICE",
+     "prompt": "In which sentence can \"that\" be left out?",
+     "options": [
+      "The dog that bit me has been caught.",
+      "The cake that you made was delicious.",
+      "The train that leaves at six is always full.",
+      "People that sleep badly make more mistakes."
+     ],
+     "answers": [
+      "The cake that you made was delicious."
+     ],
+     "explain": {
+      "en": "Only here is that the object (you made the cake). In the others it is the subject.",
+      "vi": "Chỉ ở câu này that làm tân ngữ (you made the cake). Ở các câu còn lại nó là chủ ngữ nên không bỏ được."
+     }
+    },
+    {
+     "id": "b1-04-defining-relative-clauses-6",
+     "kind": "CORRECT",
+     "prompt": "People live near airports often sleep badly.",
+     "wrong": "live",
+     "answers": [
+      "who live",
+      "that live",
+      "living"
+     ],
+     "explain": {
+      "en": "The noun people needs a relative pronoun before this verb; often sleep is the main verb.",
+      "vi": "Động từ chính của câu là often sleep, nên live phải nằm trong mệnh đề quan hệ, có who hoặc that đứng trước."
+     }
+    },
+    {
+     "id": "b1-04-defining-relative-clauses-7",
+     "kind": "CORRECT",
+     "prompt": "The machine who makes the bread is broken.",
+     "wrong": "who",
+     "answers": [
+      "which",
+      "that"
+     ],
+     "explain": {
+      "en": "A machine is a thing: which or that.",
+      "vi": "Máy là đồ vật nên dùng which hoặc that."
+     }
+    },
+    {
+     "id": "b1-04-defining-relative-clauses-8",
+     "kind": "CHOICE",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The hotel where we stayed was near the beach.",
+      "The hotel where we stayed in it was near the beach.",
+      "The hotel which we stayed was near the beach.",
+      "The hotel we stayed was near the beach."
+     ],
+     "answers": [
+      "The hotel where we stayed was near the beach."
+     ],
+     "explain": {
+      "en": "Where = in which. With which, or with no pronoun, the preposition at or in must stay.",
+      "vi": "Where nghĩa là in which. Nếu dùng which hoặc bỏ đại từ thì phải giữ giới từ: which we stayed in."
+     }
+    }
+   ]
+  },
+  {
+   "id": "b1-05-passive-simple-tenses",
+   "level": "B1",
+   "title": {
+    "en": "The passive: simple tenses",
+    "vi": "Câu bị động ở các thì đơn"
+   },
+   "pattern": "S + am / is / are / was / were + V3 (+ by …)",
+   "rule": [
+    {
+     "en": "Use the passive when the action or its result matters more than who does it, or when we do not know who does it.",
+     "vi": "Dùng bị động khi hành động hay kết quả quan trọng hơn người làm, hoặc khi không biết ai làm."
+    },
+    {
+     "en": "Be shows the tense, and the main verb is always V3: is made, was made, will be made.",
+     "vi": "Động từ be mang thì của câu, còn động từ chính luôn ở dạng V3: is made, was made, will be made."
+    },
+    {
+     "en": "Add by only if the doer is important: The bridge was designed by a student.",
+     "vi": "Chỉ thêm by khi người thực hiện đáng được nhắc đến: The bridge was designed by a student."
+    },
+    {
+     "en": "Verbs without an object, such as happen, occur, rise, die and arrive, have no passive.",
+     "vi": "Những động từ không có tân ngữ như happen, occur, rise, die, arrive thì không có dạng bị động."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Coffee is grown in the Central Highlands.",
+     "vi": "Cà phê được trồng ở Tây Nguyên."
+    },
+    {
+     "text": "The old theatre was built in 1911.",
+     "vi": "Nhà hát cũ được xây năm 1911."
+    },
+    {
+     "text": "These letters were written by a prisoner.",
+     "vi": "Những bức thư này do một người tù viết."
+    },
+    {
+     "text": "The results will be published in May.",
+     "vi": "Kết quả sẽ được công bố vào tháng Năm."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The house built in 1950.",
+     "right": "The house was built in 1950.",
+     "why": {
+      "en": "Without was the sentence has no main verb.",
+      "vi": "Tiếng Việt nói \"ngôi nhà xây năm 1950\" không cần \"được\", nhưng tiếng Anh thiếu was là thiếu động từ chính."
+     }
+    },
+    {
+     "wrong": "The accident was happened at noon.",
+     "right": "The accident happened at noon.",
+     "why": {
+      "en": "Happen has no object, so it has no passive.",
+      "vi": "Happen không có tân ngữ nên không chia bị động, dù tiếng Việt nói \"bị xảy ra\"."
+     }
+    },
+    {
+     "wrong": "The window was broke by a ball.",
+     "right": "The window was broken by a ball.",
+     "why": {
+      "en": "The passive needs V3, not V2.",
+      "vi": "Bị động cần V3 (broken), không dùng V2 (broke)."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "b1-05-passive-simple-tenses-1",
+     "kind": "GAP",
+     "prompt": "Rice ____ in more than one hundred countries today.",
+     "hint": "grow",
+     "answers": [
+      "is grown"
+     ],
+     "explain": {
+      "en": "Present passive: is + V3. Rice is uncountable and singular.",
+      "vi": "Bị động ở hiện tại: is + V3. Rice không đếm được nên đi với is."
+     }
+    },
+    {
+     "id": "b1-05-passive-simple-tenses-2",
+     "kind": "CORRECT",
+     "prompt": "This novel wrote in 1920 by an unknown author.",
+     "wrong": "wrote",
+     "answers": [
+      "was written"
+     ],
+     "explain": {
+      "en": "The novel did not write; somebody wrote it.",
+      "vi": "Cuốn tiểu thuyết không tự viết, nó \"được viết\", nên dùng was written."
+     }
+    },
+    {
+     "id": "b1-05-passive-simple-tenses-3",
+     "kind": "CHOICE",
+     "prompt": "The earthquake ____ early in the morning.",
+     "options": [
+      "was occurred",
+      "is occurred",
+      "has been occurred",
+      "occurred"
+     ],
+     "answers": [
+      "occurred"
+     ],
+     "explain": {
+      "en": "Occur has no object and no passive.",
+      "vi": "Occur không có tân ngữ nên không có dạng bị động."
+     }
+    },
+    {
+     "id": "b1-05-passive-simple-tenses-4",
+     "kind": "GAP",
+     "prompt": "The injured climbers ____ to hospital by helicopter last night.",
+     "hint": "take",
+     "answers": [
+      "were taken"
+     ],
+     "explain": {
+      "en": "Past passive with a plural subject: were + V3.",
+      "vi": "Bị động ở quá khứ, chủ ngữ số nhiều: were + V3."
+     }
+    },
+    {
+     "id": "b1-05-passive-simple-tenses-5",
+     "kind": "CHOICE",
+     "prompt": "Which sentence is best when nobody knows who did it?",
+     "options": [
+      "My bicycle stole yesterday.",
+      "My bicycle was stolen yesterday.",
+      "My bicycle was stole yesterday.",
+      "My bicycle has stolen yesterday."
+     ],
+     "answers": [
+      "My bicycle was stolen yesterday."
+     ],
+     "explain": {
+      "en": "The doer is unknown, so use the passive: was + V3.",
+      "vi": "Không biết ai lấy nên dùng bị động: was + V3 (stolen)."
+     }
+    },
+    {
+     "id": "b1-05-passive-simple-tenses-6",
+     "kind": "CORRECT",
+     "prompt": "The new rules will announce on Monday.",
+     "wrong": "will announce",
+     "answers": [
+      "will be announced",
+      "are going to be announced",
+      "are being announced",
+      "are to be announced"
+     ],
+     "explain": {
+      "en": "Rules are announced by somebody: will be + V3.",
+      "vi": "Quy định là thứ \"được công bố\" nên dùng will be + V3."
+     }
+    },
+    {
+     "id": "b1-05-passive-simple-tenses-7",
+     "kind": "CORRECT",
+     "prompt": "English is speak in many hotels here.",
+     "wrong": "is speak",
+     "answers": [
+      "is spoken"
+     ],
+     "explain": {
+      "en": "After be the passive needs V3.",
+      "vi": "Sau be trong câu bị động phải là V3."
+     }
+    },
+    {
+     "id": "b1-05-passive-simple-tenses-8",
+     "kind": "CHOICE",
+     "prompt": "\"They clean the pool every morning.\" Choose the passive.",
+     "options": [
+      "The pool is cleaned every morning.",
+      "The pool is cleaning every morning.",
+      "The pool was cleaned every morning.",
+      "The pool cleaned every morning."
+     ],
+     "answers": [
+      "The pool is cleaned every morning."
+     ],
+     "explain": {
+      "en": "The tense stays the same: present simple becomes is + V3.",
+      "vi": "Giữ nguyên thì của câu gốc: hiện tại đơn thành is + V3."
+     }
+    }
+   ]
+  },
+  {
+   "id": "b1-06-comparison",
+   "level": "B1",
+   "title": {
+    "en": "Comparison",
+    "vi": "So sánh"
+   },
+   "pattern": "-er / more … than · the -est / the most … · as … as",
+   "rule": [
+    {
+     "en": "Short adjectives take -er and the -est; longer ones take more and the most. Good, bad and far are irregular: better, worse, further.",
+     "vi": "Tính từ ngắn thêm -er và the -est; tính từ dài dùng more và the most. Good, bad, far là bất quy tắc: better, worse, further."
+    },
+    {
+     "en": "Never use more together with -er.",
+     "vi": "Không bao giờ dùng more chung với -er."
+    },
+    {
+     "en": "Make a comparison stronger or weaker with much, far, slightly or a little, not with very.",
+     "vi": "Muốn nói hơn nhiều hay hơn chút ít thì dùng much, far, slightly, a little, không dùng very."
+    },
+    {
+     "en": "Compare like with like: The population of Hue is smaller than that of Da Nang.",
+     "vi": "Phải so sánh hai thứ cùng loại: The population of Hue is smaller than that of Da Nang (dân số với dân số)."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Trains are safer than motorbikes.",
+     "vi": "Tàu hỏa an toàn hơn xe máy."
+    },
+    {
+     "text": "This is the most useful book I have ever read.",
+     "vi": "Đây là cuốn sách hữu ích nhất tôi từng đọc."
+    },
+    {
+     "text": "The second test was not as hard as the first.",
+     "vi": "Bài kiểm tra thứ hai không khó bằng bài đầu."
+    },
+    {
+     "text": "Petrol is much more expensive than it was ten years ago.",
+     "vi": "Xăng đắt hơn nhiều so với mười năm trước."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "My room is more bigger than yours.",
+     "right": "My room is bigger than yours.",
+     "why": {
+      "en": "Bigger already means more big.",
+      "vi": "Bản thân bigger đã là \"to hơn\", không thêm more."
+     }
+    },
+    {
+     "wrong": "He is very taller than me.",
+     "right": "He is much taller than me.",
+     "why": {
+      "en": "Very does not go with a comparative.",
+      "vi": "Trước dạng so sánh hơn dùng much, không dùng very."
+     }
+    },
+    {
+     "wrong": "The weather in Hue is hotter than Da Lat.",
+     "right": "The weather in Hue is hotter than that in Da Lat.",
+     "why": {
+      "en": "Weather is compared with weather, not with a city.",
+      "vi": "Phải so thời tiết với thời tiết. Tiếng Việt lược được, tiếng Anh cần that in."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "b1-06-comparison-1",
+     "kind": "GAP",
+     "prompt": "The new road is ____ than the old one, so trucks can pass.",
+     "hint": "wide",
+     "answers": [
+      "wider",
+      "much wider",
+      "far wider"
+     ],
+     "explain": {
+      "en": "Wide is a short adjective: wider.",
+      "vi": "Wide là tính từ ngắn nên thêm -r: wider."
+     }
+    },
+    {
+     "id": "b1-06-comparison-2",
+     "kind": "CORRECT",
+     "prompt": "Today's exam was more easier than I expected.",
+     "wrong": "more easier",
+     "answers": [
+      "easier",
+      "much easier",
+      "far easier"
+     ],
+     "explain": {
+      "en": "Do not use more with an -er form.",
+      "vi": "Đã có đuôi -er thì không dùng more nữa."
+     }
+    },
+    {
+     "id": "b1-06-comparison-3",
+     "kind": "CHOICE",
+     "prompt": "The price of rice is higher than ____ maize.",
+     "options": [
+      "those of",
+      "the one",
+      "that of",
+      "of"
+     ],
+     "answers": [
+      "that of"
+     ],
+     "explain": {
+      "en": "That stands for the price, which is singular.",
+      "vi": "That thay cho the price (số ít) để không phải lặp lại."
+     }
+    },
+    {
+     "id": "b1-06-comparison-4",
+     "kind": "GAP",
+     "prompt": "Of the three brothers, Nam is ____.",
+     "hint": "young",
+     "answers": [
+      "the youngest"
+     ],
+     "explain": {
+      "en": "Three people are compared, so the superlative with the is needed.",
+      "vi": "So sánh trong ba người nên dùng so sánh nhất, có the."
+     }
+    },
+    {
+     "id": "b1-06-comparison-5",
+     "kind": "CORRECT",
+     "prompt": "Living in the city is very more expensive than living in a village.",
+     "wrong": "very",
+     "answers": [
+      "much",
+      "far",
+      "a lot",
+      "even",
+      "significantly",
+      "considerably"
+     ],
+     "explain": {
+      "en": "Before a comparative use much or far, not very.",
+      "vi": "Trước dạng so sánh hơn dùng much hoặc far, không dùng very."
+     }
+    },
+    {
+     "id": "b1-06-comparison-6",
+     "kind": "CHOICE",
+     "prompt": "\"Lan is not as tall as Hoa.\" What does it mean?",
+     "options": [
+      "Lan is taller than Hoa.",
+      "Hoa is taller than Lan.",
+      "Lan and Hoa are the same height.",
+      "Neither Lan nor Hoa is tall."
+     ],
+     "answers": [
+      "Hoa is taller than Lan."
+     ],
+     "explain": {
+      "en": "Not as … as means less than.",
+      "vi": "Not as … as nghĩa là \"không bằng\"."
+     }
+    },
+    {
+     "id": "b1-06-comparison-7",
+     "kind": "GAP",
+     "prompt": "My cold is ____ today than it was yesterday, so I am going to the doctor.",
+     "hint": "bad",
+     "answers": [
+      "worse",
+      "much worse",
+      "even worse",
+      "far worse"
+     ],
+     "explain": {
+      "en": "The comparative of bad is worse.",
+      "vi": "So sánh hơn của bad là worse."
+     }
+    },
+    {
+     "id": "b1-06-comparison-8",
+     "kind": "CHOICE",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The more you practise, the better you become.",
+      "The more you practise, the best you become.",
+      "More you practise, better you become.",
+      "The more you practise, you become better."
+     ],
+     "answers": [
+      "The more you practise, the better you become."
+     ],
+     "explain": {
+      "en": "The + comparative …, the + comparative … shows two things that change together.",
+      "vi": "Cấu trúc the + so sánh hơn …, the + so sánh hơn … nghĩa là \"càng … càng …\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "b2-01-third-and-mixed-conditionals",
+   "level": "B2",
+   "title": {
+    "en": "Third and mixed conditionals",
+    "vi": "Câu điều kiện loại 3 và hỗn hợp"
+   },
+   "pattern": "If + had + V3, would have + V3 · If + had + V3, would + V (now)",
+   "rule": [
+    {
+     "en": "Third conditional: a past that did not happen and its past result. If + had + V3, would / could / might have + V3.",
+     "vi": "Loại 3: nói về việc đã không xảy ra trong quá khứ và kết quả cũng ở quá khứ. If + had + V3, would / could / might have + V3."
+    },
+    {
+     "en": "Mixed: a past condition with a result now. If + had + V3, would + base verb. Words such as now and today often show it.",
+     "vi": "Hỗn hợp: điều kiện ở quá khứ, kết quả ở hiện tại. If + had + V3, would + động từ nguyên mẫu. Dấu hiệu hay gặp là now, today."
+    },
+    {
+     "en": "Mixed the other way: something always true with a past result. If + past simple, would have + V3.",
+     "vi": "Hỗn hợp chiều ngược lại: một điều vốn luôn như vậy dẫn đến kết quả trong quá khứ. If + quá khứ đơn, would have + V3."
+    }
+   ],
+   "examples": [
+    {
+     "text": "If we had left earlier, we would have caught the train.",
+     "vi": "Nếu lúc đó đi sớm hơn thì chúng tôi đã kịp chuyến tàu."
+    },
+    {
+     "text": "If she had studied medicine, she would be a doctor now.",
+     "vi": "Nếu ngày trước học y thì giờ cô ấy đã là bác sĩ."
+    },
+    {
+     "text": "If I were more careful, I would not have lost my passport.",
+     "vi": "Nếu tôi là người cẩn thận hơn thì đã không làm mất hộ chiếu."
+    },
+    {
+     "text": "They could have saved the crop if the rain had come a week sooner.",
+     "vi": "Họ đã có thể cứu được vụ mùa nếu mưa đến sớm hơn một tuần."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "If I would have known, I would have told you.",
+     "right": "If I had known, I would have told you.",
+     "why": {
+      "en": "Would belongs in the result, not after if.",
+      "vi": "Would nằm ở vế kết quả, không đứng trong vế if."
+     }
+    },
+    {
+     "wrong": "If I knew about the exam yesterday, I would have studied.",
+     "right": "If I had known about the exam yesterday, I would have studied.",
+     "why": {
+      "en": "The condition is about yesterday, so it needs had + V3.",
+      "vi": "Điều kiện nói về hôm qua nên phải lùi thành had + V3. Tiếng Việt chỉ nói \"nếu tôi biết\" nên rất dễ quên."
+     }
+    },
+    {
+     "wrong": "If he had taken the job, he would have been rich now.",
+     "right": "If he had taken the job, he would be rich now.",
+     "why": {
+      "en": "The result is now, so use would + base verb.",
+      "vi": "Kết quả là ở hiện tại (now) nên chỉ dùng would + động từ nguyên mẫu."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "b2-01-third-and-mixed-conditionals-1",
+     "kind": "GAP",
+     "prompt": "If the pilot ____ the warning, he would have turned back.",
+     "hint": "see",
+     "answers": [
+      "had seen"
+     ],
+     "explain": {
+      "en": "The result would have turned back is past, so the condition needs had + V3.",
+      "vi": "Vế kết quả would have turned back nói về quá khứ, nên vế if dùng had + V3."
+     }
+    },
+    {
+     "id": "b2-01-third-and-mixed-conditionals-2",
+     "kind": "CHOICE",
+     "prompt": "If I had saved more money when I was young, I ____ a house today.",
+     "options": [
+      "would have owned",
+      "owned",
+      "would own",
+      "will own"
+     ],
+     "answers": [
+      "would own"
+     ],
+     "explain": {
+      "en": "Today shows a result in the present: would + base verb.",
+      "vi": "Today cho biết kết quả ở hiện tại, nên dùng would + động từ nguyên mẫu."
+     }
+    },
+    {
+     "id": "b2-01-third-and-mixed-conditionals-3",
+     "kind": "CORRECT",
+     "prompt": "If they would have asked me, I would have helped them.",
+     "wrong": "would have asked",
+     "answers": [
+      "had asked"
+     ],
+     "explain": {
+      "en": "Do not put would after if in this kind of sentence.",
+      "vi": "Trong kiểu câu này, vế if không dùng would."
+     }
+    },
+    {
+     "id": "b2-01-third-and-mixed-conditionals-4",
+     "kind": "GAP",
+     "prompt": "We ____ the flight if the taxi had not broken down.",
+     "hint": "catch",
+     "answers": [
+      "would have caught",
+      "could have caught",
+      "might have caught"
+     ],
+     "explain": {
+      "en": "Both the condition and the result are past, so use would have + V3.",
+      "vi": "Cả điều kiện lẫn kết quả đều ở quá khứ nên dùng would have + V3."
+     }
+    },
+    {
+     "id": "b2-01-third-and-mixed-conditionals-5",
+     "kind": "CHOICE",
+     "prompt": "\"If he had not moved to Canada, he would speak Vietnamese better.\" What do we learn?",
+     "options": [
+      "He did not move to Canada, so he speaks Vietnamese well.",
+      "He moved to Canada, and his Vietnamese is weaker now.",
+      "He may move to Canada and forget his Vietnamese.",
+      "He spoke Vietnamese badly before he moved to Canada."
+     ],
+     "answers": [
+      "He moved to Canada, and his Vietnamese is weaker now."
+     ],
+     "explain": {
+      "en": "The condition is an unreal past (he did move) and the result is about now.",
+      "vi": "Điều kiện trái với quá khứ (thực ra anh ấy đã sang Canada), còn kết quả nói về hiện tại."
+     }
+    },
+    {
+     "id": "b2-01-third-and-mixed-conditionals-6",
+     "kind": "CORRECT",
+     "prompt": "If she had slept well last night, she would not have been so tired now.",
+     "wrong": "would not have been",
+     "answers": [
+      "would not be",
+      "might not be"
+     ],
+     "explain": {
+      "en": "She is tired now, so the result takes would + base verb.",
+      "vi": "Cô ấy mệt ở hiện tại (now) nên vế kết quả dùng would + động từ nguyên mẫu."
+     }
+    },
+    {
+     "id": "b2-01-third-and-mixed-conditionals-7",
+     "kind": "GAP",
+     "prompt": "If you ____ the map at home, we would not be lost now.",
+     "hint": "not / leave",
+     "answers": [
+      "had not left"
+     ],
+     "explain": {
+      "en": "Leaving the map is in the past: had not + V3. Being lost is now.",
+      "vi": "Việc bỏ quên bản đồ ở quá khứ nên dùng had not + V3, còn bị lạc là chuyện lúc này."
+     }
+    },
+    {
+     "id": "b2-01-third-and-mixed-conditionals-8",
+     "kind": "CHOICE",
+     "prompt": "If I ____ so shy, I would have spoken to her at the party.",
+     "options": [
+      "were not",
+      "am not",
+      "would not be",
+      "have not been"
+     ],
+     "answers": [
+      "were not"
+     ],
+     "explain": {
+      "en": "Shy describes what the speaker is always like, so the past simple form is used with a past result.",
+      "vi": "Nhút nhát là tính cách vốn có của người nói, nên vế if dùng dạng quá khứ đơn dù kết quả ở quá khứ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "b2-02-non-defining-relative-clauses",
+   "level": "B2",
+   "title": {
+    "en": "Non-defining relative clauses",
+    "vi": "Mệnh đề quan hệ không xác định"
+   },
+   "pattern": "noun, who / which / whose … , verb",
+   "rule": [
+    {
+     "en": "A non-defining clause adds extra information about someone or something already known. Take it away and we still know who or what is meant.",
+     "vi": "Mệnh đề quan hệ không xác định chỉ thêm thông tin về người hay vật đã rõ. Bỏ nó đi, người đọc vẫn biết đang nói về ai, về cái gì."
+    },
+    {
+     "en": "It is separated by commas: one before it, and one after it unless the sentence ends there.",
+     "vi": "Mệnh đề này được tách bằng dấu phẩy: một dấu ở trước, một dấu ở sau, trừ khi nó nằm cuối câu."
+    },
+    {
+     "en": "Never use that here, and never leave the pronoun out.",
+     "vi": "Ở đây không dùng that và cũng không được bỏ đại từ quan hệ."
+    },
+    {
+     "en": "Which can also refer to the whole idea before it: He arrived late, which annoyed everyone.",
+     "vi": "Which còn có thể thay cho cả ý đứng trước: He arrived late, which annoyed everyone."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Marie Curie, who was born in Warsaw, won two Nobel Prizes.",
+     "vi": "Marie Curie, người sinh ở Warsaw, đã hai lần đoạt giải Nobel."
+    },
+    {
+     "text": "The Amazon, which carries more water than any other river, flows into the Atlantic.",
+     "vi": "Sông Amazon, con sông có lượng nước lớn nhất thế giới, đổ ra Đại Tây Dương."
+    },
+    {
+     "text": "My neighbour, whose son is a pilot, has never flown.",
+     "vi": "Bác hàng xóm của tôi, người có con trai làm phi công, lại chưa đi máy bay bao giờ."
+    },
+    {
+     "text": "The road was closed, which meant a long detour.",
+     "vi": "Con đường bị chặn, thế là phải đi vòng rất xa."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "My mother, that is sixty, runs every day.",
+     "right": "My mother, who is sixty, runs every day.",
+     "why": {
+      "en": "That is not used after a comma in this kind of clause.",
+      "vi": "Trong mệnh đề có dấu phẩy thì không dùng that."
+     }
+    },
+    {
+     "wrong": "Ha Noi which is the capital of Viet Nam is over a thousand years old.",
+     "right": "Ha Noi, which is the capital of Viet Nam, is over a thousand years old.",
+     "why": {
+      "en": "There is only one Ha Noi, so the clause is extra and needs commas.",
+      "vi": "Chỉ có một Hà Nội, thông tin trong mệnh đề là phần thêm vào nên phải có dấu phẩy."
+     }
+    },
+    {
+     "wrong": "He failed the exam, it surprised us.",
+     "right": "He failed the exam, which surprised us.",
+     "why": {
+      "en": "Two sentences cannot be joined with only a comma; which refers to the whole idea.",
+      "vi": "Không nối hai câu chỉ bằng dấu phẩy. Dùng which để thay cho cả ý phía trước."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "b2-02-non-defining-relative-clauses-1",
+     "kind": "CHOICE",
+     "prompt": "Your friend has only one brother. Which sentence is right?",
+     "options": [
+      "Her brother who lives in Hue is a chef.",
+      "Her brother, that lives in Hue, is a chef.",
+      "Her brother, who lives in Hue, is a chef.",
+      "Her brother, who lives in Hue is a chef."
+     ],
+     "answers": [
+      "Her brother, who lives in Hue, is a chef."
+     ],
+     "explain": {
+      "en": "There is only one brother, so the clause is extra: two commas and who.",
+      "vi": "Chỉ có một người anh trai nên mệnh đề là phần thêm vào: cần đủ hai dấu phẩy và dùng who."
+     }
+    },
+    {
+     "id": "b2-02-non-defining-relative-clauses-2",
+     "kind": "GAP",
+     "prompt": "The Eiffel Tower, ____ was finished in 1889, was meant to stand for only twenty years.",
+     "hint": "who / which / that",
+     "answers": [
+      "which"
+     ],
+     "explain": {
+      "en": "A thing, after a comma: which, never that.",
+      "vi": "Chỉ vật và đứng sau dấu phẩy: dùng which, không dùng that."
+     }
+    },
+    {
+     "id": "b2-02-non-defining-relative-clauses-3",
+     "kind": "CORRECT",
+     "prompt": "The report blames the mayor, that resigned last week.",
+     "wrong": "that",
+     "answers": [
+      "who"
+     ],
+     "explain": {
+      "en": "A person, after a comma: who.",
+      "vi": "Chỉ người và đứng sau dấu phẩy: dùng who."
+     }
+    },
+    {
+     "id": "b2-02-non-defining-relative-clauses-4",
+     "kind": "CHOICE",
+     "prompt": "\"The passengers, who were tired, went to sleep.\" What does it mean?",
+     "options": [
+      "Only the tired passengers went to sleep.",
+      "All the passengers were tired and went to sleep.",
+      "Some passengers were tired, but nobody slept.",
+      "The passengers were tired because they went to sleep."
+     ],
+     "answers": [
+      "All the passengers were tired and went to sleep."
+     ],
+     "explain": {
+      "en": "With commas the clause describes all of them. Without commas it would pick out only the tired ones.",
+      "vi": "Có dấu phẩy thì mệnh đề nói về tất cả hành khách. Bỏ dấu phẩy, câu sẽ chỉ nói về những người mệt."
+     }
+    },
+    {
+     "id": "b2-02-non-defining-relative-clauses-5",
+     "kind": "GAP",
+     "prompt": "The bridge collapsed at night, ____ probably saved many lives.",
+     "hint": "it / which / that",
+     "answers": [
+      "which"
+     ],
+     "explain": {
+      "en": "Which refers to the whole event before the comma.",
+      "vi": "Which thay cho cả sự việc đứng trước dấu phẩy."
+     }
+    },
+    {
+     "id": "b2-02-non-defining-relative-clauses-6",
+     "kind": "CORRECT",
+     "prompt": "Tolstoy, who his novels are read all over the world, had thirteen children.",
+     "wrong": "who his",
+     "answers": [
+      "whose"
+     ],
+     "explain": {
+      "en": "The novels belong to Tolstoy: whose replaces who his.",
+      "vi": "Các cuốn tiểu thuyết là \"của\" Tolstoy: dùng whose thay cho who his."
+     }
+    },
+    {
+     "id": "b2-02-non-defining-relative-clauses-7",
+     "kind": "GAP",
+     "prompt": "The village has two shops, both of ____ close at noon.",
+     "hint": "they / them / which",
+     "answers": [
+      "which"
+     ],
+     "explain": {
+      "en": "After a comma, both of which joins the clause; both of them would start a new sentence.",
+      "vi": "Sau dấu phẩy phải dùng both of which để nối; both of them sẽ thành một câu mới."
+     }
+    },
+    {
+     "id": "b2-02-non-defining-relative-clauses-8",
+     "kind": "CHOICE",
+     "prompt": "Which sentence needs commas around the relative clause?",
+     "options": [
+      "The key which opens this door is lost.",
+      "The Moon which has no air is silent.",
+      "Drivers who use a phone at the wheel are fined.",
+      "The song which she sang was her own."
+     ],
+     "answers": [
+      "The Moon which has no air is silent."
+     ],
+     "explain": {
+      "en": "There is only one Moon for us, so the clause does not help to identify it. In the others it does.",
+      "vi": "Mặt trăng thì chỉ có một nên mệnh đề không dùng để phân biệt. Ở các câu kia, bỏ mệnh đề đi thì không biết là cái nào, người nào."
+     }
+    }
+   ]
+  },
+  {
+   "id": "b2-03-reporting-verbs-and-reported-speech",
+   "level": "B2",
+   "title": {
+    "en": "Reporting verbs and reported speech",
+    "vi": "Động từ tường thuật và câu gián tiếp"
+   },
+   "pattern": "say (that) · tell sb (that) · advise sb to V · suggest V-ing · deny V-ing",
+   "rule": [
+    {
+     "en": "After a past reporting verb the tense usually moves one step back: \"I am tired\" becomes She said she was tired; \"I will come\" becomes He said he would come.",
+     "vi": "Khi động từ tường thuật ở quá khứ, thì trong câu thường lùi một bậc: \"I am tired\" thành She said she was tired; \"I will come\" thành He said he would come."
+    },
+    {
+     "en": "A reported question has the word order of a statement and no question mark: She asked where I lived.",
+     "vi": "Câu hỏi gián tiếp dùng trật tự câu kể, không đảo và không có dấu hỏi: She asked where I lived."
+    },
+    {
+     "en": "Each verb has its own pattern. Somebody + to V: advise, warn, urge, persuade. V-ing: suggest, deny, admit, recommend. That-clause: claim, argue, admit, suggest, recommend.",
+     "vi": "Mỗi động từ có mẫu riêng. Đi với người + to V: advise, warn, urge, persuade. Đi với V-ing: suggest, deny, admit, recommend. Đi với that: claim, argue, admit, suggest, recommend."
+    }
+   ],
+   "examples": [
+    {
+     "text": "The minister said that taxes would not rise.",
+     "vi": "Bộ trưởng nói rằng thuế sẽ không tăng."
+    },
+    {
+     "text": "They asked us how long we had been waiting.",
+     "vi": "Họ hỏi chúng tôi đã chờ bao lâu rồi."
+    },
+    {
+     "text": "The doctor advised him to drink less coffee.",
+     "vi": "Bác sĩ khuyên anh ấy uống ít cà phê lại."
+    },
+    {
+     "text": "Some critics argue that exams measure only memory.",
+     "vi": "Một số người phản đối cho rằng thi cử chỉ đo được trí nhớ."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "She said me that she was busy.",
+     "right": "She told me that she was busy.",
+     "why": {
+      "en": "Say does not take a person directly; tell does.",
+      "vi": "Say không đi thẳng với người nghe; muốn nêu người nghe thì dùng tell me hoặc said to me."
+     }
+    },
+    {
+     "wrong": "He asked me where did I live.",
+     "right": "He asked me where I lived.",
+     "why": {
+      "en": "No inversion in a reported question.",
+      "vi": "Câu hỏi gián tiếp không đảo trợ động từ."
+     }
+    },
+    {
+     "wrong": "He suggested me to take a taxi.",
+     "right": "He suggested taking a taxi.",
+     "why": {
+      "en": "Suggest takes V-ing or a that-clause, never somebody to do something.",
+      "vi": "Suggest đi với V-ing hoặc mệnh đề that, không dùng mẫu suggest sb to V dù tiếng Việt nói \"đề nghị tôi đi\"."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "b2-03-reporting-verbs-and-reported-speech-1",
+     "kind": "CORRECT",
+     "prompt": "The guide said us to stay on the path.",
+     "wrong": "said",
+     "answers": [
+      "told",
+      "instructed",
+      "asked",
+      "advised",
+      "warned",
+      "urged"
+     ],
+     "explain": {
+      "en": "Say cannot take a person and to + verb; tell can.",
+      "vi": "Say không dùng được với mẫu người + to V; tell thì được."
+     }
+    },
+    {
+     "id": "b2-03-reporting-verbs-and-reported-speech-2",
+     "kind": "GAP",
+     "prompt": "\"I will call you tomorrow.\" She said that she ____ me the next day.",
+     "hint": "call",
+     "answers": [
+      "would call",
+      "was going to call"
+     ],
+     "explain": {
+      "en": "Will moves back to would after a past reporting verb.",
+      "vi": "Sau động từ tường thuật ở quá khứ, will lùi thành would."
+     }
+    },
+    {
+     "id": "b2-03-reporting-verbs-and-reported-speech-3",
+     "kind": "CHOICE",
+     "prompt": "The tourist asked me ____.",
+     "options": [
+      "where was the station",
+      "where is the station",
+      "where the station was",
+      "that where the station was"
+     ],
+     "answers": [
+      "where the station was"
+     ],
+     "explain": {
+      "en": "A reported question keeps the order subject + verb.",
+      "vi": "Câu hỏi gián tiếp giữ trật tự chủ ngữ + động từ."
+     }
+    },
+    {
+     "id": "b2-03-reporting-verbs-and-reported-speech-4",
+     "kind": "CORRECT",
+     "prompt": "The lawyer suggested him to sign the contract.",
+     "wrong": "him to sign",
+     "answers": [
+      "signing",
+      "that he sign",
+      "that he should sign",
+      "he sign",
+      "he should sign",
+      "that he signed"
+     ],
+     "explain": {
+      "en": "Suggest takes V-ing or a that-clause.",
+      "vi": "Suggest đi với V-ing hoặc mệnh đề that."
+     }
+    },
+    {
+     "id": "b2-03-reporting-verbs-and-reported-speech-5",
+     "kind": "GAP",
+     "prompt": "The driver denied ____ the red light.",
+     "hint": "see",
+     "answers": [
+      "seeing",
+      "having seen",
+      "that he had seen",
+      "that he saw",
+      "he had seen"
+     ],
+     "explain": {
+      "en": "Deny takes V-ing or a that-clause, not to + verb.",
+      "vi": "Deny đi với V-ing hoặc mệnh đề that, không đi với to V."
+     }
+    },
+    {
+     "id": "b2-03-reporting-verbs-and-reported-speech-6",
+     "kind": "CHOICE",
+     "prompt": "Which verb fits? \"The report ____ that sea levels are rising faster than expected.\"",
+     "options": [
+      "tells",
+      "claims",
+      "urges",
+      "persuades"
+     ],
+     "answers": [
+      "claims"
+     ],
+     "explain": {
+      "en": "Claim takes a that-clause directly. Tell, urge and persuade need a person.",
+      "vi": "Claim đi thẳng với mệnh đề that. Tell, urge và persuade phải có người đi kèm."
+     }
+    },
+    {
+     "id": "b2-03-reporting-verbs-and-reported-speech-7",
+     "kind": "GAP",
+     "prompt": "They warned us ____ in the river after rain.",
+     "hint": "not / swim",
+     "answers": [
+      "not to swim"
+     ],
+     "explain": {
+      "en": "Warn somebody not to do something.",
+      "vi": "Mẫu câu: warn sb not to V."
+     }
+    },
+    {
+     "id": "b2-03-reporting-verbs-and-reported-speech-8",
+     "kind": "CORRECT",
+     "prompt": "He wanted to know if did I speak French.",
+     "wrong": "did I speak",
+     "answers": [
+      "I spoke",
+      "I could speak"
+     ],
+     "explain": {
+      "en": "No did and no inversion after if; the tense moves back.",
+      "vi": "Sau if không dùng did, không đảo; động từ lùi về quá khứ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "b2-04-agreement-and-sentence-boundaries",
+   "level": "B2",
+   "title": {
+    "en": "Agreement and sentence boundaries",
+    "vi": "Hòa hợp chủ vị và ranh giới câu"
+   },
+   "pattern": "one subject + one finite verb · clause + connector + clause",
+   "rule": [
+    {
+     "en": "The verb agrees with the head of the subject, not with the nearest noun: The price of these books is high.",
+     "vi": "Động từ chia theo danh từ chính của chủ ngữ, không theo danh từ đứng gần nó nhất: The price of these books is high."
+    },
+    {
+     "en": "Each, every, everyone and one of the … take a singular verb. A number of … is plural; the number of … is singular.",
+     "vi": "Each, every, everyone, one of the … đi với động từ số ít. A number of … là số nhiều; the number of … là số ít."
+    },
+    {
+     "en": "Every sentence needs a subject and one main verb. Two sentences cannot be joined by a comma alone: use a full stop, a semicolon or a conjunction.",
+     "vi": "Câu nào cũng cần chủ ngữ và một động từ chính. Không được nối hai câu chỉ bằng dấu phẩy: phải dùng dấu chấm, dấu chấm phẩy hoặc liên từ."
+    },
+    {
+     "en": "A clause that begins with because, although, which or when is not a sentence by itself.",
+     "vi": "Mệnh đề mở đầu bằng because, although, which, when chưa phải là một câu trọn vẹn."
+    }
+   ],
+   "examples": [
+    {
+     "text": "The number of students who work part-time has grown.",
+     "vi": "Số sinh viên đi làm thêm đã tăng lên."
+    },
+    {
+     "text": "A number of students were late.",
+     "vi": "Một số sinh viên đã đến muộn."
+    },
+    {
+     "text": "One of the oldest trees in the park is dying.",
+     "vi": "Một trong những cây già nhất công viên đang chết dần."
+    },
+    {
+     "text": "The shop was closed, so we went home.",
+     "vi": "Cửa hàng đóng cửa nên chúng tôi về nhà."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The quality of the photos are poor.",
+     "right": "The quality of the photos is poor.",
+     "why": {
+      "en": "The head of the subject is quality, not photos.",
+      "vi": "Danh từ chính là quality (số ít), không phải photos."
+     }
+    },
+    {
+     "wrong": "She very tired after the trip.",
+     "right": "She was very tired after the trip.",
+     "why": {
+      "en": "An adjective needs be; it cannot be the verb.",
+      "vi": "Tiếng Việt nói \"cô ấy rất mệt\", tính từ đứng làm vị ngữ được. Tiếng Anh phải có động từ be."
+     }
+    },
+    {
+     "wrong": "It was raining, we stayed at home.",
+     "right": "It was raining, so we stayed at home.",
+     "why": {
+      "en": "A comma alone cannot join two sentences.",
+      "vi": "Tiếng Việt nối hai câu bằng dấu phẩy được, còn tiếng Anh cần thêm liên từ hoặc dùng dấu chấm."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "b2-04-agreement-and-sentence-boundaries-1",
+     "kind": "GAP",
+     "prompt": "The cost of repairing old buildings ____ often higher than people expect.",
+     "hint": "be, present tense",
+     "answers": [
+      "is"
+     ],
+     "explain": {
+      "en": "The head of the subject is cost, which is singular.",
+      "vi": "Danh từ chính là cost (số ít), không phải buildings."
+     }
+    },
+    {
+     "id": "b2-04-agreement-and-sentence-boundaries-2",
+     "kind": "CORRECT",
+     "prompt": "One of my friends have moved to Canada.",
+     "wrong": "have moved",
+     "answers": [
+      "has moved",
+      "moved",
+      "is moving"
+     ],
+     "explain": {
+      "en": "One of … is about one person, so the verb is singular.",
+      "vi": "One of … nói về một người nên động từ chia số ít."
+     }
+    },
+    {
+     "id": "b2-04-agreement-and-sentence-boundaries-3",
+     "kind": "CHOICE",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The film was long, nobody left.",
+      "The film was long, but nobody left.",
+      "The film was long nobody left.",
+      "The film long, but nobody left."
+     ],
+     "answers": [
+      "The film was long, but nobody left."
+     ],
+     "explain": {
+      "en": "Two clauses need a connector, and each needs a verb.",
+      "vi": "Hai mệnh đề cần có từ nối, và mệnh đề nào cũng phải có động từ."
+     }
+    },
+    {
+     "id": "b2-04-agreement-and-sentence-boundaries-4",
+     "kind": "GAP",
+     "prompt": "The number of electric cars ____ doubled since 2020.",
+     "hint": "have",
+     "answers": [
+      "has"
+     ],
+     "explain": {
+      "en": "The number of … is singular. A number of … would be plural.",
+      "vi": "The number of … là số ít. A number of … mới là số nhiều."
+     }
+    },
+    {
+     "id": "b2-04-agreement-and-sentence-boundaries-5",
+     "kind": "CHOICE",
+     "prompt": "Which is a complete sentence?",
+     "options": [
+      "Because all flights were cancelled by the storm.",
+      "Which caused all flights to be cancelled.",
+      "Because of the storm, all flights were cancelled.",
+      "All flights cancelled because of the storm yesterday."
+     ],
+     "answers": [
+      "Because of the storm, all flights were cancelled."
+     ],
+     "explain": {
+      "en": "It has a subject (all flights) and a main verb (were cancelled).",
+      "vi": "Câu này có chủ ngữ (all flights) và động từ chính (were cancelled). Các câu kia hoặc chỉ là mệnh đề phụ, hoặc thiếu were."
+     }
+    },
+    {
+     "id": "b2-04-agreement-and-sentence-boundaries-6",
+     "kind": "CORRECT",
+     "prompt": "The streets very crowded during the festival last week.",
+     "wrong": "very crowded",
+     "answers": [
+      "were very crowded",
+      "got very crowded",
+      "became very crowded"
+     ],
+     "explain": {
+      "en": "Crowded is an adjective here, so the sentence needs were.",
+      "vi": "Crowded là tính từ nên phải có were mới thành câu."
+     }
+    },
+    {
+     "id": "b2-04-agreement-and-sentence-boundaries-7",
+     "kind": "CORRECT",
+     "prompt": "Everyone in the two villages know this story.",
+     "wrong": "know",
+     "answers": [
+      "knows"
+     ],
+     "explain": {
+      "en": "Everyone is singular, whatever stands between it and the verb.",
+      "vi": "Everyone luôn là số ít, dù giữa nó và động từ có danh từ số nhiều."
+     }
+    },
+    {
+     "id": "b2-04-agreement-and-sentence-boundaries-8",
+     "kind": "CHOICE",
+     "prompt": "How can you join these correctly? \"The bridge is old. It is still safe.\"",
+     "options": [
+      "The bridge is old; however, it is still safe.",
+      "The bridge is old, however it is still safe.",
+      "The bridge is old however, it is still safe.",
+      "The bridge is old, it is however still safe."
+     ],
+     "answers": [
+      "The bridge is old; however, it is still safe."
+     ],
+     "explain": {
+      "en": "However is an adverb and cannot join two sentences; use a semicolon or a full stop before it.",
+      "vi": "However là trạng từ, không nối được hai câu; trước nó phải là dấu chấm phẩy hoặc dấu chấm."
+     }
+    }
+   ]
+  },
+  {
+   "id": "b2-05-gerund-or-infinitive",
+   "level": "B2",
+   "title": {
+    "en": "Gerund or infinitive",
+    "vi": "V-ing hay to V"
+   },
+   "pattern": "enjoy V-ing · decide to V · preposition + V-ing",
+   "rule": [
+    {
+     "en": "After a preposition always use V-ing: interested in learning, without asking, by practising.",
+     "vi": "Sau giới từ luôn dùng V-ing: interested in learning, without asking, by practising."
+    },
+    {
+     "en": "V-ing follows enjoy, avoid, finish, mind, consider, keep, risk. To V follows decide, hope, refuse, manage, afford, promise, tend.",
+     "vi": "Đi với V-ing: enjoy, avoid, finish, mind, consider, keep, risk. Đi với to V: decide, hope, refuse, manage, afford, promise, tend."
+    },
+    {
+     "en": "Some verbs take both, with a different meaning. Remember / forget / regret + V-ing looks back; + to V looks ahead. Stop V-ing = give up; stop to V = stop in order to do it.",
+     "vi": "Một số động từ đi được với cả hai nhưng khác nghĩa. Remember / forget / regret + V-ing nói về việc đã làm, + to V nói về việc cần làm. Stop V-ing là thôi không làm nữa; stop to V là dừng lại để làm việc khác."
+    },
+    {
+     "en": "In look forward to, be used to and object to, the word to is a preposition, so V-ing follows.",
+     "vi": "Trong look forward to, be used to, object to thì to là giới từ nên sau nó là V-ing."
+    }
+   ],
+   "examples": [
+    {
+     "text": "She avoided answering the question.",
+     "vi": "Cô ấy tránh trả lời câu hỏi."
+    },
+    {
+     "text": "We cannot afford to wait another year.",
+     "vi": "Chúng ta không thể chờ thêm một năm nữa."
+    },
+    {
+     "text": "I remember locking the door, but the key is gone.",
+     "vi": "Tôi nhớ là đã khóa cửa, nhưng chìa khóa đâu mất rồi."
+    },
+    {
+     "text": "He is used to working at night.",
+     "vi": "Anh ấy quen làm việc ban đêm rồi."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I look forward to hear from you.",
+     "right": "I look forward to hearing from you.",
+     "why": {
+      "en": "To is a preposition here.",
+      "vi": "To ở đây là giới từ nên theo sau phải là V-ing."
+     }
+    },
+    {
+     "wrong": "He is good at to solve problems.",
+     "right": "He is good at solving problems.",
+     "why": {
+      "en": "After the preposition at use V-ing.",
+      "vi": "Sau giới từ at dùng V-ing, không dùng to V."
+     }
+    },
+    {
+     "wrong": "They made him to wait.",
+     "right": "They made him wait.",
+     "why": {
+      "en": "Make somebody + base verb, without to.",
+      "vi": "Make sb đi với động từ nguyên mẫu không có to."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "b2-05-gerund-or-infinitive-1",
+     "kind": "GAP",
+     "prompt": "The company is considering ____ a second factory.",
+     "hint": "open",
+     "answers": [
+      "opening"
+     ],
+     "explain": {
+      "en": "Consider takes V-ing.",
+      "vi": "Consider đi với V-ing."
+     }
+    },
+    {
+     "id": "b2-05-gerund-or-infinitive-2",
+     "kind": "CORRECT",
+     "prompt": "She left without to say goodbye.",
+     "wrong": "to say",
+     "answers": [
+      "saying"
+     ],
+     "explain": {
+      "en": "Without is a preposition, so V-ing follows.",
+      "vi": "Without là giới từ nên sau nó là V-ing."
+     }
+    },
+    {
+     "id": "b2-05-gerund-or-infinitive-3",
+     "kind": "CHOICE",
+     "prompt": "On the way home we stopped ____ some petrol because the tank was empty.",
+     "options": [
+      "buying",
+      "to buy",
+      "buy",
+      "for buying"
+     ],
+     "answers": [
+      "to buy"
+     ],
+     "explain": {
+      "en": "They stopped in order to buy petrol.",
+      "vi": "Họ dừng lại để mua xăng, nên dùng stop to V."
+     }
+    },
+    {
+     "id": "b2-05-gerund-or-infinitive-4",
+     "kind": "GAP",
+     "prompt": "Despite the danger, the villagers refused ____ their homes.",
+     "hint": "leave",
+     "answers": [
+      "to leave"
+     ],
+     "explain": {
+      "en": "Refuse takes to + verb.",
+      "vi": "Refuse đi với to V."
+     }
+    },
+    {
+     "id": "b2-05-gerund-or-infinitive-5",
+     "kind": "CHOICE",
+     "prompt": "\"I regret telling him the truth.\" What happened?",
+     "options": [
+      "I did not tell him the truth, and now I am sorry.",
+      "I am sorry that I must tell him the truth now.",
+      "I told him the truth, and now I am sorry.",
+      "I will tell him the truth later."
+     ],
+     "answers": [
+      "I told him the truth, and now I am sorry."
+     ],
+     "explain": {
+      "en": "Regret + V-ing looks back at something that was done.",
+      "vi": "Regret + V-ing nói về việc đã làm rồi và giờ thấy tiếc."
+     }
+    },
+    {
+     "id": "b2-05-gerund-or-infinitive-6",
+     "kind": "CORRECT",
+     "prompt": "After two years in Oslo he is used to live in the cold.",
+     "wrong": "live",
+     "answers": [
+      "living"
+     ],
+     "explain": {
+      "en": "Be used to + V-ing means be accustomed to.",
+      "vi": "Be used to + V-ing nghĩa là \"đã quen với\"."
+     }
+    },
+    {
+     "id": "b2-05-gerund-or-infinitive-7",
+     "kind": "GAP",
+     "prompt": "Please remember ____ the lights when you leave.",
+     "hint": "switch off",
+     "answers": [
+      "to switch off"
+     ],
+     "explain": {
+      "en": "The action is still ahead, so use to + verb.",
+      "vi": "Việc còn ở phía trước, chưa làm, nên dùng remember to V."
+     }
+    },
+    {
+     "id": "b2-05-gerund-or-infinitive-8",
+     "kind": "CORRECT",
+     "prompt": "The storm made us to change our plans.",
+     "wrong": "to change",
+     "answers": [
+      "change"
+     ],
+     "explain": {
+      "en": "Make somebody + base verb.",
+      "vi": "Make sb + động từ nguyên mẫu, không có to."
+     }
+    }
+   ]
+  },
+  {
+   "id": "b2-06-linking-contrast-and-cause",
+   "level": "B2",
+   "title": {
+    "en": "Linking contrast and cause",
+    "vi": "Nối ý tương phản và nguyên nhân"
+   },
+   "pattern": "although + clause · despite + noun / V-ing · because + clause · because of + noun",
+   "rule": [
+    {
+     "en": "Before a clause use although, even though, while, because, since. Before a noun or V-ing use despite, in spite of, because of, due to.",
+     "vi": "Trước mệnh đề dùng although, even though, while, because, since. Trước danh từ hoặc V-ing dùng despite, in spite of, because of, due to."
+    },
+    {
+     "en": "One link is enough. English does not use although … but or because … so in one sentence.",
+     "vi": "Chỉ dùng một từ nối. Tiếng Việt nói \"tuy … nhưng\", \"vì … nên\", còn tiếng Anh không dùng although … but hay because … so trong cùng một câu."
+    },
+    {
+     "en": "However, therefore and as a result link two sentences, not two clauses: put a full stop or a semicolon before them and a comma after.",
+     "vi": "However, therefore, as a result nối hai câu chứ không nối hai mệnh đề: trước chúng là dấu chấm hoặc chấm phẩy, sau chúng là dấu phẩy."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Although the test was long, most students finished it.",
+     "vi": "Tuy bài thi dài nhưng hầu hết sinh viên đều làm xong."
+    },
+    {
+     "text": "Despite the rain, the match went on.",
+     "vi": "Bất chấp trời mưa, trận đấu vẫn tiếp tục."
+    },
+    {
+     "text": "The flight was delayed because of thick fog.",
+     "vi": "Chuyến bay bị hoãn vì sương mù dày đặc."
+    },
+    {
+     "text": "Fuel prices rose. As a result, food became more expensive.",
+     "vi": "Giá nhiên liệu tăng. Hậu quả là thực phẩm đắt lên."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Although he was ill, but he went to work.",
+     "right": "Although he was ill, he went to work.",
+     "why": {
+      "en": "Although already shows the contrast.",
+      "vi": "Đã có although thì bỏ but, dù tiếng Việt nói \"tuy … nhưng\"."
+     }
+    },
+    {
+     "wrong": "Despite it was cold, we swam.",
+     "right": "Although it was cold, we swam.",
+     "why": {
+      "en": "Despite cannot stand before a clause.",
+      "vi": "Sau despite không được là một mệnh đề."
+     }
+    },
+    {
+     "wrong": "Because the road was blocked, so we turned back.",
+     "right": "Because the road was blocked, we turned back.",
+     "why": {
+      "en": "Because already shows the cause.",
+      "vi": "Đã có because thì bỏ so."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "b2-06-linking-contrast-and-cause-1",
+     "kind": "CHOICE",
+     "prompt": "____ the high price, the tickets sold out in an hour.",
+     "options": [
+      "Although",
+      "Even though",
+      "Despite",
+      "However"
+     ],
+     "answers": [
+      "Despite"
+     ],
+     "explain": {
+      "en": "The high price is a noun phrase, so despite is needed.",
+      "vi": "The high price là cụm danh từ nên dùng despite."
+     }
+    },
+    {
+     "id": "b2-06-linking-contrast-and-cause-2",
+     "kind": "CORRECT",
+     "prompt": "Although the soil is poor, but some plants grow well here.",
+     "wrong": "but some plants",
+     "answers": [
+      "some plants"
+     ],
+     "explain": {
+      "en": "Although and but cannot stand in the same sentence.",
+      "vi": "Although và but không đi cùng nhau trong một câu."
+     }
+    },
+    {
+     "id": "b2-06-linking-contrast-and-cause-3",
+     "kind": "GAP",
+     "prompt": "The match was cancelled ____ heavy snow.",
+     "hint": "because / because of",
+     "answers": [
+      "because of"
+     ],
+     "explain": {
+      "en": "Heavy snow is a noun phrase: because of.",
+      "vi": "Heavy snow là cụm danh từ nên dùng because of."
+     }
+    },
+    {
+     "id": "b2-06-linking-contrast-and-cause-4",
+     "kind": "CORRECT",
+     "prompt": "Despite she had little money, she helped her neighbours.",
+     "wrong": "Despite",
+     "answers": [
+      "Although",
+      "Though",
+      "Even though",
+      "While"
+     ],
+     "explain": {
+      "en": "She had little money is a clause, so despite is wrong.",
+      "vi": "She had little money là một mệnh đề nên không dùng despite."
+     }
+    },
+    {
+     "id": "b2-06-linking-contrast-and-cause-5",
+     "kind": "CHOICE",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The city is growing, therefore it needs new schools.",
+      "The city is growing. Therefore, it needs new schools.",
+      "Because the city is growing, so it needs new schools.",
+      "The city is growing because of it needs new schools."
+     ],
+     "answers": [
+      "The city is growing. Therefore, it needs new schools."
+     ],
+     "explain": {
+      "en": "Therefore begins a new sentence and is followed by a comma.",
+      "vi": "Therefore mở đầu câu mới và theo sau là dấu phẩy. Các câu kia sai cách nối."
+     }
+    },
+    {
+     "id": "b2-06-linking-contrast-and-cause-6",
+     "kind": "GAP",
+     "prompt": "In spite of ____ three alarms, he overslept.",
+     "hint": "set",
+     "answers": [
+      "setting",
+      "having set"
+     ],
+     "explain": {
+      "en": "In spite of ends in a preposition, so V-ing follows.",
+      "vi": "In spite of kết thúc bằng giới từ nên sau nó là V-ing."
+     }
+    },
+    {
+     "id": "b2-06-linking-contrast-and-cause-7",
+     "kind": "CORRECT",
+     "prompt": "The harvest failed due to it did not rain for months.",
+     "wrong": "due to",
+     "answers": [
+      "because",
+      "as",
+      "since"
+     ],
+     "explain": {
+      "en": "It did not rain is a clause; due to needs a noun.",
+      "vi": "It did not rain là mệnh đề; due to chỉ đi với danh từ."
+     }
+    },
+    {
+     "id": "b2-06-linking-contrast-and-cause-8",
+     "kind": "CHOICE",
+     "prompt": "Coastal towns are getting warmer, ____ mountain villages have hardly changed.",
+     "options": [
+      "despite",
+      "however",
+      "whereas",
+      "because of"
+     ],
+     "answers": [
+      "whereas"
+     ],
+     "explain": {
+      "en": "Whereas joins two clauses and shows contrast.",
+      "vi": "Whereas nối hai mệnh đề và nêu sự tương phản. Despite và because of đi với danh từ, however không nối hai mệnh đề."
+     }
+    }
+   ]
+  },
+  {
+   "id": "c1-01-inversion-after-negative-adverbials",
+   "level": "C1",
+   "title": {
+    "en": "Inversion after negative adverbials",
+    "vi": "Đảo ngữ sau trạng ngữ phủ định"
+   },
+   "pattern": "Never / Not only / Not until … + auxiliary + S + V",
+   "rule": [
+    {
+     "en": "When a negative or limiting expression opens the sentence for emphasis, the auxiliary comes before the subject, as in a question: Never have I…, Rarely is it…",
+     "vi": "Khi đưa một cụm mang nghĩa phủ định hoặc giới hạn lên đầu câu để nhấn mạnh, trợ động từ đứng trước chủ ngữ như trong câu hỏi: Never have I…, Rarely is it…"
+    },
+    {
+     "en": "If there is no auxiliary, add do / does / did and use the base verb: Little did she know.",
+     "vi": "Câu không có sẵn trợ động từ thì mượn do / does / did, động từ chính trở về nguyên mẫu: Little did she know."
+    },
+    {
+     "en": "After not until, only when and only after, the part they introduce keeps its normal order. The inversion comes in the main clause.",
+     "vi": "Với not until, only when, only after, vế đi liền sau chúng giữ trật tự bình thường, chỉ đảo ở mệnh đề chính."
+    },
+    {
+     "en": "For two events in quick succession: Hardly had … when …, No sooner had … than …",
+     "vi": "Diễn tả hai việc nối nhau tức thì: Hardly had … when …, No sooner had … than …"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Rarely does a single study settle such a question.",
+     "vi": "Hiếm khi một nghiên cứu đơn lẻ giải quyết được trọn vẹn một câu hỏi như vậy."
+    },
+    {
+     "text": "Not until the rain stopped did they leave the house.",
+     "vi": "Mãi đến khi mưa tạnh họ mới ra khỏi nhà."
+    },
+    {
+     "text": "Hardly had the meeting begun when the lights went out.",
+     "vi": "Cuộc họp vừa bắt đầu thì mất điện."
+    },
+    {
+     "text": "Under no circumstances should this door be left open.",
+     "vi": "Dù trong bất kỳ trường hợp nào cũng không được để cửa này mở."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Never I have seen such a crowd.",
+     "right": "Never have I seen such a crowd.",
+     "why": {
+      "en": "The auxiliary must come before the subject.",
+      "vi": "Phải đưa trợ động từ lên trước chủ ngữ. Tiếng Việt không đảo (\"chưa bao giờ tôi thấy\") nên hay quên bước này."
+     }
+    },
+    {
+     "wrong": "Not only did he lost the match, but he also hurt his knee.",
+     "right": "Not only did he lose the match, but he also hurt his knee.",
+     "why": {
+      "en": "Did already shows the past, so the verb is in its base form.",
+      "vi": "Did đã mang nghĩa quá khứ rồi, động từ sau nó về nguyên mẫu."
+     }
+    },
+    {
+     "wrong": "Only after did the war end the city was rebuilt.",
+     "right": "Only after the war ended was the city rebuilt.",
+     "why": {
+      "en": "Invert the main clause, not the clause after only after.",
+      "vi": "Đảo ở mệnh đề chính, không đảo ở vế đứng sau only after."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-1",
+     "kind": "GAP",
+     "prompt": "Not only ____ the bridge last year, but they also widened the road.",
+     "hint": "they / repair",
+     "answers": [
+      "did they repair"
+     ],
+     "explain": {
+      "en": "Not only opens the sentence, so did comes before they and the verb returns to its base form.",
+      "vi": "Not only đứng đầu câu nên đưa did lên trước they, động từ trở về nguyên mẫu."
+     }
+    },
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-2",
+     "kind": "CHOICE",
+     "prompt": "____ when the phone rang.",
+     "options": [
+      "Hardly I had sat down",
+      "Hardly did I sat down",
+      "Hardly had I sat down",
+      "Hardly have I sat down"
+     ],
+     "answers": [
+      "Hardly had I sat down"
+     ],
+     "explain": {
+      "en": "Hardly had + subject + V3 … when … describes two past events in quick succession.",
+      "vi": "Hardly had + chủ ngữ + V3 … when … tả hai việc trong quá khứ xảy ra liền nhau."
+     }
+    },
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-3",
+     "kind": "CORRECT",
+     "prompt": "Seldom we find such clear evidence.",
+     "wrong": "we find",
+     "answers": [
+      "do we find"
+     ],
+     "explain": {
+      "en": "Seldom is a limiting word. There is no auxiliary in the sentence, so add do.",
+      "vi": "Seldom mang nghĩa giới hạn. Câu chưa có trợ động từ nên phải thêm do trước chủ ngữ."
+     }
+    },
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-4",
+     "kind": "GAP",
+     "prompt": "Only when the results were published in 2015 ____ the mistake.",
+     "hint": "we / notice",
+     "answers": [
+      "did we notice"
+     ],
+     "explain": {
+      "en": "The clause after only when keeps its order; the main clause is inverted.",
+      "vi": "Vế sau only when giữ nguyên trật tự; mệnh đề chính mới đảo."
+     }
+    },
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-5",
+     "kind": "CHOICE",
+     "prompt": "Not until 1920 ____ the right to vote in that country.",
+     "options": [
+      "women gained",
+      "women did gain",
+      "did women gained",
+      "did women gain"
+     ],
+     "answers": [
+      "did women gain"
+     ],
+     "explain": {
+      "en": "After not until + time, the main clause takes did + subject + base verb.",
+      "vi": "Sau not until + mốc thời gian, mệnh đề chính có dạng did + chủ ngữ + động từ nguyên mẫu."
+     }
+    },
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-6",
+     "kind": "CORRECT",
+     "prompt": "No sooner had the shop opened when a queue formed outside.",
+     "wrong": "when",
+     "answers": [
+      "than"
+     ],
+     "explain": {
+      "en": "No sooner is a comparative, so it goes with than. Hardly goes with when.",
+      "vi": "No sooner vốn là dạng so sánh hơn nên đi với than. Đi với when là hardly."
+     }
+    },
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-7",
+     "kind": "CORRECT",
+     "prompt": "Little did she knew that the letter was false.",
+     "wrong": "knew",
+     "answers": [
+      "know"
+     ],
+     "explain": {
+      "en": "After did the verb is in its base form.",
+      "vi": "Sau did, động từ ở dạng nguyên mẫu."
+     }
+    },
+    {
+     "id": "c1-01-inversion-after-negative-adverbials-8",
+     "kind": "GAP",
+     "prompt": "The airline insists that at no time ____ in danger during last week's flight.",
+     "hint": "the passengers / be",
+     "answers": [
+      "were the passengers"
+     ],
+     "explain": {
+      "en": "At no time is negative, so be comes before the subject, also inside a that-clause.",
+      "vi": "At no time mang nghĩa phủ định nên were đứng trước chủ ngữ, kể cả trong mệnh đề that."
+     }
+    }
+   ]
+  },
+  {
+   "id": "c1-02-cleft-sentences",
+   "level": "C1",
+   "title": {
+    "en": "Cleft sentences",
+    "vi": "Câu chẻ"
+   },
+   "pattern": "It is / was X that … · What … is / was X",
+   "rule": [
+    {
+     "en": "A cleft sentence splits one idea into two parts so that one of them stands out. It + be + the important part + that / who …: It was the noise that woke me.",
+     "vi": "Câu chẻ tách một ý thành hai phần để làm nổi bật một phần. It + be + phần cần nhấn mạnh + that / who …: It was the noise that woke me."
+    },
+    {
+     "en": "What + clause + be + the important part: What we need is more time.",
+     "vi": "What + mệnh đề + be + phần cần nhấn mạnh: What we need is more time."
+    },
+    {
+     "en": "To stress an action: What she did was (to) call the police. All he did was smile.",
+     "vi": "Muốn nhấn mạnh hành động: What she did was (to) call the police. All he did was smile."
+    },
+    {
+     "en": "Use a cleft to correct or contrast, not in every sentence: It is not the cost but the delay that worries them.",
+     "vi": "Dùng câu chẻ khi muốn đính chính hoặc đối chiếu, đừng lạm dụng: It is not the cost but the delay that worries them."
+    }
+   ],
+   "examples": [
+    {
+     "text": "It was a farmer who found the ancient coins.",
+     "vi": "Chính một bác nông dân đã tìm thấy những đồng tiền cổ."
+    },
+    {
+     "text": "What surprised the researchers was how quickly the birds adapted.",
+     "vi": "Điều khiến các nhà nghiên cứu ngạc nhiên là lũ chim thích nghi nhanh đến vậy."
+    },
+    {
+     "text": "It was not until midnight that the fire was put out.",
+     "vi": "Mãi đến nửa đêm đám cháy mới được dập tắt."
+    },
+    {
+     "text": "All they wanted was a quiet place to work.",
+     "vi": "Họ chỉ muốn có một chỗ yên tĩnh để làm việc."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "It was because of the noise why we left.",
+     "right": "It was because of the noise that we left.",
+     "why": {
+      "en": "After the stressed part comes that, not why.",
+      "vi": "Sau phần được nhấn mạnh là that, không dùng why dù câu nói về lý do."
+     }
+    },
+    {
+     "wrong": "What I like it is the ending.",
+     "right": "What I like is the ending.",
+     "why": {
+      "en": "What is already the object of like.",
+      "vi": "What đã là tân ngữ của like, không thêm it. Lỗi này do dịch từng chữ \"cái mà tôi thích nó là\"."
+     }
+    },
+    {
+     "wrong": "Is the teachers who decide.",
+     "right": "It is the teachers who decide.",
+     "why": {
+      "en": "An English sentence needs a subject: it.",
+      "vi": "Tiếng Việt nói \"chính giáo viên mới quyết định\", không có chủ ngữ giả; tiếng Anh phải có it."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "c1-02-cleft-sentences-1",
+     "kind": "CHOICE",
+     "prompt": "The speaker wants to stress the reason. Which sentence does this?",
+     "options": [
+      "The ferry that was late was in the fog.",
+      "It was the ferry that was late in the fog.",
+      "It was because of the fog that the ferry was late.",
+      "What the ferry was late was the fog."
+     ],
+     "answers": [
+      "It was because of the fog that the ferry was late."
+     ],
+     "explain": {
+      "en": "The stressed part, because of the fog, stands between it was and that.",
+      "vi": "Phần được nhấn mạnh, because of the fog, đứng giữa it was và that."
+     }
+    },
+    {
+     "id": "c1-02-cleft-sentences-2",
+     "kind": "GAP",
+     "prompt": "____ is not more money but better planning.",
+     "hint": "what / the project / need",
+     "answers": [
+      "What the project needs"
+     ],
+     "explain": {
+      "en": "What + clause works as the subject of is.",
+      "vi": "What + mệnh đề đóng vai trò chủ ngữ của is. Trong mệnh đề giữ trật tự bình thường: the project needs."
+     }
+    },
+    {
+     "id": "c1-02-cleft-sentences-3",
+     "kind": "CORRECT",
+     "prompt": "It was the mayor which opened the new bridge.",
+     "wrong": "which",
+     "answers": [
+      "who",
+      "that"
+     ],
+     "explain": {
+      "en": "The stressed part is a person: who or that.",
+      "vi": "Phần nhấn mạnh chỉ người nên dùng who hoặc that."
+     }
+    },
+    {
+     "id": "c1-02-cleft-sentences-4",
+     "kind": "CORRECT",
+     "prompt": "What the engineers did it was to raise the road by a metre.",
+     "wrong": "did it was",
+     "answers": [
+      "did was"
+     ],
+     "explain": {
+      "en": "What is already the object of did, so it must go.",
+      "vi": "What đã là tân ngữ của did nên phải bỏ it."
+     }
+    },
+    {
+     "id": "c1-02-cleft-sentences-5",
+     "kind": "CHOICE",
+     "prompt": "It was not until 1967 ____ the first operation of this kind was carried out.",
+     "options": [
+      "when",
+      "that",
+      "which",
+      "did"
+     ],
+     "answers": [
+      "that"
+     ],
+     "explain": {
+      "en": "It was not until + time + that + normal word order.",
+      "vi": "Mẫu câu: It was not until + thời gian + that + trật tự câu bình thường."
+     }
+    },
+    {
+     "id": "c1-02-cleft-sentences-6",
+     "kind": "GAP",
+     "prompt": "____ the guard did was look at our tickets. He asked no questions.",
+     "hint": "all / it / which",
+     "answers": [
+      "All",
+      "What"
+     ],
+     "explain": {
+      "en": "All + clause + was means that he did this and nothing more.",
+      "vi": "All + mệnh đề + was nghĩa là anh ta chỉ làm đúng một việc đó."
+     }
+    },
+    {
+     "id": "c1-02-cleft-sentences-7",
+     "kind": "CORRECT",
+     "prompt": "What worries the villagers are the rising price of water.",
+     "wrong": "are",
+     "answers": [
+      "is"
+     ],
+     "explain": {
+      "en": "The clause with what counts as singular, and the price is singular.",
+      "vi": "Mệnh đề what … được coi là số ít, và the price cũng là số ít."
+     }
+    },
+    {
+     "id": "c1-02-cleft-sentences-8",
+     "kind": "CHOICE",
+     "prompt": "\"It is the soil that makes this wine special.\" What is the speaker saying?",
+     "options": [
+      "The soil is special because of the wine.",
+      "Many things make the wine special, including the soil.",
+      "The soil, and not something else, makes the difference.",
+      "The soil and the wine are equally special."
+     ],
+     "answers": [
+      "The soil, and not something else, makes the difference."
+     ],
+     "explain": {
+      "en": "The cleft singles out the soil and leaves out other explanations.",
+      "vi": "Câu chẻ chỉ đích danh đất trồng và loại các cách giải thích khác."
+     }
+    }
+   ]
+  },
+  {
+   "id": "c1-03-participle-clauses",
+   "level": "C1",
+   "title": {
+    "en": "Participle clauses",
+    "vi": "Mệnh đề phân từ"
+   },
+   "pattern": "V-ing … , S + V · V3 … , S + V · Having + V3 … , S + V",
+   "rule": [
+    {
+     "en": "A participle clause shortens a longer clause of time, reason or result. Its subject is the subject of the main clause.",
+     "vi": "Mệnh đề phân từ rút gọn một mệnh đề chỉ thời gian, lý do hoặc kết quả. Chủ ngữ của nó cũng chính là chủ ngữ của mệnh đề chính."
+    },
+    {
+     "en": "V-ing has an active meaning: Walking home, she found a purse. V3 has a passive one: Built in 1890, the station needs repair.",
+     "vi": "V-ing mang nghĩa chủ động: Walking home, she found a purse. V3 mang nghĩa bị động: Built in 1890, the station needs repair."
+    },
+    {
+     "en": "Having + V3 shows that one action was finished before the other. For the negative, put not first: Not knowing the way, …",
+     "vi": "Having + V3 cho biết một việc đã xong trước việc kia. Phủ định thì đặt not lên đầu: Not knowing the way, …"
+    },
+    {
+     "en": "Check the subject. \"Walking home, the rain started\" says that the rain was walking.",
+     "vi": "Luôn kiểm tra chủ ngữ. \"Walking home, the rain started\" hóa ra cơn mưa đang đi bộ về nhà."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Not knowing the language, he relied on gestures.",
+     "vi": "Vì không biết tiếng, anh phải ra hiệu bằng tay."
+    },
+    {
+     "text": "Having lost the election, she returned to teaching.",
+     "vi": "Sau khi thất cử, bà quay lại nghề dạy học."
+    },
+    {
+     "text": "Written in simple English, the guide is easy to follow.",
+     "vi": "Được viết bằng tiếng Anh đơn giản, cuốn hướng dẫn rất dễ theo."
+    },
+    {
+     "text": "The river burst its banks, flooding hundreds of homes.",
+     "vi": "Sông vỡ bờ, làm ngập hàng trăm ngôi nhà."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Walking home, the rain started.",
+     "right": "Walking home, I was caught in the rain.",
+     "why": {
+      "en": "The subject of the main clause must be the one who walks.",
+      "vi": "Chủ ngữ của mệnh đề chính phải là người đang đi bộ."
+     }
+    },
+    {
+     "wrong": "Building in 1890, the station needs repair.",
+     "right": "Built in 1890, the station needs repair.",
+     "why": {
+      "en": "The station was built: passive, so V3.",
+      "vi": "Nhà ga \"được xây\" nên dùng V3, không dùng V-ing."
+     }
+    },
+    {
+     "wrong": "Having not a map, we got lost.",
+     "right": "Not having a map, we got lost.",
+     "why": {
+      "en": "Not comes before the participle.",
+      "vi": "Not đứng trước phân từ."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "c1-03-participle-clauses-1",
+     "kind": "GAP",
+     "prompt": "____ in 1911, the theatre is older than most of the houses around it.",
+     "hint": "build",
+     "answers": [
+      "Built",
+      "Having been built"
+     ],
+     "explain": {
+      "en": "The theatre was built, so the past participle is needed.",
+      "vi": "Nhà hát \"được xây\" nên dùng V3 mang nghĩa bị động."
+     }
+    },
+    {
+     "id": "c1-03-participle-clauses-2",
+     "kind": "CHOICE",
+     "prompt": "Looking through the window, ____.",
+     "options": [
+      "two men were in the garden",
+      "the garden had two men in it",
+      "she saw two men in the garden",
+      "there were two men in the garden"
+     ],
+     "answers": [
+      "she saw two men in the garden"
+     ],
+     "explain": {
+      "en": "The person who looks must be the subject of the main clause.",
+      "vi": "Người nhìn qua cửa sổ phải là chủ ngữ của mệnh đề chính."
+     }
+    },
+    {
+     "id": "c1-03-participle-clauses-3",
+     "kind": "CORRECT",
+     "prompt": "Knowing not what to say, he kept silent.",
+     "wrong": "Knowing not",
+     "answers": [
+      "Not knowing"
+     ],
+     "explain": {
+      "en": "Not stands before the participle.",
+      "vi": "Not đứng trước phân từ: not knowing."
+     }
+    },
+    {
+     "id": "c1-03-participle-clauses-4",
+     "kind": "GAP",
+     "prompt": "____ all her savings, she could not pay the next month's rent.",
+     "hint": "spend",
+     "answers": [
+      "Having spent"
+     ],
+     "explain": {
+      "en": "The spending was finished before; having + V3 shows the order.",
+      "vi": "Việc tiêu hết tiền xảy ra trước, dùng having + V3 để cho thấy thứ tự."
+     }
+    },
+    {
+     "id": "c1-03-participle-clauses-5",
+     "kind": "CHOICE",
+     "prompt": "In 1902 the volcano erupted, ____ the town below.",
+     "options": [
+      "destroyed",
+      "destroying",
+      "was destroying",
+      "to be destroyed"
+     ],
+     "answers": [
+      "destroying"
+     ],
+     "explain": {
+      "en": "V-ing after the main clause shows the result.",
+      "vi": "V-ing đứng sau mệnh đề chính nêu kết quả của sự việc."
+     }
+    },
+    {
+     "id": "c1-03-participle-clauses-6",
+     "kind": "CORRECT",
+     "prompt": "Seeing from the air, the fields look like a chessboard.",
+     "wrong": "Seeing",
+     "answers": [
+      "Seen",
+      "When seen",
+      "Viewed"
+     ],
+     "explain": {
+      "en": "The fields are seen by somebody: passive.",
+      "vi": "Cánh đồng \"được nhìn thấy\" từ trên cao nên dùng V3."
+     }
+    },
+    {
+     "id": "c1-03-participle-clauses-7",
+     "kind": "CORRECT",
+     "prompt": "Having finish the survey, the team went home.",
+     "wrong": "finish",
+     "answers": [
+      "finished",
+      "completed"
+     ],
+     "explain": {
+      "en": "Having is followed by V3.",
+      "vi": "Sau having là V3."
+     }
+    },
+    {
+     "id": "c1-03-participle-clauses-8",
+     "kind": "CHOICE",
+     "prompt": "Which sentence has a problem with its subject?",
+     "options": [
+      "Driving to work, I saw a deer cross the road.",
+      "Frightened by the car, the deer ran away.",
+      "Having braked in time, I avoided the deer.",
+      "Driving to work, a deer ran across the road."
+     ],
+     "answers": [
+      "Driving to work, a deer ran across the road."
+     ],
+     "explain": {
+      "en": "It says that the deer was driving to work.",
+      "vi": "Câu này thành ra con nai lái xe đi làm, vì chủ ngữ của mệnh đề chính là a deer."
+     }
+    }
+   ]
+  },
+  {
+   "id": "c1-04-nominalisation",
+   "level": "C1",
+   "title": {
+    "en": "Nominalisation",
+    "vi": "Danh hóa"
+   },
+   "pattern": "verb / adjective → noun: decide → decision, able → ability",
+   "rule": [
+    {
+     "en": "Academic English often turns a verb or an adjective into a noun: The city grew rapidly → The rapid growth of the city.",
+     "vi": "Tiếng Anh học thuật hay biến động từ hoặc tính từ thành danh từ: The city grew rapidly → The rapid growth of the city."
+    },
+    {
+     "en": "The noun can then become the subject of a new sentence and carry the argument further: The river flooded. The flooding destroyed crops.",
+     "vi": "Danh từ đó có thể làm chủ ngữ cho câu sau để mạch lập luận nối tiếp: The river flooded. The flooding destroyed crops."
+    },
+    {
+     "en": "When the verb becomes a noun, its adverb becomes an adjective, and its object usually takes of.",
+     "vi": "Động từ thành danh từ thì trạng từ đi kèm phải thành tính từ, còn tân ngữ thường có of đứng trước."
+    },
+    {
+     "en": "Do not overdo it. Several such nouns in a row make a sentence heavy; a verb is often clearer.",
+     "vi": "Đừng lạm dụng: nhiều danh từ như vậy đi liền nhau sẽ làm câu nặng nề. Nhiều khi dùng động từ lại rõ hơn."
+    }
+   ],
+   "examples": [
+    {
+     "text": "The rapid growth of the city created a shortage of housing.",
+     "vi": "Thành phố phát triển nhanh đã gây ra tình trạng thiếu nhà ở."
+    },
+    {
+     "text": "Her refusal to answer raised doubts.",
+     "vi": "Việc cô ấy không chịu trả lời làm nảy sinh nghi ngờ."
+    },
+    {
+     "text": "The discovery of oil changed the region within ten years.",
+     "vi": "Việc phát hiện ra dầu mỏ đã làm vùng này thay đổi chỉ trong mười năm."
+    },
+    {
+     "text": "There has been a sharp decline in the number of bees.",
+     "vi": "Số lượng ong đã giảm mạnh."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The quickly growth of tourism causes problems.",
+     "right": "The quick growth of tourism causes problems.",
+     "why": {
+      "en": "Growth is a noun, so it takes an adjective.",
+      "vi": "Growth là danh từ nên đi với tính từ quick, không đi với trạng từ quickly."
+     }
+    },
+    {
+     "wrong": "The destroy of the forest was fast.",
+     "right": "The destruction of the forest was fast.",
+     "why": {
+      "en": "Destroy is a verb; the noun is destruction.",
+      "vi": "Tiếng Việt thêm \"sự\", \"việc\" là thành danh từ; tiếng Anh phải đổi hẳn dạng từ."
+     }
+    },
+    {
+     "wrong": "The increase of population is a problem.",
+     "right": "The increase in population is a problem.",
+     "why": {
+      "en": "Increase, decrease, rise and fall take in before the thing that changes.",
+      "vi": "Increase, decrease, rise, fall đi với in trước thứ thay đổi."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "c1-04-nominalisation-1",
+     "kind": "GAP",
+     "prompt": "The ____ of the new vaccine took less than a year.",
+     "hint": "develop",
+     "answers": [
+      "development"
+     ],
+     "explain": {
+      "en": "After the and before of we need the noun.",
+      "vi": "Đứng sau the và trước of phải là danh từ: development."
+     }
+    },
+    {
+     "id": "c1-04-nominalisation-2",
+     "kind": "CORRECT",
+     "prompt": "The suddenly closure of the factory shocked the town.",
+     "wrong": "suddenly",
+     "answers": [
+      "sudden"
+     ],
+     "explain": {
+      "en": "Closure is a noun, so the adverb becomes an adjective.",
+      "vi": "Closure là danh từ nên phải dùng tính từ sudden."
+     }
+    },
+    {
+     "id": "c1-04-nominalisation-3",
+     "kind": "CHOICE",
+     "prompt": "\"Prices rose sharply. This surprised economists.\" Which sentence joins the two ideas best?",
+     "options": [
+      "The sharply rise of prices surprised economists.",
+      "The sharp rise in prices surprised economists.",
+      "The sharp rising prices it surprised economists.",
+      "Prices sharp rise surprised economists."
+     ],
+     "answers": [
+      "The sharp rise in prices surprised economists."
+     ],
+     "explain": {
+      "en": "Rise is now a noun with an adjective before it and in after it.",
+      "vi": "Rise thành danh từ: trước nó là tính từ sharp, sau nó là in."
+     }
+    },
+    {
+     "id": "c1-04-nominalisation-4",
+     "kind": "GAP",
+     "prompt": "Scientists were surprised by the ____ of the birds to find their way in the dark.",
+     "hint": "able",
+     "answers": [
+      "ability"
+     ],
+     "explain": {
+      "en": "Able becomes the noun ability.",
+      "vi": "Tính từ able chuyển thành danh từ ability."
+     }
+    },
+    {
+     "id": "c1-04-nominalisation-5",
+     "kind": "CORRECT",
+     "prompt": "There was a steady decrease of the number of smokers.",
+     "wrong": "of the number",
+     "answers": [
+      "in the number"
+     ],
+     "explain": {
+      "en": "Decrease takes in before the thing that changes.",
+      "vi": "Decrease đi với in trước thứ thay đổi."
+     }
+    },
+    {
+     "id": "c1-04-nominalisation-6",
+     "kind": "GAP",
+     "prompt": "The committee's ____ to close the library was announced on Friday.",
+     "hint": "decide",
+     "answers": [
+      "decision"
+     ],
+     "explain": {
+      "en": "Decide becomes decision; to + verb stays.",
+      "vi": "Decide chuyển thành decision; phần to + động từ giữ nguyên."
+     }
+    },
+    {
+     "id": "c1-04-nominalisation-7",
+     "kind": "CHOICE",
+     "prompt": "\"The government failed to act.\" Which noun phrase says the same?",
+     "options": [
+      "the failing government act",
+      "the government of failure to act",
+      "the failure of the government to act",
+      "the failed of the government to act"
+     ],
+     "answers": [
+      "the failure of the government to act"
+     ],
+     "explain": {
+      "en": "The verb fail becomes failure, its subject takes of, and to act stays.",
+      "vi": "Động từ fail thành failure, chủ ngữ đứng sau of, còn to act giữ nguyên."
+     }
+    },
+    {
+     "id": "c1-04-nominalisation-8",
+     "kind": "CHOICE",
+     "prompt": "Which sentence is the clearest?",
+     "options": [
+      "We analysed the results and found an error.",
+      "The performance of an analysis of the results led to the finding of an error.",
+      "The analysis performance of the results resulted in an error finding.",
+      "An error was the finding of the performance of our analysis."
+     ],
+     "answers": [
+      "We analysed the results and found an error."
+     ],
+     "explain": {
+      "en": "Too many nouns hide who did what. Two plain verbs are better here.",
+      "vi": "Quá nhiều danh từ làm mờ đi ai làm gì. Ở đây hai động từ đơn giản rõ hơn nhiều."
+     }
+    }
+   ]
+  },
+  {
+   "id": "c1-05-hedging",
+   "level": "C1",
+   "title": {
+    "en": "Hedging: careful claims",
+    "vi": "Diễn đạt thận trọng"
+   },
+   "pattern": "may / might · tend to · appear to · is likely to · It is thought that …",
+   "rule": [
+    {
+     "en": "Academic writers rarely claim more than their evidence shows. Compare: Coffee causes headaches / Coffee may cause headaches in some people.",
+     "vi": "Người viết học thuật hiếm khi khẳng định quá những gì bằng chứng cho thấy. So sánh: Coffee causes headaches / Coffee may cause headaches in some people."
+    },
+    {
+     "en": "Use modals (may, might, could), verbs (seem, appear, tend, suggest) and adverbs (probably, generally, largely).",
+     "vi": "Dùng động từ khuyết thiếu (may, might, could), động từ (seem, appear, tend, suggest) và trạng từ (probably, generally, largely)."
+    },
+    {
+     "en": "Limit the claim: in most cases, in some countries, to a certain extent.",
+     "vi": "Giới hạn phạm vi của nhận định: in most cases, in some countries, to a certain extent."
+    },
+    {
+     "en": "One hedge is normally enough: \"It may possibly seem to suggest\" says nothing.",
+     "vi": "Thường chỉ cần một yếu tố thận trọng: \"It may possibly seem to suggest\" rốt cuộc chẳng nói lên điều gì."
+    }
+   ],
+   "examples": [
+    {
+     "text": "The results suggest that sleep improves memory.",
+     "vi": "Kết quả cho thấy có khả năng giấc ngủ giúp trí nhớ tốt hơn."
+    },
+    {
+     "text": "Children in small classes tend to speak more.",
+     "vi": "Trẻ học trong lớp ít người thường nói nhiều hơn."
+    },
+    {
+     "text": "The painting is thought to date from the sixteenth century.",
+     "vi": "Người ta cho rằng bức tranh có từ thế kỷ mười sáu."
+    },
+    {
+     "text": "The decline is likely to continue unless the law changes.",
+     "vi": "Đà giảm này nhiều khả năng sẽ tiếp diễn nếu luật không thay đổi."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "All young people are addicted to their phones.",
+     "right": "Many young people appear to be addicted to their phones.",
+     "why": {
+      "en": "One exception would prove the first sentence wrong.",
+      "vi": "Chỉ cần một ngoại lệ là câu đầu sai. Bài viết IELTS nên tránh all, always, never khi không có bằng chứng."
+     }
+    },
+    {
+     "wrong": "This may leads to higher prices.",
+     "right": "This may lead to higher prices.",
+     "why": {
+      "en": "A modal is followed by the base verb.",
+      "vi": "Sau động từ khuyết thiếu là động từ nguyên mẫu, không thêm -s."
+     }
+    },
+    {
+     "wrong": "It seems like that the method works.",
+     "right": "It seems that the method works.",
+     "why": {
+      "en": "Seem takes that or to + verb, not like that.",
+      "vi": "Seem đi với that hoặc to V, không có dạng seem like that."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "c1-05-hedging-1",
+     "kind": "CHOICE",
+     "prompt": "A study of forty students found that those who walked daily slept better. Which conclusion is the most careful?",
+     "options": [
+      "Walking every day makes all students sleep better.",
+      "Students sleep badly because they never walk.",
+      "Daily walking may help some students to sleep better.",
+      "The study proves that walking cures poor sleep."
+     ],
+     "answers": [
+      "Daily walking may help some students to sleep better."
+     ],
+     "explain": {
+      "en": "Forty students cannot prove a rule for everyone; may and some fit the evidence.",
+      "vi": "Bốn mươi sinh viên không đủ để rút ra quy luật cho mọi người; may và some vừa đúng với bằng chứng."
+     }
+    },
+    {
+     "id": "c1-05-hedging-2",
+     "kind": "CORRECT",
+     "prompt": "Older drivers tend drive more slowly at night.",
+     "wrong": "tend drive",
+     "answers": [
+      "tend to drive"
+     ],
+     "explain": {
+      "en": "Tend is followed by to + verb.",
+      "vi": "Tend đi với to V."
+     }
+    },
+    {
+     "id": "c1-05-hedging-3",
+     "kind": "GAP",
+     "prompt": "The temple is thought ____ built by a local king, but no record has survived.",
+     "hint": "be / past event",
+     "answers": [
+      "to have been"
+     ],
+     "explain": {
+      "en": "A present opinion about a past event: is thought to have been + V3.",
+      "vi": "Nhận định ở hiện tại về việc trong quá khứ: is thought to have been + V3."
+     }
+    },
+    {
+     "id": "c1-05-hedging-4",
+     "kind": "CORRECT",
+     "prompt": "It is appears that the bones belong to a child.",
+     "wrong": "It is appears",
+     "answers": [
+      "It appears",
+      "It would appear"
+     ],
+     "explain": {
+      "en": "Appear is a verb, so it does not need is.",
+      "vi": "Appear đã là động từ nên không cần is."
+     }
+    },
+    {
+     "id": "c1-05-hedging-5",
+     "kind": "CHOICE",
+     "prompt": "Which word makes this claim weaker? \"Tourism has ____ harmed the reef.\"",
+     "options": [
+      "clearly",
+      "possibly",
+      "certainly",
+      "undoubtedly"
+     ],
+     "answers": [
+      "possibly"
+     ],
+     "explain": {
+      "en": "Possibly shows doubt; the others make the claim stronger.",
+      "vi": "Possibly thể hiện sự chưa chắc chắn; các từ kia làm khẳng định mạnh thêm."
+     }
+    },
+    {
+     "id": "c1-05-hedging-6",
+     "kind": "GAP",
+     "prompt": "Prices are ____ to fall next year, although nobody can be sure.",
+     "hint": "like / suffix",
+     "answers": [
+      "likely"
+     ],
+     "explain": {
+      "en": "Be likely to + verb = will probably.",
+      "vi": "Be likely to V nghĩa là \"nhiều khả năng sẽ\"."
+     }
+    },
+    {
+     "id": "c1-05-hedging-7",
+     "kind": "CORRECT",
+     "prompt": "The new drug might reduces the pain.",
+     "wrong": "reduces",
+     "answers": [
+      "reduce"
+     ],
+     "explain": {
+      "en": "After might the verb is in its base form.",
+      "vi": "Sau might, động từ ở dạng nguyên mẫu."
+     }
+    },
+    {
+     "id": "c1-05-hedging-8",
+     "kind": "CHOICE",
+     "prompt": "Which sentence is hedged too much to be useful?",
+     "options": [
+      "Prices will probably rise.",
+      "Prices are likely to rise.",
+      "Prices may rise in some areas.",
+      "It could perhaps be possible that prices might seem to rise."
+     ],
+     "answers": [
+      "It could perhaps be possible that prices might seem to rise."
+     ],
+     "explain": {
+      "en": "Could, perhaps, possible, might and seem repeat the same doubt five times.",
+      "vi": "Could, perhaps, possible, might, seem lặp lại cùng một sự dè dặt đến năm lần, câu không còn nói lên điều gì."
+     }
+    }
+   ]
+  },
+  {
+   "id": "c1-06-articles-with-abstract-and-general-nouns",
+   "level": "C1",
+   "title": {
+    "en": "Articles with abstract and general nouns",
+    "vi": "Mạo từ với danh từ trừu tượng và nghĩa khái quát"
+   },
+   "pattern": "Ø education · the education of girls · the computer (type) · the rich",
+   "rule": [
+    {
+     "en": "An abstract noun in general has no article: Education reduces poverty. It takes the when a phrase after it says which one: the education of rural children.",
+     "vi": "Danh từ trừu tượng nói chung thì không có mạo từ: Education reduces poverty. Khi có cụm từ phía sau cho biết cụ thể là cái nào thì dùng the: the education of rural children."
+    },
+    {
+     "en": "An adjective before the noun does not call for the by itself: modern art, public health, French history.",
+     "vi": "Chỉ có tính từ đứng trước thì chưa đủ để dùng the: modern art, public health, French history."
+    },
+    {
+     "en": "The + singular countable noun can stand for a whole type, above all inventions and species: The bicycle changed rural life.",
+     "vi": "The + danh từ đếm được số ít có thể chỉ cả một loại, nhất là phát minh và loài vật: The bicycle changed rural life."
+    },
+    {
+     "en": "A / an can come before an abstract noun when it means a kind or an amount of: a good knowledge of Greek, a deep fear of water.",
+     "vi": "Dùng được a / an trước danh từ trừu tượng khi nói về một kiểu, một mức độ: a good knowledge of Greek, a deep fear of water."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Freedom is easy to praise and hard to protect.",
+     "vi": "Tự do thì dễ ca ngợi mà khó gìn giữ."
+    },
+    {
+     "text": "The freedom of the press is protected by law.",
+     "vi": "Quyền tự do báo chí được pháp luật bảo vệ."
+    },
+    {
+     "text": "The compass made long voyages safer.",
+     "vi": "La bàn giúp những chuyến đi biển dài ngày an toàn hơn."
+    },
+    {
+     "text": "The unemployed often need training rather than advice.",
+     "vi": "Người thất nghiệp thường cần được đào tạo hơn là nghe lời khuyên."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The society expects too much of young parents.",
+     "right": "Society expects too much of young parents.",
+     "why": {
+      "en": "Society in general takes no article.",
+      "vi": "Nói về xã hội nói chung thì không dùng the, dù rất nhiều bài viết mắc lỗi này."
+     }
+    },
+    {
+     "wrong": "Importance of clean water is clear.",
+     "right": "The importance of clean water is clear.",
+     "why": {
+      "en": "Of clean water says which importance, so the is needed.",
+      "vi": "Of clean water cho biết tầm quan trọng của cái gì, nên phải có the."
+     }
+    },
+    {
+     "wrong": "Rich should pay higher taxes.",
+     "right": "The rich should pay higher taxes.",
+     "why": {
+      "en": "The + adjective means a group of people.",
+      "vi": "The + tính từ dùng để chỉ cả một nhóm người."
+     }
+    }
+   ],
+   "exercises": [
+    {
+     "id": "c1-06-articles-with-abstract-and-general-nouns-1",
+     "kind": "CORRECT",
+     "prompt": "The nature has always inspired painters.",
+     "wrong": "The nature",
+     "answers": [
+      "Nature"
+     ],
+     "explain": {
+      "en": "Nature, the natural world in general, takes no article.",
+      "vi": "Nature nghĩa là thiên nhiên nói chung thì không dùng mạo từ."
+     }
+    },
+    {
+     "id": "c1-06-articles-with-abstract-and-general-nouns-2",
+     "kind": "CHOICE",
+     "prompt": "____ of this region goes back three thousand years.",
+     "options": [
+      "History",
+      "A history",
+      "The history",
+      "Histories"
+     ],
+     "answers": [
+      "The history"
+     ],
+     "explain": {
+      "en": "Of this region says which history.",
+      "vi": "Of this region cho biết là lịch sử của vùng nào nên dùng the."
+     }
+    },
+    {
+     "id": "c1-06-articles-with-abstract-and-general-nouns-3",
+     "kind": "CHOICE",
+     "prompt": "Which phrase completes the sentence? \"The exhibition covers ____ from 1900 to 1950.\"",
+     "options": [
+      "the modern art",
+      "modern art",
+      "a modern art",
+      "modern arts"
+     ],
+     "answers": [
+      "modern art"
+     ],
+     "explain": {
+      "en": "An adjective alone does not make the noun specific.",
+      "vi": "Chỉ có tính từ modern thì danh từ vẫn mang nghĩa chung."
+     }
+    },
+    {
+     "id": "c1-06-articles-with-abstract-and-general-nouns-4",
+     "kind": "CORRECT",
+     "prompt": "Invention of the printing press made books cheaper.",
+     "wrong": "Invention",
+     "answers": [
+      "The invention"
+     ],
+     "explain": {
+      "en": "Of the printing press says which invention.",
+      "vi": "Of the printing press cho biết là phát minh nào nên phải có the."
+     }
+    },
+    {
+     "id": "c1-06-articles-with-abstract-and-general-nouns-5",
+     "kind": "GAP",
+     "prompt": "The course gives students ____ of business law.",
+     "hint": "a / an / the / – + good knowledge",
+     "answers": [
+      "a good knowledge",
+      "good knowledge"
+     ],
+     "explain": {
+      "en": "A good knowledge means a certain level of it; without the article it is also possible.",
+      "vi": "A good knowledge nghĩa là nắm được ở một mức nhất định; bỏ mạo từ cũng chấp nhận được."
+     }
+    },
+    {
+     "id": "c1-06-articles-with-abstract-and-general-nouns-6",
+     "kind": "CHOICE",
+     "prompt": "What does \"The horse was replaced by the tractor\" mean here?",
+     "options": [
+      "One particular horse was exchanged for one tractor.",
+      "A horse and a tractor were sold together.",
+      "Tractors in general took over the work of horses in general.",
+      "Several farmers lost their favourite horses."
+     ],
+     "answers": [
+      "Tractors in general took over the work of horses in general."
+     ],
+     "explain": {
+      "en": "The + singular noun stands for the whole type.",
+      "vi": "The + danh từ số ít ở đây đại diện cho cả loại."
+     }
+    },
+    {
+     "id": "c1-06-articles-with-abstract-and-general-nouns-7",
+     "kind": "CORRECT",
+     "prompt": "Elderly are often lonely in big cities.",
+     "wrong": "Elderly",
+     "answers": [
+      "The elderly",
+      "Elderly people",
+      "Old people",
+      "Older people"
+     ],
+     "explain": {
+      "en": "The + adjective names a group of people.",
+      "vi": "Phải có the đứng trước tính từ để chỉ cả nhóm người: the elderly."
+     }
+    },
+    {
+     "id": "c1-06-articles-with-abstract-and-general-nouns-8",
+     "kind": "CHOICE",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "Technology alone cannot solve the problem of hunger.",
+      "The technology alone cannot solve problem of hunger.",
+      "Technology alone cannot solve the problem of the hunger.",
+      "A technology alone cannot solve problem of the hunger."
+     ],
+     "answers": [
+      "Technology alone cannot solve the problem of hunger."
+     ],
+     "explain": {
+      "en": "Technology and hunger are general; problem is singular, countable and made specific by of hunger.",
+      "vi": "Technology và hunger mang nghĩa chung nên không có mạo từ; problem đếm được, số ít, lại được of hunger xác định nên có the."
+     }
+    }
+   ]
+  }
+ ]
+}

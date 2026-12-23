@@ -1,0 +1,184 @@
+{
+ "id": "b2-02-non-defining-relative-clauses",
+ "level": "B2",
+ "title": {
+  "en": "Non-defining relative clauses",
+  "vi": "Mệnh đề quan hệ không xác định"
+ },
+ "pattern": "noun, who / which / whose … , verb",
+ "rule": [
+  {
+   "en": "A non-defining clause adds extra information about someone or something already known. Take it away and we still know who or what is meant.",
+   "vi": "Mệnh đề quan hệ không xác định chỉ thêm thông tin về người hay vật đã rõ. Bỏ nó đi, người đọc vẫn biết đang nói về ai, về cái gì."
+  },
+  {
+   "en": "It is separated by commas: one before it, and one after it unless the sentence ends there.",
+   "vi": "Mệnh đề này được tách bằng dấu phẩy: một dấu ở trước, một dấu ở sau, trừ khi nó nằm cuối câu."
+  },
+  {
+   "en": "Never use that here, and never leave the pronoun out.",
+   "vi": "Ở đây không dùng that và cũng không được bỏ đại từ quan hệ."
+  },
+  {
+   "en": "Which can also refer to the whole idea before it: He arrived late, which annoyed everyone.",
+   "vi": "Which còn có thể thay cho cả ý đứng trước: He arrived late, which annoyed everyone."
+  }
+ ],
+ "examples": [
+  {
+   "text": "Marie Curie, who was born in Warsaw, won two Nobel Prizes.",
+   "vi": "Marie Curie, người sinh ở Warsaw, đã hai lần đoạt giải Nobel."
+  },
+  {
+   "text": "The Amazon, which carries more water than any other river, flows into the Atlantic.",
+   "vi": "Sông Amazon, con sông có lượng nước lớn nhất thế giới, đổ ra Đại Tây Dương."
+  },
+  {
+   "text": "My neighbour, whose son is a pilot, has never flown.",
+   "vi": "Bác hàng xóm của tôi, người có con trai làm phi công, lại chưa đi máy bay bao giờ."
+  },
+  {
+   "text": "The road was closed, which meant a long detour.",
+   "vi": "Con đường bị chặn, thế là phải đi vòng rất xa."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "My mother, that is sixty, runs every day.",
+   "right": "My mother, who is sixty, runs every day.",
+   "why": {
+    "en": "That is not used after a comma in this kind of clause.",
+    "vi": "Trong mệnh đề có dấu phẩy thì không dùng that."
+   }
+  },
+  {
+   "wrong": "Ha Noi which is the capital of Viet Nam is over a thousand years old.",
+   "right": "Ha Noi, which is the capital of Viet Nam, is over a thousand years old.",
+   "why": {
+    "en": "There is only one Ha Noi, so the clause is extra and needs commas.",
+    "vi": "Chỉ có một Hà Nội, thông tin trong mệnh đề là phần thêm vào nên phải có dấu phẩy."
+   }
+  },
+  {
+   "wrong": "He failed the exam, it surprised us.",
+   "right": "He failed the exam, which surprised us.",
+   "why": {
+    "en": "Two sentences cannot be joined with only a comma; which refers to the whole idea.",
+    "vi": "Không nối hai câu chỉ bằng dấu phẩy. Dùng which để thay cho cả ý phía trước."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "CHOICE",
+   "prompt": "Your friend has only one brother. Which sentence is right?",
+   "options": [
+    "Her brother who lives in Hue is a chef.",
+    "Her brother, that lives in Hue, is a chef.",
+    "Her brother, who lives in Hue, is a chef.",
+    "Her brother, who lives in Hue is a chef."
+   ],
+   "answers": [
+    "Her brother, who lives in Hue, is a chef."
+   ],
+   "explain": {
+    "en": "There is only one brother, so the clause is extra: two commas and who.",
+    "vi": "Chỉ có một người anh trai nên mệnh đề là phần thêm vào: cần đủ hai dấu phẩy và dùng who."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "The Eiffel Tower, ____ was finished in 1889, was meant to stand for only twenty years.",
+   "hint": "who / which / that",
+   "answers": [
+    "which"
+   ],
+   "explain": {
+    "en": "A thing, after a comma: which, never that.",
+    "vi": "Chỉ vật và đứng sau dấu phẩy: dùng which, không dùng that."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "The report blames the mayor, that resigned last week.",
+   "wrong": "that",
+   "answers": [
+    "who"
+   ],
+   "explain": {
+    "en": "A person, after a comma: who.",
+    "vi": "Chỉ người và đứng sau dấu phẩy: dùng who."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "\"The passengers, who were tired, went to sleep.\" What does it mean?",
+   "options": [
+    "Only the tired passengers went to sleep.",
+    "All the passengers were tired and went to sleep.",
+    "Some passengers were tired, but nobody slept.",
+    "The passengers were tired because they went to sleep."
+   ],
+   "answers": [
+    "All the passengers were tired and went to sleep."
+   ],
+   "explain": {
+    "en": "With commas the clause describes all of them. Without commas it would pick out only the tired ones.",
+    "vi": "Có dấu phẩy thì mệnh đề nói về tất cả hành khách. Bỏ dấu phẩy, câu sẽ chỉ nói về những người mệt."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "The bridge collapsed at night, ____ probably saved many lives.",
+   "hint": "it / which / that",
+   "answers": [
+    "which"
+   ],
+   "explain": {
+    "en": "Which refers to the whole event before the comma.",
+    "vi": "Which thay cho cả sự việc đứng trước dấu phẩy."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "Tolstoy, who his novels are read all over the world, had thirteen children.",
+   "wrong": "who his",
+   "answers": [
+    "whose"
+   ],
+   "explain": {
+    "en": "The novels belong to Tolstoy: whose replaces who his.",
+    "vi": "Các cuốn tiểu thuyết là \"của\" Tolstoy: dùng whose thay cho who his."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "The village has two shops, both of ____ close at noon.",
+   "hint": "they / them / which",
+   "answers": [
+    "which"
+   ],
+   "explain": {
+    "en": "After a comma, both of which joins the clause; both of them would start a new sentence.",
+    "vi": "Sau dấu phẩy phải dùng both of which để nối; both of them sẽ thành một câu mới."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which sentence needs commas around the relative clause?",
+   "options": [
+    "The key which opens this door is lost.",
+    "The Moon which has no air is silent.",
+    "Drivers who use a phone at the wheel are fined.",
+    "The song which she sang was her own."
+   ],
+   "answers": [
+    "The Moon which has no air is silent."
+   ],
+   "explain": {
+    "en": "There is only one Moon for us, so the clause does not help to identify it. In the others it does.",
+    "vi": "Mặt trăng thì chỉ có một nên mệnh đề không dùng để phân biệt. Ở các câu kia, bỏ mệnh đề đi thì không biết là cái nào, người nào."
+   }
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "id": "c1-05-hedging",
+ "level": "C1",
+ "title": {
+  "en": "Hedging: careful claims",
+  "vi": "Diễn đạt thận trọng"
+ },
+ "pattern": "may / might · tend to · appear to · is likely to · It is thought that …",
+ "rule": [
+  {
+   "en": "Academic writers rarely claim more than their evidence shows. Compare: Coffee causes headaches / Coffee may cause headaches in some people.",
+   "vi": "Người viết học thuật hiếm khi khẳng định quá những gì bằng chứng cho thấy. So sánh: Coffee causes headaches / Coffee may cause headaches in some people."
+  },
+  {
+   "en": "Use modals (may, might, could), verbs (seem, appear, tend, suggest) and adverbs (probably, generally, largely).",
+   "vi": "Dùng động từ khuyết thiếu (may, might, could), động từ (seem, appear, tend, suggest) và trạng từ (probably, generally, largely)."
+  },
+  {
+   "en": "Limit the claim: in most cases, in some countries, to a certain extent.",
+   "vi": "Giới hạn phạm vi của nhận định: in most cases, in some countries, to a certain extent."
+  },
+  {
+   "en": "One hedge is normally enough: \"It may possibly seem to suggest\" says nothing.",
+   "vi": "Thường chỉ cần một yếu tố thận trọng: \"It may possibly seem to suggest\" rốt cuộc chẳng nói lên điều gì."
+  }
+ ],
+ "examples": [
+  {
+   "text": "The results suggest that sleep improves memory.",
+   "vi": "Kết quả cho thấy có khả năng giấc ngủ giúp trí nhớ tốt hơn."
+  },
+  {
+   "text": "Children in small classes tend to speak more.",
+   "vi": "Trẻ học trong lớp ít người thường nói nhiều hơn."
+  },
+  {
+   "text": "The painting is thought to date from the sixteenth century.",
+   "vi": "Người ta cho rằng bức tranh có từ thế kỷ mười sáu."
+  },
+  {
+   "text": "The decline is likely to continue unless the law changes.",
+   "vi": "Đà giảm này nhiều khả năng sẽ tiếp diễn nếu luật không thay đổi."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "All young people are addicted to their phones.",
+   "right": "Many young people appear to be addicted to their phones.",
+   "why": {
+    "en": "One exception would prove the first sentence wrong.",
+    "vi": "Chỉ cần một ngoại lệ là câu đầu sai. Bài viết IELTS nên tránh all, always, never khi không có bằng chứng."
+   }
+  },
+  {
+   "wrong": "This may leads to higher prices.",
+   "right": "This may lead to higher prices.",
+   "why": {
+    "en": "A modal is followed by the base verb.",
+    "vi": "Sau động từ khuyết thiếu là động từ nguyên mẫu, không thêm -s."
+   }
+  },
+  {
+   "wrong": "It seems like that the method works.",
+   "right": "It seems that the method works.",
+   "why": {
+    "en": "Seem takes that or to + verb, not like that.",
+    "vi": "Seem đi với that hoặc to V, không có dạng seem like that."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "CHOICE",
+   "prompt": "A study of forty students found that those who walked daily slept better. Which conclusion is the most careful?",
+   "options": [
+    "Walking every day makes all students sleep better.",
+    "Students sleep badly because they never walk.",
+    "Daily walking may help some students to sleep better.",
+    "The study proves that walking cures poor sleep."
+   ],
+   "answers": [
+    "Daily walking may help some students to sleep better."
+   ],
+   "explain": {
+    "en": "Forty students cannot prove a rule for everyone; may and some fit the evidence.",
+    "vi": "Bốn mươi sinh viên không đủ để rút ra quy luật cho mọi người; may và some vừa đúng với bằng chứng."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "Older drivers tend drive more slowly at night.",
+   "wrong": "tend drive",
+   "answers": [
+    "tend to drive"
+   ],
+   "explain": {
+    "en": "Tend is followed by to + verb.",
+    "vi": "Tend đi với to V."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "The temple is thought ____ built by a local king, but no record has survived.",
+   "hint": "be / past event",
+   "answers": [
+    "to have been"
+   ],
+   "explain": {
+    "en": "A present opinion about a past event: is thought to have been + V3.",
+    "vi": "Nhận định ở hiện tại về việc trong quá khứ: is thought to have been + V3."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "It is appears that the bones belong to a child.",
+   "wrong": "It is appears",
+   "answers": [
+    "It appears",
+    "It would appear"
+   ],
+   "explain": {
+    "en": "Appear is a verb, so it does not need is.",
+    "vi": "Appear đã là động từ nên không cần is."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which word makes this claim weaker? \"Tourism has ____ harmed the reef.\"",
+   "options": [
+    "clearly",
+    "possibly",
+    "certainly",
+    "undoubtedly"
+   ],
+   "answers": [
+    "possibly"
+   ],
+   "explain": {
+    "en": "Possibly shows doubt; the others make the claim stronger.",
+    "vi": "Possibly thể hiện sự chưa chắc chắn; các từ kia làm khẳng định mạnh thêm."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "Prices are ____ to fall next year, although nobody can be sure.",
+   "hint": "like / suffix",
+   "answers": [
+    "likely"
+   ],
+   "explain": {
+    "en": "Be likely to + verb = will probably.",
+    "vi": "Be likely to V nghĩa là \"nhiều khả năng sẽ\"."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "The new drug might reduces the pain.",
+   "wrong": "reduces",
+   "answers": [
+    "reduce"
+   ],
+   "explain": {
+    "en": "After might the verb is in its base form.",
+    "vi": "Sau might, động từ ở dạng nguyên mẫu."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "Which sentence is hedged too much to be useful?",
+   "options": [
+    "Prices will probably rise.",
+    "Prices are likely to rise.",
+    "Prices may rise in some areas.",
+    "It could perhaps be possible that prices might seem to rise."
+   ],
+   "answers": [
+    "It could perhaps be possible that prices might seem to rise."
+   ],
+   "explain": {
+    "en": "Could, perhaps, possible, might and seem repeat the same doubt five times.",
+    "vi": "Could, perhaps, possible, might, seem lặp lại cùng một sự dè dặt đến năm lần, câu không còn nói lên điều gì."
+   }
+  }
+ ]
+}

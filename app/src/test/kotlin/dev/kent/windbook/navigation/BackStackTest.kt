@@ -77,6 +77,12 @@ class BackStackTest {
         assertEquals(listOf(LibraryKey, LearnKey, ReadingResultKey("a")), stack)
     }
 
+    @Test fun aFinishedLessonReturnsToTheLearnTab() {
+        val stack = mutableListOf(LibraryKey, LearnKey, GrammarLessonKey("a"), GrammarPracticeKey("a"))
+        stack.closeLesson("a")
+        assertEquals(listOf(LibraryKey, LearnKey), stack)
+    }
+
     @Test fun readerOpenedFromReadingTabReturnsToIt() {
         val stack = mutableListOf<NavKey>(LibraryKey)
         stack.selectTab(TopLevelTab.READING)

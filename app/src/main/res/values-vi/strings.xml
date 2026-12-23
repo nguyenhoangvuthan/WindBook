@@ -359,7 +359,7 @@
 
     <!-- Backup and restore -->
     <string name="settings_backup">Sao lưu</string>
-    <string name="backup_hint">Lưu dữ liệu thư viện, tiến độ đọc, ghi chú, dấu trang, từ vựng và bài luyện đọc vào một tệp do bạn giữ. Không có gì được gửi đi đâu cả.</string>
+    <string name="backup_hint">Lưu dữ liệu thư viện, tiến độ đọc, ghi chú, dấu trang, từ vựng, bài luyện đọc và bài ngữ pháp đã học vào một tệp do bạn giữ. Không có gì được gửi đi đâu cả.</string>
     <string name="backup_save">Lưu bản sao lưu</string>
     <string name="backup_restore">Khôi phục bản sao lưu</string>
     <string name="backup_save_title">Lưu bản sao lưu</string>
@@ -500,4 +500,39 @@
     </plurals>
     <string name="reader_brightness">Độ sáng</string>
     <string name="reader_brightness_phone">Theo độ sáng của máy</string>
+
+    <!-- Grammar -->
+    <string name="grammar_segment">Ngữ pháp</string>
+    <string name="grammar_level">%1$s · khoảng band %2$s</string>
+    <string name="grammar_count">Đã học %1$d/%2$d</string>
+    <string name="grammar_continue">Học tiếp</string>
+    <string name="grammar_open">Vào bài</string>
+    <string name="grammar_learned">Đã học</string>
+    <string name="grammar_due">Cần ôn lại</string>
+    <string name="grammar_reviewed">Đã ôn</string>
+    <string name="grammar_rule">Quy tắc</string>
+    <string name="grammar_examples">Ví dụ</string>
+    <string name="grammar_mistakes">Lỗi hay gặp</string>
+    <string name="grammar_wrong_form">Sai: %1$s</string>
+    <string name="grammar_right_form">Đúng: %1$s</string>
+    <string name="grammar_start">Làm bài tập</string>
+    <string name="grammar_do_choice">Chọn đáp án đúng</string>
+    <string name="grammar_do_gap">Điền vào chỗ trống</string>
+    <string name="grammar_do_correct">Sửa lỗi sai</string>
+    <string name="grammar_use">Gợi ý: %1$s</string>
+    <string name="grammar_replace">Sửa phần: %1$s</string>
+    <string name="grammar_check">Kiểm tra</string>
+    <string name="grammar_next">Câu tiếp</string>
+    <string name="grammar_see_result">Xem kết quả</string>
+    <string name="grammar_miss">Chưa đúng</string>
+    <string name="grammar_also_fits">Câu của tôi cũng đúng</string>
+    <string name="grammar_counted">Đã tính là đúng</string>
+    <string name="grammar_rule_again">Xem lại quy tắc</string>
+    <string name="grammar_learned_now">Bạn đã học xong bài này. Sau 3 ngày bài sẽ quay lại để bạn ôn.</string>
+    <string name="grammar_reviewed_now">Bạn vẫn nhớ tốt. Bài này đã ôn xong.</string>
+    <string name="grammar_not_passed">Cần đúng 7 trên 8 câu để qua bài. Hãy đọc lại quy tắc rồi thử lần nữa.</string>
+    <string name="grammar_missed">Xem lại những câu này</string>
+    <string name="grammar_again">Làm lại</string>
+    <string name="grammar_done">Xong</string>
+    <string name="grammar_not_saved">Chưa lưu được kết quả. Hãy giải phóng bộ nhớ máy rồi thử lại.</string>
 </resources>

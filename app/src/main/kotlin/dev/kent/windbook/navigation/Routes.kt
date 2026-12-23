@@ -36,6 +36,12 @@ data class ReadingAttemptKey(val attemptId: String) : NavKey
 data class ReadingResultKey(val attemptId: String) : NavKey
 
 @Serializable
+data class GrammarLessonKey(val lessonId: String) : NavKey
+
+@Serializable
+data class GrammarPracticeKey(val lessonId: String) : NavKey
+
+@Serializable
 data object SettingsKey : NavKey
 
 @Serializable

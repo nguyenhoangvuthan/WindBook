@@ -1,0 +1,183 @@
+{
+ "id": "b2-01-third-and-mixed-conditionals",
+ "level": "B2",
+ "title": {
+  "en": "Third and mixed conditionals",
+  "vi": "Câu điều kiện loại 3 và hỗn hợp"
+ },
+ "pattern": "If + had + V3, would have + V3 · If + had + V3, would + V (now)",
+ "rule": [
+  {
+   "en": "Third conditional: a past that did not happen and its past result. If + had + V3, would / could / might have + V3.",
+   "vi": "Loại 3: nói về việc đã không xảy ra trong quá khứ và kết quả cũng ở quá khứ. If + had + V3, would / could / might have + V3."
+  },
+  {
+   "en": "Mixed: a past condition with a result now. If + had + V3, would + base verb. Words such as now and today often show it.",
+   "vi": "Hỗn hợp: điều kiện ở quá khứ, kết quả ở hiện tại. If + had + V3, would + động từ nguyên mẫu. Dấu hiệu hay gặp là now, today."
+  },
+  {
+   "en": "Mixed the other way: something always true with a past result. If + past simple, would have + V3.",
+   "vi": "Hỗn hợp chiều ngược lại: một điều vốn luôn như vậy dẫn đến kết quả trong quá khứ. If + quá khứ đơn, would have + V3."
+  }
+ ],
+ "examples": [
+  {
+   "text": "If we had left earlier, we would have caught the train.",
+   "vi": "Nếu lúc đó đi sớm hơn thì chúng tôi đã kịp chuyến tàu."
+  },
+  {
+   "text": "If she had studied medicine, she would be a doctor now.",
+   "vi": "Nếu ngày trước học y thì giờ cô ấy đã là bác sĩ."
+  },
+  {
+   "text": "If I were more careful, I would not have lost my passport.",
+   "vi": "Nếu tôi là người cẩn thận hơn thì đã không làm mất hộ chiếu."
+  },
+  {
+   "text": "They could have saved the crop if the rain had come a week sooner.",
+   "vi": "Họ đã có thể cứu được vụ mùa nếu mưa đến sớm hơn một tuần."
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "If I would have known, I would have told you.",
+   "right": "If I had known, I would have told you.",
+   "why": {
+    "en": "Would belongs in the result, not after if.",
+    "vi": "Would nằm ở vế kết quả, không đứng trong vế if."
+   }
+  },
+  {
+   "wrong": "If I knew about the exam yesterday, I would have studied.",
+   "right": "If I had known about the exam yesterday, I would have studied.",
+   "why": {
+    "en": "The condition is about yesterday, so it needs had + V3.",
+    "vi": "Điều kiện nói về hôm qua nên phải lùi thành had + V3. Tiếng Việt chỉ nói \"nếu tôi biết\" nên rất dễ quên."
+   }
+  },
+  {
+   "wrong": "If he had taken the job, he would have been rich now.",
+   "right": "If he had taken the job, he would be rich now.",
+   "why": {
+    "en": "The result is now, so use would + base verb.",
+    "vi": "Kết quả là ở hiện tại (now) nên chỉ dùng would + động từ nguyên mẫu."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "kind": "GAP",
+   "prompt": "If the pilot ____ the warning, he would have turned back.",
+   "hint": "see",
+   "answers": [
+    "had seen"
+   ],
+   "explain": {
+    "en": "The result would have turned back is past, so the condition needs had + V3.",
+    "vi": "Vế kết quả would have turned back nói về quá khứ, nên vế if dùng had + V3."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "If I had saved more money when I was young, I ____ a house today.",
+   "options": [
+    "would have owned",
+    "owned",
+    "would own",
+    "will own"
+   ],
+   "answers": [
+    "would own"
+   ],
+   "explain": {
+    "en": "Today shows a result in the present: would + base verb.",
+    "vi": "Today cho biết kết quả ở hiện tại, nên dùng would + động từ nguyên mẫu."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "If they would have asked me, I would have helped them.",
+   "wrong": "would have asked",
+   "answers": [
+    "had asked"
+   ],
+   "explain": {
+    "en": "Do not put would after if in this kind of sentence.",
+    "vi": "Trong kiểu câu này, vế if không dùng would."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "We ____ the flight if the taxi had not broken down.",
+   "hint": "catch",
+   "answers": [
+    "would have caught",
+    "could have caught",
+    "might have caught"
+   ],
+   "explain": {
+    "en": "Both the condition and the result are past, so use would have + V3.",
+    "vi": "Cả điều kiện lẫn kết quả đều ở quá khứ nên dùng would have + V3."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "\"If he had not moved to Canada, he would speak Vietnamese better.\" What do we learn?",
+   "options": [
+    "He did not move to Canada, so he speaks Vietnamese well.",
+    "He moved to Canada, and his Vietnamese is weaker now.",
+    "He may move to Canada and forget his Vietnamese.",
+    "He spoke Vietnamese badly before he moved to Canada."
+   ],
+   "answers": [
+    "He moved to Canada, and his Vietnamese is weaker now."
+   ],
+   "explain": {
+    "en": "The condition is an unreal past (he did move) and the result is about now.",
+    "vi": "Điều kiện trái với quá khứ (thực ra anh ấy đã sang Canada), còn kết quả nói về hiện tại."
+   }
+  },
+  {
+   "kind": "CORRECT",
+   "prompt": "If she had slept well last night, she would not have been so tired now.",
+   "wrong": "would not have been",
+   "answers": [
+    "would not be",
+    "might not be"
+   ],
+   "explain": {
+    "en": "She is tired now, so the result takes would + base verb.",
+    "vi": "Cô ấy mệt ở hiện tại (now) nên vế kết quả dùng would + động từ nguyên mẫu."
+   }
+  },
+  {
+   "kind": "GAP",
+   "prompt": "If you ____ the map at home, we would not be lost now.",
+   "hint": "not / leave",
+   "answers": [
+    "had not left"
+   ],
+   "explain": {
+    "en": "Leaving the map is in the past: had not + V3. Being lost is now.",
+    "vi": "Việc bỏ quên bản đồ ở quá khứ nên dùng had not + V3, còn bị lạc là chuyện lúc này."
+   }
+  },
+  {
+   "kind": "CHOICE",
+   "prompt": "If I ____ so shy, I would have spoken to her at the party.",
+   "options": [
+    "were not",
+    "am not",
+    "would not be",
+    "have not been"
+   ],
+   "answers": [
+    "were not"
+   ],
+   "explain": {
+    "en": "Shy describes what the speaker is always like, so the past simple form is used with a past result.",
+    "vi": "Nhút nhát là tính cách vốn có của người nói, nên vế if dùng dạng quá khứ đơn dù kết quả ở quá khứ."
+   }
+  }
+ ]
+}

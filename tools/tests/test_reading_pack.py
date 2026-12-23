@@ -116,6 +116,70 @@ class PackTest(unittest.TestCase):
         with self.assertRaises(PackError):
             build([sound(), copy.deepcopy(sound())])
 
+    def test_patterns_are_only_refused_from_test_four(self):
+        build([sound()])
+        with self.assertRaises(PackError):
+            build([{**sound(), 'id': 'updraft-4'}])
+        build([later()])
+
+    def refused_later(self, change):
+        test = later()
+        change(test)
+        with self.assertRaises(PackError):
+            build([test])
+
+    def test_the_last_passage_is_longer(self):
+        self.refused_later(lambda t: t['passages'][2].update(paragraphs=['The ships came home at night. ' + 'word ' * 800]))
+
+    def test_the_longest_option_is_right_at_most_once_in_three(self):
+        def spoil(test):
+            for q in [q for q in test['passages'][0]['questions'] if q['type'] == 'CHOICE']:
+                q['options'] = ['Red', 'A much longer colour', 'Green', 'Black']
+        self.refused_later(spoil)
+
+    def test_statements_must_not_open_true_false_not_given(self):
+        self.refused_later(lambda t: relabel(t['passages'][0], ['TRUE', 'FALSE', 'NOT GIVEN', 'TRUE', 'FALSE']))
+
+    def test_two_passages_must_not_share_an_order_of_answers(self):
+        self.refused_later(lambda t: relabel(t['passages'][2], LATER[0]))
+        with self.assertRaises(PackError):
+            build([later(), {**later(), 'id': 'updraft-5'}])
+
+    def test_paragraph_a_needs_another_letter_than_in_the_three_tests_before(self):
+        tests = [later(4, 'A'), later(5, 'B'), later(6, 'C'), later(7, 'D')]
+        build(tests)
+        with self.assertRaises(PackError):
+            build([*tests[:3], later(7, 'A')])
+
+
+LATER = [['FALSE', 'TRUE', 'TRUE', 'NOT GIVEN', 'FALSE'], ['NOT GIVEN', 'FALSE', 'TRUE', 'NOT GIVEN', 'TRUE', 'FALSE']]
+
+
+def relabel(passage, answers):
+    for q, answer in zip([q for q in passage['questions'] if q['type'] == 'TFNG'], answers):
+        q.update(answers=[answer], evidence='' if answer == 'NOT GIVEN' else 'ships came home at night')
+
+
+def later(number=4, first='A'):
+    """A sound test of the second group; [first] is the heading of paragraph A."""
+    test = {**sound(), 'id': f'updraft-{number}'}
+    orders = [LATER[0], LATER[1]]
+    if number > 4:
+        turned = [a for a in ('TRUE', 'FALSE', 'NOT GIVEN') for _ in range(2)]
+        orders = [[*turned[number - 4:], *turned[:number - 4]][:5], [*turned[number - 4:], *turned[:number - 4]][::-1]]
+    headings = [f'Heading {letter}' for letter in 'ABCDEFGHIJK']
+    for index, passage in enumerate(test['passages']):
+        old = passage['questions']
+        if index == 1:
+            passage['questions'] = [question(100 + i, 'HEADING', letter, options=headings) for i, letter in enumerate(dict.fromkeys(first + 'ABCDEFGH'))][:8]
+            passage['questions'] += [question(120 + i, 'CHOICE', 'B', options=['Red', 'Blue', 'Green', 'Black']) for i in range(5)]
+        else:
+            order = orders[index // 2]
+            passage['questions'] = [question(q['id'][1:], 'TFNG', order[i]) if i < len(order) else question(q['id'][1:], 'CHOICE', 'B') for i, q in enumerate(old)]
+        if index == 2:
+            passage['paragraphs'] = ['The ships came home at night. ' + 'word ' * 860]
+    return test
+
 
 if __name__ == '__main__':
     unittest.main()

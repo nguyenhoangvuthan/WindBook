@@ -15,6 +15,7 @@ import androidx.navigation3.ui.NavDisplay
 import dev.kent.windbook.learning.LearnRoute
 import dev.kent.windbook.learning.reading.ReadingAttemptRoute
 import dev.kent.windbook.learning.reading.ReadingHomeRoute
+import dev.kent.windbook.learning.reading.ReadingResultRoute
 import dev.kent.windbook.library.LibraryRoute
 import dev.kent.windbook.notes.NotesRoute
 import dev.kent.windbook.reader.ReaderRoute
@@ -62,6 +63,9 @@ fun WindBookNavHost() {
                 entry<LearnWordsKey> { LearnEntry(backStack, startWithWords = true) }
                 entry<ReadingAttemptKey> { key ->
                     ReadingAttemptRoute(key.attemptId, onBack = { backStack.removeAll { it == key } }, onFinished = { backStack.showResult(key.attemptId) })
+                }
+                entry<ReadingResultKey> { key ->
+                    ReadingResultRoute(key.attemptId, onResult = { backStack.openOnce(ReadingResultKey(it)) }, onBack = { backStack.removeLastOrNull() })
                 }
                 entry<SettingsKey> { SettingsRoute(onFolders = { backStack.add(FolderKey()) }) }
                 entry<FolderKey> { key ->

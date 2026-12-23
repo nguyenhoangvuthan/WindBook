@@ -130,6 +130,12 @@ object AppModule {
             context.contentResolver.openInputStream(uri) ?: throw java.io.FileNotFoundException("No content")
         }
 
+    @Provides
+    fun readingClock(): dev.kent.windbook.learning.reading.ReadingClock = object : dev.kent.windbook.learning.reading.ReadingClock {
+        override fun now() = System.currentTimeMillis()
+        override fun elapsed() = android.os.SystemClock.elapsedRealtime()
+    }
+
     @Provides @Singleton
     fun displayPreferences(db: WindBookDatabase): DisplayPreferencesRepository =
         DisplayPreferencesRepository(db.bookPreferencesDao())

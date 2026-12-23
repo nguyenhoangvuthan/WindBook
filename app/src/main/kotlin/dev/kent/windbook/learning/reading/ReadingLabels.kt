@@ -3,6 +3,7 @@ package dev.kent.windbook.learning.reading
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.imePadding
@@ -74,12 +75,13 @@ internal fun AskDialog(text: String, confirm: String, dismiss: String, onConfirm
 
 /** A full-screen page with a back button; tabs are hidden on these screens. */
 @Composable
-internal fun ReadingPage(title: String, onBack: () -> Unit, content: @Composable ColumnScope.() -> Unit) =
+internal fun ReadingPage(title: String, onBack: () -> Unit, actions: @Composable RowScope.() -> Unit = {}, content: @Composable ColumnScope.() -> Unit) =
     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
         Column(Modifier.windowInsetsPadding(WindowInsets.safeDrawing).imePadding()) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 IconButton(onClick = onBack) { Icon(WindBookIcons.Back, contentDescription = stringResource(R.string.back)) }
                 Text(title, style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f).padding(end = 16.dp).semantics { heading() })
+                actions()
             }
             content()
         }

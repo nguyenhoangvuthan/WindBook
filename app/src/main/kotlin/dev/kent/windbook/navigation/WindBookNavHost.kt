@@ -13,6 +13,7 @@ import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
 import dev.kent.windbook.learning.LearnRoute
+import dev.kent.windbook.learning.reading.ReadingAttemptRoute
 import dev.kent.windbook.learning.reading.ReadingHomeRoute
 import dev.kent.windbook.library.LibraryRoute
 import dev.kent.windbook.notes.NotesRoute
@@ -59,6 +60,9 @@ fun WindBookNavHost() {
                 }
                 entry<LearnKey> { LearnEntry(backStack, startWithWords = false) }
                 entry<LearnWordsKey> { LearnEntry(backStack, startWithWords = true) }
+                entry<ReadingAttemptKey> { key ->
+                    ReadingAttemptRoute(key.attemptId, onBack = { backStack.removeAll { it == key } }, onFinished = { backStack.showResult(key.attemptId) })
+                }
                 entry<SettingsKey> { SettingsRoute(onFolders = { backStack.add(FolderKey()) }) }
                 entry<FolderKey> { key ->
                     dev.kent.windbook.folders.FolderRoute(key.folderId, pickNewFolder = key.pickNewFolder,

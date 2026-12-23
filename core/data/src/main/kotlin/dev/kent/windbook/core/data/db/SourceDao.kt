@@ -11,6 +11,8 @@ interface SourceDao {
     suspend fun upsertCoverMiss(miss: CoverMissEntity)
     @Query("DELETE FROM cover_misses WHERE source_id = :sourceId")
     suspend fun deleteCoverMiss(sourceId: String)
+    @Query("DELETE FROM cover_misses")
+    suspend fun deleteCoverMisses()
     @Query("SELECT * FROM cover_misses WHERE source_id = :sourceId")
     suspend fun coverMiss(sourceId: String): CoverMissEntity?
     @Insert(onConflict = androidx.room3.OnConflictStrategy.REPLACE)

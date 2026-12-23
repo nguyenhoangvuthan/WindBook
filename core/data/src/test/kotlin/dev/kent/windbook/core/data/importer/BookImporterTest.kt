@@ -69,6 +69,36 @@ class BookImporterTest {
         assertTrue(store.tempDir.listFiles().orEmpty().isEmpty())
     }
 
+    @Test fun fillMissingCovers_givesAnImportedBookItsCoverAndKeepsItsTitle() = runTest {
+        metadata = MetadataExtractor { _, _ -> Result.success(ExtractedMetadata("Meta Title", null, null)) }
+        importer().import(source(TestBooks.epub(tmp.root)))
+        assertNull(db.libraryDao().findById("id1")!!.coverPath)
+
+        metadata = MetadataExtractor { _, _ -> Result.success(ExtractedMetadata("Other Title", null, byteArrayOf(7))) }
+        importer().fillMissingCovers()
+
+        val book = db.libraryDao().findById("id1")!!
+        assertEquals("Meta Title", book.title)
+        assertEquals(listOf<Byte>(7), File(book.coverPath!!).readBytes().toList())
+    }
+
+    @Test fun fillMissingCovers_skipsAnUnreadableBookAndNeverReplacesACover() = runTest {
+        importer().import(source(TestBooks.epub(tmp.root)))
+        metadata = MetadataExtractor { _, _ -> Result.success(ExtractedMetadata("Second", null, null)) }
+        importer().import(source(TestBooks.pdf(tmp.root)))
+        importer().import(source(TestBooks.epub(tmp.newFolder(), title = "Third")))
+        val broken = db.libraryDao().findById("id2")!!.filePath!!
+
+        metadata = MetadataExtractor { file, _ ->
+            if (file.path == broken) error("Unreadable") else Result.success(ExtractedMetadata("New", null, byteArrayOf(7)))
+        }
+        importer().fillMissingCovers()
+
+        assertEquals(listOf<Byte>(9, 9), File(db.libraryDao().findById("id1")!!.coverPath!!).readBytes().toList())
+        assertNull(db.libraryDao().findById("id2")!!.coverPath)
+        assertNotNull(db.libraryDao().findById("id3")!!.coverPath)
+    }
+
     @Test fun import_sourceRegistrationFailure_rollsBackBookAndCleansFiles() = runTest {
         db.useWriterConnection { connection ->
             connection.usePrepared("CREATE TRIGGER fail_source BEFORE INSERT ON book_sources BEGIN SELECT RAISE(ABORT, 'source failed'); END") { it.step() }

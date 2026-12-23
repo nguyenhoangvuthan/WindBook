@@ -22,6 +22,9 @@ import dev.kent.windbook.reader.metadata.pdfContentsFromLinks
 
 private const val COVER_HEIGHT = 600
 
+/** Raise this whenever a change here can find covers that were missed before: books without one are then read again. */
+const val COVER_READER_VERSION = 1
+
 class ReadiumMetadataExtractor(private val services: ReadiumServices, private val work: MetadataWorkCoordinator = MetadataWorkCoordinator.shared) : MetadataExtractor {
 
     override suspend fun extract(file: File, format: BookFormat): Result<ExtractedMetadata> =

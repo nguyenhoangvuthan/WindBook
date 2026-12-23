@@ -93,6 +93,12 @@ interface LibraryDao {
         return true
     }
 
+    @Query("SELECT * FROM books WHERE deleted_at IS NULL AND file_path IS NOT NULL AND cover_path IS NULL ORDER BY id")
+    suspend fun importedWithoutCover(): List<BookEntity>
+
+    @Query("UPDATE books SET cover_path = :coverPath, updated_at = :now WHERE id = :id AND deleted_at IS NULL AND cover_path IS NULL")
+    suspend fun fillMissingCover(id: String, coverPath: String, now: Long): Int
+
     @Insert
     suspend fun insert(book: BookEntity)
 

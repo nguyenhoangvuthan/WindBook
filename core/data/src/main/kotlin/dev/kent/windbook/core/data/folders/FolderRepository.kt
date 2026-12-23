@@ -136,6 +136,9 @@ class FolderRepository(
         return db.folderDao().foldersNeedingCovers()
     }
 
+    /** Makes every folder book without a cover a candidate again. */
+    suspend fun forgetCoverMisses() = db.sourceDao().deleteCoverMisses()
+
     internal suspend fun beginScan(folderId: String): Pair<FolderEntity, ScanRunEntity> = mutations.withLock {
         initializeLocked()
         db.withWriteTransaction {

@@ -1,9 +1,11 @@
 package dev.kent.windbook.folders
 
 import android.content.Context
+import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.sqlite.driver.AndroidSQLiteDriver
 import androidx.test.core.app.ApplicationProvider
 import dev.kent.windbook.core.data.BookSourcesRepository
+import dev.kent.windbook.core.data.LibraryPreferences
 import dev.kent.windbook.core.data.db.*
 import dev.kent.windbook.core.data.files.BookFileStore
 import dev.kent.windbook.core.data.folders.*
@@ -301,6 +303,35 @@ class FolderCoverLoaderTest {
         assertEquals("COMPLETE", runScan(coordinator(backgroundScope)).state)
         assertEquals("COMPLETE", runScan(coordinator(backgroundScope)).state)
         assertEquals(1, extracted)
+    }
+
+    @Test fun aBetterCoverReaderFindsACoverMissedBeforeWithoutOpeningTheBook() = runTest {
+        noCovers = true
+        add("plain")
+        val scans = coordinator(backgroundScope)
+        assertEquals("COMPLETE", runScan(scans).state)
+        val prefs = LibraryPreferences(PreferenceDataStoreFactory.create(scope = backgroundScope) { File(tmp.root, "covers.preferences_pb") })
+        suspend fun openApp(version: Int) = withContext(Dispatchers.Default) {
+            CoverResumer(folders, scans) { renewCovers(version, prefs, folders) { } }.resume()
+        }
+        openApp(1)
+        assertEquals("The first version to keep track looks again", 2, extracted)
+        openApp(1)
+        assertEquals("The same version does not repeat a miss", 2, extracted)
+
+        noCovers = false
+        openApp(2)
+
+        assertNotNull(visible().single().coverPath)
+        openApp(2)
+        assertEquals(3, extracted)
+    }
+
+    @Test fun anInterruptedRenewalIsRepeated() = runTest {
+        val prefs = LibraryPreferences(PreferenceDataStoreFactory.create(scope = backgroundScope) { File(tmp.root, "covers.preferences_pb") })
+        val stopped = runCatching { renewCovers(1, prefs, folders) { error("Stopped") } }
+        assertEquals("Stopped", stopped.exceptionOrNull()?.message)
+        assertNull(prefs.coverReaderVersion.first())
     }
 
     @Test fun changedFileIsTriedAgain() = runTest {

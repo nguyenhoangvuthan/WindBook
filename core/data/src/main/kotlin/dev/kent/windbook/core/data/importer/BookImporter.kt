@@ -127,6 +127,18 @@ class BookImporter(
         }
     }
 
+    /** Reads the cover of every imported book that has none. Changes nothing else, and a bad book does not stop the rest. */
+    suspend fun fillMissingCovers() = withContext(Dispatchers.IO) {
+        for (book in dao.importedWithoutCover()) try {
+            val webp = metadata.extract(File(requireNotNull(book.filePath)), BookFormat.valueOf(book.format)).getOrNull()?.coverWebp ?: continue
+            val path = files.writeCover(book.id, webp).absolutePath
+            // The book was deleted, or got this very cover file from elsewhere, while it was being read.
+            if (dao.fillMissingCover(book.id, path, clock()) == 0 && dao.findIncludingHidden(book.id)?.coverPath != path) files.delete(path)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (_: Exception) { /* Covers are optional. */ }
+    }
+
     /** Canonical lookup and source registration are atomic even with shared revision hashes. */
     private suspend fun insertOrDuplicate(entity: BookEntity, bookFile: File, coverPath: String?): ImportResult {
         val winner = dao.insertOwnedUnlessDuplicate(entity) ?: return ImportResult.Imported(entity.id)

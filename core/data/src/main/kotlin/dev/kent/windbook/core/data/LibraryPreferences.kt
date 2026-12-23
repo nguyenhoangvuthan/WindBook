@@ -85,6 +85,13 @@ class LibraryPreferences(private val dataStore: DataStore<Preferences>) {
         dataStore.edit { it[RESTORED_ARCHIVES] = it[RESTORED_ARCHIVES].orEmpty() + id }
     }
 
+    /** The cover reader that last looked for every missing cover; see [dev.kent.windbook.core.data.folders.renewCovers]. */
+    val coverReaderVersion: Flow<Int?> = dataStore.data.map { prefs -> prefs[COVER_READER_VERSION] }
+
+    suspend fun setCoverReaderVersion(version: Int) {
+        dataStore.edit { it[COVER_READER_VERSION] = version }
+    }
+
     companion object {
         const val RESTORED_ARCHIVES_KEY = "restored_archives"
         internal val RESTORED_ARCHIVES = stringSetPreferencesKey(RESTORED_ARCHIVES_KEY)
@@ -100,8 +107,10 @@ class LibraryPreferences(private val dataStore: DataStore<Preferences>) {
                 LAYOUT.name to PreferenceType.STRING,
                 TAP_HINT_SEEN.name to PreferenceType.BOOLEAN,
                 ACCENT.name to PreferenceType.STRING,
+                COVER_READER_VERSION.name to PreferenceType.INT,
             )
         }
+        private val COVER_READER_VERSION = intPreferencesKey("cover_reader_version")
         private val SPEAKING_TARGET = intPreferencesKey("speaking_target_half_bands")
         private val SCAN_EXTENSIONS = stringSetPreferencesKey("scan_extensions")
         private val SCAN_RECURSIVE = booleanPreferencesKey("scan_recursive")

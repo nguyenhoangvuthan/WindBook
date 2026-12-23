@@ -113,8 +113,10 @@ object AppModule {
     fun pronunciationEngine(pronouncer: dev.kent.windbook.learning.Pronouncer): dev.kent.windbook.learning.PronunciationEngine = pronouncer
 
     @Provides @Singleton
-    fun coverResumer(folders: FolderRepository, scans: FolderScanCoordinator): dev.kent.windbook.core.data.folders.CoverResumer =
-        dev.kent.windbook.core.data.folders.CoverResumer(folders, scans)
+    fun coverResumer(folders: FolderRepository, scans: FolderScanCoordinator, prefs: LibraryPreferences, importer: BookImporter):
+        dev.kent.windbook.core.data.folders.CoverResumer = dev.kent.windbook.core.data.folders.CoverResumer(folders, scans) {
+            dev.kent.windbook.core.data.folders.renewCovers(dev.kent.windbook.reader.COVER_READER_VERSION, prefs, folders, importer::fillMissingCovers)
+        }
 
     @Provides @Singleton
     fun bookSources(db: WindBookDatabase, folders: FolderRepository): BookSourcesRepository =

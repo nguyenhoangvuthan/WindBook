@@ -36,6 +36,13 @@ class LibraryPreferencesTest {
         assertEquals(true, LibraryPreferences(store).tapHintSeen.first())
     }
 
+    @Test fun coverReaderVersionIsUnsetUntilStored() = runTest {
+        val store = PreferenceDataStoreFactory.create(scope = backgroundScope) { java.io.File(tmp.root, "covers.preferences_pb") }
+        assertEquals(null, LibraryPreferences(store).coverReaderVersion.first())
+        LibraryPreferences(store).setCoverReaderVersion(2)
+        assertEquals(2, LibraryPreferences(store).coverReaderVersion.first())
+    }
+
     @Test fun speakingTargetIsOptionalAndPersistsExactHalfBand() = runTest {
         val store = PreferenceDataStoreFactory.create(scope = backgroundScope) { java.io.File(tmp.root, "speaking.preferences_pb") }
         val prefs = LibraryPreferences(store)

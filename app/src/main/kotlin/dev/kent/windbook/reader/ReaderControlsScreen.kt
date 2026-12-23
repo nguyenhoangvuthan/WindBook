@@ -39,6 +39,7 @@ internal fun ReaderReadyScreen(bookId: String,current: ReaderUiState.Ready,reade
     val bookmarks by controls.bookmarks.collectAsStateWithLifecycle()
     val canBookmark by controls.canBookmark.collectAsStateWithLifecycle()
     val canReturn by controls.canReturn.collectAsStateWithLifecycle()
+    val linkReturn by controls.linkReturn.collectAsStateWithLifecycle()
     val message by controls.message.collectAsStateWithLifecycle()
     val bookTypography by controls.bookTypography.collectAsStateWithLifecycle()
     val globalTypography by controls.globalTypography.collectAsStateWithLifecycle()
@@ -80,7 +81,10 @@ internal fun ReaderReadyScreen(bookId: String,current: ReaderUiState.Ready,reade
                 val initial=remember(pdf) {reader.initialPdfPage()}
                 PdfNotesReader(bookId,pdf,reader,prefs,initial,annotationId,revealRequestId,
                     pageJump=request?.let {PdfPageJump(it.id,pdf.pageOf(it.locatorJson))},onPageJumpApplied=controls::completed)
-            } else ReaderSurface(current,reader,controls,bookId,annotationId,revealRequestId)
+            } else {
+                ReaderSurface(current,reader,controls,bookId,annotationId,revealRequestId)
+                if(!overlay) ReaderFooter(linkReturn,controls::backToLocation,Modifier.align(Alignment.BottomCenter))
+            }
             val page=if(pdf!=null) pdf.pageOf(visibleLocator)+1 else null
             val sliderFraction=if(pdf!=null && pdf.pageCount>1) (page!!-1).toDouble()/(pdf.pageCount-1) else if(pdf!=null) 0.0 else LocatorCodec.seekFraction(visibleLocator,current.session.positionCount,progression)
             key(current.session,display?.layout) {

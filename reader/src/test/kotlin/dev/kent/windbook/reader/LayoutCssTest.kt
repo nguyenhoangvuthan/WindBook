@@ -60,14 +60,17 @@ class LayoutCssTest {
     @Test fun injectsTheScriptOnceInsideTheHeadAndKeepsXhtmlWellFormed() {
         val out = inject("<html xmlns=\"http://www.w3.org/1999/xhtml\"><head><title>t</title></head><body><p>x</p></body></html>")
         assertEquals(1, Regex("<script id=\"wb-layout-script\">").findAll(out).count())
+        assertEquals(1, Regex("<script id=\"wb-links\">").findAll(out).count())
         assertTrue(out.indexOf("wb-layout-script") < out.indexOf("</head>"))
         javax.xml.parsers.DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(out.byteInputStream())
     }
 
     /** Readium searches the served page for these tags, and `]]>` would end the CDATA section early. */
     @Test fun theScriptHoldsNoTextReadiumOrXhtmlWouldMisread() {
-        assertTrue(layoutScript().isNotBlank())
-        listOf("</", "]]>", "<html", "<head", "<body").forEach { assertFalse(it, layoutScript().contains(it)) }
+        for (script in listOf(layoutScript(), pageLinkScript())) {
+            assertTrue(script.isNotBlank())
+            listOf("</", "]]>", "<html", "<head", "<body").forEach { assertFalse(it, script.contains(it)) }
+        }
     }
 
     @Test fun everyMarkRuleOnlyAppliesInCleanLayout() {

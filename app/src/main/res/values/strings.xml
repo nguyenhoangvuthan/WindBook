@@ -499,4 +499,5 @@
     <string name="reader_align_justify">Justified</string>
     <string name="reader_align_left">Left</string>
     <string name="reader_color_soft_dark">Soft dark</string>
+    <string name="reader_link_return">Back to where I was</string>
 </resources>

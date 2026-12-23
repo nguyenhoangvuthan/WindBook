@@ -55,7 +55,7 @@ private fun markCss(clean: String): String {
 }
 
 /**
- * Adds the layout style and script once, just before `</head>`. A chapter without a head gets the style
+ * Adds the layout style, [layoutScript] and [pageLinkScript] once, just before `</head>`. A chapter without a head gets the style
  * only, after the opening `<body>`: Readium applies no settings there, and one more element in the body
  * would shift the `:nth-child` selectors of saved positions.
  * Bytes outside the insertion are copied unchanged, so text offsets inside the body do not move.
@@ -68,7 +68,8 @@ internal fun injectLayoutCss(html: ByteArray): ByteArray {
     val at = head?.range?.first
         ?: Regex("<body\\b[^>]*>", RegexOption.IGNORE_CASE).find(text)?.range?.last?.plus(1)
         ?: return html
-    val script = if (head == null) "" else "<script id=\"$STYLE_ID-script\">//<![CDATA[\n${layoutScript()}\n//]]></script>"
+    fun script(id: String, code: String) = "<script id=\"$id\">//<![CDATA[\n$code\n//]]></script>"
+    val script = if (head == null) "" else script("$STYLE_ID-script", layoutScript()) + script("wb-links", pageLinkScript())
     return (text.substring(0, at) + style + script + text.substring(at)).toByteArray(Charsets.UTF_8)
 }
 

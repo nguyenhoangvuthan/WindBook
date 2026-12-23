@@ -13,6 +13,11 @@ import kotlinx.coroutines.*
 import kotlinx.coroutines.flow.*
 
 internal data class NavigationRequest(val id: Long,val locatorJson: String)
+/** Turned pages after which the way back leaves the page; the reader's menu keeps it. */
+private const val LINK_RETURN_PAGES=3
+/** One jump can report several places (the start of the file, then the linked one) before the page rests. */
+private const val LINK_ARRIVAL_MS=1500L
+
 internal data class ContentsUi(val loading: Boolean=false,val entries: List<ContentsEntry> = emptyList(),val failed: Boolean=false,val unavailable: Boolean=false)
 internal data class SearchUi(val query: String="",val loading: Boolean=false,val hits: List<ReaderSearchHit> = emptyList(),val more: Boolean=false,val failed: Boolean=false,val limited: Boolean=false)
 
@@ -48,6 +53,8 @@ class ReaderControlsViewModel @AssistedInject constructor(
     private val history=ReaderJumpHistory()
     private var origin: String?=null
     private var returning=false
+    private var linkArrival: Job?=null
+    private var pagesSinceLink=0
     private var locator: String?=null
     private var progression=0.0
     private var chapter: String?=null
@@ -56,6 +63,8 @@ class ReaderControlsViewModel @AssistedInject constructor(
     internal val request=MutableStateFlow<NavigationRequest?>(null)
     internal val search=MutableStateFlow(SearchUi())
     internal val canReturn=MutableStateFlow(false)
+    /** The way back from a followed link is offered on the page itself. */
+    internal val linkReturn=MutableStateFlow(false)
     internal val message=MutableStateFlow<Int?>(null)
     internal val canBookmark=MutableStateFlow(false)
     val bookTypography=bookPreferences.observe(bookId).stateIn(viewModelScope,SharingStarted.Eagerly,ReaderTypography())
@@ -67,7 +76,7 @@ class ReaderControlsViewModel @AssistedInject constructor(
         if(session===value) return
         binding?.cancel();bookmarkJob?.cancel();contentsJob?.cancel();cancelSearch();invalidateSeek()
         session=value;source=bookSource;sha=null;locator=initial;progression=fraction
-        history.clear();canReturn.value=false;request.value=null;contents.value=ContentsUi();bookmarks.value=emptyList();canBookmark.value=false
+        history.clear();canReturn.value=false;endLinkReturn();request.value=null;contents.value=ContentsUi();bookmarks.value=emptyList();canBookmark.value=false
         binding=viewModelScope.launch {
             try {
                 val fingerprint=value.fingerprint() ?: return@launch
@@ -81,7 +90,19 @@ class ReaderControlsViewModel @AssistedInject constructor(
             catch(_: Exception) {canBookmark.value=false}
         }
     }
-    internal fun track(json: String,fraction: Double,title: String?) {locator=json;progression=fraction;chapter=title}
+    internal fun track(json: String,fraction: Double,title: String?) {
+        if(linkReturn.value && linkArrival?.isActive!=true && LocatorCodec.page(json)!=locator?.let(LocatorCodec::page) &&
+            ++pagesSinceLink>=LINK_RETURN_PAGES) endLinkReturn()
+        locator=json;progression=fraction;chapter=title
+    }
+    /** The page is about to leave [locator] because the reader tapped a link; the next [track] is the new place. */
+    internal fun linkFollowed() {
+        history.record(locator ?: return,"")
+        canReturn.value=true;linkReturn.value=true;pagesSinceLink=0
+        linkArrival?.cancel()
+        linkArrival=viewModelScope.launch {delay(LINK_ARRIVAL_MS)}
+    }
+    private fun endLinkReturn() {linkReturn.value=false;linkArrival?.cancel()}
     internal fun loadContents() {
         if(contentsJob?.isActive==true) return
         val expected=session ?: return
@@ -148,6 +169,7 @@ class ReaderControlsViewModel @AssistedInject constructor(
     internal fun completed(id: Long,success: Boolean) = completed(id,if(success) NavigationResult.COMPLETED else NavigationResult.FAILED)
     internal fun completed(id: Long,result: NavigationResult) {
         val pending=request.value?.takeIf {it.id==id} ?: return
+        if(result==NavigationResult.COMPLETED || returning && result==NavigationResult.UNCHANGED) endLinkReturn()
         if(result==NavigationResult.COMPLETED) {
             if(returning) history.pop() else history.record(origin,pending.locatorJson)
             canReturn.value=history.size>0

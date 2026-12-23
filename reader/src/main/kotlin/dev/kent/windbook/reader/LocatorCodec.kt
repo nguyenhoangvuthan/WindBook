@@ -12,6 +12,8 @@ object LocatorCodec {
             return if(positionCount==1) 0.0 else (position-1).toDouble()/(positionCount-1)
         return if(fallback.isFinite()) fallback.coerceIn(0.0,1.0) else 0.0
     }
+    /** Names the page a locator stands on: the same page gives the same value, whatever text it quotes. */
+    fun page(locatorJson: String): String? = locatorJson.toLocatorOrNull()?.let { "${it.href}#${it.locations.progression ?: it.locations.position}" }
     fun progression(locatorJson: String): Double? =
         locatorJson.toLocatorOrNull()?.locations?.totalProgression
 }

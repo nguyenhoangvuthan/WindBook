@@ -40,6 +40,8 @@ class ReaderHostFragment : Fragment() {
         fun onLocatorChanged(locatorJson: String, progression: Double, chapterTitle: String?)
         fun onTextSelected(anchor: dev.kent.windbook.core.model.EpubTextAnchor, ai: Boolean) {}
         fun onDecorationActivated(id: String) {}
+        /** The page moved because the reader tapped a link in it; called before the new place is reported. */
+        fun onLinkFollowed() {}
         fun onCenterTap()
     }
 
@@ -52,6 +54,17 @@ class ReaderHostFragment : Fragment() {
     private var locatorJob: Job? = null
     private var restoringAnchor = false
     private var restoreJob: Job? = null
+    /** Where the page stood when the reader tapped a link, until the page has moved or been turned. */
+    private var linkFrom: org.readium.r2.shared.publication.Locator? = null
+    private val linkListener = object : EpubNavigatorFragment.Listener {
+        override fun shouldFollowInternalLink(link: org.readium.r2.shared.publication.Link, context: org.readium.r2.navigator.HyperlinkNavigator.LinkContext?): Boolean {
+            readerMoved()
+            linkFrom=navigator?.currentLocator?.value
+            return true
+        }
+        /** Books stay offline: a web address in a book opens nothing. */
+        override fun onExternalLinkActivated(url: org.readium.r2.shared.util.AbsoluteUrl) = Unit
+    }
     private var appliedTypography: Pair<dev.kent.windbook.core.model.ReaderTypography,Boolean>? = null
 
     private val navigator: Navigator?
@@ -96,16 +109,22 @@ class ReaderHostFragment : Fragment() {
             return
         }
         boundSession = readium
+        linkFrom = null
         val initialLocator = initialLocatorJson?.toLocatorOrNull()
 
         childFragmentManager.fragmentFactory = EpubNavigatorFactory(readium.publication)
             .createFragmentFactory(
                 initialLocator = initialLocator,
                 initialPreferences = typographyPreferences(typography,darkTheme),
+                listener = linkListener,
                 configuration = EpubNavigatorFragment.Configuration(servedAssets = listOf("fonts/.*")).apply {
                     registerJavascriptInterface("WindBookNotes") {object {
                         @android.webkit.JavascriptInterface fun activate(id:String) {
                             view?.post {if(boundSession===readium && annotationRecords.any {"wb"+it.id.replace(Regex("[^a-zA-Z0-9]"),"")==id}) callbacks?.onDecorationActivated(annotationRecords.first {"wb"+it.id.replace(Regex("[^a-zA-Z0-9]"),"")==id}.id)}
+                        }
+                        /** A link that stays in the file; [href] is the attribute as the book wrote it. */
+                        @android.webkit.JavascriptInterface fun follow(href:String) {
+                            view?.post {if(boundSession===readium) followLink(href)}
                         }
                     }}
                     if(session.format==dev.kent.windbook.core.model.BookFormat.EPUB && ReaderNavigationController(session).reflowable) selectionActionModeCallback=selectionActions(readium)
@@ -132,6 +151,17 @@ class ReaderHostFragment : Fragment() {
         val recolour=highlightAlpha(appliedTypography?.first?.colors)!=highlightAlpha(value.colors)
         appliedTypography=next
         if(recolour) viewLifecycleOwner.lifecycleScope.launch {applyAnnotations(annotationRecords)}
+    }
+
+    /** Follows a link of the page now shown, as a tap on it would; [href] is relative to this page. */
+    fun followLink(href: String): Boolean {
+        val current=navigator as? EpubNavigatorFragment ?: return false
+        val from=current.currentLocator.value
+        val url=org.readium.r2.shared.util.Url(href)?.let(from.href::resolve) ?: return false
+        val target=boundSession?.publication?.locatorFromLink(org.readium.r2.shared.publication.Link(href=org.readium.r2.shared.publication.Href(url))) ?: return false
+        readerMoved()
+        linkFrom=from
+        return current.go(target,false)
     }
 
     /** A deliberate jump completes only when its resource and requested anchor are visible. */
@@ -178,6 +208,10 @@ class ReaderHostFragment : Fragment() {
         catch(e: CancellationException) {throw e}
         catch(_: Exception) {null}
         if(current!==navigator || current.currentLocator.value!=locator) return
+        linkFrom?.takeIf {it.href!=locator.href || it.locations.progression!=locator.locations.progression}?.let {
+            linkFrom=null
+            callbacks?.onLinkFollowed()
+        }
         callbacks?.onLocatorChanged(semanticReadingLocator(locator,visible).toJsonString(),
             readingProgression(locator.locations.position,boundSession?.positionCount ?: 0,locator.locations.totalProgression),locator.title)
     }
@@ -191,6 +225,7 @@ class ReaderHostFragment : Fragment() {
 
     /** The reader chose a new place, so a pending restore stops and locations are saved again. */
     private fun readerMoved() {
+        linkFrom=null
         if(!restoringAnchor) return
         restoringAnchor=false
         restoreJob?.cancel()
@@ -217,7 +252,7 @@ class ReaderHostFragment : Fragment() {
                 override fun onTap(event: TapEvent)=turns.onTap(event).also {if(it) readerMoved()}
                 override fun onKey(event: KeyEvent)=turns.onKey(event).also {if(it) readerMoved()}
                 override fun onDrag(event: DragEvent): Boolean {
-                    if(event.type==DragEvent.Type.Start && restoreJob?.isActive!=true) readerMoved()
+                    if(event.type==DragEvent.Type.Start) {if(restoreJob?.isActive!=true) readerMoved() else linkFrom=null}
                     return turns.onDrag(event)
                 }
             })
@@ -321,6 +356,7 @@ class ReaderHostFragment : Fragment() {
     override fun onDestroyView() {
         locatorJob?.cancel()
         locatorJob = null
+        linkFrom = null
         boundSession = null
         super.onDestroyView()
     }

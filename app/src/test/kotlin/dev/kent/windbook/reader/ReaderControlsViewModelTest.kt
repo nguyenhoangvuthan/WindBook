@@ -70,6 +70,45 @@ class ReaderControlsViewModelTest {
         assertNull(vm.request.value)
         assertFalse(vm.canReturn.value)
     }
+    private fun place(file: String,progression: Double)="""{"href":"$file.xhtml","type":"application/xhtml+xml","locations":{"progression":$progression}}"""
+    private val epub get()=object: ReaderSession {override val format=BookFormat.EPUB;override fun close()=Unit}
+    @Test fun aFollowedLinkOffersTheWayBackUntilItIsUsed()=runTest {
+        val vm=create(backgroundScope);vm.bind(epub,null,place("a",.1),.1)
+        vm.track(place("a",.2),.2,null)
+        assertFalse(vm.linkReturn.value)
+        vm.linkFollowed();vm.track(place("n",0.0),.9,null)
+        assertTrue(vm.linkReturn.value);assertTrue(vm.canReturn.value)
+        vm.backToLocation()
+        val back=vm.request.value!!
+        assertEquals(place("a",.2),back.locatorJson)
+        vm.completed(back.id,NavigationResult.FAILED)
+        assertTrue("a failed return keeps the offer",vm.linkReturn.value)
+        vm.backToLocation()
+        vm.track(place("a",.2),.2,null);vm.completed(vm.request.value!!.id,NavigationResult.COMPLETED)
+        assertFalse(vm.linkReturn.value);assertFalse(vm.canReturn.value)
+    }
+    @Test fun theOfferLeavesAfterThreePagesButTheMenuKeepsTheWayBack()=runTest {
+        val vm=create(backgroundScope);vm.bind(epub,null,place("a",.2),.2)
+        vm.linkFollowed()
+        // One jump can report twice: the start of the file, then the linked place.
+        vm.track(place("n",0.0),.9,null);vm.track(place("n",.5),.9,null)
+        advanceTimeBy(2000);runCurrent()
+        vm.track(place("n",.6),.9,null);vm.track(place("n",.7),.9,null)
+        vm.track(place("n",.7),.9,"same page again")
+        assertTrue(vm.linkReturn.value)
+        vm.track(place("n",.8),.9,null)
+        assertFalse(vm.linkReturn.value);assertTrue(vm.canReturn.value)
+    }
+    @Test fun anotherJumpOrAnotherBookEndsTheOffer()=runTest {
+        val vm=create(backgroundScope);vm.bind(epub,null,place("a",.2),.2)
+        vm.linkFollowed();vm.track(place("n",0.0),.9,null)
+        vm.navigate(place("z",0.0));vm.completed(vm.request.value!!.id,NavigationResult.COMPLETED)
+        assertFalse(vm.linkReturn.value)
+        vm.linkFollowed();vm.track(place("m",0.0),.9,null)
+        assertTrue(vm.linkReturn.value)
+        vm.bind(epub,null,place("b",0.0),0.0)
+        assertFalse(vm.linkReturn.value)
+    }
     @Test fun repeatedBookmarkCreationUsesOneVerifiedAnchor()=runTest {
         val vm=create(backgroundScope);val pdf=Pdf()
         vm.bind(pdf,null,pdf.locatorJsonFor(0),.1)

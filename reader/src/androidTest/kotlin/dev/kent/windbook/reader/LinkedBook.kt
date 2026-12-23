@@ -66,6 +66,31 @@ class LinkedBook(
         JSONTokener(navigator.evaluateJavascript(script) ?: "null").nextValue().toString()
     }
 
+    /** A real touch in the middle of the element with this id, on the page now shown. */
+    fun tap(id: String) {
+        val (x, y) = eval("(function(){const r=Array.from(document.getElementById('$id').getClientRects()).find(r=>r.width>0);return (r.left+r.width/2)*devicePixelRatio+','+(r.top+r.height/2)*devicePixelRatio;})()")
+            .split(',').map { it.toFloat() }
+        val at = IntArray(2)
+        scenario.onFragment { fragment ->
+            val host = IntArray(2).also(fragment.requireView()::getLocationOnScreen)
+            fun webViews(view: android.view.View): List<android.webkit.WebView> = when (view) {
+                is android.webkit.WebView -> listOf(view)
+                is android.view.ViewGroup -> (0 until view.childCount).flatMap { webViews(view.getChildAt(it)) }
+                else -> emptyList()
+            }
+            webViews(fragment.requireView()).map { web -> IntArray(2).also(web::getLocationOnScreen) }.single { it[0] == host[0] }.copyInto(at)
+        }
+        touch(at[0] + x, at[1] + y)
+    }
+
+    fun touch(x: Float, y: Float) {
+        val instrumentation = InstrumentationRegistry.getInstrumentation()
+        val down = android.os.SystemClock.uptimeMillis()
+        for ((action, time) in listOf(android.view.MotionEvent.ACTION_DOWN to down, android.view.MotionEvent.ACTION_UP to down + 60)) {
+            instrumentation.sendPointerSync(android.view.MotionEvent.obtain(down, time, action, x, y, 0))
+        }
+    }
+
     /** Waits until [script] evaluates to true. */
     fun awaitTrue(what: String, script: String, timeoutMs: Long = 8000) = await(what, timeoutMs) { eval(script) == "true" }
 

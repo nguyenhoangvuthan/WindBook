@@ -2,6 +2,7 @@ package dev.kent.windbook.reader
 
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
@@ -54,5 +55,25 @@ class LayoutCssTest {
     /** Publisher rules such as `.ProgramCode .FixedLine { word-wrap: break-word }` are more specific than ours. */
     @Test fun wrappingRuleWinsOverMoreSpecificPublisherWordWrap() {
         assertTrue(layoutCss().contains("overflow-wrap:anywhere!important"))
+    }
+
+    @Test fun injectsTheScriptOnceInsideTheHeadAndKeepsXhtmlWellFormed() {
+        val out = inject("<html xmlns=\"http://www.w3.org/1999/xhtml\"><head><title>t</title></head><body><p>x</p></body></html>")
+        assertEquals(1, Regex("<script id=\"wb-layout-script\">").findAll(out).count())
+        assertTrue(out.indexOf("wb-layout-script") < out.indexOf("</head>"))
+        javax.xml.parsers.DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(out.byteInputStream())
+    }
+
+    /** Readium searches the served page for these tags, and `]]>` would end the CDATA section early. */
+    @Test fun theScriptHoldsNoTextReadiumOrXhtmlWouldMisread() {
+        assertTrue(layoutScript().isNotBlank())
+        listOf("</", "]]>", "<html", "<head", "<body").forEach { assertFalse(it, layoutScript().contains(it)) }
+    }
+
+    @Test fun everyMarkRuleOnlyAppliesInCleanLayout() {
+        val rules = layoutCss().split('}').filter { it.contains("data-wb-") }
+        assertTrue(rules.isNotEmpty())
+        rules.flatMap { it.substringBefore('{').split(Regex(",(?![^(]*\\))")) }
+            .forEach { assertTrue(it, it.startsWith(":root[style*=readium-advanced-on]")) }
     }
 }

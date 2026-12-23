@@ -66,7 +66,8 @@ object BackupTables {
     val OMITTED: Set<String> = setOf("cover_misses", "pdf_contents", "scan_runs")
 }
 
-const val SNAPSHOT_FORMAT_VERSION = 1
+/** Version 2 added [BackupSnapshot.readingTests]; version 1 snapshots still restore. */
+const val SNAPSHOT_FORMAT_VERSION = 2
 
 data class BackupSnapshot(
     val formatVersion: Int,
@@ -77,4 +78,6 @@ data class BackupSnapshot(
     val tables: Map<String, List<Row>>,
     val preferences: List<PreferenceEntry>,
     val appLanguageTag: String?,
+    /** Reading tests and attempts, in the form their own repository writes and checks. */
+    val readingTests: String? = null,
 )

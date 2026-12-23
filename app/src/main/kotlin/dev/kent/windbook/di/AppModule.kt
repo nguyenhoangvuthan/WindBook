@@ -153,8 +153,9 @@ object AppModule {
 
     @Provides @Singleton
     fun backupRepository(db: WindBookDatabase, @ApplicationContext context: Context, files: BookFileStore,
-        scans: FolderScanCoordinator, prefs: LibraryPreferences): dev.kent.windbook.core.data.backup.BackupRepository =
-        dev.kent.windbook.core.data.backup.BackupRepository(db, context.libraryDataStore, files, scans, prefs)
+        scans: FolderScanCoordinator, prefs: LibraryPreferences,
+        reading: dev.kent.windbook.core.data.reading.ReadingTestsRepository): dev.kent.windbook.core.data.backup.BackupRepository =
+        dev.kent.windbook.core.data.backup.BackupRepository(db, context.libraryDataStore, files, scans, prefs, reading)
 
     @Provides @Singleton
     fun backupService(repository: dev.kent.windbook.core.data.backup.BackupRepository): dev.kent.windbook.backup.BackupService =

@@ -91,6 +91,14 @@ interface ReadingTestsDao {
     @Query("DELETE FROM attempt_answers WHERE attempt_id = :attemptId AND question_id = :questionId")
     suspend fun deleteAnswer(attemptId: String, questionId: String)
 
+    @Query("SELECT * FROM tests ORDER BY id") suspend fun allTests(): List<TestEntity>
+    @Query("SELECT * FROM attempts ORDER BY id") suspend fun allAttempts(): List<AttemptEntity>
+    @Query("SELECT * FROM attempt_answers ORDER BY attempt_id, question_id") suspend fun allAnswers(): List<AnswerEntity>
+    @Query("SELECT * FROM excluded_questions ORDER BY test_id, revision, question_id") suspend fun allExcluded(): List<ExcludedQuestionEntity>
+    /** Returns -1 when a test with this id is already here. */
+    @Insert(onConflict = OnConflictStrategy.IGNORE) suspend fun addTest(test: TestEntity): Long
+    @Insert(onConflict = OnConflictStrategy.IGNORE) suspend fun addAttempt(attempt: AttemptEntity): Long
+
     @Query("SELECT * FROM excluded_questions") fun excluded(): Flow<List<ExcludedQuestionEntity>>
     @Insert(onConflict = OnConflictStrategy.IGNORE) suspend fun exclude(question: ExcludedQuestionEntity)
     @Query("DELETE FROM excluded_questions WHERE test_id = :testId AND revision = :revision AND question_id = :questionId")

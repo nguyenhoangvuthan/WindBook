@@ -1,5 +1,6 @@
 package dev.kent.windbook.core.data.reading
 
+import androidx.room3.withReadTransaction
 import androidx.room3.withWriteTransaction
 import dev.kent.windbook.core.model.reading.Attempt
 import dev.kent.windbook.core.model.reading.FULL_TEST_MILLIS
@@ -122,6 +123,27 @@ class ReadingTestsRepository(private val db: ReadingTestsDatabase, private val c
     suspend fun setExcluded(test: ReadingTest, questionId: String, excluded: Boolean) {
         if (excluded) dao.exclude(ExcludedQuestionEntity(test.id, test.revision, questionId))
         else dao.include(test.id, test.revision, questionId)
+    }
+
+    /** Everything in this database as one text for a backup. */
+    suspend fun export(): String = db.withReadTransaction {
+        ReadingBackupJson.encode(ReadingBackup(dao.allTests(), dao.allAttempts(), dao.allAnswers(), dao.allExcluded()))
+    }
+
+    /** Throws when [backup] could not be merged. */
+    fun check(backup: String) { ReadingBackupJson.decode(backup) }
+
+    /** Adds what is missing here and keeps everything already present; merging the same text again changes nothing. */
+    suspend fun merge(backup: String) {
+        val incoming = ReadingBackupJson.decode(backup)
+        val answers = incoming.answers.groupBy { it.attemptId }
+        db.withWriteTransaction {
+            incoming.tests.forEach { dao.addTest(it) }
+            for (attempt in incoming.attempts) {
+                if (dao.addAttempt(attempt) != -1L) answers[attempt.id].orEmpty().forEach { dao.upsertAnswer(it) }
+            }
+            incoming.excluded.forEach { dao.exclude(it) }
+        }
     }
 
     private fun decode(payload: String): ReadingTest = decoded.getOrPut(payload) { ReadingTestJson.decode(payload) }

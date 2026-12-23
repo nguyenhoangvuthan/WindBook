@@ -46,6 +46,7 @@ object SnapshotJson {
             .put("appVersion", s.appVersion)
             .put("databaseVersion", s.databaseVersion)
             .put("appLanguageTag", s.appLanguageTag ?: JSONObject.NULL)
+            .put("readingTests", s.readingTests ?: JSONObject.NULL)
             .put("tables", tables)
             .put("preferences", prefs)
             .toString()
@@ -84,6 +85,7 @@ object SnapshotJson {
                 tables = tables,
                 preferences = decodePreferences(root.getJSONArray("preferences")),
                 appLanguageTag = if (root.isNull("appLanguageTag")) null else root.getString("appLanguageTag"),
+                readingTests = if (root.isNull("readingTests")) null else root.getString("readingTests"),
             )
         } catch (e: JSONException) {
             throw InvalidSnapshotException("Snapshot is malformed: ${e.message}", e)

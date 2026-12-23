@@ -10,6 +10,8 @@ import androidx.test.core.app.ApplicationProvider
 import dev.kent.windbook.core.data.LibraryPreferences
 import dev.kent.windbook.core.data.db.*
 import dev.kent.windbook.core.data.files.BookFileStore
+import dev.kent.windbook.core.data.reading.ReadingTestsDatabase
+import dev.kent.windbook.core.data.reading.ReadingTestsRepository
 import dev.kent.windbook.core.data.folders.FolderBookEnricher
 import dev.kent.windbook.core.data.folders.FolderRepository
 import dev.kent.windbook.core.data.folders.FolderScanCoordinator
@@ -52,10 +54,13 @@ internal class Device(
         flowOf(TreeDocument(DocumentKey("scan.test", "$name-doc"), "$uri/document/$name-doc", "$name.epub", false, 10, 10))
     }
     val scans = FolderScanCoordinator(folders, FolderScanner(access), scope, enricher)
-    val repo = BackupRepository(db, store, files, scans, prefs) { NOW }
+    val readingDb: ReadingTestsDatabase =
+        ReadingTestsDatabase.open(context, File(root.also { it.mkdirs() }, "reading.db").path, AndroidSQLiteDriver())
+    val reading = ReadingTestsRepository(readingDb) { NOW }
+    val repo = BackupRepository(db, store, files, scans, prefs, reading) { NOW }
 
     fun coordinator(beforeTable: suspend (String) -> Unit) =
-        RestoreCoordinator(db, store, files, scans, prefs, { NOW }, beforeTable)
+        RestoreCoordinator(db, store, files, scans, prefs, reading, { NOW }, beforeTable)
 
     fun bookFile(id: String, bytes: ByteArray, ext: String = "epub"): File =
         File(files.booksDir, "$id.$ext").also { it.parentFile!!.mkdirs(); it.writeBytes(bytes) }
@@ -87,7 +92,10 @@ internal class Device(
     fun libraryFiles(): Map<String, String> =
         listOf(files.booksDir, files.coversDir).flatMap { dir -> dir.listFiles().orEmpty().map { "${dir.name}/${it.name}" to sha(it.readBytes()) } }.toMap()
 
-    fun close() = db.close()
+    fun close() {
+        db.close()
+        readingDb.close()
+    }
 }
 
 internal fun book(

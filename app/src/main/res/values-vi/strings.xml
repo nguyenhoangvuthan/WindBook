@@ -359,7 +359,7 @@
 
     <!-- Backup and restore -->
     <string name="settings_backup">Sao lưu</string>
-    <string name="backup_hint">Lưu dữ liệu thư viện, tiến độ đọc, ghi chú, dấu trang và từ vựng vào một tệp do bạn giữ. Không có gì được gửi đi đâu cả.</string>
+    <string name="backup_hint">Lưu dữ liệu thư viện, tiến độ đọc, ghi chú, dấu trang, từ vựng và bài luyện đọc vào một tệp do bạn giữ. Không có gì được gửi đi đâu cả.</string>
     <string name="backup_save">Lưu bản sao lưu</string>
     <string name="backup_restore">Khôi phục bản sao lưu</string>
     <string name="backup_save_title">Lưu bản sao lưu</string>

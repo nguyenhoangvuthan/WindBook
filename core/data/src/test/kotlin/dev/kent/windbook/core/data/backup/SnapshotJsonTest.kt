@@ -39,8 +39,16 @@ class SnapshotJsonTest {
         assertEquals(original, SnapshotJson.decode(SnapshotJson.encode(original)))
     }
 
+    @Test fun readingTestsTravelAsTextAndAnOlderSnapshotHasNone() {
+        val original = snapshot(emptyMap()).copy(readingTests = "{\"tests\":[]}")
+        val text = SnapshotJson.encode(original)
+        assertEquals(original, SnapshotJson.decode(text))
+        val older = org.json.JSONObject(text).put("formatVersion", 1).also { it.remove("readingTests") }.toString()
+        assertEquals(original.copy(formatVersion = 1, readingTests = null), SnapshotJson.decode(older))
+    }
+
     @Test fun futureFormatVersionIsRejected() {
-        val text = SnapshotJson.encode(snapshot(emptyMap(), formatVersion = 2))
+        val text = SnapshotJson.encode(snapshot(emptyMap(), formatVersion = 3))
         assertThrows(UnsupportedSnapshotException::class.java) { SnapshotJson.decode(text) }
     }
 

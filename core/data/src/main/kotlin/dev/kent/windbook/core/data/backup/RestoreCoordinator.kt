@@ -20,6 +20,7 @@ import dev.kent.windbook.core.data.ReaderPreferencesRepository
 import dev.kent.windbook.core.data.db.WindBookDatabase
 import dev.kent.windbook.core.data.files.BookFileStore
 import dev.kent.windbook.core.data.folders.FolderScanCoordinator
+import dev.kent.windbook.core.data.reading.ReadingTestsRepository
 import dev.kent.windbook.core.model.backup.BackupSnapshot
 import dev.kent.windbook.core.model.backup.BackupTables
 import dev.kent.windbook.core.model.backup.CellValue
@@ -110,6 +111,7 @@ internal class RestoreCoordinator(
     private val files: BookFileStore,
     private val scans: FolderScanCoordinator,
     private val prefs: LibraryPreferences,
+    private val reading: ReadingTestsRepository,
     private val clock: () -> Long,
     private val beforeTable: suspend (String) -> Unit = {},
 ) {
@@ -119,6 +121,9 @@ internal class RestoreCoordinator(
             if (snapshot.archiveId in prefs.restoredArchives.first()) return@withContext RestoreResult.AlreadyRestored
             val schema = db.useReaderConnection { c -> BackupTables.DURABLE.associate { it.name to c.liveColumns(it.name) } }
             validate(snapshot, schema)
+            // A separate database, so it cannot join the transaction below. It goes first and only adds missing rows:
+            // if the restore stops after it, running the same archive again finishes the work.
+            snapshot.readingTests?.let { reading.merge(it) }
             val caller = currentCoroutineContext().job
             // From the first file move until the preferences are merged nothing may be cancelled from outside: a
             // cancellation that lands after COMMIT would otherwise delete files that committed rows point at. The

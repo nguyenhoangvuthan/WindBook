@@ -109,7 +109,7 @@ class BackupArchiveTest {
         assertEquals(listOf("snapshot.json", "books/b1.epub", "covers/b1.webp", "manifest.json"), names)
         val manifest = java.util.zip.ZipFile(zip).use { z -> JSONObject(z.getInputStream(z.getEntry("manifest.json")).readBytes().decodeToString()) }
         assertEquals("updraft-backup", manifest.getString("format"))
-        assertEquals(1, manifest.getInt("formatVersion"))
+        assertEquals(2, manifest.getInt("formatVersion"))
         assertEquals(11, manifest.getInt("databaseVersion"))
         assertTrue(manifest.getBoolean("includesBooks"))
         assertEquals(3, manifest.getJSONArray("entries").length())
@@ -286,7 +286,7 @@ class BackupArchiveTest {
     @Test fun futureFormatIsRejectedBeforeExtractingBooks() {
         val epub = ByteArray(1000) { 3 }
         val zip = archiveOf(snapshot(listOf(bookRow("b1", sha(epub)))), mapOf("b1" to file("a.epub", epub)))
-        val rewritten = rewriteManifest(zip) { it.put("formatVersion", 2) }
+        val rewritten = rewriteManifest(zip) { it.put("formatVersion", 3) }
         assertEquals(ArchiveProblem.FUTURE_VERSION, problemOf { BackupArchive().inspect(rewritten, scratchDir(), plenty) })
         assertTrue(!scratchDir().exists() || scratchDir().list().isNullOrEmpty())
     }
@@ -380,7 +380,7 @@ class BackupArchiveTest {
 
     @Test fun futureArchiveWithNewEntryKindsIsAFutureVersionNotUnsafe() {
         val snap = snapshotBytes(snapshot(emptyList()))
-        val zip = crafted(listOf("snapshot.json" to snap, "audio/b1.ogg" to byteArrayOf(1)), manifestExtras = mapOf("formatVersion" to 2))
+        val zip = crafted(listOf("snapshot.json" to snap, "audio/b1.ogg" to byteArrayOf(1)), manifestExtras = mapOf("formatVersion" to 3))
         assertEquals(ArchiveProblem.FUTURE_VERSION, problemOf { BackupArchive().inspect(zip, scratchDir(), plenty) })
         assertFalse(scratchDir().exists())
     }

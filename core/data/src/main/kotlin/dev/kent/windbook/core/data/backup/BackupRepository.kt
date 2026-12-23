@@ -7,6 +7,7 @@ import dev.kent.windbook.core.data.LibraryPreferences
 import dev.kent.windbook.core.data.db.WindBookDatabase
 import dev.kent.windbook.core.data.files.BookFileStore
 import dev.kent.windbook.core.data.folders.FolderScanCoordinator
+import dev.kent.windbook.core.data.reading.ReadingTestsRepository
 import dev.kent.windbook.core.model.backup.BackupSnapshot
 import dev.kent.windbook.core.model.backup.CellValue
 import dev.kent.windbook.core.model.backup.IncludedFiles
@@ -58,10 +59,11 @@ class BackupRepository(
     private val files: BookFileStore,
     private val scans: FolderScanCoordinator,
     private val prefs: LibraryPreferences,
+    private val reading: ReadingTestsRepository,
     private val clock: () -> Long = System::currentTimeMillis,
 ) {
     private val archive = BackupArchive()
-    private val coordinator = RestoreCoordinator(db, store, files, scans, prefs, clock)
+    private val coordinator = RestoreCoordinator(db, store, files, scans, prefs, reading, clock)
     private val swept = AtomicBoolean(false)
 
     /** Approximate archive size: the encoded snapshot plus every file [write] would add. */
@@ -109,6 +111,7 @@ class BackupRepository(
             val inspected = archive.inspect(zip, File(attempt, "content"), files.usableBytes())
             zip.delete()
             val snapshot = inspected.snapshot
+            snapshot.readingTests?.let(reading::check)
             val preview = db.useReaderConnection { c ->
                 planRestore(snapshot, RoomLocalState.read(c), IncludedFiles(inspected.bookFiles.keys, inspected.coverFiles.keys), clock())
             }.preview
@@ -133,6 +136,7 @@ class BackupRepository(
 
     private suspend fun capture(appVersion: String, languageTag: String?): BackupSnapshot =
         SnapshotCapture(db, store).capture(UUID.randomUUID().toString(), appVersion, languageTag, clock())
+            .copy(readingTests = reading.export())
 
     /** Book files only for owned books with a hash whose file exists in the book store; covers from the cover store. */
     private fun filesFor(snapshot: BackupSnapshot, includeBooks: Boolean): Pair<Map<String, File>, Map<String, File>> {

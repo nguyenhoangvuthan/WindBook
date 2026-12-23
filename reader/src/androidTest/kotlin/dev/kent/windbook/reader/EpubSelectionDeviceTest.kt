@@ -32,6 +32,13 @@ class EpubSelectionDeviceTest {
             scenario.onFragment {host -> host.lifecycleScope.launch {
                 try {
                     val nav=host.childFragmentManager.fragments.filterIsInstance<org.readium.r2.navigator.epub.EpubNavigatorFragment>().single()
+                    // The host clears and redraws every highlight when the reading position changes, so look for the
+                    // state it settles in, not the instant between the two.
+                    suspend fun eventually(expected:String,script:String) {
+                        var last:String?=null
+                        withTimeoutOrNull(3000) {while(true) {last=nav.evaluateJavascript(script)?.trim('"');if(last==expected) break;delay(50)}}
+                        assertEquals(expected,last)
+                    }
                     nav.evaluateJavascript("""(function(){const p=document.querySelector('p').firstChild;const r=document.createRange();r.setStart(p,0);r.setEnd(p,5);const s=window.getSelection();s.removeAllRanges();s.addRange(r);return true;})()""")
                     anchor=host.captureSelection()
                     assertEquals("Hello",anchor?.quote)
@@ -39,16 +46,14 @@ class EpubSelectionDeviceTest {
                     host.clearSelection()
                     assertNull(host.captureSelection())
                     host.applyAnnotations(listOf(PdfTextAnnotation("mark","b","sha",null,"Hello",AnnotationColor.GOLD,null,1,1,kind="EPUB_TEXT",epubAnchor=anchor)))
-                    assertEquals("Hello",nav.evaluateJavascript("window.wbNoteRanges.wbmark.toString()")?.trim('"'))
+                    eventually("Hello","window.wbNoteRanges.wbmark.toString()")
                     nav.evaluateJavascript("document.querySelector('p').textContent='repeat '.repeat(200)")
                     nav.evaluateJavascript("""(function(){const p=document.querySelector('p').firstChild;const r=document.createRange();r.setStart(p,700);r.setEnd(p,706);const s=window.getSelection();s.removeAllRanges();s.addRange(r);return true;})()""")
                     val repeated=host.captureSelection()!!
                     host.applyAnnotations(listOf(PdfTextAnnotation("repeat","b","sha",null,"repeat",AnnotationColor.GOLD,null,1,1,kind="EPUB_TEXT",epubAnchor=repeated)))
-                    val position=nav.evaluateJavascript("window.wbNoteRanges.wbrepeat.startOffset")
-                    assertEquals("700",position)
-                    nav.evaluateJavascript("""(function(){const r=window.wbNoteRanges.wbrepeat.getClientRects()[0];document.dispatchEvent(new MouseEvent('click',{clientX:r.left+1,clientY:r.top+1,bubbles:true}));return true;})()""")
-                    nav.evaluateJavascript("window.wbDrawNotes();true")
-                    assertEquals("true",nav.evaluateJavascript("document.querySelectorAll('[data-wb-note-overlay]').length>0"))
+                    eventually("700","window.wbNoteRanges.wbrepeat.startOffset")
+                    eventually("true","""(function(){const r=window.wbNoteRanges.wbrepeat.getClientRects()[0];document.dispatchEvent(new MouseEvent('click',{clientX:r.left+1,clientY:r.top+1,bubbles:true}));return true;})()""")
+                    eventually("true","window.wbDrawNotes();document.querySelectorAll('[data-wb-note-overlay]').length>0")
                     nav.evaluateJavascript("document.querySelector('p').textContent='Hello WindBook.'")
                     host.applyTypography(ReaderTypography(),true)
                     delay(500)

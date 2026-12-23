@@ -30,13 +30,14 @@ internal fun layoutCss(): String {
 
 /**
  * Cells keep words whole, because `anywhere` lets a narrow column shrink to a few letters. Only a table that
- * is still wider than the page this way (`data-wb-table`) breaks words, in slightly smaller text.
+ * is still wider than the page this way (`data-wb-table`) breaks words, in slightly smaller text. Cells the
+ * publisher already set smaller carry no `data-wb-cell` and keep their size.
  */
 private fun tableCss(clean: String): String {
     val wide = "$clean table[data-wb-table]"
     return "$clean td,$clean th,$clean td *,$clean th *{overflow-wrap:break-word!important;hyphens:manual!important}" +
         "$wide td,$wide th,$wide td *,$wide th *{overflow-wrap:anywhere!important;hyphens:auto!important}" +
-        "$wide td,$wide th,$wide td :is(p,div,li),$wide th :is(p,div,li){font-size:.85rem!important}"
+        "$wide [data-wb-cell],$wide td :is(p,div,li),$wide th :is(p,div,li){font-size:.85rem!important}"
 }
 
 /** Effects of the marks set by [layoutScript]. */

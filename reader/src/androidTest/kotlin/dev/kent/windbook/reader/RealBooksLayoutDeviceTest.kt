@@ -54,7 +54,8 @@ class RealBooksLayoutDeviceTest {
                 override fun onCenterTap() = Unit
             }, false) }
             assertTrue("$name never opened", seen.await(30, TimeUnit.SECONDS))
-            Thread.sleep(1200)
+            // Very long chapters are still being drawn for a while; `wbWaitMs` gives screenshots more time.
+            Thread.sleep(InstrumentationRegistry.getArguments().getString("wbWaitMs")?.toLong() ?: 1200)
             val result = AtomicReference<String?>()
             val done = CountDownLatch(1)
             scenario.onFragment { fragment -> fragment.lifecycleScope.launch {

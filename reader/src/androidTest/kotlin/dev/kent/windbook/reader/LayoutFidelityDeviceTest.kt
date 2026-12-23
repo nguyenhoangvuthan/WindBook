@@ -48,20 +48,61 @@ class LayoutFidelityDeviceTest {
     }
 
     @Test fun chapterCentredThroughoutIsStillJustified() = LayoutPage(
-        css = "body{text-align:center}", body = "<p id=\"s\">A short line the book also centres.</p>$PROSE",
+        css = "body{text-align:center}.t{font-size:1.5em}",
+        body = "<p id=\"t\" class=\"t\">One</p><p id=\"d\">'Home,' he said.</p><p id=\"stars\">* * *</p>$PROSE",
     ).use { page ->
         assertEquals("justify", page.align("b1"))
-        assertEquals("center", page.align("s"))
+        assertEquals("short dialogue follows the body text", "justify", page.align("d"))
+        assertEquals("center", page.align("t"))
+        assertEquals("center", page.align("stars"))
+    }
+
+    @Test fun pageOfShortCentredLinesStaysCentred() = LayoutPage(
+        css = "body{text-align:center}", body = "<p id=\"a\">A Novel</p><p id=\"b\">The Author</p><p>The Publisher</p>",
+    ).use { page ->
+        assertEquals("center", page.align("a"))
+        assertEquals("center", page.align("b"))
     }
 
     /** Readium only stops alignment set on a paragraph or the body, not one inherited from a wrapper. */
     @Test fun textCentredByAWrapperIsStillJustified() = LayoutPage(
         css = ".w{text-align:center}",
-        body = "<div class=\"w\"><p id=\"s\">A short line.</p>$PROSE<table><tr><td><p id=\"cell\">${"A long centred cell. ".repeat(20)}</p></td></tr></table></div>",
+        body = "<div class=\"w\"><p id=\"s\">* * *</p>$PROSE<p id=\"d\">'Home,' he said.</p><table><tr><td><p id=\"cell\">${"A long centred cell. ".repeat(20)}</p></td></tr></table></div>",
     ).use { page ->
         assertEquals("justify", page.align("b1"))
+        assertEquals("justify", page.align("d"))
         assertEquals("center", page.align("s"))
         assertEquals("tables keep the book's alignment", "center", page.align("cell"))
+    }
+
+    @Test fun justifiedTextInsideACentredWrapperStaysJustified() = LayoutPage(
+        css = ".w{text-align:center}.w p{text-align:justify}", body = "<div class=\"w\">$PROSE</div>",
+    ).use { page -> assertEquals("justify", page.align("b1")) }
+
+    /** A dedication or copyright page is often one block of short lines. */
+    @Test fun centredBlockOfShortLinesStaysCentred() = LayoutPage(
+        css = ".c{text-align:center}",
+        body = "<div id=\"v\" class=\"c\">${"Published in the spring of that year<br/>".repeat(12)}</div>$PROSE",
+    ).use { page -> assertEquals("center", page.align("v")) }
+
+    @Test fun titlesDoNotDependOnTheReadersFontSize() {
+        for (size in listOf(80, 150)) LayoutPage(
+            css = ".t{font-size:24px}.o{font-size:16px}",
+            body = "<p id=\"t\" class=\"t\">Chapter One</p><p id=\"o\" class=\"o\">An ordinary short line.</p>$PROSE",
+            typography = ReaderTypography(size = size),
+        ).use { page ->
+            assertEquals("title at $size %", "3", page.mark("t", "head"))
+            assertEquals("ordinary line at $size %", "null", page.mark("o", "head"))
+        }
+    }
+
+    @Test fun smallCodeDoesNotTurnProseIntoTitles() = LayoutPage(
+        css = ".code{font-size:.8em}",
+        body = "<p id=\"t\" style=\"font-size:1.5em\">Loops</p><p id=\"o\">Compile it and run the result.</p>$PROSE" +
+            "<p class=\"code\">for (int index = 0; index != count; index++) total += values[index];</p>".repeat(150),
+    ).use { page ->
+        assertEquals("null", page.mark("o", "head"))
+        assertEquals("3", page.mark("t", "head"))
     }
 
     @Test fun keepsCentredImageParagraphs() = LayoutPage(
@@ -151,6 +192,27 @@ class LayoutFidelityDeviceTest {
         page.apply(ReaderTypography(size = 100))
         assertEquals("null", page.mark("t", "table"))
         assertEquals("1", page.pieces("w"))
+    }
+
+    /** Tables of growing width, so some fit the page only when their own margins are ignored. */
+    @Test fun tablesWithSideMarginsStayInsideTheColumn() = LayoutPage(
+        css = "table{margin:1em 40px}",
+        body = "<p id=\"b1\">${"Column width reference. ".repeat(10)}</p>" + (4..20).joinToString("") {
+            "<table><tr><td>${"n".repeat(it)}</td><td>${"n".repeat(it)}</td></tr></table>"
+        },
+    ).use { page ->
+        // Pages are laid out side by side, so compare each table with the page it starts on.
+        assertEquals("0", page.eval("""(function(){
+            const right=document.getElementById('b1').getBoundingClientRect().right;
+            return Array.from(document.querySelectorAll('table')).filter(t=>(t.getClientRects()[0].right%innerWidth+innerWidth)%innerWidth>right+1||t.getClientRects()[0].width>right).length;})()"""))
+    }
+
+    @Test fun smallCellTextIsNotEnlarged() = LayoutPage(
+        css = "td{font-size:.6em}",
+        body = "<table id=\"t\"><tr><td id=\"cell\">Internationalization</td>${"<td>Internationalization</td>".repeat(7)}</tr></table>$PROSE",
+    ).use { page ->
+        assertEquals("wide", page.mark("t", "table"))
+        assertEquals(.6 * page.rem(), page.size("cell"), 0.1)
     }
 
     @Test fun longTableOverSeveralPagesIsNotMistakenForWide() = LayoutPage(

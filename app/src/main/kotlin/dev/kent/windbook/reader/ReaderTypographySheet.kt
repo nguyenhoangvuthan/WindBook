@@ -35,7 +35,7 @@ internal fun ReaderTypographySheet(book: ReaderTypography,global: ReaderTypograp
     val value=if(editingGlobal) global else book
     val effective=if(editingGlobal) value else value.resolveOver(global)
     fun change(edit: (ReaderTypography)->ReaderTypography) = onChange(edit,editingGlobal)
-    val sheet=rememberModalBottomSheetState()
+    val sheet=rememberOpeningSheetState()
     val scope=rememberCoroutineScope()
     ModalBottomSheet(onDismissRequest=onDismiss,sheetState=sheet) {
         Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal=20.dp).padding(bottom=32.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {

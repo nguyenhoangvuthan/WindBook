@@ -184,7 +184,7 @@ private fun ReaderBookmarksDialog(records: List<BookmarkEntity>,onDismiss: ()->U
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ReaderSearchSheet(state: SearchUi,onDismiss: ()->Unit,onQuery: (String)->Unit,onMore: ()->Unit,onSelect: (ReaderSearchHit)->Unit) {
-    ModalBottomSheet(onDismissRequest=onDismiss) {
+    ModalBottomSheet(onDismissRequest=onDismiss,sheetState=rememberOpeningSheetState()) {
         Column(Modifier.fillMaxWidth().padding(16.dp).imePadding()) {
             Text(stringResource(R.string.reader_search),style=MaterialTheme.typography.titleLarge)
             OutlinedTextField(value=state.query,onValueChange=onQuery,label={Text(stringResource(R.string.reader_search_hint))},singleLine=true,modifier=Modifier.fillMaxWidth())

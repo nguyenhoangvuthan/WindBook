@@ -23,7 +23,7 @@ import dev.kent.windbook.ui.theme.Literata
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 internal fun ReaderNoteSheet(note: ReaderNote, onDismiss: () -> Unit, onGo: () -> Unit) {
-    ModalBottomSheet(onDismissRequest = onDismiss) {
+    ModalBottomSheet(onDismissRequest = onDismiss, sheetState = rememberOpeningSheetState()) {
         Column(Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(bottom = 24.dp)) {
             Text(
                 stringResource(R.string.reader_note, note.label).trim(),

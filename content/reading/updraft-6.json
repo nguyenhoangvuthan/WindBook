@@ -229,15 +229,15 @@
     {
      "id": "updraft-6-p1-q05",
      "type": "TFNG",
-     "prompt": "Driving has become less common in parts of Lyon that have trams.",
+     "prompt": "People in Lyon drive less in districts that have trams.",
      "options": [],
      "answers": [
       "TRUE"
      ],
      "evidence": "people use their cars less in the areas served by trams",
      "explain": {
-      "en": "People there use their cars less.",
-      "vi": "Người dân ở những khu đó dùng ô tô ít hơn trước."
+      "en": "People use their cars less in the areas served by trams.",
+      "vi": "Người dân dùng ô tô ít hơn ở những khu có tàu điện."
      },
      "review": "accepted"
     },
@@ -335,7 +335,7 @@
     {
      "id": "updraft-6-p1-q11",
      "type": "COMPLETION",
-     "prompt": "Caen and Nancy had difficulties with vehicles that used ____.",
+     "prompt": "Caen and Nancy had difficulties with vehicles that ran on ____.",
      "options": [],
      "answers": [
       "rubber tyres",

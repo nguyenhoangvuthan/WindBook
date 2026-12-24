@@ -76,7 +76,12 @@
    "answers": [
     "wider",
     "much wider",
-    "far wider"
+    "far wider",
+    "a lot wider",
+    "even wider",
+    "slightly wider",
+    "a little wider",
+    "a bit wider"
    ],
    "explain": {
     "en": "Wide is a short adjective: wider.",
@@ -90,7 +95,12 @@
    "answers": [
     "easier",
     "much easier",
-    "far easier"
+    "far easier",
+    "a lot easier",
+    "even easier",
+    "slightly easier",
+    "a little easier",
+    "a bit easier"
    ],
    "explain": {
     "en": "Do not use more with an -er form.",
@@ -136,11 +146,14 @@
     "a lot",
     "even",
     "significantly",
-    "considerably"
+    "considerably",
+    "slightly",
+    "a little",
+    "a bit"
    ],
    "explain": {
-    "en": "Before a comparative use much or far, not very.",
-    "vi": "Trước dạng so sánh hơn dùng much hoặc far, không dùng very."
+    "en": "Before a comparative use much, far or slightly, not very.",
+    "vi": "Trước dạng so sánh hơn dùng much, far hoặc slightly, không dùng very."
    }
   },
   {
@@ -168,7 +181,11 @@
     "worse",
     "much worse",
     "even worse",
-    "far worse"
+    "far worse",
+    "a lot worse",
+    "slightly worse",
+    "a little worse",
+    "a bit worse"
    ],
    "explain": {
     "en": "The comparative of bad is worse.",

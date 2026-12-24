@@ -114,7 +114,9 @@
     "Although",
     "Though",
     "Even though",
-    "While"
+    "While",
+    "Despite the fact that",
+    "In spite of the fact that"
    ],
    "explain": {
     "en": "She had little money is a clause, so despite is wrong.",
@@ -158,7 +160,9 @@
    "answers": [
     "because",
     "as",
-    "since"
+    "since",
+    "due to the fact that",
+    "because of the fact that"
    ],
    "explain": {
     "en": "It did not rain is a clause; due to needs a noun.",

@@ -301,7 +301,9 @@
       "lots of information",
       "much information",
       "plenty of information",
-      "some information"
+      "some information",
+      "information",
+      "a great deal of information"
      ],
      "explain": {
       "en": "Information is uncountable: no plural -s and no many.",
@@ -552,7 +554,7 @@
      "options": [
       "unless you leave now",
       "unless you do not leave now",
-      "if you leave now",
+      "if you not leave now",
       "unless you will leave now"
      ],
      "answers": [
@@ -1050,7 +1052,12 @@
      "answers": [
       "wider",
       "much wider",
-      "far wider"
+      "far wider",
+      "a lot wider",
+      "even wider",
+      "slightly wider",
+      "a little wider",
+      "a bit wider"
      ],
      "explain": {
       "en": "Wide is a short adjective: wider.",
@@ -1065,7 +1072,12 @@
      "answers": [
       "easier",
       "much easier",
-      "far easier"
+      "far easier",
+      "a lot easier",
+      "even easier",
+      "slightly easier",
+      "a little easier",
+      "a bit easier"
      ],
      "explain": {
       "en": "Do not use more with an -er form.",
@@ -1114,11 +1126,14 @@
       "a lot",
       "even",
       "significantly",
-      "considerably"
+      "considerably",
+      "slightly",
+      "a little",
+      "a bit"
      ],
      "explain": {
-      "en": "Before a comparative use much or far, not very.",
-      "vi": "Trước dạng so sánh hơn dùng much hoặc far, không dùng very."
+      "en": "Before a comparative use much, far or slightly, not very.",
+      "vi": "Trước dạng so sánh hơn dùng much, far hoặc slightly, không dùng very."
      }
     },
     {
@@ -1148,7 +1163,11 @@
       "worse",
       "much worse",
       "even worse",
-      "far worse"
+      "far worse",
+      "a lot worse",
+      "slightly worse",
+      "a little worse",
+      "a bit worse"
      ],
      "explain": {
       "en": "The comparative of bad is worse.",
@@ -1636,7 +1655,10 @@
       "asked",
       "advised",
       "warned",
-      "urged"
+      "urged",
+      "ordered",
+      "reminded",
+      "encouraged"
      ],
      "explain": {
       "en": "Say cannot take a person and to + verb; tell can.",
@@ -1748,11 +1770,13 @@
      "wrong": "did I speak",
      "answers": [
       "I spoke",
-      "I could speak"
+      "I could speak",
+      "I speak",
+      "I can speak"
      ],
      "explain": {
-      "en": "No did and no inversion after if; the tense moves back.",
-      "vi": "Sau if không dùng did, không đảo; động từ lùi về quá khứ."
+      "en": "No did and no inversion after if. The tense usually moves back; the present is possible when it is still true.",
+      "vi": "Sau if không dùng did, không đảo. Động từ thường lùi về quá khứ; vẫn dùng hiện tại được nếu điều đó còn đúng."
      }
     }
    ]
@@ -1972,7 +1996,7 @@
     },
     {
      "en": "Some verbs take both, with a different meaning. Remember / forget / regret + V-ing looks back; + to V looks ahead. Stop V-ing = give up; stop to V = stop in order to do it.",
-     "vi": "Một số động từ đi được với cả hai nhưng khác nghĩa. Remember / forget / regret + V-ing nói về việc đã làm, + to V nói về việc cần làm. Stop V-ing là thôi không làm nữa; stop to V là dừng lại để làm việc khác."
+     "vi": "Một số động từ đi được với cả hai nhưng khác nghĩa. Remember / forget / regret + V-ing nói về việc đã làm, + to V nói về việc diễn ra sau đó. Stop V-ing là thôi không làm nữa; stop to V là dừng lại để làm việc khác."
     },
     {
      "en": "In look forward to, be used to and object to, the word to is a preposition, so V-ing follows.",
@@ -2260,7 +2284,9 @@
       "Although",
       "Though",
       "Even though",
-      "While"
+      "While",
+      "Despite the fact that",
+      "In spite of the fact that"
      ],
      "explain": {
       "en": "She had little money is a clause, so despite is wrong.",
@@ -2307,7 +2333,9 @@
      "answers": [
       "because",
       "as",
-      "since"
+      "since",
+      "due to the fact that",
+      "because of the fact that"
      ],
      "explain": {
       "en": "It did not rain is a clause; due to needs a noun.",
@@ -3401,7 +3429,7 @@
     {
      "id": "c1-06-articles-with-abstract-and-general-nouns-3",
      "kind": "CHOICE",
-     "prompt": "Which phrase completes the sentence? \"The exhibition covers ____ from 1900 to 1950.\"",
+     "prompt": "Which phrase completes the sentence? \"She teaches ____ at a university in Hanoi.\"",
      "options": [
       "the modern art",
       "modern art",

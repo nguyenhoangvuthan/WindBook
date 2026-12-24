@@ -1,4 +1,5 @@
 import copy
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -179,6 +180,14 @@ def later(number=4, first='A'):
         if index == 2:
             passage['paragraphs'] = ['The ships came home at night. ' + 'word ' * 860]
     return test
+
+
+class ShippedTestsTest(unittest.TestCase):
+    def test_the_packed_tests_are_the_ones_in_content(self):
+        root = Path(__file__).resolve().parents[2]
+        paths = sorted((root / 'content/reading').glob('updraft-*.json'), key=lambda path: int(path.stem.split('-')[1]))
+        packed = json.loads((root / 'app/src/main/assets/learn/reading-tests.json').read_text('utf-8'))
+        self.assertTrue(packed == build([json.loads(path.read_text('utf-8')) for path in paths]), 'run tools/reading-tests/pack.py again')
 
 
 if __name__ == '__main__':

@@ -1,5 +1,6 @@
 import copy
 import importlib.util
+import json
 import unittest
 from pathlib import Path
 
@@ -65,6 +66,12 @@ class GrammarPackTest(unittest.TestCase):
         self.refused(lambda t: t['exercises'][2].update(wrong='lived'))
         self.refused(lambda t: t['exercises'][2].update(answers=[]))
         self.refused(lambda t: t['exercises'][1].update(prompt=t['exercises'][4]['prompt']))
+
+    def test_the_packed_lessons_are_the_ones_in_content(self):
+        root = Path(__file__).resolve().parents[2]
+        lessons = [json.loads(path.read_text('utf-8')) for path in sorted((root / 'content/grammar').glob('*.json'))]
+        packed = json.loads((root / 'app/src/main/assets/learn/grammar.json').read_text('utf-8'))
+        self.assertTrue(packed == grammar.build(lessons), 'run tools/grammar/pack.py again')
 
 
 if __name__ == '__main__':

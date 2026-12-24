@@ -112,4 +112,10 @@ class GrammarTest {
         assertEquals(c, nextLesson(lessons) { if (it == c.id) LessonStatus.REVIEW_DUE else LessonStatus.NEW })
         assertNull(nextLesson(lessons) { LessonStatus.REVIEWED })
     }
+
+    /** Every 'd has two readings; a pasted page of them must not be read in every combination. */
+    @Test(timeout = 5000) fun aPastedPageOfContractionsIsSimplyWrong() {
+        assertFalse(isRight(gap, "I'd ".repeat(24)))
+        assertFalse(isRight(gap, "I'd ".repeat(20_000)))
+    }
 }

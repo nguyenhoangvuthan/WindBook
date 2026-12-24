@@ -2,12 +2,17 @@ package dev.kent.windbook.core.model.grammar
 
 import dev.kent.windbook.core.model.reading.words
 
+/** Far more than any sentence of a lesson needs; a pasted page must not use up the memory. */
+private const val LONGEST_ANSWER = 400
+private const val MOST_READINGS = 256
+
 /**
  * Marks one answer. A choice counts as written, so commas can be the question. Typed answers ignore case, spacing and
  * punctuation, and a contraction equals its full form. Typing right words around the answer, or the whole sentence, is fine.
  */
 fun isRight(exercise: Exercise, typed: String): Boolean {
     if (exercise.kind == ExerciseKind.CHOICE) return typed in exercise.answers
+    if (typed.length > LONGEST_ANSWER) return false
     val given = forms(typed).filter { it.isNotEmpty() }
     return exercise.answers.any { answer ->
         val answers = forms(answer)
@@ -25,7 +30,7 @@ private infix fun String.within(text: String): Boolean = " $this " in " $text "
 /** [text] in lower case without punctuation, once for every way its contractions can be read. */
 internal fun forms(text: String): Set<String> {
     val words = words(text).map { it.text }
-    return words.fold(listOf(emptyList<String>())) { read, word -> readings(word).flatMap { reading -> read.map { it + reading } } }
+    return words.fold(listOf(emptyList<String>())) { read, word -> readings(word).flatMap { reading -> read.map { it + reading } }.take(MOST_READINGS) }
         .mapTo(LinkedHashSet()) { it.joinToString(" ") }
 }
 

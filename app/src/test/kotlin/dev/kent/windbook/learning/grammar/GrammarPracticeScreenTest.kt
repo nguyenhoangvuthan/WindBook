@@ -126,6 +126,27 @@ class GrammarPracticeScreenTest {
         compose.onNodeWithText("Correct: 7/8").assertIsDisplayed()
     }
 
+    /** Days may pass before the app comes back to a result; showing it again is no second pass. */
+    @Test fun aResultThatIsShownAgainIsNotRecordedAgain() {
+        val restoration = StateRestorationTester(compose)
+        restoration.setContent { Screen() }
+        type("calls"); tap("Check"); tap("Next")
+        type("goes"); tap("Check"); tap("Next")
+        choose(0, right = true)
+        compose.runOnIdle { status.value = LessonStatus.LEARNED }
+        compose.waitForIdle()
+        compose.runOnIdle { status.value = LessonStatus.REVIEW_DUE }
+        restoration.emulateSavedInstanceStateRestore()
+        compose.onNodeWithText("Correct: 8/8").assertIsDisplayed()
+        assertEquals(listOf("passed"), calls)
+        tap("Try again")
+        type("calls"); tap("Check"); tap("Next")
+        type("goes"); tap("Check"); tap("Next")
+        choose(0, right = true)
+        compose.waitForIdle()
+        assertEquals("a new run is recorded", listOf("passed", "passed"), calls)
+    }
+
     @Test @Config(qualifiers = "vi-w360dp-h640dp", fontScale = 1.3f)
     fun inVietnameseTheEnglishExplanationFollows() {
         show()

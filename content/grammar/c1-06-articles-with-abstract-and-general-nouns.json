@@ -100,7 +100,7 @@
   },
   {
    "kind": "CHOICE",
-   "prompt": "Which phrase completes the sentence? \"The exhibition covers ____ from 1900 to 1950.\"",
+   "prompt": "Which phrase completes the sentence? \"She teaches ____ at a university in Hanoi.\"",
    "options": [
     "the modern art",
     "modern art",

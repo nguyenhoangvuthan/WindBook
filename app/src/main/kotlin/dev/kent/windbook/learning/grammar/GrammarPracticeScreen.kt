@@ -83,6 +83,8 @@ internal fun GrammarPracticeScreen(lesson: Lesson, status: LessonStatus, notSave
     var marks by rememberSaveable { mutableStateOf("") }
     var checked by rememberSaveable { mutableStateOf(false) }
     var typed by rememberSaveable { mutableStateOf("") }
+    /** This run is already in the progress. The result can come back days later, when a new pass would count as the review. */
+    var recorded by rememberSaveable { mutableStateOf(false) }
     var showRule by rememberSaveable { mutableStateOf(false) }
     val index = if (checked) marks.length - 1 else marks.length
 
@@ -95,7 +97,8 @@ internal fun GrammarPracticeScreen(lesson: Lesson, status: LessonStatus, notSave
         return
     }
     if (index == lesson.exercises.size) {
-        GrammarResult(lesson, marks, status, notSaved, onPassed, onDone, onBack, onAgain = { marks = ""; seed = Random.nextLong() })
+        LaunchedEffect(status) { if (status == LessonStatus.LEARNED || status == LessonStatus.REVIEWED) recorded = true }
+        GrammarResult(lesson, marks, status, notSaved, onPassed = { if (!recorded) onPassed() }, onDone, onBack, onAgain = { marks = ""; recorded = false; seed = Random.nextLong() })
         return
     }
     val exercise = lesson.exercises[index]

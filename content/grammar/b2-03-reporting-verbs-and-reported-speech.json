@@ -75,7 +75,10 @@
     "asked",
     "advised",
     "warned",
-    "urged"
+    "urged",
+    "ordered",
+    "reminded",
+    "encouraged"
    ],
    "explain": {
     "en": "Say cannot take a person and to + verb; tell can.",
@@ -180,11 +183,13 @@
    "wrong": "did I speak",
    "answers": [
     "I spoke",
-    "I could speak"
+    "I could speak",
+    "I speak",
+    "I can speak"
    ],
    "explain": {
-    "en": "No did and no inversion after if; the tense moves back.",
-    "vi": "Sau if không dùng did, không đảo; động từ lùi về quá khứ."
+    "en": "No did and no inversion after if. The tense usually moves back; the present is possible when it is still true.",
+    "vi": "Sau if không dùng did, không đảo. Động từ thường lùi về quá khứ; vẫn dùng hiện tại được nếu điều đó còn đúng."
    }
   }
  ]

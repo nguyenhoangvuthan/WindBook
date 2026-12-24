@@ -28,7 +28,7 @@ internal fun layoutCss(): String {
         "text-underline-offset:.2em!important;text-decoration-color:color-mix(in srgb,currentColor 50%,transparent)!important}" +
         // Converted PDFs often split a picture into many image-only paragraphs; remove the gaps between them.
         "$clean p:has(>img:only-child){margin-block:0!important}" +
-        markCss(clean) + tableCss(clean)
+        markCss(clean) + tableCss(clean) + convertedPdfCss(clean)
 }
 
 /**
@@ -58,7 +58,7 @@ private fun markCss(clean: String): String {
 }
 
 /**
- * Adds the layout style, [layoutScript] and [pageLinkScript] once, just before `</head>`. A chapter without a head gets the style
+ * Adds the layout style, [layoutScript], [convertedPdfScript] and [pageLinkScript] once, just before `</head>`. A chapter without a head gets the style
  * only, after the opening `<body>`: Readium applies no settings there, and one more element in the body
  * would shift the `:nth-child` selectors of saved positions.
  * Bytes outside the insertion are copied unchanged, so text offsets inside the body do not move.
@@ -72,7 +72,8 @@ internal fun injectLayoutCss(html: ByteArray): ByteArray {
         ?: Regex("<body\\b[^>]*>", RegexOption.IGNORE_CASE).find(text)?.range?.last?.plus(1)
         ?: return html
     fun script(id: String, code: String) = "<script id=\"$id\">//<![CDATA[\n$code\n//]]></script>"
-    val script = if (head == null) "" else script("$STYLE_ID-script", layoutScript()) + script("wb-links", pageLinkScript())
+    val script = if (head == null) "" else script("$STYLE_ID-script", layoutScript()) +
+        script("wb-converted-pdf", convertedPdfScript()) + script("wb-links", pageLinkScript())
     return (text.substring(0, at) + style + script + text.substring(at)).toByteArray(Charsets.UTF_8)
 }
 

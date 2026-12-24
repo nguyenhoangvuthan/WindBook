@@ -21,7 +21,8 @@ import org.readium.r2.navigator.epub.EpubNavigatorFragment
 
 /**
  * Opt-in check on real books, skipped unless the runner argument `wbBooks` names a folder on the device that
- * holds `<n>.epub` and `<n>.href` (the chapter to open). Reports numbers only, never titles.
+ * holds `<n>.epub` and `<n>.href` (the chapter to open, and after a space how far into it, 0 to 1).
+ * Reports numbers only, never titles.
  */
 @RunWith(AndroidJUnit4::class)
 class RealBooksLayoutDeviceTest {
@@ -48,7 +49,8 @@ class RealBooksLayoutDeviceTest {
         )
         try {
             val seen = CountDownLatch(1)
-            val start = JSONObject().put("href", href).put("type", "application/xhtml+xml").put("locations", JSONObject().put("progression", 0.0)).toString()
+            val start = JSONObject().put("href", href.substringBefore(' ')).put("type", "application/xhtml+xml")
+                .put("locations", JSONObject().put("progression", href.substringAfter(' ', "0").toDouble())).toString()
             scenario.onFragment { it.bind(session, start, object : ReaderHostFragment.Callbacks {
                 override fun onLocatorChanged(locatorJson: String, progression: Double, chapterTitle: String?) = seen.countDown()
                 override fun onCenterTap() = Unit
@@ -83,7 +85,7 @@ class RealBooksLayoutDeviceTest {
               const body=getComputedStyle(document.body),wide=document.body.clientWidth-parseFloat(body.paddingLeft)-parseFloat(body.paddingRight);
               const spill=Array.from(document.querySelectorAll('p,div,td,table,h1,h2,h3')).filter(e=>Array.from(e.getClientRects()).some(r=>r.width>wide+1.5));
               return {ms:m?Math.round(m.duration):-1,p:n('p'),center:n('[data-wb-align=center]'),right:n('[data-wb-align=right]'),
-                head:n('[data-wb-head]'),tight:n('[data-wb-tight]'),table:n('table'),wide:n('[data-wb-table]'),spill:spill.length,
+                head:n('[data-wb-head]'),tight:n('[data-wb-tight]'),flow:n('[data-wb-flow]'),table:n('table'),wide:n('[data-wb-table]'),spill:spill.length,
                 spillTag:spill.length?spill[0].localName:'',
                 over:Math.round(Math.max(0,...spill.map(e=>e.getBoundingClientRect().width-wide)))};
             })()

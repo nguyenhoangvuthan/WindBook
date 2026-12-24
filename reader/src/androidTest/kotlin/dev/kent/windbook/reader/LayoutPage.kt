@@ -27,9 +27,10 @@ class LayoutPage(
     body: String,
     typography: ReaderTypography = ReaderTypography(),
     images: Map<String, ByteArray> = emptyMap(),
+    head: String = "",
 ) : AutoCloseable {
     private val context get() = InstrumentationRegistry.getInstrumentation().targetContext
-    private val session = runBlocking { ReaderEngine(ReadiumServices(context)).open(book(css, body, images), BookFormat.EPUB).getOrThrow() }
+    private val session = runBlocking { ReaderEngine(ReadiumServices(context)).open(book(css, body, images, head), BookFormat.EPUB).getOrThrow() }
     private val scenario: FragmentScenario<ReaderHostFragment> = launchFragmentInContainer(
         fragmentArgs = ReaderHostFragment.arguments(NavigationSurface.PUBLICATION),
         themeResId = androidx.appcompat.R.style.Theme_AppCompat_DayNight_NoActionBar,
@@ -75,7 +76,7 @@ class LayoutPage(
         session.close()
     }
 
-    private fun book(css: String, body: String, images: Map<String, ByteArray>): File {
+    private fun book(css: String, body: String, images: Map<String, ByteArray>, head: String): File {
         val file = File.createTempFile("layout", ".epub", context.cacheDir).apply { deleteOnExit() }
         ZipOutputStream(file.outputStream()).use { zip ->
             val mime = "application/epub+zip".toByteArray()
@@ -89,7 +90,7 @@ class LayoutPage(
             text("OEBPS/content.opf", """<?xml version="1.0" encoding="UTF-8"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="uid">urn:uuid:${file.name}</dc:identifier><dc:title>Layout</dc:title><dc:language>en</dc:language><meta property="dcterms:modified">2026-01-01T00:00:00Z</meta></metadata><manifest><item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/><item id="c1" href="c1.xhtml" media-type="application/xhtml+xml"/><item id="css" href="s.css" media-type="text/css"/></manifest><spine><itemref idref="c1"/></spine></package>""")
             text("OEBPS/nav.xhtml", """<?xml version="1.0" encoding="UTF-8"?><html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops"><head><title>Nav</title></head><body><nav epub:type="toc"><ol><li><a href="c1.xhtml">One</a></li></ol></nav></body></html>""")
             text("OEBPS/s.css", css)
-            text("OEBPS/c1.xhtml", """<?xml version="1.0" encoding="UTF-8"?><html xmlns="http://www.w3.org/1999/xhtml"><head><title>One</title><link href="s.css" rel="stylesheet" type="text/css"/></head><body>$body</body></html>""")
+            text("OEBPS/c1.xhtml", """<?xml version="1.0" encoding="UTF-8"?><html xmlns="http://www.w3.org/1999/xhtml"><head><title>One</title><link href="s.css" rel="stylesheet" type="text/css"/>$head</head><body>$body</body></html>""")
             images.forEach { (path, bytes) -> put("OEBPS/$path", bytes) }
         }
         return file

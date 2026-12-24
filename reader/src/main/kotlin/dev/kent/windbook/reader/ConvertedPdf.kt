@@ -7,8 +7,9 @@ package dev.kent.windbook.reader
  * [convertedPdfCss] lets the pieces share lines again.
  *
  * It runs only in chapters that name pdftohtml as their generator. In other books the same signs are verse,
- * dialogue, code and index entries. Like [layoutScript] it adds attributes only, so the text, saved positions
- * and highlights stay as they are, and nothing changes while the original formatting is kept.
+ * dialogue, code and index entries. Like [layoutScript] it adds attributes only, and a shadow tree that holds
+ * no text, so the text, saved positions and highlights stay as they are, and nothing changes while the original
+ * formatting is kept.
  *
  * Marks in `data-wb-flow`: `first` and `join` (`tight` after a hyphen) for one sentence, `start` and `on` for one
  * contents entry, `cells` and `cell` for loose cells, `page` for a printed page's header or number between
@@ -96,20 +97,68 @@ function flow(texts){
  return mark;
 }
 // end of flow
+/**
+ * Whether this WebView can give nodes to a slot one by one; the first ones took a list. A shadow tree cannot be
+ * taken off again, so this is asked before any chapter gets one.
+ */
+function slots(){
+ try{
+  var host=document.createElement('div'),slot=document.createElement('slot');host.append('x');
+  host.attachShadow({mode:'open',slotAssignment:'manual'}).append(slot);slot.assign(host.firstChild);
+  return slot.assignedNodes().length===1;
+ }catch(e){return false;}
+}
+/** Elements and text; a slot refuses comments. */
+function shown(node){return node.nodeType===1||node.nodeType===3||node.nodeType===4;}
+/**
+ * Draws each group inside a block of its own. The blocks live in a shadow tree, so the chapter's own tree, the
+ * saved positions and the highlights stay as they are. Without them the groups would be bare lines between
+ * blocks, where Chrome loses a selection that is being dragged and its menu.
+ */
+function box(host,ends){
+ var root=host.attachShadow({mode:'open',slotAssignment:'manual'}),run=[],last=null;
+ function put(group){
+  var slot=document.createElement('slot'),block=null;
+  if(group){block=document.createElement('div');block.style.margin='var(--wb-gap,0) 0';block.append(slot);}
+  root.append(block||slot);slot.assign.apply(slot,run);run=[];return slot;
+ }
+ Array.prototype.forEach.call(host.childNodes,function(node){
+  if(ends.has(node)){put(false);last=ends.get(node);}
+  // Line breaks of the file between two pieces would show as spaces.
+  if(!shown(node)||last&&node.nodeType===3&&!node.data.trim())return;
+  run.push(node);
+  if(node===last){put(true);last=null;}
+ });
+ var tail=put(false);
+ // Highlights are drawn in elements that Readium adds later; a node without a slot is not shown.
+ new MutationObserver(function(changes){changes.forEach(function(c){c.addedNodes.forEach(function(node){
+  if(node.parentNode===host&&shown(node)&&!node.assignedSlot)tail.assign.apply(tail,tail.assignedNodes().concat(node));
+ });});}).observe(host,{childList:true});
+}
 function apply(){
  var source=document.querySelector('meta[name=generator]');
- if(!source||!/^pdftohtml/i.test(source.content))return;
+ if(!source||!/^pdftohtml/i.test(source.content)||!slots())return;
+ var HOSTS=/^(?:article|aside|blockquote|body|div|footer|header|main|nav|section)$/;
  var all=Array.prototype.slice.call(document.querySelectorAll('p')),texts=[],nodes=[],last=null;
  if(all.length>6000)return;
  all.forEach(function(p){
   if(last&&p.previousElementSibling!==last){texts.push(null);nodes.push(null);}
-  var plain=!p.closest('table,li')&&!p.hasAttribute('data-wb-head')&&!p.hasAttribute('data-wb-align')&&!p.querySelector('img,svg');
+  var plain=HOSTS.test(p.parentElement.localName)&&!p.parentElement.shadowRoot&&!p.closest('table,li')&&!p.hasAttribute('data-wb-head')&&!p.hasAttribute('data-wb-align')&&!p.querySelector('img,svg');
   texts.push(plain?p.textContent.replace(/\s+/g,' ').trim():null);nodes.push(p);last=p;
  });
+ var OPENS={first:1,start:1,cells:1},open=null,hosts=new Map();
  flow(texts).forEach(function(m,i){
   if(!m||m==='line')return;
-  nodes[i].setAttribute('data-wb-flow',m);
-  nodes[i].parentElement.setAttribute('data-wb-flows','');
+  var p=nodes[i],host=p.parentElement;p.setAttribute('data-wb-flow',m);
+  if(!hosts.has(host))hosts.set(host,new Map());
+  if(m==='page'||m==='gap')return;
+  if(OPENS[m])open=p;
+  hosts.get(host).set(open,p);
+ });
+ hosts.forEach(function(ends,host){
+  host.setAttribute('data-wb-flows','');
+  ends.forEach(function(p){p.setAttribute('data-wb-end','');});
+  if(ends.size)box(host,ends);
  });
 }
 document.addEventListener('DOMContentLoaded',function(){try{apply();}catch(e){}});
@@ -120,17 +169,15 @@ document.addEventListener('DOMContentLoaded',function(){try{apply();}catch(e){}}
 internal fun convertedPdfCss(clean: String): String {
     val strong = "$clean[style*=readium-advanced-on]"
     fun mark(vararg names: String) = names.joinToString(",") { "$strong p[data-wb-flow=$it]" }
+    fun inside(vararg names: String) = names.joinToString(",") { "$strong p[data-wb-flow=$it]:not([data-wb-end])" }
     fun opening(vararg names: String) = names.joinToString(",") { "$strong p[data-wb-flow=$it]::before" }
-    // Printed page headers leave the flow, so that margins around them collapse; links to them still work.
-    // Lines made of inline paragraphs take their alignment from the parent.
-    return "$strong [data-wb-flows]{text-align:var(--USER__textAlign,justify)!important}" +
+    // Lines made of inline paragraphs take their alignment from the parent, and their space from the block around them.
+    return "$strong [data-wb-flows]{--wb-gap:var(--USER__paraSpacing,1em);text-align:var(--USER__textAlign,justify)!important}" +
         "$strong p[data-wb-flow]{display:inline!important}" +
-        "${opening("first", "start", "cells")}{content:\"\";display:block;margin-top:var(--USER__paraSpacing,1em)}" +
         "${opening("join", "on", "cell")}{content:\" \"}" +
-        // After the piece, so that a wrapped line starts at the edge.
-        "${mark("start", "on")}{margin-inline-end:.5em!important}" +
-        "${mark("cells", "cell")}{margin-inline-end:.9em!important}" +
-        "${mark("tight")}{margin-inline-start:-.25em!important}" +
-        "${mark("page", "gap")}{font-size:0!important;line-height:0!important;user-select:none}" +
-        "${mark("page")}{display:block!important;position:absolute;height:0;overflow:hidden}"
+        // Between the pieces of a group only, so that every line starts at the edge.
+        "${inside("start", "on")}{margin-inline-end:.5em!important}" +
+        "${inside("cells", "cell")}{margin-inline-end:.9em!important}" +
+        // Printed page headers leave the flow, so that margins and words around them close up; links to them still work.
+        "${mark("page", "gap")}{display:block!important;position:absolute;height:0;overflow:hidden;font-size:0!important;line-height:0!important;user-select:none}"
 }

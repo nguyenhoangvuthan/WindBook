@@ -1,6 +1,6 @@
 # Reading past the line breaks of books converted from PDF
 
-Status: built on branch `converted-pdf-lines` (0.1.24), waiting for the owner's decision on merging.
+Status: released to `main` as 0.1.24 on 2026-12-25 at the owner's request. Checks: `docs/testing/converted-pdf-books-checklist.md`.
 
 ## Why
 
@@ -22,8 +22,13 @@ paragraphs. Four faults follow:
 - Repair at reading time, never in the file (owner decision of 2026-11-21).
 - Only in chapters that name `pdftohtml`. In the other books the same signs were mostly verse, dialogue, code
   and index entries: about half of the joins there were wrong.
-- Attributes and CSS only, like the rest of clean layout. Text, saved positions and highlights do not change, and
-  "Keep original formatting" shows the file as it is.
+- The chapter's own tree gets attributes only, like the rest of clean layout. Text, saved positions and highlights
+  do not change, and "Keep original formatting" shows the file as it is.
+- Each group is drawn in a block of its own, in a shadow tree that holds no text. The first version joined the pieces
+  with inline paragraphs alone. Reading was fine, but dragging a selection handle was not: on a contents page the
+  selection jumped back to the start of the chapter in 3 of 8 drags and its menu was missing after all 8. The same
+  page without the repair had neither fault. Every way of drawing the space between two groups inside bare lines had
+  it (blocks, tall lines, empty lines, floats); real blocks had none in 18 drags.
 - When in doubt, leave the lines alone. A printed header is hidden only next to a page number, or with one inside
   it, and only when it repeats or is a numbered title in capitals. Captions, labels, code and lines whose numbers
   count one by one are never headers.
@@ -32,7 +37,8 @@ paragraphs. Four faults follow:
 
 | Approach | Verdict |
 |---|---|
-| Mark paragraphs in the page, let CSS join them | Chosen. Reversible, no migration, highlights stay valid. |
+| Mark paragraphs in the page, join them in blocks of a shadow tree | Chosen. Reversible, no migration, highlights stay valid. |
+| Inline paragraphs, with line breaks and spaces from CSS | Built first, replaced: it broke dragging a selection. |
 | Rewrite the chapter while serving it | Rejected: moves text offsets and breaks saved positions and highlights. |
 | Convert the PDFs again into better EPUBs | Rejected for the app; the owner's files stay untouched. |
 

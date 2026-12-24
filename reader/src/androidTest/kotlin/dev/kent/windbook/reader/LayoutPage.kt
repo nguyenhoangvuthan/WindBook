@@ -1,6 +1,10 @@
 package dev.kent.windbook.reader
 
 import android.graphics.Bitmap
+import android.view.View
+import android.view.ViewGroup
+import android.webkit.WebView
+import androidx.core.view.children
 import androidx.fragment.app.testing.FragmentScenario
 import androidx.fragment.app.testing.launchFragmentInContainer
 import androidx.lifecycle.lifecycleScope
@@ -67,6 +71,16 @@ class LayoutPage(
     fun apply(typography: ReaderTypography) {
         scenario.onFragment { it.applyTypography(typography, false) }
         Thread.sleep(500)
+    }
+
+    /** Left and top of the visible page on the screen, in pixels, for tests that send real touches. */
+    fun origin(): Pair<Int, Int> {
+        val at = IntArray(2)
+        scenario.onFragment { fragment ->
+            fun find(view: View): WebView? = view as? WebView ?: (view as? ViewGroup)?.children?.firstNotNullOfOrNull(::find)
+            checkNotNull(find(fragment.requireView())).getLocationOnScreen(at)
+        }
+        return at[0] to at[1]
     }
 
     fun recordedLocator(): String = checkNotNull(locator.get())

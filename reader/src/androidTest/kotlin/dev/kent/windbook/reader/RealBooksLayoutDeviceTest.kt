@@ -87,6 +87,7 @@ class RealBooksLayoutDeviceTest {
               return {ms:m?Math.round(m.duration):-1,p:n('p'),center:n('[data-wb-align=center]'),right:n('[data-wb-align=right]'),
                 head:n('[data-wb-head]'),tight:n('[data-wb-tight]'),flow:n('[data-wb-flow]'),table:n('table'),wide:n('[data-wb-table]'),spill:spill.length,
                 spillTag:spill.length?spill[0].localName:'',
+                spillFlow:spill.map(e=>e.getAttribute('data-wb-flow')).slice(0,3).join(' '),
                 over:Math.round(Math.max(0,...spill.map(e=>e.getBoundingClientRect().width-wide)))};
             })()
         """.trimIndent()

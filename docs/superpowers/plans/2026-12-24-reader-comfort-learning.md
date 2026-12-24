@@ -1,7 +1,7 @@
 # Reader comfort, tests 4 to 6 and grammar: design and plan
 
 Date: 2026-12-24. Target: version code 24, name 0.1.23. Branch: `reader-comfort-learning` from `main` `f9cff2b`.
-Status: requested by the owner on 2026-12-24, who asked for planning, critique by two agents and completion without another approval round. Built and checked on 2026-12-24 as 0.1.23; results in `docs/testing/reader-comfort-learning-checklist.md`. Merge and push are open.
+Status: requested by the owner on 2026-12-24, who asked for planning, critique by two agents and completion without another approval round. Built and checked on 2026-12-24 as 0.1.23; results in `docs/testing/reader-comfort-learning-checklist.md`. Merged into `main` and pushed on 2026-12-24.
 Related: `docs/superpowers/specs/2026-12-23-ready-to-use-learning-design.md` (sections 6, 8, 9 stay in force).
 
 ## Why

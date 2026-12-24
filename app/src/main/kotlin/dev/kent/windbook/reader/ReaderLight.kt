@@ -126,18 +126,22 @@ private fun phoneLevel(): Int {
 @Composable
 internal fun ReaderBrightnessControls(value: ReaderBrightness, onChange: (ReaderBrightness, Boolean) -> Unit) {
     val label = stringResource(R.string.reader_brightness)
-    // The end of a drag can arrive before the last step has been composed.
-    val last = remember { arrayOf(value) }
+    // The end of a drag can arrive before the last step has been composed. Null: this touch has changed nothing.
+    val last = remember { arrayOfNulls<ReaderBrightness>(1) }
     val level = if (value.followPhone) phoneLevel() else value.level
     Column {
         Text(label, style = MaterialTheme.typography.titleSmall)
         Slider(
             value = level.toFloat(), valueRange = 0f..100f,
             onValueChange = {
-                last[0] = ReaderBrightness(followPhone = false, level = it.roundToInt())
-                onChange(last[0], false)
+                val next = ReaderBrightness(followPhone = false, level = it.roundToInt())
+                last[0] = next
+                onChange(next, false)
             },
-            onValueChangeFinished = { onChange(last[0], true) },
+            onValueChangeFinished = {
+                last[0]?.let { onChange(it, true) }
+                last[0] = null
+            },
             modifier = Modifier.semantics { contentDescription = label },
         )
         Row(

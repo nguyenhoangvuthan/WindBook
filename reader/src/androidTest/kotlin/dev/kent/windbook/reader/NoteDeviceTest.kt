@@ -57,7 +57,7 @@ class NoteDeviceTest {
     }
 
     @Test fun everythingElseIsFollowed() {
-        for (id in listOf("p1", "p2", "a6", "back")) book().use { book ->
+        for (id in listOf("p1", "p2", "a5", "a6", "back")) book().use { book ->
             events.clear()
             book.tap(id)
             book.await("$id is followed") { "link" in events }

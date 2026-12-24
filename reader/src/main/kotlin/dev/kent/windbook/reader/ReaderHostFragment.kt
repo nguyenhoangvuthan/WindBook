@@ -159,6 +159,8 @@ class ReaderHostFragment : Fragment() {
         val next=value to darkTheme
         if(appliedTypography==next) return
         clearSelection()
+        // A link that has moved nothing so far moves nothing any more; the new layout is not its doing.
+        linkFrom=null
         (navigator as? EpubNavigatorFragment)?.submitPreferences(typographyPreferences(value,darkTheme))
         val recolour=highlightAlpha(appliedTypography?.first?.colors)!=highlightAlpha(value.colors)
         appliedTypography=next

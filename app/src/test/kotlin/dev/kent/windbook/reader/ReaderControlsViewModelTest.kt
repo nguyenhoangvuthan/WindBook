@@ -99,6 +99,33 @@ class ReaderControlsViewModelTest {
         vm.track(place("n",.8),.9,null)
         assertFalse(vm.linkReturn.value);assertTrue(vm.canReturn.value)
     }
+    @Test fun aReturnToThePageAlreadyShownJustEndsTheOffer()=runTest {
+        val vm=create(backgroundScope);vm.bind(epub,null,place("a",.2),.2)
+        vm.linkFollowed();vm.track(place("a",.3),.3,null)
+        advanceTimeBy(2000);runCurrent()
+        vm.track(place("a",.2),.2,"turned back by hand")
+        vm.backToLocation()
+        assertNull(vm.request.value)
+        assertFalse(vm.linkReturn.value);assertFalse(vm.canReturn.value)
+    }
+    @Test fun aNewLayoutIsNoTurnedPage()=runTest {
+        val vm=create(backgroundScope);vm.bind(epub,null,place("a",.2),.2)
+        vm.linkFollowed();vm.track(place("n",.5),.9,null)
+        advanceTimeBy(2000);runCurrent()
+        for(progression in listOf(.51,.52,.53)) {
+            vm.reflowed();vm.track(place("n",progression),.9,null)
+            advanceTimeBy(2000);runCurrent()
+        }
+        assertTrue(vm.linkReturn.value)
+        for(progression in listOf(.6,.7,.8)) vm.track(place("n",progression),.9,null)
+        assertFalse("turned pages still count",vm.linkReturn.value)
+    }
+    @Test fun everyOpeningOfTheContentsIsANewOne()=runTest {
+        val vm=create(backgroundScope);vm.bind(Pdf(),null,Pdf().locatorJsonFor(0),.1)
+        vm.loadContents();val first=vm.contents.first {!it.loading}
+        vm.loadContents();val second=vm.contents.first {!it.loading}
+        assertNotEquals(first,second)
+    }
     @Test fun anotherJumpOrAnotherBookEndsTheOffer()=runTest {
         val vm=create(backgroundScope);vm.bind(epub,null,place("a",.2),.2)
         vm.linkFollowed();vm.track(place("n",0.0),.9,null)

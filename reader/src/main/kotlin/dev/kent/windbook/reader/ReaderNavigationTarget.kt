@@ -93,7 +93,7 @@ internal fun reachedAnchorScript(ids: List<String>): String="""
       let best=-1,at=null;
       ${org.json.JSONArray(ids)}.forEach((id,i)=>{
         const e=document.getElementById(id)||document.getElementById(decodeURIComponent(id));if(!e)return;
-        const r=e.getClientRects()[0]||e.getBoundingClientRect();
+        const r=e.getClientRects()[0];if(!r)return;
         const page=Math.floor((rtl?innerWidth-r.right:r.left)/innerWidth+.01);
         if(page>0||page===0&&r.top>=innerHeight)return;
         if(!at||page>at[0]||page===at[0]&&r.top>=at[1]){best=i;at=[page,r.top];}

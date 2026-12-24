@@ -18,7 +18,9 @@ private const val LINK_RETURN_PAGES=3
 /** One jump can report several places (the start of the file, then the linked one) before the page rests. */
 private const val LINK_ARRIVAL_MS=1500L
 
-internal data class ContentsUi(val loading: Boolean=false,val entries: List<ContentsEntry> = emptyList(),val failed: Boolean=false,val unavailable: Boolean=false,val currentId: String?=null)
+internal data class ContentsUi(val loading: Boolean=false,val entries: List<ContentsEntry> = emptyList(),val failed: Boolean=false,val unavailable: Boolean=false,val currentId: String?=null,
+    /** Counts the openings: each one starts at the current entry, whatever the closed drawer kept. */
+    val opening: Int=0)
 internal data class SearchUi(val query: String="",val loading: Boolean=false,val hits: List<ReaderSearchHit> = emptyList(),val more: Boolean=false,val failed: Boolean=false,val limited: Boolean=false)
 
 @HiltViewModel(assistedFactory=ReaderControlsViewModel.Factory::class)
@@ -105,14 +107,17 @@ class ReaderControlsViewModel @AssistedInject constructor(
     internal fun linkFollowed() {
         history.record(locator ?: return,"")
         canReturn.value=true;linkReturn.value=true;pagesSinceLink=0
-        linkArrival?.cancel()
-        linkArrival=viewModelScope.launch {delay(LINK_ARRIVAL_MS)}
+        awaitArrival()
     }
+    /** The same page gets a new layout, so the next places it reports are no turned pages. */
+    internal fun reflowed() {if(linkReturn.value) awaitArrival()}
+    private fun awaitArrival() {linkArrival?.cancel();linkArrival=viewModelScope.launch {delay(LINK_ARRIVAL_MS)}}
     private fun endLinkReturn() {linkReturn.value=false;linkArrival?.cancel()}
     internal fun loadContents() {
         if(contentsJob?.isActive==true) return
         val expected=session ?: return
-        contents.value=ContentsUi(loading=true)
+        val opening=contents.value.opening+1
+        contents.value=ContentsUi(loading=true,opening=opening)
         contentsJob=viewModelScope.launch {
             try {
                 binding?.join()
@@ -121,7 +126,7 @@ class ReaderControlsViewModel @AssistedInject constructor(
                     val reader=ReaderNavigationController(expected)
                     val entries=reader.contents()
                     val current=reader.currentEntry(entries,locator) {ids ->reachedAnchor?.invoke(ids)}
-                    if(session===expected) contents.value=ContentsUi(entries=entries,currentId=current)
+                    if(session===expected) contents.value=ContentsUi(entries=entries,currentId=current,opening=opening)
                     return@launch
                 }
                 val fingerprint=sha ?: throw ReaderException("No verified source")
@@ -138,9 +143,9 @@ class ReaderControlsViewModel @AssistedInject constructor(
                     }
                 }
                 if(session===expected) {val prepared=requireNotNull(result);contents.value=ContentsUi(entries=prepared.entries,unavailable=prepared.status==ContentsStatus.UNAVAILABLE,
-                    currentId=currentPdfEntry(prepared.entries,expected.pageOf(locator)+1))}
+                    currentId=currentPdfEntry(prepared.entries,expected.pageOf(locator)+1),opening=opening)}
             } catch(e: CancellationException) {throw e}
-            catch(_: Exception) {if(session===expected) contents.value=ContentsUi(failed=true)}
+            catch(_: Exception) {if(session===expected) contents.value=ContentsUi(failed=true,opening=opening)}
         }
     }
     internal fun jumpTo(entry: ContentsEntry) {
@@ -186,7 +191,12 @@ class ReaderControlsViewModel @AssistedInject constructor(
         else if(returning) {history.pop();canReturn.value=history.size>0}
         request.value=null;origin=null
     }
-    internal fun backToLocation() {history.peek()?.let {navigate(it,true)}}
+    internal fun backToLocation() {
+        val target=history.peek() ?: return
+        if(request.value!=null || target!=locator) {navigate(target,true);return}
+        // The reader has already gone back by hand.
+        history.pop();canReturn.value=history.size>0;endLinkReturn()
+    }
     internal fun bookmark() {
         val expected=session ?: return
         val json=locator ?: return

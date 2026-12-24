@@ -32,6 +32,19 @@ class ReaderControlsUiTest {
         compose.onAllNodes(isSelected()).assertCountEquals(1)
         compose.onNodeWithText("Chapter 1").assertDoesNotExist()
     }
+    /** The closed drawer stays composed, so a second opening must not keep the scroll position of the first. */
+    @Test fun everyOpeningOfTheContentsShowsTheCurrentEntry() {
+        val entries=(1..80).map {dev.kent.windbook.core.model.ContentsEntry("e$it","Chapter $it",page=it)}
+        var opening by mutableStateOf(1)
+        var current by mutableStateOf("e2")
+        compose.setContent {ReaderContentsList(entries,current,opening) {}}
+        compose.onNode(isSelected()).assertIsDisplayed()
+        compose.runOnIdle {opening=2;current="e60"}
+        compose.onNode(isSelected()).assertIsDisplayed().assertTextContains("Chapter 60")
+        compose.onNode(hasScrollToIndexAction()).performScrollToIndex(0)
+        compose.runOnIdle {opening=3}
+        compose.onNode(isSelected()).assertIsDisplayed()
+    }
     @Test fun contentsWithoutACurrentEntryOpenAtTheTop() {
         compose.setContent {ReaderContentsList(listOf(dev.kent.windbook.core.model.ContentsEntry("a","Chapter 1",page=1)),null) {}}
         compose.onNodeWithText("Chapter 1").assertIsDisplayed().assertIsNotSelected()

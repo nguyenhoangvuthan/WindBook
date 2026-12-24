@@ -66,7 +66,7 @@ internal fun ReaderReadyScreen(bookId: String,current: ReaderUiState.Ready,reade
     val pdf=current.session as? PdfSession
     val reflowable=remember(current.session) {ReaderNavigationController(current.session).reflowable}
     LaunchedEffect(current.session) {controls.bind(current.session,reader.readingSource(),reader.latestLocatorJson ?: current.initialLocatorJson,progression)}
-    LaunchedEffect(current.session,display?.layout,bookTypography,globalTypography) {controls.invalidateSeek()}
+    LaunchedEffect(current.session,display?.layout,bookTypography,globalTypography) {controls.invalidateSeek();controls.reflowed()}
     DisposableEffect(reader,controls,current.session) {
         reader.locationObserver=controls::track
         onDispose {reader.locationObserver=null;controls.cancelSearch()}
@@ -86,7 +86,7 @@ internal fun ReaderReadyScreen(bookId: String,current: ReaderUiState.Ready,reade
                 }
                 contents.unavailable -> Text(stringResource(R.string.reader_contents_unavailable),Modifier.padding(20.dp))
                 contents.entries.isEmpty() -> Text(stringResource(R.string.reader_contents_empty),Modifier.padding(20.dp))
-                else -> ReaderContentsList(contents.entries,contents.currentId) {entry ->controls.jumpTo(entry);scope.launch {drawer.close()}}
+                else -> ReaderContentsList(contents.entries,contents.currentId,contents.opening) {entry ->controls.jumpTo(entry);scope.launch {drawer.close()}}
             }
         }
     }) {
@@ -130,10 +130,10 @@ internal fun ReaderReadyScreen(bookId: String,current: ReaderUiState.Ready,reade
 }
 
 @Composable
-internal fun ReaderContentsList(entries: List<ContentsEntry>,currentId: String?,onSelect: (ContentsEntry)->Unit) {
+internal fun ReaderContentsList(entries: List<ContentsEntry>,currentId: String?,opening: Int=0,onSelect: (ContentsEntry)->Unit) {
     val rows=remember(entries) {entries.flattened()}
-    // Two rows of context above the current one; the list is composed anew each time the contents open.
-    val state=androidx.compose.foundation.lazy.rememberLazyListState((rows.indexOfFirst {it.first.id==currentId}-2).coerceAtLeast(0))
+    // Two rows of context above the current one. The closed drawer may stay composed, so each opening has its own state.
+    val state=remember(opening) {androidx.compose.foundation.lazy.LazyListState((rows.indexOfFirst {it.first.id==currentId}-2).coerceAtLeast(0))}
     LazyColumn(state=state) {
         items(rows,key={it.first.id}) {(entry,depth)->
             val enabled=entry.page!=null || entry.locatorJson!=null

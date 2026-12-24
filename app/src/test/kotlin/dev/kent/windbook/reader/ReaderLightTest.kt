@@ -93,4 +93,15 @@ class ReaderLightTest {
         compose.runOnIdle { readers = emptyList() }
         assertEquals(true, darkIcons)
     }
+
+    @Test fun aTouchThatChangesNothingKeepsNoOldLight() {
+        val kept = mutableListOf<Int>()
+        var value by mutableStateOf(ReaderBrightness(false, 50))
+        compose.setContent { ReaderBrightnessControls(value) { new, keep -> value = new; if (keep) kept += new.level } }
+        val slider = compose.onNode(hasSetTextAction().not() and SemanticsMatcher.keyIsDefined(androidx.compose.ui.semantics.SemanticsActions.SetProgress))
+        slider.performSemanticsAction(androidx.compose.ui.semantics.SemanticsActions.SetProgress) { it(10f) }
+        compose.runOnIdle { assertEquals(listOf(10), kept); value = ReaderBrightness(false, 50) }
+        slider.performTouchInput { click(center) }
+        compose.runOnIdle { assertEquals("still 50", 50, value.level); assertEquals(false, 10 in kept.drop(1)) }
+    }
 }

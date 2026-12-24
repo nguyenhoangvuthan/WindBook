@@ -51,4 +51,11 @@ class ContentsAnchorDeviceTest {
             assertEquals("an anchor that does not exist is still a failure", NavigationResult.FAILED, book.run { it.navigate(entries[3].locatorJson!!) })
         }
     }
+
+    @Test fun anAnchorThatIsNotOnAnyPageIsNeverCurrent() {
+        val body = LinkedBook.prose("a", 25) + "<p id=\"x\">Part</p>" + LinkedBook.prose("b", 25) + "<a id=\"h\" style=\"display:none\"></a>"
+        LinkedBook(listOf(body), listOf("Start" to "c1.xhtml", "Part" to "c1.xhtml#x", "Hidden" to "c1.xhtml#h")).use { book ->
+            assertEquals("none", book.run { host -> host.lastReachedAnchor(listOf("x", "h"))?.toString() ?: "none" })
+        }
+    }
 }

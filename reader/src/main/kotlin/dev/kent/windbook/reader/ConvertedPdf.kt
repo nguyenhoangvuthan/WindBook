@@ -127,8 +127,8 @@ internal fun convertedPdfCss(clean: String): String {
         "$strong p[data-wb-flow]{display:inline!important}" +
         "${opening("first", "start", "cells")}{content:\"\";display:block;margin-top:var(--USER__paraSpacing,1em)}" +
         "${opening("join", "on", "cell")}{content:\" \"}" +
-        "${mark("on")}{margin-inline-start:.5em!important}" +
-        // After the cell, so that a wrapped line starts at the edge.
+        // After the piece, so that a wrapped line starts at the edge.
+        "${mark("start", "on")}{margin-inline-end:.5em!important}" +
         "${mark("cells", "cell")}{margin-inline-end:.9em!important}" +
         "${mark("tight")}{margin-inline-start:-.25em!important}" +
         "${mark("page", "gap")}{font-size:0!important;line-height:0!important;user-select:none}" +

@@ -63,6 +63,17 @@ class ConvertedPdfDeviceTest {
         assertEquals(page.at("s2", last = true), page.at("n2"))
     }
 
+    @Test fun aSelectionDraggedBetweenTwoEntriesStaysThere() = page(
+        "<p>$whole</p>" + (1..6).joinToString("\n") { "<p id=\"s$it\">4.1.$it</p>\n<p id=\"t$it\">Predictive Accuracy</p>\n<p id=\"n$it\">11$it</p>" } + "<p>$whole</p>",
+    ).use { page ->
+        val near = page.eval(
+            "(function(){function box(i){return document.getElementById(i).lastChild}var r=document.createRange();r.selectNodeContents(box('t4'));var a=r.getBoundingClientRect();" +
+                "r.selectNodeContents(box('t5'));var b=r.getBoundingClientRect(),out=[];for(var y=a.bottom;y<=b.top;y+=1){var c=document.caretRangeFromPoint(a.left+40,y),n=c&&c.startContainer;" +
+                "n=n&&(n.nodeType===3?n.parentElement:n);out.push(n?n.id||n.localName:'none')}return Array.from(new Set(out)).join(' ')})()",
+        )
+        assertTrue(near, near.split(' ').all { it in setOf("s4", "t4", "n4", "s5", "t5", "n5") })
+    }
+
     @Test fun looseCellsOfATableShareLines() = page(
         "<p>$whole</p>" + (1..12).joinToString("") { "<p id=\"x$it\">0.$it</p>" } + "<p id=\"after\">$whole</p>",
     ).use { page ->
